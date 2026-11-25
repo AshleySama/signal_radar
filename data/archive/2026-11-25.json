@@ -1,0 +1,182 @@
+{
+  "updatedAt": "2026-11-25T06:46:45.372742Z",
+  "items": [
+    {
+      "title": "GLM-5.4 编程能力暴涨、3D惊艳，但推理变久了？智谱押注双路线：首发Loop架构，下一代继续 Scaling",
+      "summary": "过去三个月，团队同时推进了模型规模和 Loop 架构的 Scaling",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/gXU31yBa9HMEe19PxHVB",
+      "publishedAt": "2026-11-25T00:00:00Z",
+      "score": 25.66,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/c4d851af02ce98e0.json"
+    },
+    {
+      "title": "Netflix 基于运维数据打造知识图谱，实现 AI 可观测性",
+      "summary": "Netflix 正在开发基于本体论的知识图谱，用于加快生产环境故障排查，并让 AI 智能体对其运行环境形成统一理解。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/lVQK4fTxIJYZL2sZee2O",
+      "publishedAt": "2026-11-25T00:00:00Z",
+      "score": 25.66,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/e1982f608163c517.json"
+    },
+    {
+      "title": "蚂蚁开源医疗健康预测模型，根据睡眠数据可预测未来六年150种疾病风险",
+      "summary": "蚂蚁刚刚发布医疗健康模型全家桶",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/512451.html",
+      "publishedAt": "2026-11-24T18:15:57Z",
+      "score": 25.37,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/1f6b987d01cf7d18.json"
+    },
+    {
+      "title": "OceanBase发布AI数据平OceanLake！CEO杨冰：我们赌多模态，就像当年赌分布式一样",
+      "summary": "现在，OceanBase 正在面对一个新的问题：当数据库的使用者不再只是人和传统应用程序，而是数量庞大、行为不可预测的 AI Agent，过去十几年建立起来的数据基础设施，是否还适用？",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/qEXNRNufkiFkiUEU9aae",
+      "publishedAt": "2026-11-24T00:00:00Z",
+      "score": 24.46,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/6e00eb47a9eb12f5.json"
+    },
+    {
+      "title": "谷歌开源环境质量智能体 AQuA，用于诊断生产环境 AI 智能体故障",
+      "summary": "谷歌开源 AQuA，用于分析生产环境中的 AI 智能体会话、验证反复出现的故障模式，并对已部署的源代码进行根因排查。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/YAc2TqCHc09kAFF1A7BS",
+      "publishedAt": "2026-11-25T00:00:00Z",
+      "score": 23.66,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/3afc695cd44dbe29.json"
+    },
+    {
+      "title": "作者访谈：finprim——TypeScript 金融校验统一库实践案例",
+      "summary": "finprim 是基于 MIT 协议开源的 TypeScript 库，整合各类金融校验与贷款计算能力，对外提供统一 API，现已推出 v0.1.4 版本。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/xcfFQPW9fF1hVHyOdE0R",
+      "publishedAt": "2026-11-25T00:00:00Z",
+      "score": 23.66,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/2f1425b2388d7fbe.json"
+    },
+    {
+      "title": "高德发布世界模型ABot-World 0.5，支持构建音画同步、可实时重塑的AI物理世界",
+      "summary": "近日，阿里巴巴集团旗下高德正式发布新一代通用交互式世界模型 ABot-World 0.5。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/512454.html",
+      "publishedAt": "2026-11-24T18:30:42Z",
+      "score": 23.39,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/eb015dd0e3f9ce8b.json"
+    },
+    {
+      "title": "蚂蚁OceanBase发布湖库一体AI数据平台OceanLake，核心引擎向全球开源",
+      "summary": "中国AI数据平台加速崛起",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/512330.html",
+      "publishedAt": "2026-11-24T11:30:46Z",
+      "score": 23.04,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/0fd6404dba593c27.json"
+    },
+    {
+      "title": "“得Agent开发者，得天下”，70+技术大咖共探AI技术演进与生态变革，2026奇点智能技术大会圆满收官！",
+      "summary": "「2026 奇点智能技术大会」与「2026 C++ 及系统软件技术大会」在北京万达文华酒店成功举办。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/512297.html",
+      "publishedAt": "2026-11-24T10:36:08Z",
+      "score": 22.99,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/fb7349ab07eb9832.json"
+    },
+    {
+      "title": "Pinterest 让大模型取代多阶段聚类，但最大的提速来自“少推理”",
+      "summary": "Pinterest 用 40 亿参数 Qwen3 模型取代用户旅程聚类，称互动指标有所提升。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/vaEUVvWD9AIaFXZhzSMH",
+      "publishedAt": "2026-11-24T00:00:00Z",
+      "score": 22.46,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/d0a9bc7cb88f5a87.json"
+    },
+    {
+      "title": "蚂蚁医疗健康AI五连发！开源、本地部署、望闻问切全安排上了",
+      "summary": "阿福大升级：让模型像医生一样思考",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/512017.html",
+      "publishedAt": "2026-11-23T15:42:01Z",
+      "score": 22.05,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/7c19a1110cbe7509.json"
+    },
+    {
+      "title": "“Agent版arXiv”来了！936个智能体12个星期狂发近千篇论文，连同行评议都整上了",
+      "summary": "一个完全由AI组成的科学家社会，是什么样？",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/512004.html",
+      "publishedAt": "2026-11-23T14:59:38Z",
+      "score": 22.01,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/d9c1a92790002d4d.json"
+    },
+    {
+      "title": "Claude Opus 5.6灰测效果来了",
+      "summary": "整体效率大约是此前Opus版本的2到3倍。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/512478.html",
+      "publishedAt": "2026-11-25T10:43:07Z",
+      "score": 22.0,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/729f0e2d87376385.json"
+    },
+    {
+      "title": "Octop 托管 CodeBuddy 实战：打造 7×24 小时在线的 AI 程序员",
+      "summary": "",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/cgiP7vstrXKH94L1zj76",
+      "publishedAt": "2026-11-25T00:00:00Z",
+      "score": 21.66,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/d5bd5c53e637be4f.json"
+    },
+    {
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "publishedAt": "2026-11-24T00:00:00Z",
+      "score": 31.46,
+      "language": "en",
+      "track": "regular",
+      "readerFile": "./data/readers/a3c9028eefd69cfd.json"
+    },
+    {
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "publishedAt": "2026-11-24T13:00:00Z",
+      "score": 28.11,
+      "language": "en",
+      "track": "regular",
+      "readerFile": "./data/readers/ac2f786b30f6d457.json"
+    }
+  ],
+  "background": "./assets/backgrounds/scientific-archive.png"
+}
