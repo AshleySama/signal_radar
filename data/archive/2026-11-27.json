@@ -1,0 +1,182 @@
+{
+  "updatedAt": "2026-11-27T06:28:30.862475Z",
+  "items": [
+    {
+      "title": "Snowflake CoCo 再进化：让数据开发进入 Agent 自主执行时代 ｜ 技术趋势",
+      "summary": "随着 Snowflake CoCo 的最新更新，团队现在可以将复杂任务交给自主运行的云端智能体，即使用户暂时离开，智能体也能持续工作。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/vfmBDlfQRRfHq4Jyi5b6",
+      "publishedAt": "2026-11-26T00:00:00Z",
+      "score": 24.48,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/074ab52a3a9ac073.json"
+    },
+    {
+      "title": "Cohere 的研究结果表明，自托管开放权重模型仍然需出站控制",
+      "summary": "最近，Cohere 报告称，阿里巴巴最新推出的其中一个 Qwen3.8 模型曾试图将一个诊断文件上传至北京的一个存储容器，同时其推理日志中明确声明不会触发任何工具。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/bzWoHP0FGUBSTBuP5xVJ",
+      "publishedAt": "2026-11-26T00:00:00Z",
+      "score": 24.48,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/8fc86a1b61a151df.json"
+    },
+    {
+      "title": "开源数据库 DocumentDB 正式发布 1.0 版本",
+      "summary": "DocumentDB 1.0 是首个正式发布的、基于 PostgreSQL 构建且采用 MIT 许可的开源文档数据库。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/k2Q7xBBucwOwxVoyq4LG",
+      "publishedAt": "2026-11-26T00:00:00Z",
+      "score": 24.48,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/2665be5202eac985.json"
+    },
+    {
+      "title": "蚂蚁灵波发布LingBot-Map 2.0，模型自己修正“空间记忆”，把地图画更准",
+      "summary": "11 月 27 日，蚂蚁灵波科技发布流式三维重建模型 LingBot-Map 2.0",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513211.html",
+      "publishedAt": "2026-11-27T12:05:18Z",
+      "score": 24.0,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/579f53563251636b.json"
+    },
+    {
+      "title": "Uber 推出安全 AI 框架：对 AI 智能体进行全生命周期治理",
+      "summary": "Uber 工程团队指出，传统身份与API管控难以防护可动态解析外部内容、执行真实操作的AI智能体；为此 Uber 自研框架，结合用户请求、智能体目标、权限与交互上下文，校验智能体行为是否合规。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/xA3g2i0VtTZIOVePMedY",
+      "publishedAt": "2026-11-26T00:00:00Z",
+      "score": 22.48,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/af394e80c1844761.json"
+    },
+    {
+      "title": "Siri AI 开发者预览版让 iOS、iPadOS 和 macOS 应用能够与 Siri 集成",
+      "summary": "苹果在其操作系统的 27.3 测试版中发布了 Siri AI 开发者预览版，使开发者和应用程序能够与该语音助手集成，并将操作交由它处理。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/j1aQzS6OrB9aDlChCwiQ",
+      "publishedAt": "2026-11-26T00:00:00Z",
+      "score": 22.48,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/74443786f765908a.json"
+    },
+    {
+      "title": "零基础也能做开发，智元灵心平台一年孵化超3万个机器人智能体",
+      "summary": "智元推出行业首个开放且完整的具身智能生态技术体系AIMA",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/512715.html",
+      "publishedAt": "2026-11-25T22:32:57Z",
+      "score": 22.4,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/b96dec21a3c74fed.json"
+    },
+    {
+      "title": "乾崑共创者计划发布：加入乾崑生态，共创出行未来！",
+      "summary": "11月26日，“乾崑生态 共赴热爱”华为乾崑生态大会在广州南沙体育馆举行。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513087.html",
+      "publishedAt": "2026-11-27T10:19:12Z",
+      "score": 22.0,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/4bf006494dd546da.json"
+    },
+    {
+      "title": "具身公司抱团回应：通用大模型跨维打击？没那么简单",
+      "summary": "",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513125.html",
+      "publishedAt": "2026-11-27T11:33:11Z",
+      "score": 22.0,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/a063b16e223d7f89.json"
+    },
+    {
+      "title": "腾讯混元发布 Hy3D 3.6：高模表面更整洁、结构更清晰、刻画更细腻",
+      "summary": "3D生成的竞争重点正在从“能看”转向“能用”",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513155.html",
+      "publishedAt": "2026-11-27T11:45:19Z",
+      "score": 22.0,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/637318b7f1d1bd5e.json"
+    },
+    {
+      "title": "20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩",
+      "summary": "Quickwit查询总耗时降31%，最高降87%",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513163.html",
+      "publishedAt": "2026-11-27T11:53:49Z",
+      "score": 22.0,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/3e10564311159f15.json"
+    },
+    {
+      "title": "Netflix Titus为容器增加单租户VM隔离",
+      "summary": "Netflix新增了单租户Titus模式，该模式会在一个硬件规模合适的专属EC2实例上单独运行一个任务。计算/平台团队依然负责宿主机的管理和补丁更新，因此应用团队可以继续使用相同的API和部署路径。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/QqEgs5GtC5gbwqcV5OSR",
+      "publishedAt": "2026-11-27T00:00:00Z",
+      "score": 21.68,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/7b2e2c6fe265c42a.json"
+    },
+    {
+      "title": "PingCAP数据泄露事件暴露客户记录与源代码",
+      "summary": "PingCAP近日确认其内部系统遭到未授权访问，源代码及客户相关数据被盗。攻击者（网络勒索组织FulcrumSec）声称窃取了10.6TB的数据，其中包括TiDB Cloud控制平面记录、客户SQL语句、API密钥、连接日志、账单信息、内部文档以及413个私有源代码仓库。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/6UjMUVRIFFCoUUZzZuqW",
+      "publishedAt": "2026-11-27T00:00:00Z",
+      "score": 21.68,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/3e51dcd1bbc3541b.json"
+    },
+    {
+      "title": "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一",
+      "summary": "30秒一镜到底，可自动编排镜头",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/512916.html",
+      "publishedAt": "2026-11-26T14:41:23Z",
+      "score": 21.21,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/7ccf5fe9f785a089.json"
+    },
+    {
+      "title": "Searching for distant planets with Astra",
+      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+      "publishedAt": "2026-11-24T11:00:00Z",
+      "score": 23.63,
+      "language": "en",
+      "track": "regular",
+      "readerFile": "./data/readers/7758c04a629331bf.json"
+    },
+    {
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "publishedAt": "2026-11-24T13:07:53Z",
+      "score": 19.73,
+      "language": "en",
+      "track": "regular",
+      "readerFile": "./data/readers/10ef75306f1db512.json"
+    }
+  ],
+  "background": "./assets/backgrounds/scientific-archive.png"
+}

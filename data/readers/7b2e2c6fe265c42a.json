@@ -1,0 +1,22 @@
+{
+  "title": "Netflix Titus为容器增加单租户VM隔离",
+  "source": "AI 前线 / InfoQ 中文",
+  "publishedAt": "2026-11-27T00:00:00Z",
+  "url": "https://www.infoq.cn/article/QqEgs5GtC5gbwqcV5OSR",
+  "paragraphs": [
+    "Netflix新增了单租户Titus模式，该模式会在一个硬件规模合适的专属EC2实例上单独运行一个任务。计算/平台团队依然负责宿主机的管理和补丁更新，因此应用团队可以继续使用相同的API和部署路径。",
+    "Netflix为高吞吐有状态流媒体任务新增单租户Titus模式，在专属EC2实例上独占运行，保留原有API与运维职责划分。多租户下硬件级资源争用（如末级缓存、内存带宽）无法通过cgroups/iocost/HTB等内核机制彻底隔离。经评估，Firecracker/Kata/gVisor及裸容器方案均因虚拟化开销、GPU缺失、I/O延迟或运维权责转移等问题被排除。",
+    "单租户模式专为性能隔离设计，非安全隔离；末级缓存与内存带宽是多租户不可控瓶颈；HTB流量整形存在全局锁导致内核CPU耗尽风险。",
+    "Netflix 新增 了单租户 Titus 模式，该模式会在一个硬件规模合适的专属 EC2 实例上单独运行一个任务。计算/平台团队依然负责宿主机的管理和补丁更新，因此应用团队可以继续使用相同的 API 和部署路径。首批采用者主要是有状态的、高吞吐量的流媒体工作负载。在这种场景下，邻居的干扰可能会导致数分钟的检查点恢复时间。",
+    "Titus 每周在数万个 EC2 实例上启动数百万个容器，默认会采用多租户模式。Netflix 表示，cgroups、seccomp、iocost 控制器和流量整形（traffic shaper）无法分割共享的硬件，包括末级缓存（last-level cache）和内存带宽等资源。他们的 HTB 流量整形器还需要获取全局锁。如果一个容器向宿主机发送大量的小包，可能会耗尽内核 CPU，导致邻居节点出现资源不足的情况。虽然预测性 CPU 绑定（pinning）和基于 eBPF 的检测有所帮助，但 Netflix 得出的结论是，共享内核调优只能缩小差距，无法彻底消除问题。",
+    "Netflix 出于特定原因拒绝了其他的替代方案。 Firecracker 和 Kata 等 MicroVM 方案需要裸机或嵌套虚拟化，而嵌套虚拟化在 Netflix 当时的实例类型上尚未就绪。此外，这种方案意味着需要运行 Hypervisor 层，这增加了虚拟化的开销，并且缺乏对 GPU 的支持。gVisor 在 I/O 密集型路径上增加了开销，并且其大部分维护工作由单一供应商完成。直接在 EC2 上运行容器则会将宿主机补丁更新和集群规模调整的责任交还给应用团队。Netflix 认为，这些工作负载需要的是性能隔离，而不是防范恶意租户。",
+    "Titus 的联邦层（federation layer）承担了大部分工作。由计算/平台团队维护的白名单控制着准入资格和联邦记录，决定了任务可以使用哪些实例系列。自动扩缩器会启动满足任务所需的 CPU、内存和 GPU 的最小实例。Pod 反亲和性（anti-affinity）、不可抢占的优先级类（non-preemptible priority class）以及节点污点（taint）等特性共同确保了每个节点只运行一个任务。Netflix 禁用了碎片整理（defragmentation），以防止任务被重新放置。为了衡量隔离效果，Netflix 会单独运行一个参考应用，然后将其与一个“混沌（havoc）”容器并排运行，评估其保留的吞吐量和 P99 延迟。该文章未公布具体的分数。",
+    "有个明显的代价就是启动方面的延迟。一个新实例需要数十秒的启动时间，然后才开始拉取镜像。预热池（warm pools）的作用不如在共享集群中那么明显，因为尺寸适配（right-sizing）会产生许多不同的实例规格。Netflix 为延迟最敏感的启动保留了一个小型的预热池，并限制了可用的规格。它还为这些预热池取消了裸金属（metal）实例。禁用 Kubernetes 抢占机制消除了一个调度瓶颈，该瓶颈曾经导致新节点处于空闲状态。延迟镜像拉取（stargz、SOCI）和 CRIU 检查点恢复是更长远的解决方案。",
+    "资源效率仍有提升的空间。将敏感工作负载从共享宿主机上移走，会失去原本用于分散部署的反亲和性策略和中断预算，这可能会导致共享宿主机出现部分闲置。另一方面，Sidecar 和系统服务的固定开销则会产生相反的影响。Netflix 表示，对于小规格实例，这些开销可能占用其资源的百分之几十，而对于最大规格的实例，仅占几个百分点。此外，离散的 EC2 实例规格在大型共享宿主机上会造成装箱（bin-packing）间隙，这在实践中反而有利于尺寸适配。",
+    "早期用户包括托管的 Apache Flink 、流数据连接器以及遥测和日志管道。此外，还有一些延迟敏感的 GraphQL 和边缘服务。推广活动仍在继续中。对于共享集群，Netflix 正在开发基于 eBPF 的预期发出时间（Expected Departure Time）整形器以替代 HTB，同时推进缓存和内存带宽分区（Intel RDT、AMD PQoS）、NVIDIA MIG 以及 cgroup v2 IO 控制器。他们的长期目标是提供一个统一的计算 API，根据声明的意图自动选择 EC2 或 Titus 进行资源放置。",
+    "单租户 Titus 是解决同一问题的众多方案之一。 Instance-per-Pod Webhook 是 NTT 的 Akihiro Suda 开发的一个开源项目，它利用 Kubernetes 准入 Webhook 和 Cluster Autoscaler 为每个 Pod 创建一个带有污点的专属实例。 AWS Fargate 将 Pod 作为基础设施单元，客户无需创建、打补丁或扩缩工作节点。GKE 提供了 单租户节点 （仅运行单个项目 VM 的专用物理服务器），以及 GKE Sandbox （在每个 Pod 自己的 Kata Containers MicroVM 中运行）。Azure 的 Pod Sandboxing 同样基于 Kata 构建，它会为每个 Pod 提供独立的轻量级 VM，与其他 Pod VM 和宿主机内核隔离。这些方案大多旨在实现针对不受信任代码的安全隔离，而 Netflix 的 文章 则侧重于受信任的内部团队之间的性能隔离。",
+    "运行共享 Kubernetes 平台的团队可以借鉴这一模式：使用带有污点、反亲和性并关闭重装箱（repacking）功能的专属节点池。Netflix 建议将其用于大型、长时间运行、对中断敏感且尺寸接近节点规格的工作负载，而不适用于小型或突发型服务。白名单机制可防止该模式侵蚀多租户的密度优势。",
+    "查看英文原文： Netflix Titus Adds Single-Tenant VM Isolation for Containers"
+  ],
+  "isExcerpt": true
+}

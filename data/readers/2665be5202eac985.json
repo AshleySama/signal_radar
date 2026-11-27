@@ -1,0 +1,24 @@
+{
+  "title": "开源数据库 DocumentDB 正式发布 1.0 版本",
+  "source": "AI 前线 / InfoQ 中文",
+  "publishedAt": "2026-11-26T00:00:00Z",
+  "url": "https://www.infoq.cn/article/k2Q7xBBucwOwxVoyq4LG",
+  "paragraphs": [
+    "DocumentDB 1.0 是首个正式发布的、基于 PostgreSQL 构建且采用 MIT 许可的开源文档数据库。",
+    "DocumentDB 1.0 是首个基于 PostgreSQL、MIT 许可、兼容 MongoDB 协议的开源文档数据库，由微软开源并移交 Linux 基金会，获主流数据库厂商支持。",
+    "支持 PostgreSQL 15–18，含协议网关与 PostgreSQL 扩展双组件；MIT 许可明确允许闭源商用与托管；安全性、索引与地理空间查询为本次发布重点优化项。",
+    "DocumentDB 1.0 是首个正式发布的、基于 PostgreSQL 构建且采用 MIT 许可的开源文档数据库。它兼容 MongoDB 网络协议。大多数 MongoDB 驱动程序、工具和查询无需修改即可正常运行。",
+    "DocumentDB 包括一个提供 MongoDB API 兼容功能的 PostgreSQL 扩展，以及一个将 MongoDB 协议请求转换为 PostgreSQL 调用的网关组成。1.0 版本通过容器镜像支持 PostgreSQL 15–18 版本，并提供适用于 PostgreSQL 17 和 18 的 Linux 软件包，同时包含一个 Kubernetes 操作符。该正式版本的重点是安全性、稳定性，以及针对索引、聚合和地理空间查询的修复。",
+    "微软于 2025 年初宣布开源这个项目，旨在为开发者社区提供一个基于 PostgreSQL 的 NoSQL 数据存储，并全面公开了该引擎的架构和实现细节。几个月后， 该项目加入了 Linux 基金会 ，并获得了包括亚马逊云科技、Cockroach Labs、谷歌、Snowflake 和 Yugabyte 在内的其他大型数据库组织的支持。在最近发表的“ DocumentDB 与 MIT 许可： 构建、部署和分发前需知事项 ”一文中，开发团队阐述了 DocumentDB 宽松的 MIT 许可如何允许商业使用、修改和托管，而且无需披露专有代码，并将其与 MongoDB 的 SSPL 许可 进行了对比。",
+    "尽管该项目提供了一个专门讨论 DocumentDB 名称歧义 的页面，涵盖了开源项目、Azure DocumentDB 和 Azure Cosmos DB，但社区仍然对这一命名选择感到困惑。在 Hacker News 上一个热门的帖子中 ，用户 marifjeren 写道：",
+    "鉴于目前市场上已经有多种开源选项，微软产品经理 Patty Chow 解释了 为何开源文档数据库需要多种实现方案— —在兼容 MongoDB 驱动程序和查询的同时，为开发人员提供更多部署和基础设施方面的选择。Chow 写道：",
+    "MongoDB 为开发人员提供了一种广泛使用的文档数据处理方式。为人所熟悉的驱动程序和查询模式值得在替代实现中保留。这样，开发人员便能够在评估不同的存储和部署方案时继续运用那些知识。",
+    "在 Reddit 的一个讨论帖 中，一些从业者对当前与 MongoDB 的兼容性以及因名称相似所造成的产品混淆表示担忧。用户 716green 评论道：",
+    "与大家可能有的预期相比，MongoDB 与 FerretDB 之间的兼容性简直微乎其微。长期以来，我一直是 DocumentDB 的拥趸，而且我很欣赏微软对 FerretDB 的支持。",
+    "DocumentDB 提供了 PostgreSQL 扩展及其专有的兼容 MongoDB 的网关，而 FerretDB 则是一个独立的项目，它使用 DocumentDB 扩展作为后端，并提供自己的 MongoDB 兼容性接口。",
+    "最近，Layerbase 利用 YCSB 基准测试 对 FerretDB 和基于 PostgreSQL 的 DocumentDB 进行了初步对比 ，发现 DocumentDB 的读取吞吐量高出 20% 至 33%，而 FerretDB 在混合工作负载下的更新操作具有更低的尾部延迟。但同时他们也指出，这些结果尚不具有决定性。 GitHub 上的一则开放问题 报告称，在多种工作负载下，DocumentDB 1.0 的查询延迟高于 MongoDB 9.0.4，但该结果尚未经过独立验证。",
+    "DocumentDB 的 发布说明 中包含升级路径和 已知问题 。该项目计划设立单独的长期支持（LTS）和开发分支，其版本控制策略仍在讨论当中。",
+    "原文链接： https://www.infoq.com/news/2026/11/mongodb-compatible-documentdb/"
+  ],
+  "isExcerpt": true
+}
