@@ -1,0 +1,21 @@
+{
+  "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+  "source": "量子位",
+  "publishedAt": "2026-11-29T12:20:03Z",
+  "url": "https://www.qbitai.com/2026/11/513627.html",
+  "paragraphs": [
+    "15136份从未公开过的ICML匿名审稿意见，Claude Fable 5.2竟然猜出了其中55.4%的作者姓名 。",
+    "来自马里兰大学、西蒙弗雷泽大学、Google DeepMind、Pangram Labs等机构的研究人员发现，现在的前沿大模型，已经把「猜猜这是谁写的」玩出了三个难度等级——",
+    "Claude Fable 5.2 （55.4%） >Claude Opus 5.5 （48.8%） >Gemini 4 Argon （37.7%） >GPT-6.1 Sol （22.3%） >DeepSeek V4.1 Flash （5.4%） 。",
+    "对于过去一年在Reddit上发帖超过500次的活跃用户，Fable 5.2仅凭一条评论，就能以 69%的准确率猜出其用户名 。",
+    "比如在Reddit用户识别实验中，对于那些只有一点印象的用户，当Fable 5.2的推理强度被拉到最高，识别准确率直接从 8%飙到了38.2% 。",
+    "结果，Gemini 4 Carbon对纯AI生成文本的检出率达到了97%，直接追平专业检测工具Pangram 4.1。",
+    "结果Fable 5.2对于OpenAI、Anthropic和Google三家公司模型生成的文本，厂商归属识别准确率达到了99.8%。",
+    "不过，一旦跳出OpenAI、Anthropic和Google这三家公司，Fable 5.2对其他八家厂商的识别准确率只有35%左右。",
+    "当时他们用Claude Code测试作者识别能力，把一段由登录账号本人撰写的文字丢给了Claude，让它猜猜作者是谁。",
+    "论文： https://x.com/atreydesai/status/2123473074230292737",
+    "参考链接： [1] https://x.com/atreydesai/status/2123473074230292737 [2] https://x.com/NielsRogge/status/2124835344616915240",
+    "百度王颖、分子之心许锦波、昆仑万维方汉、基元律动王云鹤、紫东太初王金桥、蚂蚁健康顾进杰、相干科技金贻荣、面壁智能姚远、商汤宣善明、酷哇廖文龙 都来了🔍 了解详情"
+  ],
+  "isExcerpt": true
+}

@@ -1,0 +1,25 @@
+{
+  "title": "一个代理打通多种数据源：Snowflake DCP 跨环境数据库连接实战 ｜ 技术实践",
+  "source": "AI 前线 / InfoQ 中文",
+  "publishedAt": "2026-11-29T00:00:00Z",
+  "url": "https://www.infoq.cn/article/lMhG6tQmOuc62XJVqEaZ",
+  "paragraphs": [
+    "仅通过运行一个 DCP Agent，我们成功连接了运行在本地容器中的 SQL Server，并直接在 Snowflake Notebook 中对其进行实时查询。",
+    "Snowflake 推出数据连接代理（DCP），通过本地轻量级 Agent 建立单向出站安全隧道，实现对私有网络内 NAS、本地环境及私有 VPC 中数据的零配置接入。",
+    "无需开放入站端口、无需公网 IP 或 VPN；Agent 支持 OpenFlow 与 Snowflake Notebooks 等服务透明访问本地数据源；架构完全解耦，不暴露内部基础设施。",
+    "如何让 AI 投入转化为实实在在的营收增长？ 点击下载 《GTM 领导者 AI 转型蓝图》白皮书，洞悉 Snowflake 一线转型实践与经过验证的方法论，重塑企业营销与销售引擎！",
+    "你的数据并不总是存储在云端。有时，它们存储在 NAS（网络附加存储）设备上、企业防火墙保护下的本地环境中，或私有 VPC 中。要让 Snowflake 访问这些数据，通常意味着需要开放入站端口、搭建 VPN，或者暴露原本希望保持私有的基础设施。",
+    "Snowflake 的数据连接代理（Data Connectivity Proxy，DCP）采用了一种不同的方式。一个轻量级 Agent 在你的网络内部运行，仅通过出站连接与 Snowflake 建立通信，并充当安全隧道。你无需配置入站防火墙规则，也不需要公网 IP 或 VPN。一旦 Agent 开始运行，几乎所有从该 Agent 所在网络能够访问的数据源，都可以供 Snowpark Container Services 工作负载使用，包括 Openflow 和 Snowflake Notebooks，就如同这些数据源位于你的数据仓库旁边一样。",
+    "在本文中，我们将连接运行在本地 Docker 容器中的 SQL Server，通过 DCP Agent 访问它，并直接在 Snowflake Notebook 中对其进行实时查询。虽然本示例使用的是 SQL Server，但这种模式具有广泛的适用性：只要服务支持 TCP 协议，DCP 通常就能够访问它。",
+    "数据源启动并运行后，我们需要配置 DCP Agent，在数据源与 Snowflake 之间建立连接。这一过程包括三个部分：在 Snowflake 端配置网络访问权限、生成引导 token（bootstrap token），以及在本地运行 Agent 容器。",
+    "USE ROLE ACCOUNTADMIN ; CREATE OR REPLACE NETWORK RULE DCP_NETWORK_RULE MODE = DATA_CONNECTIVITY_PROXY_EGRESS TYPE = HOST_PORT VALUE_LIST = ( 'docker-sqlserver.example.com:1433' ); 复制代码 创建外部访问集成",
+    "创建外部访问集成（External Access Integration，EAI），并向运行时角色授予访问权限。",
+    "CREATE EXTERNAL ACCESS INTEGRATION IF NOT EXISTS DCP_EAI ALLOWED_NETWORK_RULES = (DCP_NETWORK_RULE) ENABLED = TRUE ; GRANT USAGE ON INTEGRATION DCP_EAI TO ROLE NOTEBOOK_ROLE; 复制代码 创建 DCP 对象",
+    "CREATE DATA CONNECTIVITY PROXY IF NOT EXISTS DCP_PROXY EXTERNAL_ACCESS_INTEGRATIONS = (DCP_EAI) ENABLED = TRUE ; 复制代码 签发证书并生成引导 token",
+    "证书签发是一个异步过程。在账户中首次调用该函数后，至少等待 30 分钟，再启动 DCP Agent。随后生成引导 token，并继续完成部署。",
+    "SELECT SYSTEM $GENERATE_DATA_CONNECTIVITY_PROXY_BOOTSTRAP_TOKEN( 'DCP_PROXY' , 7 ); 复制代码 将 token 写入凭证文件 sudo mkdir -p /etc/dcp-agent/secrets echo ' ' > /etc/ dcp-agent/secrets/dcp-bootstrap-token chmod 600 /etc/dcp-agent/secrets/dcp-bootstrap-token 复制代码",
+    "docker run - d --name snowflake-dcp-agent --restart unless-stopped \\ -v /etc/dcp-agent/secrets/dcp-bootstrap-token: /etc/ dcp-agent/secrets/dcp-bootstrap-token:ro \\ -e DCP_METRICS_PORT=9092 \\ -p 9092:9092 \\ -- add -host docker-sqlserver.example.com:host-gateway \\ snowflakedb/dcp-client:latest 复制代码 AKS/EKS",
+    "apiVersion: apps/v1 kind: Deployment metadata: name: snowflake-dcp-agent spec: replicas: 1 selector: matchLabels: app: snowflake-dcp-agent template : metadata: labels: app: snowflake-dcp-agent spec: containers: - name: snowflake-dcp-agent image: snowflakedb/dcp-client:latest imagePullPolicy: Always # For production, pin a specific tag instead of latest: # image: snowflakedb/dcp-client: # See: https: //hub.docker.com/r/snowflakedb/dcp-client env: - name: DCP_METRICS_PORT value: \"9092\" # Setting this env var is sufficient — the agent binds on 0.0 .0 .0 : 9092 # automatically, making the liveness/readiness probes reachable by the kubelet. ports: - name: metrics containerPort: 9092 protocol : TCP livenessProbe: httpGet: path : /healthz port: 9092 periodSeconds: 10 timeoutSeconds: 5 failureThreshold: 3 readinessProbe: httpGet: path : /readyz port: 9092 periodSeconds: 5 timeoutSeconds: 5 failureThreshold: 3 resources: requests: cpu: 250m memory: 512Mi limits: cpu: \"1\" memory: 1Gi securityContext: allowPrivilegeEscalation: false readOnlyRootFilesystem: false capabilities: drop : [\"ALL\"] volumeMounts: - name: bootstrap-token mountPath: /etc/ dcp-agent/secrets readOnly: true volumes: - name: bootstrap-token secret: secretName: dcp-bootstrap-token items: - key: token path : dcp-bootstrap-token 复制代码 验证 DCP Agent 的部署"
+  ],
+  "isExcerpt": true
+}
