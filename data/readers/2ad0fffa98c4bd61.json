@@ -1,0 +1,25 @@
+{
+  "title": "微软 Ignite 2026 回顾：Copilot 成为工作操作系统，智能体治理走向生产环境",
+  "source": "AI 前线 / InfoQ 中文",
+  "publishedAt": "2026-12-02T00:00:00Z",
+  "url": "https://www.infoq.cn/article/pCC6pesrYxWGuG0xVO1N",
+  "paragraphs": [
+    "微软 Ignite 2026 聚焦 AI 智能体在生产环境的落地，将 Copilot 定义为整合聊天、编码与自主智能体的“工作操作系统”，并强化智能体治理、身份与成本控制能力。Azure Cobalt 200 VM 正式发布，采用台积电 3nm 工艺与 132 核 Arm Neoverse V3，CPU 性能较 Cobalt 100 提升最高 50%。同步推出 Mpsv4（高内存）和 Lpsv5（存储优化）新虚拟机系列。",
+    "AI 智能体需可验证、可审计，反对模型互审的黑箱嵌套；Cobalt 200 支持确定性（3.2 GHz）与机会模式（最高 3.6 GHz）双频运行；Mpsv4/Lpsv5 扩展 Azure 面向内存密集与存储密集场景的算力覆盖。",
+    "11 月 17 日至 20 日， Microsoft Ignite 2026 在线上及旧金山举行。大会聚焦于在生产环境中运行 AI 智能体。微软将 Copilot 定位为工作操作系统，并将智能体身份、治理和成本控制扩展到 Azure、Foundry、Entra 和 Defender。",
+    "首席执行官 Satya Nadella 在主题演讲开场时提到了 11 月 12 日的 Microsoft 365 故障，随后将 Copilot 定位为工作操作系统，在一种体验中整合聊天、编码和自主智能体。在 经编辑的主题演讲文字稿 中，Nadella 认为，客户必须能够检查并独立验证 AI 的行为。他宣布了一项与 NIST 智能体标准计划相一致的 AI 透明度计划，并反对让模型审计其他模型的做法：",
+    "Azure Cobalt 200 虚拟机现已正式发布。此前，InfoQ 曾于一年前报道微软 在 Ignite 2025 上推出这款芯片 ，又于两年半前报道 Cobalt 100 虚拟机的预览版 。根据 Azure 的公告 ，这款处理器采用台积电 3 纳米工艺，集成 132 个 Arm Neoverse V3 核心。目前，相关虚拟机已在 14 个区域运行，计划到 2026 年底扩展至 23 个区域。微软称，与 Cobalt 100 相比，其 CPU 性能最高提升 50%；借助 Azure Boost，网络带宽最高提升 15%，远程存储 IOPS 最高提升 20%。客户可以在确定性模式下让核心以固定的 3.2 GHz 运行，也可以在机会模式下使频率最高提升至 3.6 GHz。产品阵容还新增了面向高内存工作负载的 Mpsv4 虚拟机和针对存储优化的 Lpsv5 虚拟机。Amadeus 报告称，与 Cobalt 100 相比，航班搜索吞吐量提升了 30% 以上；OpenAI 的 Vadim Filanovsky 也描述了类似的结果：",
+    "机密计算方面新增三项预览功能：面向超过单块 GPU 容量的模型、在 VR72 上运行的多 GPU 机密计算；采用 AKS Kata CoCo 容器的 Azure Confidential Enclaves；以及用于在不暴露原始数据的情况下开展多方分析的 Azure Confidential Clean Room。",
+    "客户现在可以将 Foundry 开放权重模型和智能体部署到自己的 AKS 集群。同时，Agent Sandbox 扩展为智能体编写的代码提供虚拟机级隔离，Agent Grid 则将统一策略应用于智能体、模型、工具和服务之间的交互。Flex 节点使 AKS 集群可以扩展至 Azure 之外的服务器。根据 AKS 团队的 Ignite 博客文章 ，负责 GPU 驱动、设备插件和 Azure Monitor 指标的托管 GPU 节点池现已正式发布；NVIDIA GB200、GB300 支持及混合多实例 GPU 功能处于预览阶段。Azure Container Linux 上的机密虚拟机节点池也已针对 Intel TDX 和 AMD SEV-SNP 虚拟机规格正式发布。",
+    "运维方面，Azure Monitor 健康模型现已正式发布，可根据遥测数据构建实时健康状况图，并按业务影响对事件排序。同样正式发布的 Azure Copilot 部署智能体可将自然语言需求转化为已部署的工作负载。Azure SRE Agent 则新增了客户管理密钥、Entra Agent ID 集成、跨智能体通信和多云调查等预览功能。对于迁移项目， Azure Catalyst 现已正式发布，其智能体（原 Azure Copilot 迁移智能体）负责发现、评估和规划。另外，GitHub Copilot 现代化功能新增了 BizTalk 到 Logic Apps 迁移的预览版。",
+    "微软现在将 Sovereign Private Cloud 定位为 Azure Local 上的完整技术栈：底层是虚拟机和 AKS，其上依次是数据服务、Foundry Local、GitHub Enterprise Local 和 Microsoft 365 Local。Azure Local、Hyper-V 和 Azure Arc 领域的微软 MVP Darryl van der Peijl 在他的 Azure Local Insider 通讯 中列出了已发布的功能：Azure Local 上的 Foundry Local 和 GitHub Enterprise Local 已正式发布；主权控制面板、Azure Local 上的 Blob Storage 和 DocumentDB、多租户以及管理归属迁移则处于预览阶段。控制面板会评估 Azure 资源的数据驻留、加密、网络暴露情况和业务连续性，但不会强制实施任何控制措施。预览期间，该服务仅在欧洲区域运行，托管地点位于瑞典。",
+    "Van der Peijl 特别提到了管理归属迁移：它能将 Azure Local 实例从 Azure 管理切换为本地管理，同时让虚拟机、AKS 集群和数据留在原处：",
+    "Azure Local 还首次在 arm64 上运行，目前在 NVIDIA Jetson AGX Thor 开发套件上提供公开预览版；该套件直接在裸机上托管容器，不使用虚拟机监控器。Windows Server 2028 通过 Windows Server Insider Program 进入预览阶段，带来了经过加固的 Server Core、后量子密码学、默认启用的原生 NVMe、NVMe over Fabrics，以及从 ReFS 启动。根据 van der Peijl 的说法，微软将推理列为这一版本的新支柱，称本地推理服务器为“令牌工厂”；作为提升 Windows 韧性工作的一部分，微软还在将网络驱动程序从内核模式迁移到用户模式。Windows Admin Center vMode 现已正式发布，不收取额外费用，可管理最多 1000 台 Hyper-V 主机和 25000 台虚拟机。微软在台上将其描述为“某种程度上可以替代 SCVMM”。",
+    "Foundry 的核心主题是 持续改进 。多轮评估，以及将反复出现的故障分组并对修复措施排序的生产环境洞察功能，现已正式发布。智能体优化器、人工标注、评分标准评估器，以及针对开放权重模型的自定义监督微调和强化学习循环所提供的 Managed Training 与 Programmed Training，则处于预览阶段。优化器会调整智能体的指令、技能和模型选择，但每项变更都需经人工批准后才能发布。",
+    "在另一篇工程文章中，负责优化器的微软团队 介绍了这一循环的工作方式 。他们报告称，读取失败轨迹并诊断智能体评分不佳原因的独立模型“反思器”，对结果的影响大于更换智能体自身的模型，例如在 gpt-4o 和 gpt-4.1-mini 之间切换。开发者可以通过 Azure Developer CLI 驱动这一循环：",
+    "azd ai agent eval init # 根据一段描述生成数据集和评估器 azd ai agent eval run # 对当前版本评分（基线） azd ai agent optimize # 搜索候选方案 azd ai agent optimize apply --candidate # 在本地应用最佳候选方案 azd deploy # 作为下一版本发布 复制代码",
+    "Hector Flores 在 DEV Community 上撰文建议，读者应将微软所称模型路由器与前沿模型相比“最多节省 65%”视为上限，而不是预测值。他也认可优化器循环中的人工批准环节：",
+    "模型方面，Microsoft-Decision-1.1 已在 Foundry、OpenRouter 和 Vercel 上正式发布。该模型基于 Gemma 4 26B A4B 构建，增加了图像输入能力，在 Artificial Analysis Decision Index v2.1 上得分为 68，运行速度比前代快两倍以上；Copilot 使用它来路由请求。MAI-Code-2 和 MAI-Code-2-Flash 已在 GitHub 上正式发布，MAI-Image-2.7 处于预览阶段，而模型路由器现已覆盖包含 11000 多个模型的目录中排名前 50 的模型。OpenAI 的 GPT-6.2 Astra 和 GPT-6.2 Sol 已在 Foundry 正式发布，Global Standard 部署覆盖 28 个区域。在短上下文的 Standard 部署中，Sol 每百万输入令牌收费 2 美元、每百万输出令牌收费 10 美元；Astra 则分别收费 8 美元和 40 美元。Foundry IQ 新增了知识图谱和迭代式检索模型 Microsoft-Retriever-1，两者均处于预览阶段。"
+  ],
+  "isExcerpt": true
+}

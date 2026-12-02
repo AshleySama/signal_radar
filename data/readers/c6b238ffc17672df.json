@@ -1,0 +1,25 @@
+{
+  "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+  "source": "量子位",
+  "publishedAt": "2026-12-02T08:05:16Z",
+  "url": "https://www.qbitai.com/2026/12/514331.html",
+  "paragraphs": [
+    "今天的华盛顿GTC （GTC DC） 很不寻常—— 黄仁勋首度缺席缺席 ，自然也没有标志性皮衣。各个重磅议题全部交给了英伟达的副总裁们轮番登台讲解。",
+    "GTC DC上， 英伟达官宣新一代旗舰开源模型Nemotron 4，主攻Coding和Agent。 其中，Super版本的Token吞吐量最高可达同类模型的5倍。",
+    "就在上个月的财报电话会上，英伟达透露，未来五年公司在数据中心及云算力容量上的承诺金额已超过1000亿美元，越来越多的算力资源将用于训练开源模型。",
+    "Nemotron 4主打支持长时间运行的编程智能体 （long-running coding agents） 。",
+    "从2023年推出Nemotron-3 8B，到2024年发布面向合成数据生成的340B模型，再到后来主攻推理和Agent，英伟达在开源大模型领域已经耕耘了三年。",
+    "就在今年10月，英伟达还推出了Nemotron 3.5 Super及其多模态版本Super VL。距离此次Nemotron 4官宣，还不到两个月。",
+    "英伟达透露， Nemotron 4采用了全新架构 ，即便Agent运行过程中积累的上下文越来越长，也能保持较高的推理效率。",
+    "Nemotron 3 Super和Ultra均引入了LatentMoE （潜空间混合专家） 、MTP （多Token预测） 和原生NVFP4预训练。",
+    "LatentMoE通过将特征映射至低维空间，降低专家网络的计算开销；MTP让模型一次预测多个Token，提高生成效率；NVFP4则从训练阶段引入低精度计算，进一步提高算力利用率。",
+    "从模型架构、数值精度到硬件适配，英伟达做模型有一个贯穿始终的目标：在保证准确率的同时，尽可能提高Token的生产效率。",
+    "比如，Agent收到了一个客服工单，需要判断它属于退款、物流还是售后问题。又或者，一个Coding Agent需要在几个现成工具中选择合适的工具。",
+    "判断文档类别、选择模型和工具、检查拟执行的操作是否符合预设条件，都可以交给它。遇到超出能力范围的问题，它也可以决定将任务移交给更强的大模型，或者直接请求人类介入。",
+    "本月中旬，Nemotron 3.5 Decision预计开源，企业可以利用自身业务数据对它进行后训练，也可以将其部署在本地。",
+    "按照英伟达此前提出的Token经济学，每个Token都有自己的成本和价值。现在，英伟达又找来一个专门负责算账的模型。",
+    "Mistral、Nous Research、Perplexity、NAVER、H Company和Baseten等公司，参与了Nemotron 4的研发，提供数据集、Agent运行轨迹、训练环境以及领域知识。",
+    "Devin背后的Cognition、Databricks、Cartesia等公司也新加入了Nemotron Coalition （Nemotron联盟） 。"
+  ],
+  "isExcerpt": true
+}

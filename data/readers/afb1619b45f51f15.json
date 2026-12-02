@@ -1,0 +1,25 @@
+{
+  "title": "微软发布 .NET 11：C# 15 联合类型、原生 AOT CLI 宿主，以及在 MAUI 中默认启用 CoreCLR",
+  "source": "AI 前线 / InfoQ 中文",
+  "publishedAt": "2026-12-02T00:00:00Z",
+  "url": "https://www.infoq.cn/article/vPghRai4omGroxscZtx4",
+  "paragraphs": [
+    "11 月 10 日，微软发布了其开发平台的最新版本 .NET 11，同时发布的还有 C# 15、F# 11、ASP.NET Core 11、.NET MAUI 和 Entity Framework Core 11。",
+    ".NET 11 作为标准期限支持（STS）版本正式发布，包含 C# 15、F# 11 等配套更新；.NET 8/9 同步终止支持，.NET 10 仍为唯一 LTS 版本。",
+    "C# 15 引入 union 类型与穷尽性检查、封闭层次结构、集合表达式参数；F# 11 优化编译器内存占用与集合分配。",
+    "11 月 10 日， 微软发布了其开发平台的最新版本 .NET 11 ，同时发布的还有 C# 15、F# 11、ASP.NET Core 11、.NET MAUI 和 Entity Framework Core 11。该版本属于标准期限支持（STS）版本，提供为期两年的技术支持服务。",
+    "如公告所述，.NET 10 仍然为长期支持（LTS）选项，而 .NET 8 和 .NET 9 已于同一天（2026 年 11 月 10 日）结束支持。这次发布恰逢今年 11 月 10 日至 13 日举行的 .NET Conf 大会。",
+    "C# 15 是 .NET 11 项目的默认语言版本。它新增了 联合类型 （使用 union 关键字声明），编译器会检查基于这些类型的 switch 表达式是否穷尽了所有可能的情况。封闭层次结构（ Closed hierarchies ）将派生范围限制在声明该类型的程序集内。",
+    "该语言还新增了 集合表达式参数 、 扩展索引器 以及 带标签的 break 和 continue 语句 ，而 内存安全相关的功能 仍然处于预览阶段。根据发布公告，F# 11 降低了编译器的内存占用，并减少了 FSharp.Core 中的集合分配。",
+    "在 SDK 中，CLI 现在默认通过 原生 AOT 宿主 启动，并在调用间隔期间保持 MSBuild 服务器 处于就绪状态。dotnet test 命令新增了 运行级的超时和失败限制 ，而且容器发布可以生成 可重现的摘要值 。在运行时方面， Runtime Async 仍然处于预览阶段，需要通过功能标志启用。",
+    "JIT 编译器移除了更多边界检查，并改进了去虚拟化技术。如文档所述，该版本还提高了最低硬件要求，x86/x64 基线已迁移至 x86-64-v2。",
+    "该版本的类库为 System.IO.Compression 添加了 Zstandard 压缩功能 ，新增了用于运行进程并捕获其输出的 Process API ，以及四个内存流适配器。 System.Text.Json 支持 C# 联合类型和 JSON Lines 输出，而 LINQ 则新增了 FullJoin 运算符。",
+    "ASP.NET Core 11 增加了异步验证功能，并默认生成 OpenAPI 3.2 文档（发布说明将其列为破坏性变更）。SignalR 可以在不重新连接的情况下刷新身份验证。",
+    "Blazor 新增了用于静态服务器端渲染的 CacheView 组件、针对静态 SSR 表单的客户端验证，以及针对非活动标签页的可选自动电路暂停功能。此外，该版本还提供了一个包含 Blazor 人工智能组件的实验性包。",
+    ".NET MAUI 现在 将 CoreCLR 作为默认运行时 ，不过 Mono 仍然可用，而原生 AOT 则作为可选功能提供。据报道，调试构建默认启用了 XAML 增量热重载 ，XAML 命名空间声明变为隐式，而且不再提供 Microsoft.Maui.Controls.Compatibility 包。",
+    "Entity Framework Core 11 需要 .NET 11 环境。它减少了不必要的联表查询，支持 FullJoin 转换，并在 TPT 和 TPC 继承模式下支持复杂类型和 JSON 列，并为 SQL Server 添加了实验性的向量搜索功能。",
+    "该版本的其他更新包括：dotnet new mcpserver 模板、已进入公开预览阶段的 dotnetup 工具链管理器、面向编码代理的 .NET Skills 功能、Windows Forms 中可选的现代视觉样式，以及 WPF 中的可靠性修复。",
+    "在 Reddit 上，开发者的反响褒贬不一。一些开发者欢迎联合类型取代手动编写的结果类，而另一些人则指出 .NET 11 和 .NET 10 的支持终止日期一样。"
+  ],
+  "isExcerpt": true
+}

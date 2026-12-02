@@ -1,0 +1,182 @@
+{
+  "updatedAt": "2026-12-02T19:53:40.506386Z",
+  "items": [
+    {
+      "title": "Anthropic 详解 Claude Code 如何利用 AI 实现代码评审自动化",
+      "summary": "随着 AI Agent 越来越多地参与代码库开发，Anthropic 近日介绍了 Claude Code 团队的代码评审流程。这套流程结合了多层自动化验证、AI 辅助代码评审以及基于风险等级的人工审批，该流程是为减少人工评审时间，同时避免回归问题和生产环境事故增加。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/RyGJNOKyhxROuw17mjb8",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "score": 27.01,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/b3f990bd3e94f8bd.json"
+    },
+    {
+      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "summary": "万亿参数，2200 Token/s",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514404.html",
+      "publishedAt": "2026-12-02T14:22:10Z",
+      "score": 25.72,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/4bcb50a4fcf73948.json"
+    },
+    {
+      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+      "summary": "明年要把72颗Rubin送进太空",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514331.html",
+      "publishedAt": "2026-12-02T08:05:16Z",
+      "score": 25.41,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/c6b238ffc17672df.json"
+    },
+    {
+      "title": "走出 IDE 窗口，JetBrains 把代码智能交给 Agent",
+      "summary": "整个软件开发系统可以集中在一个窗口中的时代即将结束。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/AMagQR0OG5ktWENMNg1R",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "score": 23.01,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/3d39d668b686166a.json"
+    },
+    {
+      "title": "阿里云刘伟光：AI Coding 在企业中的价值远未释放，还需放大器去扩大空间",
+      "summary": "12月2日，在阿里云“码上2027”大会上，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光表示，“模型＋工程化＋Agent Infra＋企业转型路径”是进一步打开 AI Coding 价值空间的“放大器”，",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/7mg1N4TmoEDyseG4w738",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "score": 23.01,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/3bf49454bf72d380.json"
+    },
+    {
+      "title": "语音大模型调用量增长背后，企业的语音需求变了",
+      "summary": "今天的语音识别已经做到了什么程度？哪些技术进展值得关注，又有哪些能力值得企业和开发者引入自己的产品？",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/KqlfZkVuG4yYf2kZBzsx",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "score": 23.01,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/4b934c74948070e1.json"
+    },
+    {
+      "title": "微软发布 .NET 11：C# 15 联合类型、原生 AOT CLI 宿主，以及在 MAUI 中默认启用 CoreCLR",
+      "summary": "11 月 10 日，微软发布了其开发平台的最新版本 .NET 11，同时发布的还有 C# 15、F# 11、ASP.NET Core 11、.NET MAUI 和 Entity Framework Core 11。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/vPghRai4omGroxscZtx4",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "score": 23.01,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/afb1619b45f51f15.json"
+    },
+    {
+      "title": "早咖啡 Day 2｜亚马逊云科技 re:Invent 2026，两场 Keynote 信息量爆棚！",
+      "summary": "从 AI Coding 工程创新到 Agent 时代的云计算基础设施，全球开发者共同见证 AI 技术的最新进展。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/BuBpa5dTQmctPSOQLR3C",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "score": 23.01,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/e1aed2a04f643e4a.json"
+    },
+    {
+      "title": "微软 Ignite 2026 回顾：Copilot 成为工作操作系统，智能体治理走向生产环境",
+      "summary": "模型可以继续提速，企业却开始追问信任与成本。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/pCC6pesrYxWGuG0xVO1N",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "score": 23.01,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/2ad0fffa98c4bd61.json"
+    },
+    {
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514133.html",
+      "publishedAt": "2026-12-01T17:25:58Z",
+      "score": 22.68,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/1f023697b3993f55.json"
+    },
+    {
+      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+      "summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514127.html",
+      "publishedAt": "2026-12-01T13:02:59Z",
+      "score": 22.46,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/16d36cda143fc451.json"
+    },
+    {
+      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+      "summary": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514115.html",
+      "publishedAt": "2026-12-01T12:01:15Z",
+      "score": 22.41,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/53520e50dc23c6c8.json"
+    },
+    {
+      "title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…",
+      "summary": "不必从头训模型",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514038.html",
+      "publishedAt": "2026-12-01T08:40:23Z",
+      "score": 22.24,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/368fbe7661f748b9.json"
+    },
+    {
+      "title": "啥？连影视飓风也开始做benchmark了？",
+      "summary": "",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514496.html",
+      "publishedAt": "2026-12-02T14:44:06Z",
+      "score": 21.74,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/027a87706439c096.json"
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "score": 22.01,
+      "language": "en",
+      "track": "regular",
+      "readerFile": "./data/readers/c342853d324ffd16.json"
+    },
+    {
+      "title": "Bringing dots to more people in ChatGPT",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "score": 22.01,
+      "language": "en",
+      "track": "regular",
+      "readerFile": "./data/readers/02aec8b53abe4b23.json"
+    }
+  ],
+  "background": "./assets/backgrounds/paper-signal.png"
+}

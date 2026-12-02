@@ -1,0 +1,25 @@
+{
+  "title": "走出 IDE 窗口，JetBrains 把代码智能交给 Agent",
+  "source": "AI 前线 / InfoQ 中文",
+  "publishedAt": "2026-12-02T00:00:00Z",
+  "url": "https://www.infoq.cn/article/AMagQR0OG5ktWENMNg1R",
+  "paragraphs": [
+    "Rider 2026.3 更新后，开发者打开 IDE，迎面看到一个戴着护目镜的男人（甚至左边镜片还能看到 3 只小猫），操纵机械臂，用激光照着一颗红色宝石。左下角有一行醒目的小字： powered with air 。",
+    "这场讨论很快超出了画面审美本身，也让 JetBrains 近两年的产品变化再次被放到一起审视。问题浮现了： 当 Agent 开始进入软件开发的核心流程，一家以 IDE 立身 26 年的公司，要怎样重新组织自己的产品与能力？",
+    "几个月前，JetBrains 已经给出了阶段性的答案——Air。它把过去半年围绕 Agent 展开的多项尝试重新收拢，也第一次更完整地呈现出 JetBrains 对下一代开发环境的设想。",
+    "2026 年 9 月 22 日，JetBrains CEO Kirill Skrygan 发表长文，正式推出 JetBrains Air。",
+    "在这篇文章里，Skrygan 回顾了过去半年 JetBrains 围绕 Agentic Development 做的一系列尝试：Agentic Development Environment、JetBrains Central、共享上下文、云端 Agent、自动化、治理与 AI 成本控制。到了 9 月，这些原本分散的动作，被统一收进了一个名字—— JetBrains Air 。",
+    "过去 26 年，它主要围绕“个人开发者的工作台”构建产品；现在，它开始把视野扩展到更完整的软件生产过程：Agent 如何被启动、执行、协调、审查和治理。",
+    "对于一家几乎把 IDE 写进公司基因里的企业来说，这句话意味着 JetBrains 已经接受一个现实：Agent 正在改变开发入口，IDE 不再天然承载软件开发的全部过程。",
+    "JetBrains 选择直面这个看起来很“致命”的问题：如果开发者不再亲手写那么多代码，我们还需要 IDE 吗？",
+    "JetBrains 专门拍了一支视频回应这个问题。视频一开始先承认：如果 IDE 只是“敲代码的地方”，那么当 Coding 本身越来越多地被 Agent 接手，这种昂贵而复杂的“高级打字工具”确实可能失去意义。",
+    "举一个支付系统的例子：假设 Agent 修改了支付重试逻辑，测试通过，Diff 也看起来完全合理，现在能直接 Merge 吗？未必。真正重要的问题可能根本不在 Diff 里：谁会调用这段代码？它会影响哪些下游服务？真实运行时会不会让用户被重复扣款？",
+    "这也是 JetBrains 为 IDE 重新找到的位置：IDE 不只是帮助人生产代码，它更重要的价值，是帮助开发者理解、验证并掌控软件。",
+    "比如 Terminal。JetBrains IDE 2026.3 默认切换到了 Ghostty 的终端模拟库，并明确把 Claude Code、Codex、Junie 这样的 Terminal Agent 视为需要重点适配的工作负载。终端甚至可以直接拖进 Editor 区域，和代码并排长时间运行。",
+    "JetBrains 想验证一件事，这二十多年积累的代码理解、重构、调试和运行时能力，能不能走出 IDE 窗口，直接成为 Agent 的工程工具。",
+    "一个成熟 IDE 知道某个 Symbol 指向哪里，知道一个类有哪些调用关系，知道一次 Rename 会影响哪些引用；它能看到类型系统、AST、依赖关系、运行时状态、测试、数据库和 Profiler 输出。",
+    "Netflix 的 Java / Kotlin 场景提供了一个更直接的例子。它引入了 JetBrains 的无头代码智能能力，让 Agent 无需打开 IntelliJ IDEA，也能直接获得 IDE 背后的代码理解能力。",
+    "大型 Java / Kotlin 工程的难点尤其集中在跨 JAR 导航。Agent 往往要解包、反编译、grep，再拼出一个并不完整的代码视图。而 JetBrains 提供的 headless IDE 环境让 Claude Code 和 Codex 能直接调用现成工具的能力。"
+  ],
+  "isExcerpt": true
+}

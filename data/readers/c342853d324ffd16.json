@@ -1,0 +1,25 @@
+{
+  "title": "Netomi unlocks the agentic web for the enterprise",
+  "source": "OpenAI",
+  "publishedAt": "2026-11-30T08:00:00Z",
+  "url": "https://openai.com/business/customer-stories/netomi-2026",
+  "paragraphs": [
+    "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "For global enterprises, serving millions of customers has required a division of labor. Marketing, commerce, and service each own part of the relationship and measure success against their goals. When enterprises first used AI to interact with customers, they gave it a familiar role in that structure: the chatbot became a support agent.",
+    "An enterprise can convene specialists across the business to recognize when pursuing one team’s goals for a customer could harm the broader relationship. However, exercising that collective judgment for millions of customers exceeds the capacity of human teams. Building on its work to scale agentic systems for global enterprises , Netomi set out to bring that judgment to every customer relationship, using frontier reasoning to weigh trade-offs and act in real time.",
+    "Netomi ⁠ (opens in a new window) saw websites and apps as the most consequential place to apply that judgment. Yet existing tools required digital teams to design customer journeys in advance: the paths customers could take, how products and services appeared, and where basic personalization rules could be applied. Those decisions multiply with every customer circumstance teams must anticipate.",
+    "Attempting to leverage frontier intelligence to shape digital experiences posed technical challenges. Netomi needed to develop a system for reasoning across the whole experience as customers explored, quickly enough to shape what appears in real time and at a cost enterprises could sustain across billions of visits. This work led Netomi to build its Agentic Digital Experience (ADX) Studio using OpenAI models.",
+    "Netomi’s vision is for a brand’s prebuilt pages to become a digital world that takes shape as visitors navigate. Netomi developed ADX Studio to bring that vision to global enterprises’ digital experiences. It combines three technical breakthroughs developed by Netomi: stream-based agentic systems, graph-structured digital world models, and primed reasoning.",
+    "“Frontier AI opens the possibility of transforming the entire relationship between a company and its customers. Intelligence that once responded at isolated moments can now shape the experience continuously,” said Nikunj Handa, Head of Product, OpenAI API.",
+    "He adds, “Netomi’s technical breakthroughs now make it possible for enterprises to bring OpenAI’s frontier intelligence to their whole digital experience within the constraints of the web.”",
+    "ADX Studio lets enterprises operate their entire digital presence as one intelligent system, continuously adapting to each customer under the brand’s direction.",
+    "During a visit, Netomi ingests signals from customer data, in-session behavior, and real-world conditions. These can include purchase history, dwell time, and changes in product availability. In moments of ambiguity, Netomi can surface inline conversational elements called “micro-elicits” for explicit feedback.",
+    "Netomi reasons across those signals in light of enterprise objectives, drawing on approved assets to render the best experience within the brand’s policies. As customers weigh products, Netomi can assemble a side-by-side comparison, give greater prominence to the attributes they keep exploring, and de-emphasize information they repeatedly pass over.",
+    "Multi-objective optimization weighs each decision’s expected impact across business functions. To grow customer lifetime value, Netomi weighs a promotion’s potential for repeat purchases against the risk of higher returns when deciding who sees it.",
+    "Through Cortex, Netomi’s AI interface, teams use natural language to investigate performance, request changes, and explore recommended improvements. Observability and analytics show how the experience adapted and how customers responded.",
+    "Experience Simulator tests changes before deployment, comparing how experiences adapt to synthetic audiences with different histories, goals, and circumstances. Teams can use results to refine changes and plan live experiments.",
+    "Netomi’s first breakthrough is its stream-based AI architecture.",
+    "Turn-based AI is task-oriented. Customer messages and system responses unfold in a linear sequence of turns. A digital experience, however, is a multidimensional environment. Every element occupies a position in space, relative to every other element. A change in the prominence, placement, or behavior of one element reshapes how the customer perceives and interacts with the experience as a whole."
+  ],
+  "isExcerpt": true
+}
