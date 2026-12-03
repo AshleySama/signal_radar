@@ -2,7 +2,7 @@
   "updatedAt": "2026-12-03T17:06:09.276548+00:00",
   "total": 260,
   "totalCount": 260,
-  "mediaCount": 191,
+  "mediaCount": 183,
   "averageChars": 1437,
   "categoryCounts": {
     "ai": 44,
@@ -1159,7 +1159,7 @@
       "title": "柬埔寨的服装工人正在感受到气候变化带来的热量——时尚品牌很快也会感受到",
       "originalTitle": "Garment workers in Cambodia are feeling the heat from climate change – fashion brands soon will too",
       "summary": "如果你衣柜里有任何一件衣服来自大品牌，很可能其中一些是由柬埔寨 90 万制衣工人之一缝制的。",
-      "coverImage": "/global-news/data/media/122f0de546738043.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -2057,7 +2057,7 @@
       "title": "抱歉，什么？写出充满情感的《锯齿小药丸》的艾拉妮丝·莫莉塞特现在选择了没有情感的人工智能？ |丽贝卡·肖",
       "originalTitle": "Sorry, what? The Alanis Morissette who wrote the emotionally electric Jagged Little Pill now chooses emotionless AI? | Rebecca Shaw",
       "summary": "对于九年级未出柜的女同性恋者来说，艾拉尼斯是大胆、敏锐和真诚的。几十年后，我看到她认可了一项模仿人类表达的技术",
-      "coverImage": "/global-news/data/media/17a8c0b189ce9241.webp",
+      "coverImage": "/global-news/data/media/2cb5409d928957ef.webp",
       "blocks": [
         {
           "type": "image",
@@ -2525,7 +2525,7 @@
       "title": "科学家发现了比当今地球上任何山脉都大的古代山脉的隐藏痕迹",
       "originalTitle": "Scientists find hidden traces of an ancient mountain range bigger than anything on Earth today",
       "summary": "白色山脉鳞次栉比，一直延伸到东方地平线，只被机翼隔断。这是当您飞越巴基斯坦北部附近喜马拉雅山脉的最高峰时看到的景色。",
-      "coverImage": "/global-news/data/media/3b05e5ca49903767.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -4023,7 +4023,7 @@
       "title": "西撒哈拉下一步怎么办？由于对争议地区未来的担忧，联合国的退出使难民陷入困境",
       "originalTitle": "What next for Western Sahara? UN exit leaves refugees in limbo amid fears over disputed region’s future",
       "summary": "35 年来，联合国维和人员的蓝盔一直是西撒哈拉地区的一大特色。但11月1日，他们开始出发。",
-      "coverImage": "/global-news/data/media/298b1aaebf275512.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -6472,7 +6472,7 @@
       "title": "投资界巨头沃伦·巴菲特教导市场耐心的力量",
       "originalTitle": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
       "summary": "传奇投资家、伯克希尔哈撒韦公司董事长沃伦·巴菲特去世，享年 96 岁。",
-      "coverImage": "/global-news/data/media/333147e85aedf40f.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -6692,7 +6692,7 @@
       "title": "11 月汽油价格下跌 16 便士，创有记录以来最大单月跌幅",
       "originalTitle": "Petrol prices fall 16p in November in biggest monthly drop on record",
       "summary": "• 发布于 2026 年 12 月 3 日，格林尼治标准时间 00:01",
-      "coverImage": "/global-news/data/media/32085128132a0849.webp",
+      "coverImage": "/global-news/data/media/2d7ea9524ac33c18.webp",
       "blocks": [
         {
           "type": "image",
@@ -13535,7 +13535,7 @@
       "title": "《暴力之夜 2》评论：大卫·哈伯为这部另类圣诞电影打造了完美的圣诞老人",
       "originalTitle": "Violent Night 2 Review: David Harbour Makes A Perfect Santa For This Offbeat Christmas Movie",
       "summary": "“圣诞电影”的定义是什么？哪些电影是恰好以圣诞为背景的类型片？这场争论已经持续了几十年，社交媒体和文化作家的祸害只是给这场争论火上浇油。我本人也因之前多次自愿参与辩论而感到内疚。最常见的是，这场争论集中在一部特定的电影上，即约翰·麦克蒂尔南的《虎胆龙威》。但它也封装了更多的电影。对于我自己和大多数影迷来说，“圣诞电影”的定义是一个非常有弹性的定义。然而，对于那些在辩论中较为保守的人来说，一部真正的“圣诞电影”不能仅仅包括节日",
-      "coverImage": "/global-news/data/media/30bfae897cb47a37.webp",
+      "coverImage": "/global-news/data/media/dd0c8162004c5d59.webp",
       "blocks": [
         {
           "type": "p",
@@ -15754,6 +15754,12 @@
       "originalSummary": "Enterprises are deploying AI agents, voice AI, and automation across messaging, voice, and digital channels faster than the architecture meant to support it. Most of that deployment has involved attaching conversational AI to legacy systems never built for it, says Gaurav Anand, global head of the Customer Interaction Suite at Tata Communications. \"In the rush to deploy AI, org",
       "originalBlocks": [
         {
+          "type": "image",
+          "url": "/global-news/data/media/b1273f0d8e1c822c.webp",
+          "text": "",
+          "origUrl": "https://venturebeat.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fjdtwqhzvc2n1%2F1RK5pjHAxWRLsDy5iAC3Iy%2F4f9c39b5925645c365440e487ffe2157%2FTata_hero.jpg%3Fw%3D1000%26q%3D100&w=3840&q=85"
+        },
+        {
           "type": "p",
           "text": "Enterprises are deploying AI agents, voice AI, and automation across messaging, voice, and digital channels faster than the architecture meant to support it. Most of that deployment has involved attaching conversational AI to legacy systems never built for it, says Gaurav Anand, global head of the Customer Interaction Suite at Tata Communications."
         },
@@ -15845,6 +15851,12 @@
       "summary": "企业正在跨消息传递、语音和数字渠道部署人工智能、语音人工智能和自动化，其速度比支持它的架构更快。塔塔通信公司客户交互套件全球主管 Gaurav Anand 表示，大部分部署涉及将对话式人工智能附加到从未为其构建的遗留系统中。",
       "coverImage": "/global-news/data/media/cc8ddfefc223a1b9.webp",
       "blocks": [
+        {
+          "type": "image",
+          "url": "/global-news/data/media/b1273f0d8e1c822c.webp",
+          "text": "",
+          "origUrl": "https://venturebeat.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fjdtwqhzvc2n1%2F1RK5pjHAxWRLsDy5iAC3Iy%2F4f9c39b5925645c365440e487ffe2157%2FTata_hero.jpg%3Fw%3D1000%26q%3D100&w=3840&q=85"
+        },
         {
           "type": "p",
           "text": "企业正在跨消息传递、语音和数字渠道部署人工智能、语音人工智能和自动化，其速度比支持它的架构更快。塔塔通信公司客户交互套件全球主管 Gaurav Anand 表示，大部分部署涉及将对话式人工智能附加到从未为其构建的遗留系统中。"
@@ -18183,6 +18195,12 @@
       "originalSummary": "At its annual I/O developer conference , Google announced a sweeping redesign of the search box itself — the literal text field where billions of queries begin every day — transforming it from a simple keyword input into a dynamic, AI-driven conversation starter that can accept text, images, PDFs, videos, and even open Chrome tabs as inputs. The company is also merging its AI O",
       "originalBlocks": [
         {
+          "type": "image",
+          "url": "/global-news/data/media/4da44abb88445400.webp",
+          "text": "",
+          "origUrl": "https://venturebeat.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fjdtwqhzvc2n1%2F1TD0Sl7Zq6nnBSZMK9FXpl%2F41ce2cc6da055da7647670c71ba8aa6b%2FNuneybits_Vector_art_of_an_oversized_white_search_bar_rimmed_in_695cac3f-1536-4438-acc1-51c16e2ff51f.webp%3Fw%3D1000%26q%3D100&w=3840&q=85"
+        },
+        {
           "type": "p",
           "text": "At its annual I/O developer conference , Google announced a sweeping redesign of the search box itself — the literal text field where billions of queries begin every day — transforming it from a simple keyword input into a dynamic, AI-driven conversation starter that can accept text, images, PDFs, videos, and even open Chrome tabs as inputs. The company is also merging its AI Overviews and AI Mode features into a single, seamless search flow, eliminating the friction that previously forced users to choose between a traditional results page and an AI-forward experience."
         },
@@ -18274,6 +18292,12 @@
       "summary": "在年度 I/O 开发者大会上，谷歌宣布对搜索框本身（每天数十亿次查询开始的文字文本字段）进行彻底重新设计，将其从简单的关键字输入转变为动态的、人工智能驱动的对话启动器，可以接受文本、图像、PDF、视频，甚至打开 Chrome 选项卡作为输入。该公司还将其人工智能概述和人工智能模式功能合并到一个单一的无缝搜索流程中，消除了以前迫使用户在传统结果页面和人工智能前向体验之间进行选择的摩擦。",
       "coverImage": "/global-news/data/media/47d2689fada693b6.webp",
       "blocks": [
+        {
+          "type": "image",
+          "url": "/global-news/data/media/4da44abb88445400.webp",
+          "text": "",
+          "origUrl": "https://venturebeat.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fjdtwqhzvc2n1%2F1TD0Sl7Zq6nnBSZMK9FXpl%2F41ce2cc6da055da7647670c71ba8aa6b%2FNuneybits_Vector_art_of_an_oversized_white_search_bar_rimmed_in_695cac3f-1536-4438-acc1-51c16e2ff51f.webp%3Fw%3D1000%26q%3D100&w=3840&q=85"
+        },
         {
           "type": "p",
           "text": "在年度 I/O 开发者大会上，谷歌宣布对搜索框本身（每天数十亿次查询开始的文字文本字段）进行彻底重新设计，将其从简单的关键字输入转变为动态的、人工智能驱动的对话启动器，可以接受文本、图像、PDF、视频，甚至打开 Chrome 选项卡作为输入。该公司还将其人工智能概述和人工智能模式功能合并到一个单一的无缝搜索流程中，消除了以前迫使用户在传统结果页面和人工智能前向体验之间进行选择的摩擦。"
@@ -18516,7 +18540,7 @@
         }
       ],
       "summary": "这位来自布加勒斯特的插画家花了 11 年的时间，将日常观察、困难的感受和美丽的小瞬间变成生动的故事。",
-      "coverImage": "/global-news/data/media/c5a77c73d8b4de21.webp",
+      "coverImage": "/global-news/data/media/dcb8c70601871da1.webp",
       "blocks": [
         {
           "type": "p",
@@ -22190,7 +22214,7 @@
       "title": "简·奥斯汀给侄女的创意写作秘诀将被拍卖",
       "originalTitle": "Jane Austen’s creative writing tips for niece go up for auction",
       "summary": "1815 年写给卡罗琳·奥斯汀的信，以及奥斯汀的一绺头发和其他家族珍宝将于周四出售",
-      "coverImage": "/global-news/data/media/ac6c310a55cd0737.webp",
+      "coverImage": "/global-news/data/media/d94baa974c50efd2.webp",
       "blocks": [
         {
           "type": "p",
@@ -34025,7 +34049,7 @@
       "title": "亚特兰蒂斯是真实存在的吗？柏拉图失落的文明及其遗迹的寻找",
       "originalTitle": "Was Atlantis Real? Plato’s Lost Civilization and the Search for Its Ruins",
       "summary": "历史, 哲学 | 博士2026 年 12 月 3 日 发表评论",
-      "coverImage": "/global-news/data/media/11729af9b26d4729.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -34036,7 +34060,7 @@
           "provider": "YouTube",
           "url": "https://www.youtube.com/watch?v=eAbS1zCbqMA",
           "embedUrl": "https://www.youtube-nocookie.com/embed/eAbS1zCbqMA?autoplay=1",
-          "thumb": "/global-news/data/media/467251e0b3d62021.webp",
+          "thumb": "",
           "text": "",
           "origThumb": "https://i.ytimg.com/vi/eAbS1zCbqMA/hqdefault.jpg"
         },
@@ -34159,7 +34183,7 @@
           "provider": "YouTube",
           "url": "https://www.youtube.com/watch?v=eAbS1zCbqMA",
           "embedUrl": "https://www.youtube-nocookie.com/embed/eAbS1zCbqMA?autoplay=1",
-          "thumb": "/global-news/data/media/467251e0b3d62021.webp",
+          "thumb": "",
           "text": "",
           "origThumb": "https://i.ytimg.com/vi/eAbS1zCbqMA/hqdefault.jpg"
         },
@@ -34703,7 +34727,7 @@
       "title": "革命已数字化：在线查看 2,400 张激进政治海报",
       "originalTitle": "The Revolution Has Been Digitized: View 2,400 Radical Political Posters Online",
       "summary": "in Archives , History , Politics | 2026 年 12 月 3 日 发表评论",
-      "coverImage": "/global-news/data/media/ff8f5a6d5b819e9a.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -35245,7 +35269,7 @@
       "title": "你无法看到一切：关于内森·菲尔德的伊丽莎白·霍姆斯纪录片和了解他人的局限性的视频文章",
       "originalTitle": "You Can’t See Everything: A Video Essay on Nathan Fielder’s Elizabeth Holmes Documentary and the Limits of Knowing Other People",
       "summary": "电影 | 2026 年 12 月 2 日 发表评论",
-      "coverImage": "/global-news/data/media/db1f7c7009ad92ef.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -35483,7 +35507,7 @@
       "title": "如何在《深海迷航2》中获得蝌蚪海蛙底盘",
       "originalTitle": "How to get the Tadpole Seafrog Chassis in Subnautica 2",
       "summary": "《深海迷航 2》中的蝌蚪海蛙底盘可将您的蝌蚪潜艇转变为水下机甲套装，这对于对抗障碍物和攻击性鱼类非常有用。幸运的是，构成 Seafrog 底盘蓝图的碎片是在同一沉船中发现的，因此您不必前往不同的地点。然而，不太幸运的是收藏家利维坦的存在。",
-      "coverImage": "/global-news/data/media/3b5c7ee83bc103fa.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -35870,7 +35894,7 @@
       "title": "儿子带回家阅读华氏 451 度的许可单后，父亲写了一封关于审查制度的精彩信",
       "originalTitle": "Father Writes a Brilliant Letter About Censorship After Son Brings Home Permission Slip to Read Fahrenheit 451",
       "summary": "教育、文学、政治2026 年 12 月 2 日 发表评论",
-      "coverImage": "/global-news/data/media/1746a6893bece6e5.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -36405,7 +36429,7 @@
       "title": "人类已经存在了三十万年。那么为什么文明在一万二千年前才出现呢？",
       "originalTitle": "Humans Have Existed for 300,000 Years. So Why Did Civilization Emerge Only 12,000 Years Ago?",
       "summary": "考古学、生物学、历史学| 2026 年 12 月 1 日 3 条评论",
-      "coverImage": "/global-news/data/media/186e7aa8cdc91b48.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -36958,7 +36982,7 @@
       "title": "迈克尔·凯恩 (Michael Caine) 最喜欢的电影是 40 年代永恒的经典",
       "originalTitle": "Michael Caine's Favorite Movie Of All Time Is A Timeless '40s Classic",
       "summary": "已故的迈克尔·凯恩主演了多部经典作品，也出演了很多垃圾作品，以及介于两者之间的一切。他是一位认真对待自己的技艺的专业人士，对表演有着深厚而持久的热爱，并且非常愿意分享。 （一定要找时间观看凯恩的“电影表演”特别节目。）",
-      "coverImage": "/global-news/data/media/706af0b9944d5ace.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -40251,6 +40275,12 @@
       "coverImage": "/global-news/data/media/5f670557007c2e8c.webp",
       "blocks": [
         {
+          "type": "image",
+          "url": "/global-news/data/media/d75ce264d41bc33b.webp",
+          "text": "",
+          "origUrl": "https://venturebeat.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fjdtwqhzvc2n1%2F1U9H8GLIqoGqKpitVfgw3T%2Fba56292f99409eca709dac0b176ec245%2Fnuneybits_Vector_art_of_white_goose_silhouette_flying_through_c_8100d5a7-9e36-4ed6-a188-016470e1d0e1.webp%3Fw%3D1000%26q%3D100&w=3840&q=85"
+        },
+        {
           "type": "p",
           "text": "人工智能编码革命有一个问题：成本高昂。"
         },
@@ -40382,6 +40412,12 @@
       "publishedAt": "2026-12-03T15:20:36.037445+00:00",
       "origCoverImage": "https://images.ctfassets.net/jdtwqhzvc2n1/1U9H8GLIqoGqKpitVfgw3T/ba56292f99409eca709dac0b176ec245/nuneybits_Vector_art_of_white_goose_silhouette_flying_through_c_8100d5a7-9e36-4ed6-a188-016470e1d0e1.webp?w=1200&q=80",
       "originalBlocks": [
+        {
+          "type": "image",
+          "url": "/global-news/data/media/d75ce264d41bc33b.webp",
+          "text": "",
+          "origUrl": "https://venturebeat.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fjdtwqhzvc2n1%2F1U9H8GLIqoGqKpitVfgw3T%2Fba56292f99409eca709dac0b176ec245%2Fnuneybits_Vector_art_of_white_goose_silhouette_flying_through_c_8100d5a7-9e36-4ed6-a188-016470e1d0e1.webp%3Fw%3D1000%26q%3D100&w=3840&q=85"
+        },
         {
           "type": "p",
           "text": "The artificial intelligence coding revolution comes with a catch: it's expensive."
