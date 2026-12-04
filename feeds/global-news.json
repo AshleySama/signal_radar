@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-03T18:05:18.791876+00:00",
+  "updatedAt": "2026-12-04T01:33:13.573382+00:00",
   "total": 260,
   "totalCount": 260,
-  "mediaCount": 185,
+  "mediaCount": 191,
   "averageChars": 1437,
   "categoryCounts": {
     "ai": 44,
@@ -613,7 +613,8 @@
           "text": "Read more"
         }
       ],
-      "origCoverImage": "https://static-2026.dezeen.com/uploads/2026/11/hanh-nguyen-simon-sun-evanescence-home-vietnam-sq_dezeen_2364_col_1-1024x1024.jpg"
+      "origCoverImage": "https://static-2026.dezeen.com/uploads/2026/11/hanh-nguyen-simon-sun-evanescence-home-vietnam-sq_dezeen_2364_col_1-1024x1024.jpg",
+      "id": "78ef3e38"
     },
     {
       "title": "从 Blobby 到 Robbie 和 Noddy：每届英国圣诞节单曲排名第一！",
@@ -845,7 +846,8 @@
           "text": "58. Lewisham and Greenwich NHS Choir – A Bridge Over You (2015)"
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/ac08df928da5820aa47ee643531f3363f81d5e69/0_0_4000_3200/master/4000.jpg?width=700&quality=85&auto=format&fit=max&s=95a059795d7de7f755bfd918cd86d8cb"
+      "origCoverImage": "https://i.guim.co.uk/img/media/ac08df928da5820aa47ee643531f3363f81d5e69/0_0_4000_3200/master/4000.jpg?width=700&quality=85&auto=format&fit=max&s=95a059795d7de7f755bfd918cd86d8cb",
+      "id": "1ecb050f"
     },
     {
       "title": "从午睡中醒来：你的大脑如何在 15 分钟内启动",
@@ -1077,7 +1079,8 @@
           "text": "What is sleep inertia, and how long does it take the brain to recover from a nap?"
         }
       ],
-      "origCoverImage": "https://neurosciencenews.com/files/2026/12/Pupil-Size-and-Brain-Waves-Track-Post-Nap-Recovery.jpg"
+      "origCoverImage": "https://neurosciencenews.com/files/2026/12/Pupil-Size-and-Brain-Waves-Track-Post-Nap-Recovery.jpg",
+      "id": "b682e8c6"
     },
     {
       "title": "动视 QA 工会在第一份合同中确保加薪、强制加班限制和“单边人工智能实施的护栏”",
@@ -1153,13 +1156,14 @@
       "category": "games",
       "categoryLabel": "游戏世界",
       "publishedAt": "2026-12-03T16:59:50+00:00",
-      "origCoverImage": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=690&quality=85&format=jpg&auto=webp"
+      "origCoverImage": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "id": "8dc29512"
     },
     {
       "title": "柬埔寨的服装工人正在感受到气候变化带来的热量——时尚品牌很快也会感受到",
       "originalTitle": "Garment workers in Cambodia are feeling the heat from climate change – fashion brands soon will too",
       "summary": "如果你衣柜里有任何一件衣服来自大品牌，很可能其中一些是由柬埔寨 90 万制衣工人之一缝制的。",
-      "coverImage": "",
+      "coverImage": "/global-news/data/media/122f0de546738043.webp",
       "blocks": [
         {
           "type": "p",
@@ -1373,7 +1377,8 @@
           "text": "When a complaint does make its way to a brand, the hard part begins. Remediation, jargon for fixing breaches of workers’ rights once they are found, can take a long time."
         }
       ],
-      "origCoverImage": "https://images.theconversation.com/files/770943/original/file-20261110-64-n4459n.jpg?ixlib=rb-4.1.1&rect=0%2C0%2C5150%2C3433&q=45&auto=format&w=1050&h=700&fit=crop"
+      "origCoverImage": "https://images.theconversation.com/files/770943/original/file-20261110-64-n4459n.jpg?ixlib=rb-4.1.1&rect=0%2C0%2C5150%2C3433&q=45&auto=format&w=1050&h=700&fit=crop",
+      "id": "dc4e0839"
     },
     {
       "title": "下载：可再生能源夫妇和加密警钟",
@@ -1605,7 +1610,8 @@
       "category": "business",
       "categoryLabel": "商业与产业",
       "publishedAt": "2026-12-03T13:10:00+00:00",
-      "origCoverImage": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2248716402.jpg?resize=1200,600"
+      "origCoverImage": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2248716402.jpg?resize=1200,600",
+      "id": "6f04a24b"
     },
     {
       "title": "重新思考人工智能的大规模治理",
@@ -1807,7 +1813,8 @@
           "text": "Discover special offers, top stories, upcoming events, and more."
         }
       ],
-      "origCoverImage": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-Social-Card-2026-1.png?resize=1200,600"
+      "origCoverImage": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-Social-Card-2026-1.png?resize=1200,600",
+      "id": "30c810b4"
     },
     {
       "title": "认识藤本壮介评选的未来 20 年最具影响力建筑师徐甜甜",
@@ -2051,7 +2058,8 @@
           "text": "“We were just stepping in to connect and to convert the space into a platform for public activities and cultural programs,” she continued."
         }
       ],
-      "origCoverImage": "https://static-2026.dezeen.com/uploads/2026/11/tiantian-xu-20-20-interview-sq_dezeen_2364_col_0-1024x1024.jpg"
+      "origCoverImage": "https://static-2026.dezeen.com/uploads/2026/11/tiantian-xu-20-20-interview-sq_dezeen_2364_col_0-1024x1024.jpg",
+      "id": "5168abea"
     },
     {
       "title": "抱歉，什么？写出充满情感的《锯齿小药丸》的艾拉妮丝·莫莉塞特现在选择了没有情感的人工智能？ |丽贝卡·肖",
@@ -2211,7 +2219,8 @@
           "text": "Generative AI is not an acceptable replacement for our own thoughts and feelings and efforts and mistakes and discoveries – our own work. They reached us, they moved us, they warned and strengthened us, they helped us shore up our souls – so it’s time to return the favour, and soon – because Alanis has one hand in her pocket, and the other’s using ChatGPT."
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/f292c12f4acb548b04b030c4ce8f4102586bcc28/500_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=4afa8e766aa5696c79832d163827dc4a"
+      "origCoverImage": "https://i.guim.co.uk/img/media/f292c12f4acb548b04b030c4ce8f4102586bcc28/500_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=4afa8e766aa5696c79832d163827dc4a",
+      "id": "8d262381"
     },
     {
       "title": "自由漂浮的 DNA 会导致脑癌的治疗耐药性",
@@ -2443,7 +2452,8 @@
           "text": "In the study of 65 esophageal cancer patients with brain metastases, patients whose extra HER2 genes were stored inside chromosomes had a median survival of 60 months, compared to only eight months for patients whose extra copies floated on extrachromosomal DNA."
         }
       ],
-      "origCoverImage": "https://neurosciencenews.com/files/2026/12/her2-brain-cancer-neuroscience.jpg"
+      "origCoverImage": "https://neurosciencenews.com/files/2026/12/her2-brain-cancer-neuroscience.jpg",
+      "id": "8ccd9dfd"
     },
     {
       "title": "随着 Build a Rocket Boy 和 YouTuber 就这些破坏指控展开激烈的法律斗争，MindsEye 关于游戏涉嫌破坏者的任务悄然消失",
@@ -2519,13 +2529,14 @@
       "category": "games",
       "categoryLabel": "游戏世界",
       "publishedAt": "2026-12-03T15:31:20+00:00",
-      "origCoverImage": "https://assetsio.gnwcdn.com/mindseye-blacklisted-mission-alleged-sabotage-theme-01.jpg?width=690&quality=85&format=jpg&auto=webp"
+      "origCoverImage": "https://assetsio.gnwcdn.com/mindseye-blacklisted-mission-alleged-sabotage-theme-01.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "id": "21d7a4fc"
     },
     {
       "title": "科学家发现了比当今地球上任何山脉都大的古代山脉的隐藏痕迹",
       "originalTitle": "Scientists find hidden traces of an ancient mountain range bigger than anything on Earth today",
       "summary": "白色山脉鳞次栉比，一直延伸到东方地平线，只被机翼隔断。这是当您飞越巴基斯坦北部附近喜马拉雅山脉的最高峰时看到的景色。",
-      "coverImage": "",
+      "coverImage": "/global-news/data/media/3b05e5ca49903767.webp",
       "blocks": [
         {
           "type": "p",
@@ -2739,7 +2750,8 @@
           "text": "Changing Earth’s climate"
         }
       ],
-      "origCoverImage": "https://images.theconversation.com/files/774941/original/file-20261130-62-rehpkm.jpg?ixlib=rb-4.1.1&rect=0%2C0%2C4368%2C2912&q=45&auto=format&w=1050&h=700&fit=crop"
+      "origCoverImage": "https://images.theconversation.com/files/774941/original/file-20261130-62-rehpkm.jpg?ixlib=rb-4.1.1&rect=0%2C0%2C4368%2C2912&q=45&auto=format&w=1050&h=700&fit=crop",
+      "id": "988b7358"
     },
     {
       "title": "可再生能源如何合作以获得更便宜的电力",
@@ -2971,7 +2983,8 @@
       "category": "business",
       "categoryLabel": "商业与产业",
       "publishedAt": "2026-12-02T17:01:00+00:00",
-      "origCoverImage": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2248716402.jpg?resize=1200,600"
+      "origCoverImage": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2248716402.jpg?resize=1200,600",
+      "id": "b09a78c4"
     },
     {
       "title": "构建两种互补的人工智能工作模式",
@@ -3215,7 +3228,8 @@
       "category": "ai",
       "categoryLabel": "AI 与科技",
       "publishedAt": "2026-12-03T14:00:00+00:00",
-      "origCoverImage": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687.jpg?resize=1200,600"
+      "origCoverImage": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687.jpg?resize=1200,600",
+      "id": "75746718"
     },
     {
       "title": "马格努斯·斯特罗姆 (Magnus Ström) 公布了“更简单、更快、更便宜”的建筑师设计住宅的预先设计方案",
@@ -3441,7 +3455,8 @@
           "text": "Read more"
         }
       ],
-      "origCoverImage": "https://static-2026.dezeen.com/uploads/2026/12/magnus-strom-ola-mattisson-pre-designed-homes-sq_dezeen_2364_col_1-1024x1024.jpg"
+      "origCoverImage": "https://static-2026.dezeen.com/uploads/2026/12/magnus-strom-ola-mattisson-pre-designed-homes-sq_dezeen_2364_col_1-1024x1024.jpg",
+      "id": "d212836f"
     },
     {
       "title": "2026 年 20 首最佳歌曲",
@@ -3685,7 +3700,8 @@
           "text": "Grace Ives – Stupid Bitches"
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/fae146acc784af5694cbbbbcb4bcd31c4256fbb1/0_570_4000_3201/master/4000.jpg?width=700&quality=85&auto=format&fit=max&s=4d6c160ae12726eec8a97b3da109a198"
+      "origCoverImage": "https://i.guim.co.uk/img/media/fae146acc784af5694cbbbbcb4bcd31c4256fbb1/0_570_4000_3201/master/4000.jpg?width=700&quality=85&auto=format&fit=max&s=4d6c160ae12726eec8a97b3da109a198",
+      "id": "ef41528c"
     },
     {
       "title": "皮肤触摸传感器和脊髓神经元联手提高手部灵活性",
@@ -3905,7 +3921,8 @@
           "text": "Tiny gentle-touch sensors in the fingertips and paw pads called Meissner corpuscles detect pressure, slip, and contact. Their nerve fibers split into two routes, one going to the brainstem to sense vibration, and another passing through Zic2 neurons in the spinal cord to track sustained contact and force during delicate tasks."
         }
       ],
-      "origCoverImage": "https://neurosciencenews.com/files/2026/11/hold-tactile-sensation-neuroscience.jpg"
+      "origCoverImage": "https://neurosciencenews.com/files/2026/11/hold-tactile-sensation-neuroscience.jpg",
+      "id": "3beaccdf"
     },
     {
       "title": "“有点模糊”：摆脱了 Xboxalypse 的影响，《腐烂国度 3》终于有了新的发行商和抢先体验日期",
@@ -4017,13 +4034,14 @@
           "text": "Well done all at Undead Labs for managing to land on your feet. I hope you get a breather over Xmas, though I imagine those who remain at the studio are now having kittens about the early access date. I hope I'll be writing a similar story about Arkane Lyon in the coming weeks – they're still trying to extricate themselves from all the Xbox restructuring, with a rescue deal reportedly in sight . The future seems grimmer for fellow ex-Microsoft studio Ninja Theory, who began making layoffs in October ."
         }
       ],
-      "origCoverImage": "https://assetsio.gnwcdn.com/state-of-decay-3-headline-steam.jpg?width=690&quality=85&format=jpg&auto=webp"
+      "origCoverImage": "https://assetsio.gnwcdn.com/state-of-decay-3-headline-steam.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "id": "1865e425"
     },
     {
       "title": "西撒哈拉下一步怎么办？由于对争议地区未来的担忧，联合国的退出使难民陷入困境",
       "originalTitle": "What next for Western Sahara? UN exit leaves refugees in limbo amid fears over disputed region’s future",
       "summary": "35 年来，联合国维和人员的蓝盔一直是西撒哈拉地区的一大特色。但11月1日，他们开始出发。",
-      "coverImage": "",
+      "coverImage": "/global-news/data/media/298b1aaebf275512.webp",
       "blocks": [
         {
           "type": "p",
@@ -4237,7 +4255,8 @@
           "text": "Consequences of MINURSO’s departure"
         }
       ],
-      "origCoverImage": "https://images.theconversation.com/files/775454/original/file-20261201-62-unszb0.jpg?ixlib=rb-4.1.1&rect=80%2C0%2C4098%2C2732&q=45&auto=format&w=1050&h=700&fit=crop"
+      "origCoverImage": "https://images.theconversation.com/files/775454/original/file-20261201-62-unszb0.jpg?ixlib=rb-4.1.1&rect=80%2C0%2C4098%2C2732&q=45&auto=format&w=1050&h=700&fit=crop",
+      "id": "8743345d"
     },
     {
       "title": "民航局无人机操控员新规征求意见！低空经济合规时代，视觉感知算法正在成为“隐形操控员”",
@@ -4343,7 +4362,8 @@
       "originGroup": "科技评论与专栏",
       "category": "business",
       "categoryLabel": "商业与产业",
-      "publishedAt": "2026-12-03T17:05:17.967532+00:00"
+      "publishedAt": "2026-12-03T17:05:17.967532+00:00",
+      "id": "a2b4f2b9"
     },
     {
       "title": "独家｜字节 Seed 首次分享大模型技术思考和路线",
@@ -4464,7 +4484,8 @@
       "originGroup": "科技评论与专栏",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-03T17:05:17.962532+00:00"
+      "publishedAt": "2026-12-03T17:05:17.962532+00:00",
+      "id": "4583e09c"
     },
     {
       "title": "纽约宣布借鉴伦敦的低交通社区计划",
@@ -4657,7 +4678,8 @@
           "text": "Read more"
         }
       ],
-      "origCoverImage": "https://static-2026.dezeen.com/uploads/2023/05/new-york-city-skyline-sq-411x411.jpg"
+      "origCoverImage": "https://static-2026.dezeen.com/uploads/2023/05/new-york-city-skyline-sq-411x411.jpg",
+      "id": "b3de1157"
     },
     {
       "title": "保罗·麦吉尼斯 (Paul McGuinness) 不仅带领 U2 打破常规在全球崛起，还发明了现代爱尔兰音乐事业",
@@ -4883,7 +4905,8 @@
           "text": "For the first time since their formation, U2 were without the person they could trust to make the right decisions for them. Even if that decision was simply to say no."
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/aa7617d564380f9fd35fd575cb46aa4b0505f13e/167_0_1666_1333/master/1666.jpg?width=700&quality=85&auto=format&fit=max&s=660ef93e83daeaefbe93f2045c6c718e"
+      "origCoverImage": "https://i.guim.co.uk/img/media/aa7617d564380f9fd35fd575cb46aa4b0505f13e/167_0_1666_1333/master/1666.jpg?width=700&quality=85&auto=format&fit=max&s=660ef93e83daeaefbe93f2045c6c718e",
+      "id": "745be687"
     },
     {
       "title": "怀孕会改变产后两年的脑废物清除情况",
@@ -5115,7 +5138,8 @@
           "text": "Questions and Answers"
         }
       ],
-      "origCoverImage": "https://neurosciencenews.com/files/2026/11/Pregnancy-Reshapes-Maternal-Brain-Plumbing.jpg"
+      "origCoverImage": "https://neurosciencenews.com/files/2026/11/Pregnancy-Reshapes-Maternal-Brain-Plumbing.jpg",
+      "id": "eb393ffd"
     },
     {
       "title": "《仁王 3》一半是充满活力的武士，一半是敏捷的忍者，是 2026 年最精彩的魂类游戏之一",
@@ -5191,7 +5215,8 @@
           "text": "It's to Nioh 3's credit, then, that I still think fondly of its blazing battles (as well as Takechiyo's ability to morph into a \"Living Artifact\" Ronin Warriors/Samurai Troopers-style form) to this day. Sure, it's the only piece of electronic entertainment that's made me cause property damage since the early '90s, but if you like the idea of a loot-filled Elden Ring and fancy a bit of flavourful chanpurū in your diet, this one's a fine choice on the open world Soulslike menu."
         }
       ],
-      "origCoverImage": "https://assetsio.gnwcdn.com/Nioh-3-Advent-Calendar-2026.png?width=690&quality=85&format=jpg&auto=webp"
+      "origCoverImage": "https://assetsio.gnwcdn.com/Nioh-3-Advent-Calendar-2026.png?width=690&quality=85&format=jpg&auto=webp",
+      "id": "b80d4601"
     },
     {
       "title": "数百个黑洞正在揭示宇宙的秘密",
@@ -5410,7 +5435,8 @@
           "type": "p",
           "text": "As the catalogue grows, we will be able to determine how common hierarchical mergers are, map how black-hole populations change across cosmic history and identify the astrophysical processes behind the distinct features emerging in their mass and spin distributions."
         }
-      ]
+      ],
+      "id": "d5190100"
     },
     {
       "title": "政府支持新领导层 电网运营商老板辞职",
@@ -5630,7 +5656,8 @@
           "text": "On four days last week, Neso issued \"electricity margin notices\" – calls for generators to make extra power available so there is enough of a cushion above expected demand."
         }
       ],
-      "origCoverImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fd4/live/f96925a0-ef17-11f1-8cfa-0705f7da6c54.jpg"
+      "origCoverImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fd4/live/f96925a0-ef17-11f1-8cfa-0705f7da6c54.jpg",
+      "id": "74482f51"
     },
     {
       "title": "Mistral Clipstral：多模态 Embedding 与本地视频检索 | AI - XBSTACK",
@@ -5751,7 +5778,8 @@
       "originGroup": "科技评论与专栏",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-03T17:05:17.964531+00:00"
+      "publishedAt": "2026-12-03T17:05:17.964531+00:00",
+      "id": "0c2cf3db"
     },
     {
       "title": "Bompas & Parr 与对转餐厅 The Gastrolabe 打造“欢乐旋转木马”",
@@ -5995,7 +6023,8 @@
           "text": "The Gastrolabe was only open for a week, but the studio is keen to explore opportunities to reopen it in other locations."
         }
       ],
-      "origCoverImage": "https://static-2026.dezeen.com/uploads/2026/12/gastrolabe-bompas-parr_dezeen_2364_sq_3-1024x1024.jpg"
+      "origCoverImage": "https://static-2026.dezeen.com/uploads/2026/12/gastrolabe-bompas-parr_dezeen_2364_sq_3-1024x1024.jpg",
+      "id": "bc63cb75"
     },
     {
       "title": "“我没有画过吸食海洛因的狗！”这本儿童读物的灵感来自大卫·鲍伊和伊基·波普在柏林的放荡行为",
@@ -6131,7 +6160,8 @@
           "text": "Dog Song is an amusing doggy romp, but it’s hard not to be weirdly moved by Ford’s perception of the pair’s relationship as “a delightful adventure … the real love of just getting a kick from the other person. They’re not judgmental. When Jimmy ends up in the drawer, David just accepts him for who he is and what he does. In a way, it’s the ideal relationship. Dog Song is really my love ballad to all that and the music. Plus, I got to live in those streets.”"
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/32edf6dd8a138b33d7320aa046f81e40cb36f1d9/571_847_2022_1617/master/2022.jpg?width=700&quality=85&auto=format&fit=max&s=3ef8fd53fd682de2f406fe1e6d195b73"
+      "origCoverImage": "https://i.guim.co.uk/img/media/32edf6dd8a138b33d7320aa046f81e40cb36f1d9/571_847_2022_1617/master/2022.jpg?width=700&quality=85&auto=format&fit=max&s=3ef8fd53fd682de2f406fe1e6d195b73",
+      "id": "5883ce61"
     },
     {
       "title": "Alzheimer’s Disrupts Brain’s Sixth Sense of Body Position",
@@ -6363,7 +6393,8 @@
           "text": "How does Alzheimer’s disease or posterior cortical atrophy affect body awareness?"
         }
       ],
-      "origCoverImage": "https://neurosciencenews.com/files/2026/11/Spatial-and-Bodily-Disorientation-Signal-Early-Dementia.jpg"
+      "origCoverImage": "https://neurosciencenews.com/files/2026/11/Spatial-and-Bodily-Disorientation-Signal-Early-Dementia.jpg",
+      "id": "fed6c784"
     },
     {
       "title": "据报道，对 GTA 6 奖金的担忧是 Rockstar 员工投票反对工会认可的一个因素，对 IWGB 的能力和信息的怀疑也是如此",
@@ -6466,13 +6497,14 @@
           "text": "Personally, I hope the union's presence can serve as a positive influence on Rockstar staffers' efforts to maintain and secure protections and good pay in the workplace, even if the IWGB aren't necessarily leading the charge directly via meetings with bosses."
         }
       ],
-      "origCoverImage": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-15.jpg?width=690&quality=85&format=jpg&auto=webp"
+      "origCoverImage": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-15.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "id": "9aa26efc"
     },
     {
       "title": "投资界巨头沃伦·巴菲特教导市场耐心的力量",
       "originalTitle": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
       "summary": "传奇投资家、伯克希尔哈撒韦公司董事长沃伦·巴菲特去世，享年 96 岁。",
-      "coverImage": "",
+      "coverImage": "/global-news/data/media/333147e85aedf40f.webp",
       "blocks": [
         {
           "type": "p",
@@ -6686,7 +6718,8 @@
           "text": "A lasting legacy"
         }
       ],
-      "origCoverImage": "https://images.theconversation.com/files/709607/original/file-20251218-56-2pv4hg.jpg?ixlib=rb-4.1.1&q=15&auto=format&w=754&h=503&fit=crop&dpr=3"
+      "origCoverImage": "https://images.theconversation.com/files/709607/original/file-20251218-56-2pv4hg.jpg?ixlib=rb-4.1.1&q=15&auto=format&w=754&h=503&fit=crop&dpr=3",
+      "id": "18d5e399"
     },
     {
       "title": "11 月汽油价格下跌 16 便士，创有记录以来最大单月跌幅",
@@ -6918,7 +6951,8 @@
           "text": "The rise in the price cap in January means a typical household energy bill will increase by about £37 a month in the first three months of the new year, although bills will vary depending on how much energy a household uses."
         }
       ],
-      "origCoverImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4597/live/facb5ae0-eead-11f1-b6e0-4d13b04cbf05.jpg"
+      "origCoverImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4597/live/facb5ae0-eead-11f1-b6e0-4d13b04cbf05.jpg",
+      "id": "ad325e30"
     },
     {
       "title": "MolmoWeb 2：AI 浏览器自动化、Agent 原理与安全架构",
@@ -7034,7 +7068,8 @@
       "originGroup": "科技评论与专栏",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-03T17:05:17.965532+00:00"
+      "publishedAt": "2026-12-03T17:05:17.965532+00:00",
+      "id": "9fe03078"
     },
     {
       "title": "“阿拉伯设计已经成熟”，Arab Design Now 策展人 Noura Al Sayeh 说道",
@@ -7281,7 +7316,8 @@
           "text": "Read more"
         }
       ],
-      "origCoverImage": "https://static-2026.dezeen.com/uploads/2026/12/design_doha_2_dezeen_2364_sq-1-1024x1024.png"
+      "origCoverImage": "https://static-2026.dezeen.com/uploads/2026/12/design_doha_2_dezeen_2364_sq-1-1024x1024.png",
+      "id": "23506b4f"
     },
     {
       "title": "桑迪·托克斯维格在“令人眼花缭乱的无聊”烘焙大赛中“感觉没有受到很好的对待”",
@@ -7384,7 +7420,8 @@
           "text": "She added that Bake Off was a “wonderful programme which has already proved it can happily withstand a change of hosting personnel.”"
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/cf622a98e35cbed22dc14364ce266ebc99330fdb/249_0_2501_2001/master/2501.jpg?width=700&quality=85&auto=format&fit=max&s=8cb950a98faaae6dcd8ade102c7f9fc2"
+      "origCoverImage": "https://i.guim.co.uk/img/media/cf622a98e35cbed22dc14364ce266ebc99330fdb/249_0_2501_2001/master/2501.jpg?width=700&quality=85&auto=format&fit=max&s=8cb950a98faaae6dcd8ade102c7f9fc2",
+      "id": "93a6aad6"
     },
     {
       "title": "圆点蛋糕、冷泡沫和男孩粗粮——2026 年的美食时尚",
@@ -7607,7 +7644,8 @@
           "text": "You didn’t think we were going to make it through the year without a new coffee trend, did you? Cold foam – usually made by frothing together milk, cream, and optional flavourings or syrups – atop iced coffee or matcha has been big in the US for some time, but 2026 was the year it caught on across the Atlantic, too. In April, Starbucks began offering vanilla and caramel protein cold foam ; in May, Oatly brought out the UK’s first plant‐based cold foam and by August The Infatuation was calling the velvety coffee topper a “ floating status symbol ”. Will it knock pumpkin-spiced lattes from their perch on the coffee fad top spot? We can only hope."
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/460bffa8e0328084fcb4f9e6fc5c898a0d21f988/0_2_2638_2110/master/2638.jpg?width=700&quality=85&auto=format&fit=max&s=427c2ae8b40186ab5da494c04b7707ed"
+      "origCoverImage": "https://i.guim.co.uk/img/media/460bffa8e0328084fcb4f9e6fc5c898a0d21f988/0_2_2638_2110/master/2638.jpg?width=700&quality=85&auto=format&fit=max&s=427c2ae8b40186ab5da494c04b7707ed",
+      "id": "ec99db9e"
     },
     {
       "title": "《环形世界》殖民地建造者《伊卡洛斯之弧》挑战你在一片小绿洲中培育文化，同时远离冰冷的末日",
@@ -7719,7 +7757,8 @@
           "text": "I confess, I like this game's premise partly because I can imagine it being grafted onto many other strategy games with wraparound maps. Endless Legend 2 is already trying something quite similar, with its slowly diminishing ocean, and I imagine there are Civilisation mods that incorporate punishing seasonal change. Anyway, Arc of Icarus is due to release in 2027. 13B founder Jonathan Jørgensen is also the deviser of Tur , \"a casual path builder inspired by Lemmings and Carcassonne\", and Masquerave , a game about being a hitman in a nightclub."
         }
       ],
-      "origCoverImage": "https://assetsio.gnwcdn.com/arc-of-icarus.jpg?width=690&quality=85&format=jpg&auto=webp"
+      "origCoverImage": "https://assetsio.gnwcdn.com/arc-of-icarus.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "id": "bf0b8dd7"
     },
     {
       "title": "数学家用反例证明世界是不公平的",
@@ -7951,7 +7990,8 @@
           "text": "When people’s valuations aren’t additive, a round robin can be too blunt an instrument. But the good news is that if you distribute the items with a little more finesse, you can still achieve EF1."
         }
       ],
-      "origCoverImage": "https://www.quantamagazine.org/wp-content/uploads/2026/12/FairDivision-crKristinaArmitage-srcNicolasPoussin-Default.webp"
+      "origCoverImage": "https://www.quantamagazine.org/wp-content/uploads/2026/12/FairDivision-crKristinaArmitage-srcNicolasPoussin-Default.webp",
+      "id": "c5f2134c"
     },
     {
       "title": "科技公司紧急呼吁针对人工智能威胁采取先进的安全措施",
@@ -8183,7 +8223,8 @@
           "text": "Matthew Prince, the chief executive of Cloudflare, a cybersecurity company, posted that organisations should \"not ignore\" or underestimate the warnings."
         }
       ],
-      "origCoverImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg"
+      "origCoverImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg",
+      "id": "af55a975"
     },
     {
       "title": "GPT-6.2 Cyber 爆火！全球 80w+星标的 CV 必备顶会科研 skills 同步开源！",
@@ -8274,7 +8315,8 @@
       "originGroup": "科技评论与专栏",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-03T17:05:17.967532+00:00"
+      "publishedAt": "2026-12-03T17:05:17.967532+00:00",
+      "id": "7d71d9ae"
     },
     {
       "title": "匿名项目庆祝业余快照",
@@ -8407,7 +8449,8 @@
       "category": "design_travel",
       "categoryLabel": "旅行与设计",
       "publishedAt": "2026-12-03T16:20:33+00:00",
-      "origCoverImage": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/anonymous-9.jpg"
+      "origCoverImage": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/anonymous-9.jpg",
+      "id": "3c69c6c2"
     },
     {
       "title": "漫不经心的回顾——每一个场景都扣人心弦，让你热血沸腾",
@@ -8528,7 +8571,8 @@
           "text": "It’s wonderful to watch television for grownups. Careless is interested in and interrogates so much – not just the ramifications of grief and longing, but also how people who love each other can still fail each other and how systems designed to save children who have suffered, or catch those who have stumbled, are full of failure, too."
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/20de60b203b03b84ee2b12754af026fca9e3d4ab/410_169_2556_2044/master/2556.jpg?width=700&quality=85&auto=format&fit=max&s=6580881593f32c000aeb75d6e84d5cf1"
+      "origCoverImage": "https://i.guim.co.uk/img/media/20de60b203b03b84ee2b12754af026fca9e3d4ab/410_169_2556_2044/master/2556.jpg?width=700&quality=85&auto=format&fit=max&s=6580881593f32c000aeb75d6e84d5cf1",
+      "id": "985faa88"
     },
     {
       "title": "脱衣、精神、生存：吉尔·斯科特和草根倡议推动女子运动",
@@ -8784,7 +8828,8 @@
           "text": "Just as the narrative of football shirts continues to evolve, every kit, whether worn by players from national Women’s Super League clubs or small north London teams, has a tale to tell. “Every kit tells a story,” says Scott. “It might be the local hero who’s given money to help buy it, or the player who’s fundraised for it. We need to tell these stories more, so everyone knows how tough it can be to put a kit on people’s backs.”"
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/90f5b06559cfe1e8d645cba587e6ad0044296df2/688_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=3d79c74dae6a1d757f20a16c7970c5ec"
+      "origCoverImage": "https://i.guim.co.uk/img/media/90f5b06559cfe1e8d645cba587e6ad0044296df2/688_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=3d79c74dae6a1d757f20a16c7970c5ec",
+      "id": "d0b797de"
     },
     {
       "title": "我们把用 Fable 做 3D 这事想得太简单了。",
@@ -8895,7 +8940,8 @@
       "originGroup": "科技评论与专栏",
       "category": "games",
       "categoryLabel": "游戏世界",
-      "publishedAt": "2026-12-03T17:05:17.971531+00:00"
+      "publishedAt": "2026-12-03T17:05:17.971531+00:00",
+      "id": "e6cb3462"
     },
     {
       "title": "行为是否来自物质世界之外？",
@@ -9127,7 +9173,8 @@
           "text": "“In terms of being adventurous and doing things no one would try, I think he’s one of the most brilliant experimentalists on the planet,” said Sara Walker , a theoretical physicist and biologist at Arizona State University who has worked with Levin in the past but disagrees with his interpretations. “When Mike does an experiment, it seems to be, ‘I get some surprising results; therefore it validates the Platonic space.’”"
         }
       ],
-      "origCoverImage": "https://www.quantamagazine.org/wp-content/uploads/2026/11/Qualia_PlatonicSpaces-crInbarKranz-Default.webp"
+      "origCoverImage": "https://www.quantamagazine.org/wp-content/uploads/2026/11/Qualia_PlatonicSpaces-crInbarKranz-Default.webp",
+      "id": "da1cd117"
     },
     {
       "title": "切尔西制造的杰米·莱恩：我花了很长时间才获得信誉",
@@ -9359,7 +9406,8 @@
       "category": "business",
       "categoryLabel": "商业与产业",
       "publishedAt": "2026-12-03T17:04:25.663825+00:00",
-      "origCoverImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/795d/live/ab0ee520-eefe-11f1-99a1-253766e7ad8b.jpg"
+      "origCoverImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/795d/live/ab0ee520-eefe-11f1-99a1-253766e7ad8b.jpg",
+      "id": "634b84fb"
     },
     {
       "title": "果园 AI 新突破｜复杂果园环境下柑橘叶片病害高精度检测，DBG‑DETR 模型来了！",
@@ -9445,7 +9493,8 @@
       "originGroup": "科技评论与专栏",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-03T17:05:17.968532+00:00"
+      "publishedAt": "2026-12-03T17:05:17.968532+00:00",
+      "id": "9d717ac3"
     },
     {
       "title": "认识一位艺术家，她花了一个夏天在她的芝加哥花园里种植 81 种天然颜料",
@@ -9587,7 +9636,8 @@
           "text": "• Monumental Plant Sculptures at the 2013 Mosaicultures Internationales de Montréal"
         }
       ],
-      "origCoverImage": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/field-8.jpeg"
+      "origCoverImage": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/field-8.jpeg",
+      "id": "f9f3ba27"
     },
     {
       "title": "今晚的电视节目：阿什利·詹森 (Ashley Jensen) 在舒适的犯罪剧设得兰群岛 (Shetland) 中度过了一段紧张的时光",
@@ -9765,7 +9815,8 @@
           "text": "Premier League football: Tottenham v Fulham 7.30pm, Sky Sports Main Event. At Tottenham Hotspur Stadium."
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/e01fe7f0f3f5de5b18410d91012516c3472c8e10/490_0_3818_3055/master/3818.jpg?width=700&quality=85&auto=format&fit=max&s=243194b5cd85f21c49306879adf70168"
+      "origCoverImage": "https://i.guim.co.uk/img/media/e01fe7f0f3f5de5b18410d91012516c3472c8e10/490_0_3818_3055/master/3818.jpg?width=700&quality=85&auto=format&fit=max&s=243194b5cd85f21c49306879adf70168",
+      "id": "1212c531"
     },
     {
       "title": "英国送给 11 岁以下儿童的最佳圣诞礼物——由儿童（和家长）挑选",
@@ -10033,7 +10084,8 @@
           "text": "Turning heads"
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/bc06c826c1c8427a32916091a1ba1e82e9c5bd71/0_1_4000_3200/master/4000.jpg?width=700&quality=85&auto=format&fit=max&s=4604a6d169874e80f5d53a2ce36b8625"
+      "origCoverImage": "https://i.guim.co.uk/img/media/bc06c826c1c8427a32916091a1ba1e82e9c5bd71/0_1_4000_3200/master/4000.jpg?width=700&quality=85&auto=format&fit=max&s=4604a6d169874e80f5d53a2ce36b8625",
+      "id": "cd0b9fff"
     },
     {
       "title": "《雷曼传奇重述》评论——你还能在哪里找到一个正在表演玛卡丽娜的食人魔呢？",
@@ -10160,7 +10212,8 @@
           "text": "Legends may not be quite as remarkable a game as it was in 2013, and not all of the updates are necessarily improvements. But still: there is that dancing ogre."
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/81a3a5d8a012c9a6ae860d24dfb9ed30a5f71148/0_19_1169_935/master/1169.jpg?width=700&quality=85&auto=format&fit=max&s=cbee4d48802751a109e6c7796b88d20e"
+      "origCoverImage": "https://i.guim.co.uk/img/media/81a3a5d8a012c9a6ae860d24dfb9ed30a5f71148/0_19_1169_935/master/1169.jpg?width=700&quality=85&auto=format&fit=max&s=cbee4d48802751a109e6c7796b88d20e",
+      "id": "d89e19f7"
     },
     {
       "title": "新颖的实验扩大了对“超轻”暗物质的搜寻",
@@ -10392,7 +10445,8 @@
           "text": "Another approach is to use Earth’s magnetic field as a detector. A group in Japan including Taruya recently analyzed 10 years of data from a magnetometer in Scotland, searching for possible axionlike particles in our planet’s ionosphere. They found 65 electromagnetic signals that match the type of signal expected from ultralight dark matter. But to conclude that a signal is from dark matter, scientists would need data from all around the globe, because Earth’s magnetic field varies at different locations."
         }
       ],
-      "origCoverImage": "https://www.quantamagazine.org/wp-content/uploads/2026/11/UltralightDarkMatter-crCelsiusPictor-Default.webp"
+      "origCoverImage": "https://www.quantamagazine.org/wp-content/uploads/2026/11/UltralightDarkMatter-crCelsiusPictor-Default.webp",
+      "id": "b36ae4eb"
     },
     {
       "title": "科技领袖表示，黄仁勋在英伟达的回归向女性发出了令人不安的信息",
@@ -10624,7 +10678,8 @@
       "category": "business",
       "categoryLabel": "商业与产业",
       "publishedAt": "2026-12-03T17:04:36.679703+00:00",
-      "origCoverImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6332/live/6ef63660-eeef-11f1-99b6-a35a62fa4264.jpg"
+      "origCoverImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6332/live/6ef63660-eeef-11f1-99b6-a35a62fa4264.jpg",
+      "id": "cd47c0b5"
     },
     {
       "title": "AI 日报：即梦 PC 客户端正式上线；谷歌发布音频模型 Gemini4 Live；豆包工作推出“AI 同事”",
@@ -10770,7 +10825,8 @@
       "originGroup": "科技评论与专栏",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-03T17:05:17.969531+00:00"
+      "publishedAt": "2026-12-03T17:05:17.969531+00:00",
+      "id": "74c7f349"
     },
     {
       "title": "Joost Vandebrug 神秘的照片乳液转印捕捉到了记忆的模糊性",
@@ -10921,7 +10977,8 @@
           "text": "• An Otherworldly Animation Adventures Across Galactic Landscapes Recreated in Miniature"
         }
       ],
-      "origCoverImage": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/vandebrug-5.jpeg"
+      "origCoverImage": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/vandebrug-5.jpeg",
+      "id": "e26c587a"
     },
     {
       "title": "第 14 部《野兽派》：本周最值得在电视上观看的七部影片",
@@ -11111,7 +11168,8 @@
           "text": "• The seven best films to watch on TV this week"
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/3e2bae0a68b6061db47976c380e8604814339203/675_40_3665_2932/master/3665.jpg?width=700&quality=85&auto=format&fit=max&s=28e1fab0c782565304469aa13a94b70b"
+      "origCoverImage": "https://i.guim.co.uk/img/media/3e2bae0a68b6061db47976c380e8604814339203/675_40_3665_2932/master/3665.jpg?width=700&quality=85&auto=format&fit=max&s=28e1fab0c782565304469aa13a94b70b",
+      "id": "39e5eccf"
     },
     {
       "title": "英国 10 座最值得参观的大教堂，欣赏圣诞颂歌、音乐会等",
@@ -11355,7 +11413,8 @@
           "text": "All entry prices are for visits outside of worship; services are generally free to attend"
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/99ab4dac72d07449bc058359caec66638c32dc8f/0_0_7012_5613/master/7012.jpg?width=700&quality=85&auto=format&fit=max&s=145bc7ed437dc43625fe2a03290b7d01"
+      "origCoverImage": "https://i.guim.co.uk/img/media/99ab4dac72d07449bc058359caec66638c32dc8f/0_0_7012_5613/master/7012.jpg?width=700&quality=85&auto=format&fit=max&s=145bc7ed437dc43625fe2a03290b7d01",
+      "id": "266d4488"
     },
     {
       "title": "Wii 不仅仅是虚拟保龄球——谁能忘记打屁股游戏呢？",
@@ -11611,7 +11670,8 @@
           "text": "And I have to mention my own books or my publishers will beat me up: Super Nintendo: How One Japanese Company Helped the World Have Fun is a cultural history of Nintendo, and there is a fancy new addition of You Died: The Dark Souls Companion , my deep-dive on the classic action RPG."
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/8de16821621076ee53a05b165de592c17014a761/431_0_3226_2580/master/3226.jpg?width=700&quality=85&auto=format&fit=max&s=653805a01d9e8e2c02bdd7e111482ac0"
+      "origCoverImage": "https://i.guim.co.uk/img/media/8de16821621076ee53a05b165de592c17014a761/431_0_3226_2580/master/3226.jpg?width=700&quality=85&auto=format&fit=max&s=653805a01d9e8e2c02bdd7e111482ac0",
+      "id": "d3c46bab"
     },
     {
       "title": "令人难以置信、优雅的 DNA 修复系统使基因编辑发挥作用",
@@ -11831,7 +11891,8 @@
           "text": "Putting Nature to Work"
         }
       ],
-      "origCoverImage": "https://www.quantamagazine.org/wp-content/uploads/2026/11/DNA-Repair-cr-Ada-Zejun-Shen-Default.webp"
+      "origCoverImage": "https://www.quantamagazine.org/wp-content/uploads/2026/11/DNA-Repair-cr-Ada-Zejun-Shen-Default.webp",
+      "id": "b20e3759"
     },
     {
       "title": "伯纳姆重提向所有家庭征税以取代 BBC 牌照费的想法",
@@ -12051,7 +12112,8 @@
       "category": "business",
       "categoryLabel": "商业与产业",
       "publishedAt": "2026-12-03T17:03:35.345304+00:00",
-      "origCoverImage": "https://i.guim.co.uk/img/media/9d56cacb036bddf0351234d35725473f9ef35d5a/538_0_4428_3542/master/4428.jpg?width=700&quality=85&auto=format&fit=max&s=64d88f1b4387b4c5f3c9db7c61d3f17a"
+      "origCoverImage": "https://i.guim.co.uk/img/media/9d56cacb036bddf0351234d35725473f9ef35d5a/538_0_4428_3542/master/4428.jpg?width=700&quality=85&auto=format&fit=max&s=64d88f1b4387b4c5f3c9db7c61d3f17a",
+      "id": "5b09b9f4"
     },
     {
       "title": "AI 生成的电镰女战士瞬步连击 3D 动画",
@@ -12137,7 +12199,8 @@
       "originGroup": "科技评论与专栏",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-03T17:05:17.970532+00:00"
+      "publishedAt": "2026-12-03T17:05:17.970532+00:00",
+      "id": "3390e3f6"
     },
     {
       "title": "Dienke Dekker 精心将纸和芦苇编织成柔软的雕塑",
@@ -12312,7 +12375,8 @@
           "text": "• Origami Meets Projection Mapping"
         }
       ],
-      "origCoverImage": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/dekker-5-e1796133046452.jpg"
+      "origCoverImage": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/dekker-5-e1796133046452.jpg",
+      "id": "f54fadcd"
     },
     {
       "title": "第一个官方沙丘：第三部分的反应让大多数批评者联合起来",
@@ -12433,7 +12497,8 @@
       "category": "culture",
       "categoryLabel": "影视与文化",
       "publishedAt": "2026-12-03T16:09:04+00:00",
-      "origCoverImage": "https://www.slashfilm.com/img/gallery/first-official-dune-part-three-reactions-have-most-critics-united/l-intro-1796313905.jpg"
+      "origCoverImage": "https://www.slashfilm.com/img/gallery/first-official-dune-part-three-reactions-have-most-critics-united/l-intro-1796313905.jpg",
+      "id": "a8ac880d"
     },
     {
       "title": "雷切尔·罗迪 (Rachel Roddy) 的意大利节日糕点食谱 |罗马的厨房",
@@ -12579,7 +12644,8 @@
           "text": "This article was amended on 3 December 2026 to add extra information for those who wish to make the dough by hand."
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/f7f4ca44069f09b8a766b4a4552455e7e8fe5ab1/1894_134_5542_4437/master/5542.jpg?width=700&quality=85&auto=format&fit=max&s=59db49904f0c53b1cc66d1e527d4a234"
+      "origCoverImage": "https://i.guim.co.uk/img/media/f7f4ca44069f09b8a766b4a4552455e7e8fe5ab1/1894_134_5542_4437/master/5542.jpg?width=700&quality=85&auto=format&fit=max&s=59db49904f0c53b1cc66d1e527d4a234",
+      "id": "2a5d393c"
     },
     {
       "title": "EA 展示《钢铁侠》首支预告片，预计 2027 年推出",
@@ -12709,7 +12775,8 @@
       "category": "games",
       "categoryLabel": "游戏世界",
       "publishedAt": "2026-12-03T16:46:35+00:00",
-      "origCoverImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_30457.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
+      "origCoverImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_30457.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "id": "87128f0f"
     },
     {
       "title": "网络研究人员确定了“完美弹性”理论",
@@ -12941,7 +13008,8 @@
           "text": "Unfortunately, the Robertson-Seymour theorem doesn’t tell you how many forbidden minors there are, or how to find them. “We know such a finite set exists,” said Matthias Bentert , a theoretical computer scientist at the Technical University of Berlin and Schmid’s collaborator on the new paper. “But we don’t know, does it contain one or two graphs, or does it contain 100,000 graphs?”"
         }
       ],
-      "origCoverImage": "https://www.quantamagazine.org/wp-content/uploads/2026/11/net-resilience-cr.DVDP-Default.webp"
+      "origCoverImage": "https://www.quantamagazine.org/wp-content/uploads/2026/11/net-resilience-cr.DVDP-Default.webp",
+      "id": "c8c4d5bc"
     },
     {
       "title": "英国电网运营商老板因担心停电而辞职",
@@ -13107,7 +13175,8 @@
           "text": "He will be replaced by Neso’s executive director, Kayte O’Neill, on an interim basis while the board conducts an internal and external search for a permanent replacement."
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/c2a73ceaaac78f2076dfdcb16995a2f3296853c2/1999_879_6501_5204/master/6501.jpg?width=700&quality=85&auto=format&fit=max&s=d517219cc244dcebcb748af6622af93b"
+      "origCoverImage": "https://i.guim.co.uk/img/media/c2a73ceaaac78f2076dfdcb16995a2f3296853c2/1999_879_6501_5204/master/6501.jpg?width=700&quality=85&auto=format&fit=max&s=d517219cc244dcebcb748af6622af93b",
+      "id": "5b268aef"
     },
     {
       "title": "企业人工智能的真正风险不是自主代理。这就是他们之间的复杂性。",
@@ -13273,7 +13342,8 @@
       "category": "ai",
       "categoryLabel": "AI 与科技",
       "publishedAt": "2026-12-03T17:03:35.113266+00:00",
-      "origCoverImage": "https://images.ctfassets.net/jdtwqhzvc2n1/5ScHW6mZ2rQr3EvsxrwooK/43df8725b6e12cd4bcf550bb7b3b1cb4/Gravitee_hero.jpg?w=1200&q=80"
+      "origCoverImage": "https://images.ctfassets.net/jdtwqhzvc2n1/5ScHW6mZ2rQr3EvsxrwooK/43df8725b6e12cd4bcf550bb7b3b1cb4/Gravitee_hero.jpg?w=1200&q=80",
+      "id": "2fae6436"
     },
     {
       "title": "洛拉·杜普雷 (Lola Dupré) 仅使用纸和剪刀，将建筑像丝带一样扭曲",
@@ -13529,7 +13599,8 @@
           "text": "The best new typefaces for November 2026"
         }
       ],
-      "origCoverImage": "https://media.creativeboom.com/d738c736-e6cf-42f1-b7d4-3aa90a0447a0/conversions/ee2a315e2354f9e3fc634f4d06ca8a6b7d6a9306-medium.webp"
+      "origCoverImage": "https://media.creativeboom.com/d738c736-e6cf-42f1-b7d4-3aa90a0447a0/conversions/ee2a315e2354f9e3fc634f4d06ca8a6b7d6a9306-medium.webp",
+      "id": "74339c7b"
     },
     {
       "title": "《暴力之夜 2》评论：大卫·哈伯为这部另类圣诞电影打造了完美的圣诞老人",
@@ -13680,7 +13751,8 @@
           "text": "\"Violent Night 2\" is in theaters December 4, 2026."
         }
       ],
-      "origCoverImage": "https://www.slashfilm.com/img/gallery/violent-night-2-review-david-harbour-makes-a-perfect-santa-for-this-offbeat-christmas-movie/l-intro-1796299596.jpg"
+      "origCoverImage": "https://www.slashfilm.com/img/gallery/violent-night-2-review-david-harbour-makes-a-perfect-santa-for-this-offbeat-christmas-movie/l-intro-1796299596.jpg",
+      "id": "be509583"
     },
     {
       "title": "现在越来越多的成年人“独自衰老”。这是三个人的做法",
@@ -13912,7 +13984,8 @@
           "text": "Housing is an important consideration for solo agers, notes Mayer. There are benefits to senior living communities with built-in social networks and services such as meals, activities or transportation to doctor’s appointments. Those who are choosing to age in place may intentionally foster community, Mayer says."
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/5b67467c18a51dd8a511ee7b838dba6a4dbfadbf/1376_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=9939a6de7f97350e04ec4fdd9fcf716e"
+      "origCoverImage": "https://i.guim.co.uk/img/media/5b67467c18a51dd8a511ee7b838dba6a4dbfadbf/1376_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=9939a6de7f97350e04ec4fdd9fcf716e",
+      "id": "425cada9"
     },
     {
       "title": "Switch 2 的《银河战士 4：超越》折扣过半",
@@ -14072,7 +14145,8 @@
       "category": "games",
       "categoryLabel": "游戏世界",
       "publishedAt": "2026-12-03T15:40:51+00:00",
-      "origCoverImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/metroid.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+      "origCoverImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/metroid.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "id": "a54bf252"
     },
     {
       "title": "一颗暗淡、持久的超新星，超出了人们的预期",
@@ -14292,7 +14366,8 @@
       "category": "science",
       "categoryLabel": "奇趣与科学",
       "publishedAt": "2026-12-03T13:52:45+00:00",
-      "origCoverImage": "https://www.universetoday.com/article_images/zwakste-supernova_NGC_6744_20261203_131348.jpg"
+      "origCoverImage": "https://www.universetoday.com/article_images/zwakste-supernova_NGC_6744_20261203_131348.jpg",
+      "id": "77b9ba39"
     },
     {
       "title": "随着二手房销售的繁荣，Vinted“正在谈判将估值翻倍至 160 亿欧元”",
@@ -14449,7 +14524,8 @@
       "category": "business",
       "categoryLabel": "商业与产业",
       "publishedAt": "2026-12-03T17:04:04.402411+00:00",
-      "origCoverImage": "https://i.guim.co.uk/img/media/6d4b25cc5607708ecd711a05467709a1a4ba3725/702_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=76aebe634aca02dac6625a78c85a47c3"
+      "origCoverImage": "https://i.guim.co.uk/img/media/6d4b25cc5607708ecd711a05467709a1a4ba3725/702_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=76aebe634aca02dac6625a78c85a47c3",
+      "id": "4dccaa4c"
     },
     {
       "title": "当代理独立行动时，治理必须存在于数据层",
@@ -14669,7 +14745,8 @@
       "category": "ai",
       "categoryLabel": "AI 与科技",
       "publishedAt": "2026-12-03T17:03:51.849910+00:00",
-      "origCoverImage": "https://images.ctfassets.net/jdtwqhzvc2n1/9VRh8KJhBqcFviSV8ClXc/feea8ec8fe76ffa0bc5cdb3dd95e1492/EDB_hero.jpeg?w=1200&q=80"
+      "origCoverImage": "https://images.ctfassets.net/jdtwqhzvc2n1/9VRh8KJhBqcFviSV8ClXc/feea8ec8fe76ffa0bc5cdb3dd95e1492/EDB_hero.jpeg?w=1200&q=80",
+      "id": "46214c10"
     },
     {
       "title": "Praefueng 将她的梦想、白日噩梦和大脑放屁变成了漫画插图",
@@ -14913,7 +14990,8 @@
           "text": "The best new typefaces for November 2026"
         }
       ],
-      "origCoverImage": "https://media.creativeboom.com/7f0c2230-3dd0-440c-8ddd-fcc241e0c3c7/conversions/84d7728b0ce565a4817c011fcd49c3f744925d83-medium.webp"
+      "origCoverImage": "https://media.creativeboom.com/7f0c2230-3dd0-440c-8ddd-fcc241e0c3c7/conversions/84d7728b0ce565a4817c011fcd49c3f744925d83-medium.webp",
+      "id": "3dab3dab"
     },
     {
       "title": "37 年后，《梦想之地》最著名的台词仍然是最伟大的体育电影台词",
@@ -15064,7 +15142,8 @@
           "text": "Baseball has always had this mythic power. Embrace it."
         }
       ],
-      "origCoverImage": "https://www.slashfilm.com/img/gallery/37-years-later-field-of-dreams-most-famous-line-remains-the-greatest-sports-movie-quote/l-intro-1796247247.jpg"
+      "origCoverImage": "https://www.slashfilm.com/img/gallery/37-years-later-field-of-dreams-most-famous-line-remains-the-greatest-sports-movie-quote/l-intro-1796247247.jpg",
+      "id": "8372dd02"
     },
     {
       "title": "如何将一整束胡萝卜变成一道令人兴奋的节日配菜——食谱|不浪费",
@@ -15197,7 +15276,8 @@
           "text": "Leave the carrots to bubble and caramelise for five minutes, until they start to colour underneath, then scatter overthe pecans, if using. Turn the carrots, cook for five minutes more, until tender and slightly scorched, then serve sprinkled with the remaining gremolata and wedges of the leftover fruit."
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/fbae39da3543c91549c455eb8417fed30d2aec0c/228_63_3608_2886/master/3608.jpg?width=700&quality=85&auto=format&fit=max&s=a7c86e36b0e75f47760daf876c525f07"
+      "origCoverImage": "https://i.guim.co.uk/img/media/fbae39da3543c91549c455eb8417fed30d2aec0c/228_63_3608_2886/master/3608.jpg?width=700&quality=85&auto=format&fit=max&s=a7c86e36b0e75f47760daf876c525f07",
+      "id": "489edb66"
     },
     {
       "title": "“飞行、战斗、锻造”——EA Motive 全力打造托尼·斯塔克，目标是打造“终极钢铁侠体验”",
@@ -15282,7 +15362,8 @@
       "category": "games",
       "categoryLabel": "游戏世界",
       "publishedAt": "2026-12-03T16:01:20+00:00",
-      "origCoverImage": "https://assetsio.gnwcdn.com/Iron-man-header.jpg?width=690&quality=85&format=jpg&auto=webp"
+      "origCoverImage": "https://assetsio.gnwcdn.com/Iron-man-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "id": "92ff906e"
     },
     {
       "title": "超新星的第一道闪光照亮了其复杂的周围环境",
@@ -15514,7 +15595,8 @@
       "category": "science",
       "categoryLabel": "奇趣与科学",
       "publishedAt": "2026-12-02T20:00:37+00:00",
-      "origCoverImage": "https://www.universetoday.com/article_images/eso1421a_20261202_195753.jpg"
+      "origCoverImage": "https://www.universetoday.com/article_images/eso1421a_20261202_195753.jpg",
+      "id": "bbd42e90"
     },
     {
       "title": "“不再是演习”：OpenAI、Anthropic 和微软呼吁紧急转向高级加密",
@@ -15746,19 +15828,14 @@
           "text": "He added: “For many people, having some spooks in 2030 see our data from 2026 might not be too much of a worry, but for some this could be bad. Hence we need to move to the newer schemes sooner.”"
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/cd84e84cb193ca5850e35d152911808d374db96b/2862_238_3175_2538/master/3175.jpg?width=700&quality=85&auto=format&fit=max&s=4e0fcb08f9580a9587be29b0239519d7"
+      "origCoverImage": "https://i.guim.co.uk/img/media/cd84e84cb193ca5850e35d152911808d374db96b/2862_238_3175_2538/master/3175.jpg?width=700&quality=85&auto=format&fit=max&s=4e0fcb08f9580a9587be29b0239519d7",
+      "id": "8f29d373"
     },
     {
       "title": "编排是 AI 智能体时代 CX 的新挑战",
       "originalTitle": "Orchestration is the new challenge for CX in the age of AI agents",
       "originalSummary": "Enterprises are deploying AI agents, voice AI, and automation across messaging, voice, and digital channels faster than the architecture meant to support it. Most of that deployment has involved attaching conversational AI to legacy systems never built for it, says Gaurav Anand, global head of the Customer Interaction Suite at Tata Communications. \"In the rush to deploy AI, org",
       "originalBlocks": [
-        {
-          "type": "image",
-          "url": "/global-news/data/media/b1273f0d8e1c822c.webp",
-          "text": "",
-          "origUrl": "https://venturebeat.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fjdtwqhzvc2n1%2F1RK5pjHAxWRLsDy5iAC3Iy%2F4f9c39b5925645c365440e487ffe2157%2FTata_hero.jpg%3Fw%3D1000%26q%3D100&w=3840&q=85"
-        },
         {
           "type": "p",
           "text": "Enterprises are deploying AI agents, voice AI, and automation across messaging, voice, and digital channels faster than the architecture meant to support it. Most of that deployment has involved attaching conversational AI to legacy systems never built for it, says Gaurav Anand, global head of the Customer Interaction Suite at Tata Communications."
@@ -15851,12 +15928,6 @@
       "summary": "企业正在跨消息传递、语音和数字渠道部署人工智能、语音人工智能和自动化，其速度比支持它的架构更快。塔塔通信公司客户交互套件全球主管 Gaurav Anand 表示，大部分部署涉及将对话式人工智能附加到从未为其构建的遗留系统中。",
       "coverImage": "/global-news/data/media/cc8ddfefc223a1b9.webp",
       "blocks": [
-        {
-          "type": "image",
-          "url": "/global-news/data/media/b1273f0d8e1c822c.webp",
-          "text": "",
-          "origUrl": "https://venturebeat.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fjdtwqhzvc2n1%2F1RK5pjHAxWRLsDy5iAC3Iy%2F4f9c39b5925645c365440e487ffe2157%2FTata_hero.jpg%3Fw%3D1000%26q%3D100&w=3840&q=85"
-        },
         {
           "type": "p",
           "text": "企业正在跨消息传递、语音和数字渠道部署人工智能、语音人工智能和自动化，其速度比支持它的架构更快。塔塔通信公司客户交互套件全球主管 Gaurav Anand 表示，大部分部署涉及将对话式人工智能附加到从未为其构建的遗留系统中。"
@@ -15978,7 +16049,8 @@
       "category": "ai",
       "categoryLabel": "AI 与科技",
       "publishedAt": "2026-12-03T17:04:07.319472+00:00",
-      "origCoverImage": "https://images.ctfassets.net/jdtwqhzvc2n1/1RK5pjHAxWRLsDy5iAC3Iy/4f9c39b5925645c365440e487ffe2157/Tata_hero.jpg?w=1200&q=80"
+      "origCoverImage": "https://images.ctfassets.net/jdtwqhzvc2n1/1RK5pjHAxWRLsDy5iAC3Iy/4f9c39b5925645c365440e487ffe2157/Tata_hero.jpg?w=1200&q=80",
+      "id": "ca54be2f"
     },
     {
       "title": "Art&Graft 如何让临床人工智能变得人性化",
@@ -16222,7 +16294,8 @@
           "text": "Shift into strategy"
         }
       ],
-      "origCoverImage": "https://media.creativeboom.com/eddecc0e-99f9-48f9-90bf-7a92703abe75/conversions/f4c3692fdaa19507c5983b814c50e0f23cb6d403-medium.webp"
+      "origCoverImage": "https://media.creativeboom.com/eddecc0e-99f9-48f9-90bf-7a92703abe75/conversions/f4c3692fdaa19507c5983b814c50e0f23cb6d403-medium.webp",
+      "id": "6a7a8a0f"
     },
     {
       "title": "奇·麦克布赖德 (Chi McBride) 饰演的艾默生·科德 (Emerson Cod) 《推雏菊》是电视史上最有趣的侦探",
@@ -16376,7 +16449,8 @@
           "text": "Sadly, there's no dead-raising pie maker who can pay a visit to Chi McBride, but his performance as Emerson Cod will remain immortal."
         }
       ],
-      "origCoverImage": "https://www.slashfilm.com/img/gallery/chi-mcbrides-emerson-cod-on-pushing-daisies-was-tvs-funniest-detective-ever/l-intro-1796270685.jpg"
+      "origCoverImage": "https://www.slashfilm.com/img/gallery/chi-mcbrides-emerson-cod-on-pushing-daisies-was-tvs-funniest-detective-ever/l-intro-1796270685.jpg",
+      "id": "5a8c8b49"
     },
     {
       "title": "何塞·皮萨罗的圣诞食谱：整条烤鲈鱼配藏红花土豆、橙子和绿橄榄",
@@ -16461,7 +16535,8 @@
           "text": "Generously season the fish both inside and out, then fill its cavity with the thyme, bay leaves and half the orange slices. Lay the fish on top of the potato mix, then arrange the remaining orange slices around it on top of the potatoes. Roast for 45-50 minutes (or 25-30 minutes if you’re cooking two smaller fish). It’s ready when the fin comes away easily and the skin peels off cleanly. Bring the roasting dish to the table and serve."
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/348a7f9110e386c1abebcff2b56226c361297ba2/591_0_6830_5464/master/6830.jpg?width=700&quality=85&auto=format&fit=max&s=16fbb680e6a4417332ffb33062f5950d"
+      "origCoverImage": "https://i.guim.co.uk/img/media/348a7f9110e386c1abebcff2b56226c361297ba2/591_0_6830_5464/master/6830.jpg?width=700&quality=85&auto=format&fit=max&s=16fbb680e6a4417332ffb33062f5950d",
+      "id": "352e1161"
     },
     {
       "title": "据报道，任天堂为什么要推动游戏的数字版本？因为盒装发行显然“利润较低”",
@@ -16558,7 +16633,8 @@
           "text": "In October, Bill van Zyll, VP and general manager for Nintendo in Latin America, reiterated Nintendo's stance on physical media , confirming that the company has no immediate plans to move to an 'all-digital' future. That said, the reference to 'physical media' here does include GKCs, and there is often consumer pushback when it turns out the physical version of a game is 'just a key card' . Expect more controversy over future Nintendo games, because it seems the Game-Key Card is very much a part of the future the company is willing to pursue."
         }
       ],
-      "origCoverImage": "https://assetsio.gnwcdn.com/game-key-card-s2-kirby.jpg?width=690&quality=85&format=jpg&auto=webp"
+      "origCoverImage": "https://assetsio.gnwcdn.com/game-key-card-s2-kirby.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "id": "06aa48a9"
     },
     {
       "title": "一颗古老的小行星在撞上英国车道之前如何煮熟星际化学物质",
@@ -16754,7 +16830,8 @@
       "category": "science",
       "categoryLabel": "奇趣与科学",
       "publishedAt": "2026-12-02T18:05:41+00:00",
-      "origCoverImage": "https://www.universetoday.com/article_images/Fragment_of_the_Winchcombe_meteorite_20261202_180530.JPG"
+      "origCoverImage": "https://www.universetoday.com/article_images/Fragment_of_the_Winchcombe_meteorite_20261202_180530.JPG",
+      "id": "1ca704d8"
     },
     {
       "title": "泰晤士水务公司报告称，由于热浪影响了利润，污水处理厂的严重污染加剧",
@@ -16911,7 +16988,8 @@
       "category": "business",
       "categoryLabel": "商业与产业",
       "publishedAt": "2026-12-03T17:04:28.853239+00:00",
-      "origCoverImage": "https://i.guim.co.uk/img/media/557b0a44f25778da6a50036261f7471b5b398f66/155_0_3008_2406/master/3008.jpg?width=700&quality=85&auto=format&fit=max&s=0b0173ce56dc868f47b6b4a6b8ff49c9"
+      "origCoverImage": "https://i.guim.co.uk/img/media/557b0a44f25778da6a50036261f7471b5b398f66/155_0_3008_2406/master/3008.jpg?width=700&quality=85&auto=format&fit=max&s=0b0173ce56dc868f47b6b4a6b8ff49c9",
+      "id": "19222740"
     },
     {
       "title": "VentureBeat 任命 Rob Strechay 为其首位首席分析师，扩大其企业人工智能研究力度",
@@ -17050,7 +17128,8 @@
       "category": "ai",
       "categoryLabel": "AI 与科技",
       "publishedAt": "2026-12-03T17:04:20.051020+00:00",
-      "origCoverImage": "https://images.ctfassets.net/jdtwqhzvc2n1/14iDGoOPdfaOw0DODBNL9w/7f4d8c6b70797d9bf23a623cbfa3fea3/6ca16f96-3171-4f7e-8c89-f466a3901415.png?w=1200&q=80"
+      "origCoverImage": "https://images.ctfassets.net/jdtwqhzvc2n1/14iDGoOPdfaOw0DODBNL9w/7f4d8c6b70797d9bf23a623cbfa3fea3/6ca16f96-3171-4f7e-8c89-f466a3901415.png?w=1200&q=80",
+      "id": "fcee4ba1"
     },
     {
       "title": "韦德和莱塔希望您攀爬、旋转并玩弄他们的雕塑",
@@ -17282,7 +17361,8 @@
           "text": "Why the Natural History Museum’s new wayfinding is signage for the ages"
         }
       ],
-      "origCoverImage": "https://media.creativeboom.com/13c97413-38e9-447d-80e8-01da1cff4d00/conversions/729050a268b24045ca5d1ac52a5b0c9d9704f6ab-medium.webp"
+      "origCoverImage": "https://media.creativeboom.com/13c97413-38e9-447d-80e8-01da1cff4d00/conversions/729050a268b24045ca5d1ac52a5b0c9d9704f6ab-medium.webp",
+      "id": "337eb124"
     },
     {
       "title": "奇·麦克布莱德差点在《汉尼拔》中饰演沉默的羔羊这个角色",
@@ -17379,7 +17459,8 @@
           "text": "Fuller has said a Mads Mikkelsen-as-Hannibal-Lecter \"Silence of the Lambs\" miniseries remains a dream project for him , with his pick for Clarice being Zendaya. Sadly, even if that is ever made, it won't have Chi McBride as Barney Matthews."
         }
       ],
-      "origCoverImage": "https://www.slashfilm.com/img/gallery/chi-mcbride-almost-played-this-silence-of-the-lambs-character-on-hannibal/l-intro-1796263761.jpg"
+      "origCoverImage": "https://www.slashfilm.com/img/gallery/chi-mcbride-almost-played-this-silence-of-the-lambs-character-on-hannibal/l-intro-1796263761.jpg",
+      "id": "d3b09b38"
     },
     {
       "title": "如何制作惠灵顿素食 – 食谱 |菲丽西蒂·克洛克的大师班",
@@ -17623,7 +17704,8 @@
           "text": "9 Bake, rest and serve"
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/55e879104c9b905043a4f456ebeda0e5eae07ebb/951_16_6409_5130/master/6409.jpg?width=700&quality=85&auto=format&fit=max&s=e602ac63e4b29cd7b1c74b9e029ea26a"
+      "origCoverImage": "https://i.guim.co.uk/img/media/55e879104c9b905043a4f456ebeda0e5eae07ebb/951_16_6409_5130/master/6409.jpg?width=700&quality=85&auto=format&fit=max&s=e602ac63e4b29cd7b1c74b9e029ea26a",
+      "id": "32384783"
     },
     {
       "title": "在持续的法律麻烦中，Build a Rocket Boy 悄悄地从 MindsEye 中删除了有争议的网红搜寻任务",
@@ -17723,7 +17805,8 @@
           "text": "MindsEye was released last summer, positioning itself as a kind of Grand Theft Auto-like open-world action game - made by one of Rockstar's key veterans, Leslie Benzies. But it was awful. Eurogamer's MindsEye review awarded a rare one-out-of-five stars, saying early promise was undone by \"a ridiculous story, inconsistent writing, poorly designed mission scenarios, and utterly atrocious combat\". Build a Rocket Boy filed for administration in September this year ."
         }
       ],
-      "origCoverImage": "https://assetsio.gnwcdn.com/MindsEye-header-showing-a-male-character-bathed-in-a-red-light.jfif?width=690&quality=85&format=jpg&auto=webp"
+      "origCoverImage": "https://assetsio.gnwcdn.com/MindsEye-header-showing-a-male-character-bathed-in-a-red-light.jfif?width=690&quality=85&format=jpg&auto=webp",
+      "id": "261021f9"
     },
     {
       "title": "NASA 的 DART 任务在小行星 Dimorphos 上形成了一个巨大的陨石坑",
@@ -17955,7 +18038,8 @@
       "category": "science",
       "categoryLabel": "奇趣与科学",
       "publishedAt": "2026-12-02T17:56:17+00:00",
-      "origCoverImage": "https://www.universetoday.com/article_images/hera-afc-dimorphos-crater-261107_20261201_203110.jpg"
+      "origCoverImage": "https://www.universetoday.com/article_images/hera-afc-dimorphos-crater-261107_20261201_203110.jpg",
+      "id": "decfd583"
     },
     {
       "title": "从糖果制造到布料：沃伦·巴菲特最大的投资胜利——以及罕见的失败",
@@ -18187,19 +18271,14 @@
       "category": "business",
       "categoryLabel": "商业与产业",
       "publishedAt": "2026-12-03T17:04:51.712051+00:00",
-      "origCoverImage": "https://i.guim.co.uk/img/media/71cd81cd7c7dba35fd78045de3a2257757e10f14/86_0_2828_2262/master/2828.jpg?width=700&quality=85&auto=format&fit=max&s=1c71f625e842cf5d7e11adb029176a3e"
+      "origCoverImage": "https://i.guim.co.uk/img/media/71cd81cd7c7dba35fd78045de3a2257757e10f14/86_0_2828_2262/master/2828.jpg?width=700&quality=85&auto=format&fit=max&s=1c71f625e842cf5d7e11adb029176a3e",
+      "id": "35939c4c"
     },
     {
       "title": "Google 25 年来首次重新设计了搜索框——这就是为什么它比你想象的更重要。",
       "originalTitle": "Google just redesigned the search box for the first time in 25 years — here’s why it matters more than you think.",
       "originalSummary": "At its annual I/O developer conference , Google announced a sweeping redesign of the search box itself — the literal text field where billions of queries begin every day — transforming it from a simple keyword input into a dynamic, AI-driven conversation starter that can accept text, images, PDFs, videos, and even open Chrome tabs as inputs. The company is also merging its AI O",
       "originalBlocks": [
-        {
-          "type": "image",
-          "url": "/global-news/data/media/4da44abb88445400.webp",
-          "text": "",
-          "origUrl": "https://venturebeat.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fjdtwqhzvc2n1%2F1TD0Sl7Zq6nnBSZMK9FXpl%2F41ce2cc6da055da7647670c71ba8aa6b%2FNuneybits_Vector_art_of_an_oversized_white_search_bar_rimmed_in_695cac3f-1536-4438-acc1-51c16e2ff51f.webp%3Fw%3D1000%26q%3D100&w=3840&q=85"
-        },
         {
           "type": "p",
           "text": "At its annual I/O developer conference , Google announced a sweeping redesign of the search box itself — the literal text field where billions of queries begin every day — transforming it from a simple keyword input into a dynamic, AI-driven conversation starter that can accept text, images, PDFs, videos, and even open Chrome tabs as inputs. The company is also merging its AI Overviews and AI Mode features into a single, seamless search flow, eliminating the friction that previously forced users to choose between a traditional results page and an AI-forward experience."
@@ -18292,12 +18371,6 @@
       "summary": "在年度 I/O 开发者大会上，谷歌宣布对搜索框本身（每天数十亿次查询开始的文字文本字段）进行彻底重新设计，将其从简单的关键字输入转变为动态的、人工智能驱动的对话启动器，可以接受文本、图像、PDF、视频，甚至打开 Chrome 选项卡作为输入。该公司还将其人工智能概述和人工智能模式功能合并到一个单一的无缝搜索流程中，消除了以前迫使用户在传统结果页面和人工智能前向体验之间进行选择的摩擦。",
       "coverImage": "/global-news/data/media/47d2689fada693b6.webp",
       "blocks": [
-        {
-          "type": "image",
-          "url": "/global-news/data/media/4da44abb88445400.webp",
-          "text": "",
-          "origUrl": "https://venturebeat.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fjdtwqhzvc2n1%2F1TD0Sl7Zq6nnBSZMK9FXpl%2F41ce2cc6da055da7647670c71ba8aa6b%2FNuneybits_Vector_art_of_an_oversized_white_search_bar_rimmed_in_695cac3f-1536-4438-acc1-51c16e2ff51f.webp%3Fw%3D1000%26q%3D100&w=3840&q=85"
-        },
         {
           "type": "p",
           "text": "在年度 I/O 开发者大会上，谷歌宣布对搜索框本身（每天数十亿次查询开始的文字文本字段）进行彻底重新设计，将其从简单的关键字输入转变为动态的、人工智能驱动的对话启动器，可以接受文本、图像、PDF、视频，甚至打开 Chrome 选项卡作为输入。该公司还将其人工智能概述和人工智能模式功能合并到一个单一的无缝搜索流程中，消除了以前迫使用户在传统结果页面和人工智能前向体验之间进行选择的摩擦。"
@@ -18419,7 +18492,8 @@
       "category": "ai",
       "categoryLabel": "AI 与科技",
       "publishedAt": "2026-12-03T17:04:32.682489+00:00",
-      "origCoverImage": "https://images.ctfassets.net/jdtwqhzvc2n1/1TD0Sl7Zq6nnBSZMK9FXpl/41ce2cc6da055da7647670c71ba8aa6b/Nuneybits_Vector_art_of_an_oversized_white_search_bar_rimmed_in_695cac3f-1536-4438-acc1-51c16e2ff51f.webp?w=1200&q=80"
+      "origCoverImage": "https://images.ctfassets.net/jdtwqhzvc2n1/1TD0Sl7Zq6nnBSZMK9FXpl/41ce2cc6da055da7647670c71ba8aa6b/Nuneybits_Vector_art_of_an_oversized_white_search_bar_rimmed_in_695cac3f-1536-4438-acc1-51c16e2ff51f.webp?w=1200&q=80",
+      "id": "4b0b581f"
     },
     {
       "title": "Livia Falcaru 将心碎、八月的日落和黑暗的日子变成色彩缤纷的插图",
@@ -18687,7 +18761,8 @@
       "category": "design_travel",
       "categoryLabel": "旅行与设计",
       "publishedAt": "2026-12-02T06:30:00+00:00",
-      "origCoverImage": "https://media.creativeboom.com/2d654a8e-f704-4a51-9c05-48271dfd8211/conversions/a9822b36ce60ad0487dd2c43932b9dd21f81b135-medium.webp"
+      "origCoverImage": "https://media.creativeboom.com/2d654a8e-f704-4a51-9c05-48271dfd8211/conversions/a9822b36ce60ad0487dd2c43932b9dd21f81b135-medium.webp",
+      "id": "16fe68e5"
     },
     {
       "title": "“他想做一个名为《喝雪茄》的锻炼视频”：读者向迈克尔·凯恩致敬",
@@ -18931,7 +19006,8 @@
       "category": "culture",
       "categoryLabel": "影视与文化",
       "publishedAt": "2026-12-03T17:03:35.214154+00:00",
-      "origCoverImage": "https://i.guim.co.uk/img/media/3f7e0e8d65a3cf2c0bc58b021a9532c26943e96b/747_188_2325_1860/master/2325.jpg?width=700&quality=85&auto=format&fit=max&s=5dd1e275729beaa54f8967cdb4a9d939"
+      "origCoverImage": "https://i.guim.co.uk/img/media/3f7e0e8d65a3cf2c0bc58b021a9532c26943e96b/747_188_2325_1860/master/2325.jpg?width=700&quality=85&auto=format&fit=max&s=5dd1e275729beaa54f8967cdb4a9d939",
+      "id": "8e35fcee"
     },
     {
       "title": "烤块根芹、马铃薯球、四川油封胡萝卜和豆芽沙拉：海伦·格雷厄姆的素食圣诞配菜 – 食谱",
@@ -19163,7 +19239,8 @@
           "text": "Once the kugel has cooled a little, run a small knife all around the edge. Holding clean tea towels, carefully lift up the sides of the kugel, then flip it upside down on to a serving dish – I like to serve mine on a cake stand. Sprinkle with the salsa and serve sliced like a cake."
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/2a7db255462d168c47499d97c6b76d37568c2ed9/935_168_6483_5188/master/6483.jpg?width=700&quality=85&auto=format&fit=max&s=8ba858428b836fc3b3734717d5d123d6"
+      "origCoverImage": "https://i.guim.co.uk/img/media/2a7db255462d168c47499d97c6b76d37568c2ed9/935_168_6483_5188/master/6483.jpg?width=700&quality=85&auto=format&fit=max&s=8ba858428b836fc3b3734717d5d123d6",
+      "id": "609d5188"
     },
     {
       "title": "《罪恶都市》中的爱与破坏：GTA 6 核心的迷人动态",
@@ -19305,7 +19382,8 @@
           "text": "As much as they are entirely optional, there is no getting around the repetitive tasks of daily exercise or staying in touch with your partner if you're after the best of GTA 6's consequences. They are a solid, incremental investment, on par with your long-term family savings, and as you progress through GTA 6 you realise this force of creation, embodied by family and community, raises the emotional stakes of the crime rampage to a fever pitch. The greater the surging adrenaline rush of destruction, the more there is to gain or lose from what we ourselves laboriously built. And it's this dramatic tension, with potentially tragic consequences, that elevates this game to su"
         }
       ],
-      "origCoverImage": "https://assetsio.gnwcdn.com/gta-hug-header.jpg?width=690&quality=85&format=jpg&auto=webp"
+      "origCoverImage": "https://assetsio.gnwcdn.com/gta-hug-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "id": "5824d0d7"
     },
     {
       "title": "设计美国宇航局下一代太空望远镜的“眼睛”",
@@ -19519,7 +19597,8 @@
       "category": "science",
       "categoryLabel": "奇趣与科学",
       "publishedAt": "2026-12-02T17:55:33+00:00",
-      "origCoverImage": "https://www.universetoday.com/article_images/Habitable_Worlds_Observatory_Additional_Spacecraft_Designs_SVS20395_-_HWO_EAC_Mirrors_Still_Alpha_20261202_175503.png"
+      "origCoverImage": "https://www.universetoday.com/article_images/Habitable_Worlds_Observatory_Additional_Spacecraft_Designs_SVS20395_-_HWO_EAC_Mirrors_Still_Alpha_20261202_175503.png",
+      "id": "c013e191"
     },
     {
       "title": "Snap 售价 2,195 美元的增强现实眼镜已经上市——谁想要一些规格？",
@@ -19667,7 +19746,8 @@
       "category": "business",
       "categoryLabel": "商业与产业",
       "publishedAt": "2026-12-03T15:50:39+00:00",
-      "origCoverImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SPECS_CORE_267693.avif?quality=90&strip=all&crop=0%2C10.749345549738%2C100%2C78.501308900524&w=1200"
+      "origCoverImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SPECS_CORE_267693.avif?quality=90&strip=all&crop=0%2C10.749345549738%2C100%2C78.501308900524&w=1200",
+      "id": "4cc83233"
     },
     {
       "title": "亚马逊禁止教孩子束缚和寻找刀具的人工智能玩具",
@@ -19836,7 +19916,8 @@
       "category": "ai",
       "categoryLabel": "AI 与科技",
       "publishedAt": "2026-12-03T16:24:27+00:00",
-      "origCoverImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+      "origCoverImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "id": "4f25c40a"
     },
     {
       "title": "探索布拉格隐藏的秘密",
@@ -20098,7 +20179,8 @@
           "text": "The elaborate tunnels and chambers that handled water treatment for Prague in the early 20th century are now a museum devoted to the city’s industrial history. The vaulted underground area of the plant is especially remarkable, made of hard-baked brick facework and a flattened arch that transitions into conches. The effect is a space that is uniquely atmospheric, feeling more like an industrial art piece than a feat of infrastructure. The treatment plant has, in fact, been used in several different film and television productions, most notably 2011’s “Mission: Impossible — Ghost Protocol” and the 1998 film adaptation of “Les Misérables.” On occasions such as World Water D"
         }
       ],
-      "origCoverImage": "https://img.atlasobscura.com/T7a-0gRYL3WB0X8n_pR658vypaTlRB-dRALYkzX1Fwc/rs:fill:12000:12000/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy8wM2FlNGJiMTgx/OWMzZjI5NzVfUGV0/cmluIFRvd2VyLmpw/Zw.jpg"
+      "origCoverImage": "https://img.atlasobscura.com/T7a-0gRYL3WB0X8n_pR658vypaTlRB-dRALYkzX1Fwc/rs:fill:12000:12000/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy8wM2FlNGJiMTgx/OWMzZjI5NzVfUGV0/cmluIFRvd2VyLmpw/Zw.jpg",
+      "id": "25fa257c"
     },
     {
       "title": "托比·斯蒂芬斯：“我告诉妈妈我得了科利奥兰纳斯。她说：“你会为此服用抗生素吗？”",
@@ -20246,7 +20328,8 @@
       "category": "culture",
       "categoryLabel": "影视与文化",
       "publishedAt": "2026-12-03T17:03:54.663954+00:00",
-      "origCoverImage": "https://i.guim.co.uk/img/media/c1a55873e0908e2df39c0248c3f517ca32283a25/862_220_2972_2377/master/2972.jpg?width=700&quality=85&auto=format&fit=max&s=e285247f7825be45836049bb632e2865"
+      "origCoverImage": "https://i.guim.co.uk/img/media/c1a55873e0908e2df39c0248c3f517ca32283a25/862_220_2972_2377/master/2972.jpg?width=700&quality=85&auto=format&fit=max&s=e285247f7825be45836049bb632e2865",
+      "id": "f8690e7c"
     },
     {
       "title": "谷歌正在使用你的搜索历史来训练它的人工智能，但你可以阻止它",
@@ -20331,7 +20414,8 @@
           "type": "p",
           "text": "In my Google settings, model training was enabled by default. A secondary option, \"Allow review of saved media,\" was off by default and greyed out after I disabled model training. You should also just toggle off \"Save media,\" as the keeping it on may still permit Google to use these data for generative AI training. Finally, audit your auto-delete time frame. You can choose between three months, 18 months, and 36 months, and you can manually delete search data at any time."
         }
-      ]
+      ],
+      "id": "4c07c7eb"
     },
     {
       "title": "Xbox 严厉打击成就堆叠，实施更改以防止重复的铲软件游戏被用来提高玩家分数",
@@ -20434,7 +20518,8 @@
           "text": "Xbox is currently going through the most tumultuous period in its history. Newly appointed CEO Asha Sharma set out on a campaign to \"reset\" Xbox and return the division to profitability. As part of that, Xbox announced 3,200 lay-offs earlier this year - more than half of which have already taken place. The restructuring also saw proposed studio closures and the divestiture of several studios such as Undead Labs , Ninja Theory , Double Fine and Compulsion Games . Other teams were merged, such as in the case of Obsidian and Bethesda , and famous brands like Halo were shifted to different development studios . Will it work in a way that satisfies more than short-term financi"
         }
       ],
-      "origCoverImage": "https://assetsio.gnwcdn.com/XBOX-SITE_ChXumiv.jpg?width=690&quality=85&format=jpg&auto=webp"
+      "origCoverImage": "https://assetsio.gnwcdn.com/XBOX-SITE_ChXumiv.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "id": "3d8f37ec"
     },
     {
       "title": "盖亚望远镜数据的“金矿”揭开了银河系的神秘面纱",
@@ -20634,7 +20719,8 @@
           "type": "p",
           "text": "“It really is an absolute goldmine,” said Baker. “In almost every field in astrophysics, it’s creating new science.”"
         }
-      ]
+      ],
+      "id": "756326c3"
     },
     {
       "title": "更便宜、更好、更高效？福特的下一个免提辅助。",
@@ -20758,7 +20844,8 @@
       "category": "business",
       "categoryLabel": "商业与产业",
       "publishedAt": "2026-12-03T14:00:19+00:00",
-      "origCoverImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ford-ADAS-1152x648.jpg"
+      "origCoverImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ford-ADAS-1152x648.jpg",
+      "id": "73b5540f"
     },
     {
       "title": "人工智能加密风险警告后比特币价格暴跌",
@@ -20897,7 +20984,8 @@
       "category": "ai",
       "categoryLabel": "AI 与科技",
       "publishedAt": "2026-12-03T15:17:40+00:00",
-      "origCoverImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK428_CRYPTO_2_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+      "origCoverImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK428_CRYPTO_2_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "id": "ba70fe8a"
     },
     {
       "title": "13 家复古餐厅供应经典美式菜肴",
@@ -21165,7 +21253,8 @@
           "text": "While Modern Diner has an impressive 30+ rotating daily specials, it is best known for a dish that’s always on the menu: custard French toast — named the best diner dish in the country by the Food Network show “Top 5 Restaurants” in 2015. Covered in fresh berries, kiwis, candied pecans, warm custard sauce, and raspberry syrup, the toast is a deliciously indulgent breakfast, best enjoyed from one of the diner’s shiny chrome stools with green seats."
         }
       ],
-      "origCoverImage": "https://img.atlasobscura.com/n_XGRkSqaqYgvh3NKcVq5tbkY2OxnT-2RwADWKvaIEg/rs:fill:12000:12000/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy81YTQ2NjhmMi01/ODVmLTRlNTAtODY1/OS02YWI3MDk2NDc1/Y2I3YTQzNDAxMDcz/MzdkN2Q4Y2JfU2Ny/ZWVuc2hvdCAyMDI2/LTExLTIwIGF0IDEw/LjMzLjI1IEFNLnBu/Zw.png"
+      "origCoverImage": "https://img.atlasobscura.com/n_XGRkSqaqYgvh3NKcVq5tbkY2OxnT-2RwADWKvaIEg/rs:fill:12000:12000/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy81YTQ2NjhmMi01/ODVmLTRlNTAtODY1/OS02YWI3MDk2NDc1/Y2I3YTQzNDAxMDcz/MzdkN2Q4Y2JfU2Ny/ZWVuc2hvdCAyMDI2/LTExLTIwIGF0IDEw/LjMzLjI1IEFNLnBu/Zw.png",
+      "id": "053e77ae"
     },
     {
       "title": "我看到建筑物像闪电一样倒塌评论——Z世代的不满和幻灭的甜蜜、悲伤的写照",
@@ -21271,7 +21360,8 @@
           "text": "The divisions between Rian and Patrick and Patrick and Shiv might not have opened up the way they did, but then Oli’s life would not have turned around either. This is such a sad, sweet film, finally laced with sobriety and hope."
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/b58aa6fbeb9d187b6bc20745c36b86af4ff1454e/583_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=1421ddb5ee242ee24db7cf093ecf8c12"
+      "origCoverImage": "https://i.guim.co.uk/img/media/b58aa6fbeb9d187b6bc20745c36b86af4ff1454e/583_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=1421ddb5ee242ee24db7cf093ecf8c12",
+      "id": "77d93609"
     },
     {
       "title": "哪个是更好的冒险手表：Garmin Fenix 9 Pro vs. Coros Vertix 4",
@@ -21491,7 +21581,8 @@
           "text": "Only the Fenix 9 Pro inReach models have LTE and satellite messaging. That means messages and LiveTrack will work without a phone, as will satellite messaging and SOS. Nothing on the Vertix 4 replaces that if you travel alone, beyond the range of phone coverage. (Don't let the satellite map layer coming to the Coros confuse you: it appears to be purely a mapping feature, and there is no off-grid calling or messaging.)"
         }
       ],
-      "originalSummary": "The Garmin Fenix 9 Pro and the Coros Vertix 4 are both premium rugged-outdoor-expedition-adventure-sports watches, and both arrived earlier this year, so comparing them seems only logical. And if you're deciding between these watches from two of the top brands in the adventure watch world, here's the short version: The Vertix 4 wins on battery life and price, while the Fenix 9 "
+      "originalSummary": "The Garmin Fenix 9 Pro and the Coros Vertix 4 are both premium rugged-outdoor-expedition-adventure-sports watches, and both arrived earlier this year, so comparing them seems only logical. And if you're deciding between these watches from two of the top brands in the adventure watch world, here's the short version: The Vertix 4 wins on battery life and price, while the Fenix 9 ",
+      "id": "bf3a9d59"
     },
     {
       "title": "据报道，Rockstar 员工因担心投票承认工会而影响他们的 GTA 6 奖金而“受到惊吓”",
@@ -21633,7 +21724,8 @@
           "text": "Meanwhile, GTA 6 has launched around the world to incredible, record-breaking success. GTA 6 is the biggest entertainment launch of all time , of any kind, shifting an astronomical 32.5 million copies in one day and generating nearly $4bn in revenue. Those numbers are expected to be considerably higher now, two weeks after release, though Rockstar hasn't announced an official, updated count."
         }
       ],
-      "origCoverImage": "https://assetsio.gnwcdn.com/rockstar-union-gta-6.webp?width=690&quality=85&format=jpg&auto=webp"
+      "origCoverImage": "https://assetsio.gnwcdn.com/rockstar-union-gta-6.webp?width=690&quality=85&format=jpg&auto=webp",
+      "id": "a1d082aa"
     },
     {
       "title": "英国患者可以通过血液检查来识别他们的“神秘”癌症",
@@ -21779,7 +21871,8 @@
           "type": "p",
           "text": "Cancer Research UK’s director of research and partnerships, Dr Catherine Elliott, said the blood test could help CUP patients live longer without their cancer progressing. “More research is needed, however, to better understand how these cancers start and how we can find them earlier,” she added."
         }
-      ]
+      ],
+      "id": "d5013577"
     },
     {
       "title": "AMD 为 Ryzen 8000 系列提供 7 个新变体的第二次运行",
@@ -21876,7 +21969,8 @@
       "category": "business",
       "categoryLabel": "商业与产业",
       "publishedAt": "2026-12-03T12:15:38+00:00",
-      "origCoverImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMD_Ryzen_8000_G-Series-Processors-500x426.png"
+      "origCoverImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMD_Ryzen_8000_G-Series-Processors-500x426.png",
+      "id": "e62d9e7b"
     },
     {
       "title": "Zocdoc 的负责人正在为一个没有网站的世界做准备",
@@ -22096,7 +22190,8 @@
           "text": "If you think about how complicated a healthcare transaction is, you need to know that this doctor is the right doctor to see for your problem, you need to know that they are in-network, and you need to know that they are available at times that work for you. So, there are a lot of things that need to be coordinated and managed that are on the administrative side of things, and that’s precisely what consumers seem to want to delegate to an agent."
         }
       ],
-      "origCoverImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/DCD-Oliver-Kharraz.png?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200"
+      "origCoverImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/DCD-Oliver-Kharraz.png?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
+      "id": "7753810c"
     },
     {
       "title": "十六世纪的《奇迹之书》中充满了预兆和超凡脱俗的现象",
@@ -22208,7 +22303,8 @@
           "text": "• GRIS: Explore a Surreal Watercolor Landscape in a New Video Game by Nomada Studio"
         }
       ],
-      "originalSummary": "From flying dragons to multiple suns to ominous comets , the pages of one remarkable 16th-century book chronicle the spectacular and the uncanny. Formally called the Augsburger Wunderzeichenbuch , or Augsburg Book of Signs of Wonder , the tome is also referred to simply as The Book of Miracles. The volume was discovered in Munich in 2007, but it dates all the way back to the 15"
+      "originalSummary": "From flying dragons to multiple suns to ominous comets , the pages of one remarkable 16th-century book chronicle the spectacular and the uncanny. Formally called the Augsburger Wunderzeichenbuch , or Augsburg Book of Signs of Wonder , the tome is also referred to simply as The Book of Miracles. The volume was discovered in Munich in 2007, but it dates all the way back to the 15",
+      "id": "5691c472"
     },
     {
       "title": "简·奥斯汀给侄女的创意写作秘诀将被拍卖",
@@ -22368,7 +22464,8 @@
           "text": "Heaton sees no mystery in Austen’s enduring appeal. “There are always new adaptations because they’re the most wonderful stories. Why wouldn’t you want to tell them again?”"
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/1e5a8823c4e7334a324f670452da861ed153c11a/0_103_4002_3201/master/4002.jpg?width=700&quality=85&auto=format&fit=max&s=b7de807916f97810d89e53d622747b87"
+      "origCoverImage": "https://i.guim.co.uk/img/media/1e5a8823c4e7334a324f670452da861ed153c11a/0_103_4002_3201/master/4002.jpg?width=700&quality=85&auto=format&fit=max&s=b7de807916f97810d89e53d622747b87",
+      "id": "e153a1c7"
     },
     {
       "title": "谷歌最新推出的 Pixel Drop 版本将支持更多 Android 设备“点击分享”功能",
@@ -22540,7 +22637,8 @@
           "text": "Google's 3D emoji feature rolled out this year, adding depth to some of the company's existing slate of icons. Now, Google says \"hundreds\" of redesigned 3D emoji are rolling out to Android users. These new emoji are a departure from Google's previous 2D designs and look much more like Apple emoji—albeit with Google's specific cartoonish design."
         }
       ],
-      "originalSummary": "Another month, another Android Drop . Just as some companies roll out monthly security patches ( with increasing numbers of patches , mind you), Google routinely issues feature updates to Android users. For December, Google has seven features either brand new to Android, or existing features it is now expanding to more devices. If you have an Android device, you may be able to "
+      "originalSummary": "Another month, another Android Drop . Just as some companies roll out monthly security patches ( with increasing numbers of patches , mind you), Google routinely issues feature updates to Android users. For December, Google has seven features either brand new to Android, or existing features it is now expanding to more devices. If you have an Android device, you may be able to ",
+      "id": "98feba2d"
     },
     {
       "title": "Mewgenics 正式免费更新增加 100 多个小时的游戏时间",
@@ -22625,7 +22723,8 @@
       "category": "games",
       "categoryLabel": "游戏世界",
       "publishedAt": "2026-12-03T17:03:58.629948+00:00",
-      "origCoverImage": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mewgenics-butch-update.jpg"
+      "origCoverImage": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mewgenics-butch-update.jpg",
+      "id": "3eeb2f3f"
     },
     {
       "title": "“你可以看到一百万颗星星”：塔斯马尼亚的一个小镇力争成为澳大利亚唯一的“黑暗天空”社区之一",
@@ -22812,7 +22911,8 @@
           "type": "p",
           "text": "“This would be quite a win for Australia because we don’t have too many places like this. You can count them on the fingers of both hands.”"
         }
-      ]
+      ],
+      "id": "1d46e927"
     },
     {
       "title": "亚马逊刚刚打破了自己的历史上最大发布合同记录",
@@ -22990,7 +23090,8 @@
       "category": "business",
       "categoryLabel": "商业与产业",
       "publishedAt": "2026-12-03T10:31:08+00:00",
-      "origCoverImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Gallery-NG3_VerticalNight2-1152x648-1796284192.jpg"
+      "origCoverImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Gallery-NG3_VerticalNight2-1152x648-1796284192.jpg",
+      "id": "d40814c0"
     },
     {
       "title": "misa77 压缩库解压速度比 zstd 快近 3 倍",
@@ -23076,7 +23177,8 @@
       "originGroup": "科技评论与专栏",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-03T17:05:28.862806+00:00"
+      "publishedAt": "2026-12-03T17:05:28.862806+00:00",
+      "id": "0bbabd14"
     },
     {
       "title": "2026 年迈阿密巴塞尔艺术展：艺术家面对人工智能和先进技术的到来",
@@ -23263,7 +23365,8 @@
           "type": "p",
           "text": "For Milak, the digital takeover of our world has become a preoccupation of his exploration of technology through art, as seen in his solo show Algorithms for the Future, running concurrently with Art Basel at Miami’s Piero Atchugarry Gallery. Among the show’s aspirations is a hope of imagining how future generations will look back on this moment, as AI begins creating even more distortions of the fabric of reality. As ever, art is asking basic questions about where we are, and where we are heading. “We’re starting to evolve a new kind of memory that came out of the digital age,” Milak mused. “I’m interested in what pictures really want, in how we will remember the world o"
         }
-      ]
+      ],
+      "id": "9139c0d5"
     },
     {
       "title": "《动物庄园》、《蝇王》和《督察来电》将从 GCSE 英语课程中删除",
@@ -23414,7 +23517,8 @@
           "text": "The new national curriculum would be taught from September 2028. Reformed GCSEs , including English literature, would follow from September 2029. The changes apply only to England."
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/29cf0e38613d5172328a5e922b8a72c9980a3b77/467_0_4250_3400/master/4250.jpg?width=700&quality=85&auto=format&fit=max&s=6da0bc8c744716b8005c3cae143e2b51"
+      "origCoverImage": "https://i.guim.co.uk/img/media/29cf0e38613d5172328a5e922b8a72c9980a3b77/467_0_4250_3400/master/4250.jpg?width=700&quality=85&auto=format&fit=max&s=6da0bc8c744716b8005c3cae143e2b51",
+      "id": "8e00615b"
     },
     {
       "title": "我们的专家认为，这些是 2026 年最好的玩具",
@@ -23520,7 +23624,8 @@
           "text": "The most traditionally \"toy-like\" toy on my list is the amazing Loops Lab . It's a musical platform that pairs adorable/cool collectible figurines with beat making. You put different figures on the \"stage\" and they each play a short loop of their instrument. Combine them however you want and you're making beats. All of the \"bands\" play in different styles, but they can all be used in any combination. It's a way of messing around with rhythm, layering sounds, and playing DJ without musical theory. It's also a blast to play with together. From the character design to the app to the concept itself, Loops Lab is a top-notch toy that's not quite like anything else out there."
         }
       ],
-      "originalSummary": "It's just not Christmas without toys. But which toys? To close out our Holiday Office Hours series, we've gathered experts from CNET, Mashable, and Lifehacker to give their picks for the best playthings of 2026. Instead of wandering the toy aisle in a daze, watch the video below. When you raise kids, you start taking toys seriously. You want to give them educational and creativ"
+      "originalSummary": "It's just not Christmas without toys. But which toys? To close out our Holiday Office Hours series, we've gathered experts from CNET, Mashable, and Lifehacker to give their picks for the best playthings of 2026. Instead of wandering the toy aisle in a daze, watch the video below. When you raise kids, you start taking toys seriously. You want to give them educational and creativ",
+      "id": "a7066596"
     },
     {
       "title": "《新蜘蛛侠：全新一天》片尾彩蛋场景与 X 战警大戏曝光",
@@ -23608,7 +23713,8 @@
       "category": "games",
       "categoryLabel": "游戏世界",
       "publishedAt": "2026-12-03T17:04:10.546625+00:00",
-      "origCoverImage": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/sadie-sink-as-jean-grey-080726-969594efa7d0443a8c7aed356b5adc7f.jpg"
+      "origCoverImage": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/sadie-sink-as-jean-grey-080726-969594efa7d0443a8c7aed356b5adc7f.jpg",
+      "id": "0d20f141"
     },
     {
       "title": "英国 NHS 患者将接受人工智能测试，可提前十年预测心脏病发作",
@@ -23804,7 +23910,8 @@
           "text": "The National Institute for Health and Care Research biomedical research centres also backed studies of the test, while Caristo Diagnostics, a University of Oxford spinout company, used the research to develop the AI tool."
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/c06b060516c0fdcc85726fec881e0dedec4c66f8/907_0_6139_4912/master/6139.jpg?width=700&quality=85&auto=format&fit=max&s=047bcbb67d6f978e3a006faf997d4e87"
+      "origCoverImage": "https://i.guim.co.uk/img/media/c06b060516c0fdcc85726fec881e0dedec4c66f8/907_0_6139_4912/master/6139.jpg?width=700&quality=85&auto=format&fit=max&s=047bcbb67d6f978e3a006faf997d4e87",
+      "id": "d04456a6"
     },
     {
       "title": "中国提出机器人伴侣的“情感杀手开关”",
@@ -23982,7 +24089,8 @@
       "category": "business",
       "categoryLabel": "商业与产业",
       "publishedAt": "2026-12-03T17:04:09.040609+00:00",
-      "origCoverImage": "https://i.guim.co.uk/img/media/7f3e75cd85a3afe0543d7eba1a4dad13a607c590/303_0_4962_3970/master/4962.jpg?width=700&quality=85&auto=format&fit=max&s=4c65bf025307ea7186b6334dffe8915a"
+      "origCoverImage": "https://i.guim.co.uk/img/media/7f3e75cd85a3afe0543d7eba1a4dad13a607c590/303_0_4962_3970/master/4962.jpg?width=700&quality=85&auto=format&fit=max&s=4c65bf025307ea7186b6334dffe8915a",
+      "id": "f987f5fb"
     },
     {
       "title": "NSA 紧急通告：256 位椭圆曲线加密危机与后量子迁移指南",
@@ -24068,7 +24176,8 @@
       "originGroup": "科技评论与专栏",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-03T17:05:28.863806+00:00"
+      "publishedAt": "2026-12-03T17:05:28.863806+00:00",
+      "id": "5440378d"
     },
     {
       "title": "易卜拉欣·马哈马连续第二年位居年度艺术力量榜首",
@@ -24225,7 +24334,8 @@
           "type": "p",
           "text": "In 2019, Mahama opened the Savannah Centre for Contemporary Art in Tamale, a 900-sq-metre site that is an exhibition space, library, residency space, archive and studio."
         }
-      ]
+      ],
+      "id": "b8951c73"
     },
     {
       "title": "《勇敢者游戏：开放世界》导演解释续集如何向罗宾·威廉姆斯的原创电影致敬",
@@ -24331,7 +24441,8 @@
           "text": "\"Jumanji: Open World\" hits theaters on December 25, 2026."
         }
       ],
-      "originalSummary": "It's the end of a long journey for the \"Jumanji\" franchise. \"Jumanji: Welcome to the Jungle\" was one of the most purely fun movies of 2017 , serving as a real surprise and a best-case scenario for a legacy sequel/reboot in the modern era. Now, though, Dwayne \"The Rock\" Johnson, director Jake Kasdan, and the rest of the gang are getting ready to close up shop with a fourth and f"
+      "originalSummary": "It's the end of a long journey for the \"Jumanji\" franchise. \"Jumanji: Welcome to the Jungle\" was one of the most purely fun movies of 2017 , serving as a real surprise and a best-case scenario for a legacy sequel/reboot in the modern era. Now, though, Dwayne \"The Rock\" Johnson, director Jake Kasdan, and the rest of the gang are getting ready to close up shop with a fourth and f",
+      "id": "7f076a8d"
     },
     {
       "title": "网络星期一后 2026 年最佳耳机仍可享受 110 美元折扣",
@@ -24389,7 +24500,8 @@
           "text": "The XM6s were not just the best headphones of 2025, but are still the best ones of 2026 and likely to be the best ones for years to come. For $348, you'll be securing the best for a record-low price."
         }
       ],
-      "originalSummary": "One of the best headphone deals right now is for my favorite headphones: Sony's 1000X series has been around since 2016, with each new model improving on the previous iteration; the latest being the Sony WH-1000XM6, released in 2025. These are the best over-ear headphones I tested in 2025 (or ever, really) . Right now, you can get the WH-1000XM6 headphones for $348 (originally "
+      "originalSummary": "One of the best headphone deals right now is for my favorite headphones: Sony's 1000X series has been around since 2016, with each new model improving on the previous iteration; the latest being the Sony WH-1000XM6, released in 2025. These are the best over-ear headphones I tested in 2025 (or ever, really) . Right now, you can get the WH-1000XM6 headphones for $348 (originally ",
+      "id": "6d175ac7"
     },
     {
       "title": "《生化危机安魂曲》开发商正式为粉丝提供急需的 DLC 更新",
@@ -24510,7 +24622,8 @@
       "category": "games",
       "categoryLabel": "游戏世界",
       "publishedAt": "2026-12-03T17:04:35.911599+00:00",
-      "origCoverImage": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/resident_evil_requiem_-_re_showcase_screenshot_9.jpeg"
+      "origCoverImage": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/resident_evil_requiem_-_re_showcase_screenshot_9.jpeg",
+      "id": "91b850c9"
     },
     {
       "title": "女人就该当国王吗？",
@@ -24730,7 +24843,8 @@
           "text": "Her leadership abilities were tested during a moment of crisis. When the influenza pandemic began in 1918, she emerged as a key figure in managing public health responses, particularly through nursing and community care. For example, from Manhattan’s Henry Street Settlement, Wald coordinated a citywide effort: mapping new cases, dividing the city into nursing districts, recruiting and deploying nurses into the tenements to care for the sick in their own homes, enlisting volunteers, and pressing benefactors to fund the work."
         }
       ],
-      "origCoverImage": "https://images.aeonmedia.co/images/03309417-8c7f-4a76-b482-4ab454c65c98/essay-panos_00147920.jpg?width=1200&quality=75&format=jpeg"
+      "origCoverImage": "https://images.aeonmedia.co/images/03309417-8c7f-4a76-b482-4ab454c65c98/essay-panos_00147920.jpg?width=1200&quality=75&format=jpeg",
+      "id": "d1115ee4"
     },
     {
       "title": "欧洲人工智能的繁荣可能造成的年度污染与比利时一样多",
@@ -24962,7 +25076,8 @@
       "category": "business",
       "categoryLabel": "商业与产业",
       "publishedAt": "2026-12-03T17:04:21.409096+00:00",
-      "origCoverImage": "https://i.guim.co.uk/img/media/56a04f1949f47c707b65244dfd378b036a7df02c/829_0_6830_5464/master/6830.jpg?width=700&quality=85&auto=format&fit=max&s=c73480fb840d6687b34f6792d237b9df"
+      "origCoverImage": "https://i.guim.co.uk/img/media/56a04f1949f47c707b65244dfd378b036a7df02c/829_0_6830_5464/master/6830.jpg?width=700&quality=85&auto=format&fit=max&s=c73480fb840d6687b34f6792d237b9df",
+      "id": "96b93c41"
     },
     {
       "title": "Rust 编写的跨平台编辑器 Winc 超大文件性能卓越",
@@ -25038,7 +25153,8 @@
       "originGroup": "科技评论与专栏",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-03T17:05:28.864806+00:00"
+      "publishedAt": "2026-12-03T17:05:28.864806+00:00",
+      "id": "7bb8a7ea"
     },
     {
       "title": "英国 12 家最适合购买圣诞礼物的博物馆和画廊商店",
@@ -25258,7 +25374,8 @@
           "type": "h2",
           "text": "National Museum of Scotland , Edinburgh"
         }
-      ]
+      ],
+      "id": "2dd2ad40"
     },
     {
       "title": "做我的雪橇吧！为什么圣诞老人要回归他的根源，成为最初的动作英雄",
@@ -25391,7 +25508,8 @@
           "text": "“You could see Santa as the original superhero, who many creators have taken on and reinterpreted in the same way Batman has been drawn and written by hundreds of writers and artists through the decades; despite those reinventions, we still have a core cultural image of that character, as we do with Santa.”"
         }
       ],
-      "originalSummary": "The guy who couldn’t get down the chimney has been replaced by a buff new superhero, defending Christmas in movies such as Violent Night 2 this season. But how did we get here? I mpaling armed robbers with Christmas tree decorations; fighting off mercenaries with a candy cane; tearing baddies limb from limb while flying up chimneys … this is Santa Claus as portrayed by David Ha"
+      "originalSummary": "The guy who couldn’t get down the chimney has been replaced by a buff new superhero, defending Christmas in movies such as Violent Night 2 this season. But how did we get here? I mpaling armed robbers with Christmas tree decorations; fighting off mercenaries with a candy cane; tearing baddies limb from limb while flying up chimneys … this is Santa Claus as portrayed by David Ha",
+      "id": "9cb5bcb7"
     },
     {
       "title": "iOS 27.3 即将推出这 15 项新功能",
@@ -25611,7 +25729,8 @@
           "text": "Siri AI can answer questions about an entire Safari page"
         }
       ],
-      "originalSummary": "While most of us iPhone owners are running iOS 27.2.1 , there's another update in the works: Apple has been beta testing iOS 27.3 since Nov. 3. While this update isn't as large as iOS 27 proper, it's surprisingly feature-filled for a 0.3 update. This is only a beta, so anything could (and likely will) change before Apple officially launches the update. But, as it stands, iOS 27"
+      "originalSummary": "While most of us iPhone owners are running iOS 27.2.1 , there's another update in the works: Apple has been beta testing iOS 27.3 since Nov. 3. While this update isn't as large as iOS 27 proper, it's surprisingly feature-filled for a 0.3 update. This is only a beta, so anything could (and likely will) change before Apple officially launches the update. But, as it stands, iOS 27",
+      "id": "3eabd438"
     },
     {
       "title": "漫威的钢铁侠游戏在首个官方预告片中看起来非常壮观",
@@ -25741,7 +25860,8 @@
       "category": "games",
       "categoryLabel": "游戏世界",
       "publishedAt": "2026-12-03T17:05:00.658383+00:00",
-      "origCoverImage": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/marvel-s-iron-man-screenshot-invincible-protrait.jpg"
+      "origCoverImage": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/marvel-s-iron-man-screenshot-invincible-protrait.jpg",
+      "id": "fc8418bf"
     },
     {
       "title": "什么是编码？",
@@ -25997,7 +26117,8 @@
           "text": "Before AI, both camps were doing the same thing every day. Writing code by hand. Using the same editors, the same languages, the same pull request workflows. The craft-lovers and the make-it-go people sat next to each other, shipped the same products, looked indistinguishable. The motivation behind the work was invisible because the process was identical."
         }
       ],
-      "origCoverImage": "https://images.aeonmedia.co/images/fb62b09a-2550-435a-8aba-bdf8d3eba274/essay-2026-11-17-at-14_31_27.jpg?width=1200&quality=75&format=jpeg"
+      "origCoverImage": "https://images.aeonmedia.co/images/fb62b09a-2550-435a-8aba-bdf8d3eba274/essay-2026-11-17-at-14_31_27.jpg?width=1200&quality=75&format=jpeg",
+      "id": "2f0b0c13"
     },
     {
       "title": "伯尼·桑德斯在美国参议院演讲中宣布人工智能“国家紧急状态”",
@@ -26136,7 +26257,8 @@
           "text": "The US president claimed in August that communities which reject datacenters risk becoming “backwards and poor”, and in November threatened to penalize US companies that build them overseas."
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/6d4bb22d83481e325aa37ab0909635e3cf785a82/0_229_3872_3097/master/3872.jpg?width=700&quality=85&auto=format&fit=max&s=6a87370d33a6aae2433c3a3082dda961"
+      "origCoverImage": "https://i.guim.co.uk/img/media/6d4bb22d83481e325aa37ab0909635e3cf785a82/0_229_3872_3097/master/3872.jpg?width=700&quality=85&auto=format&fit=max&s=6a87370d33a6aae2433c3a3082dda961",
+      "id": "b824469f"
     },
     {
       "title": "ccgui：终端 AI 编程工具全能桌面客户端",
@@ -26217,7 +26339,8 @@
       "originGroup": "科技评论与专栏",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-03T17:05:28.865807+00:00"
+      "publishedAt": "2026-12-03T17:05:28.865807+00:00",
+      "id": "2456c225"
     },
     {
       "title": "我寻找马赛完美的马赛鱼汤",
@@ -26437,7 +26560,8 @@
           "text": "Pain à l’Ail"
         }
       ],
-      "originalSummary": "The Provençal fish stew is so revered in its home town that the restaurants have a charter stipulating the ingredients. But which of them serves up the best? B ouillabaisse has undergone a rags-to-riches transformation from the humble fish stew eaten by the families of Marseille fishers as a way of using up leftover bony fish to the status of regional treasure and unofficial cu"
+      "originalSummary": "The Provençal fish stew is so revered in its home town that the restaurants have a charter stipulating the ingredients. But which of them serves up the best? B ouillabaisse has undergone a rags-to-riches transformation from the humble fish stew eaten by the families of Marseille fishers as a way of using up leftover bony fish to the status of regional treasure and unofficial cu",
+      "id": "f5b051b0"
     },
     {
       "title": "“没有多少人知道这一点”：迈克尔·凯恩的最佳印象，从史蒂夫·库根到汤姆·汉克斯再到贾斯汀·汀布莱克",
@@ -26558,7 +26682,8 @@
           "text": "But in truth, the best ever impersonation of Michael Caine came from Caine himself. During a 2002 episode of Parkinson, the show encountered technical difficulties, and Caine’s first instinct was to keep the audience warm by doing everyone else’s impression of him. But even that didn’t quite hit the mark. A few seconds in, Caine realised that he’d actually been doing Dudley Moore all along."
         }
       ],
-      "originalSummary": "Peter Sellers started it and soon everyone was having a crack – with Coogan and Rob Brydon even duelling over it. But who was Caine’s favourite performer of the impersonation that conquered the world? I n all of history, very few people have been impersonated as widely as Michael Caine . This is for good reason: here was a man with a distinct accent, diction rivalled only in it"
+      "originalSummary": "Peter Sellers started it and soon everyone was having a crack – with Coogan and Rob Brydon even duelling over it. But who was Caine’s favourite performer of the impersonation that conquered the world? I n all of history, very few people have been impersonated as widely as Michael Caine . This is for good reason: here was a man with a distinct accent, diction rivalled only in it",
+      "id": "7ffda297"
     },
     {
       "title": "“警告朋友”——如何判断你是否是你的朋友警告别人的人",
@@ -26751,7 +26876,8 @@
           "text": "Don’t say: “He’s lovely, but ignore all the crazy stuff he says about me.”"
         }
       ],
-      "originalSummary": "Maybe they’re a lovely person who also believes vaccines have microchips, or they’re prone to lengthy anecdotes about their dogs. We all know someone we have to explain in advance. Now there’s a term for it What does it mean? A caveat is a warning or condition, from the Latin for “let him beware”. And a friend is a friend. So a caveat friend is a friend who warrants a necessary"
+      "originalSummary": "Maybe they’re a lovely person who also believes vaccines have microchips, or they’re prone to lengthy anecdotes about their dogs. We all know someone we have to explain in advance. Now there’s a term for it What does it mean? A caveat is a warning or condition, from the Latin for “let him beware”. And a friend is a friend. So a caveat friend is a friend who warrants a necessary",
+      "id": "754e7c63"
     },
     {
       "title": "《神偷：黑暗计划重制版》是一款精心设计的潜行复兴游戏，但它的本质在于全新的“黯淡镜子”战役",
@@ -26896,7 +27022,8 @@
           "text": "This article has been updated to clarify that Romain Barrilliot is, in fact, still working at Arkane Lyon as a level designer, and has been fitting the Tarnished Mirror mod project around his day job. I consider this disgracefully energetic and I hope he's getting enough sleep."
         }
       ],
-      "originalSummary": "The Thief games aren't much celebrated for their level art, which is understandable given that they're set in a sunless City and strongly encourage you to loiter in its murkiest corners. Still, their grander spaces are intoxicating works of collage. I sometimes think they have more in common with latter-day arty magpie hoards like 10 Beautiful Postcards , than other stealth sim"
+      "originalSummary": "The Thief games aren't much celebrated for their level art, which is understandable given that they're set in a sunless City and strongly encourage you to loiter in its murkiest corners. Still, their grander spaces are intoxicating works of collage. I sometimes think they have more in common with latter-day arty magpie hoards like 10 Beautiful Postcards , than other stealth sim",
+      "id": "9a2650a1"
     },
     {
       "title": "盲目而原始地努力",
@@ -27140,7 +27267,8 @@
       "category": "science",
       "categoryLabel": "奇趣与科学",
       "publishedAt": "2026-12-03T17:04:29.466580+00:00",
-      "origCoverImage": "https://images.aeonmedia.co/images/f49d55d6-2c70-4c36-a3b4-ae4115c075a3/sz-essay-gettyimages-120384594.jpg?width=1200&quality=75&format=jpeg"
+      "origCoverImage": "https://images.aeonmedia.co/images/f49d55d6-2c70-4c36-a3b4-ae4115c075a3/sz-essay-gettyimages-120384594.jpg?width=1200&quality=75&format=jpeg",
+      "id": "e56c665e"
     },
     {
       "title": "澳大利亚计划的人工智能版权重组受到质疑，联盟宣称“不相信”",
@@ -27372,7 +27500,8 @@
       "category": "business",
       "categoryLabel": "商业与产业",
       "publishedAt": "2026-12-03T17:04:59.081355+00:00",
-      "origCoverImage": "https://i.guim.co.uk/img/media/3f8a96b300626b709c624088c646a6bb4534d880/497_0_4956_3967/master/4956.jpg?width=700&quality=85&auto=format&fit=max&s=efcc509453bf6747417090955190e60c"
+      "origCoverImage": "https://i.guim.co.uk/img/media/3f8a96b300626b709c624088c646a6bb4534d880/497_0_4956_3967/master/4956.jpg?width=700&quality=85&auto=format&fit=max&s=efcc509453bf6747417090955190e60c",
+      "id": "bd209599"
     },
     {
       "title": "Luna Translator：开源实时语音同传工具",
@@ -27448,7 +27577,8 @@
       "originGroup": "科技评论与专栏",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-03T17:05:28.866807+00:00"
+      "publishedAt": "2026-12-03T17:05:28.866807+00:00",
+      "id": "7e2d61af"
     },
     {
       "title": "“这个地方变成了一个闪闪发光的珠宝盒”：读者最喜欢的欧洲冬季城市度假",
@@ -27671,7 +27801,8 @@
           "text": "Wrocław is perfect for those looking for a winter city break beyond the main tourist trail. The city positively twinkles in the crisp air. Head over to Cathedral Island with its cobbled streets to watch the lighting of the gas street lights at dusk. Take a walk around the illuminated Market Square with its pastel-coloured buildings. Stay at the wonderfully restored art nouveau Hotel Monopol , the setting for Andrzej Wajda’s 1958 Ashes and Diamonds – a masterwork of Polish cinema. Donia Slyzuk"
         }
       ],
-      "originalSummary": "Ice-skating, illuminated medieval buildings and seasonal treats feature in your picks of atmospheric winter cities Tell us about a winter weekend break – the best tip wins a £200 holiday voucher In December, Antwerp is transformed into a jewellery box of glittering lights. Christmas markets throng the historic squares, and the illuminated facades of the gothic and Renaissance b"
+      "originalSummary": "Ice-skating, illuminated medieval buildings and seasonal treats feature in your picks of atmospheric winter cities Tell us about a winter weekend break – the best tip wins a £200 holiday voucher In December, Antwerp is transformed into a jewellery box of glittering lights. Christmas markets throng the historic squares, and the illuminated facades of the gothic and Renaissance b",
+      "id": "583de32c"
     },
     {
       "title": "Just Look Up 评论——气候挑战在对抗企业恶霸时展现了令人兴奋的 60 年代风格的理想主义",
@@ -27738,7 +27869,8 @@
           "text": "Greenberg is excited at how many millions of views the videos are getting. But is Climate Defiance just creating sensational content? The re-election of Trump in 2024 is a low moment for them but they soon rediscover their vocational defiance. Perhaps some of the activists are a little conceited, but far less so than the wealthy mediocrities and mendacious shills they are up against."
         }
       ],
-      "originalSummary": "Energetic documentary follows the efforts of the US direct-action group to raise awareness and disrupt corporate practices O f all the trials faced by the environmentally aware, a minor but significant irritation was being told that if they disliked Adam McKay’s laborious and self-congratulatory climate satire Don’t Look Up , they were part of the problem. At all events, McKay "
+      "originalSummary": "Energetic documentary follows the efforts of the US direct-action group to raise awareness and disrupt corporate practices O f all the trials faced by the environmentally aware, a minor but significant irritation was being told that if they disliked Adam McKay’s laborious and self-congratulatory climate satire Don’t Look Up , they were part of the problem. At all events, McKay ",
+      "id": "c9011667"
     },
     {
       "title": "25 英镑和 50 英镑以下的 30 件最佳圣诞礼物——久经考验",
@@ -27958,7 +28090,8 @@
           "text": "Deputy editor Monica Horridge was sceptical when she saw yet another version of Uno released. “But Liar’s Uno genuinely offers something different, bringing elements of Cheat into the game – as well as lots of giggling as you try to bluff your last few cards away,” she says in our big Christmas gift guide ."
         }
       ],
-      "originalSummary": "From a bee-saving keyring to microwavable slippers, these thoughtful, affordable presents have been picked by our experts – and all cost less than £50 • The best Christmas gifts under £25 • The best Christmas gifts under £50 D ecorations, food and, of course, presents: even the least Scrooge-like of us know that Christmas can really add up. Yet the perfect gift doesn’t have to "
+      "originalSummary": "From a bee-saving keyring to microwavable slippers, these thoughtful, affordable presents have been picked by our experts – and all cost less than £50 • The best Christmas gifts under £25 • The best Christmas gifts under £50 D ecorations, food and, of course, presents: even the least Scrooge-like of us know that Christmas can really add up. Yet the perfect gift doesn’t have to ",
+      "id": "d1b76061"
     },
     {
       "title": "Take-Two 在 GitHub 上发起版权搜查后，11 个非官方的 GTA 6 PC 移植工作停止了，理由是担心“控制台二进制文件泄露”",
@@ -28034,7 +28167,8 @@
           "text": "Whether any official PC port will be brought forward or suffer any substantial impact, should a broadly-complete vibecoded version get there first, is another matter. I imagine the answer might be no, but to be fair, I'd also not have called that one of these Take-Two takedowns would - apparently - target an attempt to port to PC one of the minigames that GTA 6's crim couple can play on their in-game console."
         }
       ],
-      "originalSummary": "Take-Two, parent company of GTA 6 developers Rockstar, have forced offline a bunch of attempts to unofficially port the crimsim to PC, via a slew of DMCA takedowns lodged with code hosting site GitHub. 11 projects in total look to have been affected as GitHub have struck down the affected repositories. A number of the claims filed by Take-Two cite fears that users are attemptin"
+      "originalSummary": "Take-Two, parent company of GTA 6 developers Rockstar, have forced offline a bunch of attempts to unofficially port the crimsim to PC, via a slew of DMCA takedowns lodged with code hosting site GitHub. 11 projects in total look to have been affected as GitHub have struck down the affected repositories. A number of the claims filed by Take-Two cite fears that users are attemptin",
+      "id": "0184bb0e"
     },
     {
       "title": "思想的能量",
@@ -28254,7 +28388,8 @@
           "text": "Holding on to old memories costs so little that the synapse can afford to keep them while laying down new ones"
         }
       ],
-      "origCoverImage": "https://images.aeonmedia.co/images/c26f206d-2e06-4e5b-8156-0d964a42cffc/essay-main-gettyimages-2247445825.jpg?width=1200&quality=75&format=jpeg"
+      "origCoverImage": "https://images.aeonmedia.co/images/c26f206d-2e06-4e5b-8156-0d964a42cffc/essay-main-gettyimages-2247445825.jpg?width=1200&quality=75&format=jpeg",
+      "id": "608475b1"
     },
     {
       "title": "纽约暂停了数据中心的建设。无论如何，一个巨大的项目可能会在原住民社区旁边建造",
@@ -28510,7 +28645,8 @@
           "text": "Then in December 2025, Stream filed an application for an even larger datacenter – twice the size of the original. On 1 July, the tribe and Sierra Club filed another lawsuit challenging the zoning agreement for the Stamp site."
         }
       ],
-      "origCoverImage": "https://i.guim.co.uk/img/media/9a59e6928f45c411f235c3cea7db130488cee0cf/729_0_4633_3706/master/4633.jpg?width=700&quality=85&auto=format&fit=max&s=515e7374b75d8a2f2702a70ba1ab10d1"
+      "origCoverImage": "https://i.guim.co.uk/img/media/9a59e6928f45c411f235c3cea7db130488cee0cf/729_0_4633_3706/master/4633.jpg?width=700&quality=85&auto=format&fit=max&s=515e7374b75d8a2f2702a70ba1ab10d1",
+      "id": "10f43f26"
     },
     {
       "title": "Gemini 4 Live 延迟 0.39 秒提升 AI 陪伶体验",
@@ -28586,7 +28722,8 @@
       "originGroup": "科技评论与专栏",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-03T17:05:28.867806+00:00"
+      "publishedAt": "2026-12-03T17:05:28.867806+00:00",
+      "id": "367ca1aa"
     },
     {
       "title": "Ceramiche Refin 的 Myra 将“粘土的温暖”重新诠释为现代表面",
@@ -28806,7 +28943,8 @@
           "text": "The Intreccio mosaic allows for staggered arrangements of rectangles and squares of different sizes that give the tiling an almost woven appearance, creating a deep geometry that carries the eye."
         }
       ],
-      "originalSummary": "Italian surface brand Ceramiche Refin has invested extensive research into its Myra collection, which features tiles designed to mimic the look of earthen materials while maintaining contemporary performance. Myra was developed by the researchers at Ceramiche Refin ’s Refin Lab, a Salvaterra, Italy-based company that has been honing its research arm for more than 60 years. This"
+      "originalSummary": "Italian surface brand Ceramiche Refin has invested extensive research into its Myra collection, which features tiles designed to mimic the look of earthen materials while maintaining contemporary performance. Myra was developed by the researchers at Ceramiche Refin ’s Refin Lab, a Salvaterra, Italy-based company that has been honing its research arm for more than 60 years. This",
+      "id": "930e9ef8"
     },
     {
       "title": "手绘 2D“钢铁小子”证明了为什么人工智能永远不会成为我们所知的动画的终结",
@@ -29014,7 +29152,8 @@
           "text": "You may also like"
         }
       ],
-      "originalSummary": "If there’s a lesson to take from the movies in 2026, it’s that audiences don’t want to see AI in their big-screen entertainment. Fatigue , a mere three to four years into generative AI’s proliferation, has already set in, or if not that, then wariness . Nobody wants this. Industry figures recognize the zeitgeist’s distaste for AI, too, which probably explains why producer Célin"
+      "originalSummary": "If there’s a lesson to take from the movies in 2026, it’s that audiences don’t want to see AI in their big-screen entertainment. Fatigue , a mere three to four years into generative AI’s proliferation, has already set in, or if not that, then wariness . Nobody wants this. Industry figures recognize the zeitgeist’s distaste for AI, too, which probably explains why producer Célin",
+      "id": "034f3cf5"
     },
     {
       "title": "英国午餐吃什么？：新调查揭示了英国人的午餐习惯",
@@ -29234,7 +29373,8 @@
           "text": "“I’ve always been fiercely protective of my lunch breaks and in past jobs, I’d encourage colleagues to stop for their lunch or join me to eat, rather than eating alone at their desk,” she says. “Now, I share my lunches on social media, encouraging others to prioritise their lunch and take that time away from their desk. Lunch is that one meal when you can put yourself first. You’re not cooking for anyone else or clearing away other people’s mess. It’s a chance to really prioritise yourself, which I’m grateful for.”"
         }
       ],
-      "originalSummary": "From Scandi noir-inspired beach lunches to sharing soup with the in-laws, we get the lowdown on what lunch really looks like for Britons When it comes to arguably the most important meal of the day, there’s plenty to debate – from agreeing on an acceptable time to down tools, to what we’re eating and where to enjoy it. But in 2026, one thing’s for sure – lunch remains firmly on"
+      "originalSummary": "From Scandi noir-inspired beach lunches to sharing soup with the in-laws, we get the lowdown on what lunch really looks like for Britons When it comes to arguably the most important meal of the day, there’s plenty to debate – from agreeing on an acceptable time to down tools, to what we’re eating and where to enjoy it. But in 2026, one thing’s for sure – lunch remains firmly on",
+      "id": "e449514d"
     },
     {
       "title": "索尼继续对抗越狱，PlayStation 5 的另一次系统更新刚刚上线",
@@ -29301,7 +29441,8 @@
           "text": "IGN notes that, back in October, one memeber of the homebrew community reported a security exploit to PlayStation for a $50,000 bounty , instead of keeping the exploit in the back pocket of the hacking community, leading to some outrage within the hacker group. The current wave of exploits is using AI to help identify and take advantage of weaknesses, so you can expect this problem to continue well into the future, now that hackers have access to these advanced tools."
         }
       ],
-      "originalSummary": "Sony has rolled out yet another system software update for the PS5. This new update, which comes just a few weeks after the last one, is once again dedicated to security and stability, assumedly trying to secure the console against jailbreaks. The newest firmware, update 26.08-14.40.00, is 1.267 GB, and is available to download now. Of course, as ever the patch notes list \"some"
+      "originalSummary": "Sony has rolled out yet another system software update for the PS5. This new update, which comes just a few weeks after the last one, is once again dedicated to security and stability, assumedly trying to secure the console against jailbreaks. The newest firmware, update 26.08-14.40.00, is 1.267 GB, and is available to download now. Of course, as ever the patch notes list \"some",
+      "id": "c014c19a"
     },
     {
       "title": "独立测试显示陆军爆炸并未将铅扩散到爱荷华州",
@@ -29458,7 +29599,8 @@
           "text": "“For the things that we’re putting out, it’s pretty convincing, at least for the sites where we were monitoring, that there’s just not a lot of significant lead deposition that occurred,” Cwiertny said. “It’s very, very trace, and we actually think it’s probably more indicative of just background lead in soils or road dust that was kicked up, but nothing really indicative of a large-scale deposition at any of the sites where we were located. And we do think our sites are a reasonable representation of where the plume would have been expected to go based off of weather patterns and modeling.”"
         }
       ],
-      "origCoverImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/boom-1024x648.jpg"
+      "origCoverImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/boom-1024x648.jpg",
+      "id": "8f47249c"
     },
     {
       "title": "在科技巨头发出加密警告后，No 10 表示英国拥有“世界上最强大的防御能力”；比特币创四年来最大跌幅 – Business Live",
@@ -29561,7 +29703,8 @@
           "text": "More broadly, we have some of the strongest defences in the world and we are strengthening them all the time."
         }
       ],
-      "originalSummary": "Downing Street has urged members of the public to keep their electronic devices up to date, following a warning from eight big technology companies about encryption standards. The eight companies are: Amazon , Anthropic , Apple , Cloudflare , Google , Microsoft , OpenAI , and Oracle . There are growing fears that powerful new AI models could undermine the encryption that underp"
+      "originalSummary": "Downing Street has urged members of the public to keep their electronic devices up to date, following a warning from eight big technology companies about encryption standards. The eight companies are: Amazon , Anthropic , Apple , Cloudflare , Google , Microsoft , OpenAI , and Oracle . There are growing fears that powerful new AI models could undermine the encryption that underp",
+      "id": "0ad9c781"
     },
     {
       "title": "OpenSurge：Mac 变全屋透明代理网关，解放软路由",
@@ -29647,7 +29790,8 @@
       "originGroup": "科技评论与专栏",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-03T17:05:28.867806+00:00"
+      "publishedAt": "2026-12-03T17:05:28.867806+00:00",
+      "id": "1bedb9a4"
     },
     {
       "title": "赫尔佐格和德梅隆完成了虚张声势的孟菲斯艺术博物馆",
@@ -29867,7 +30011,8 @@
           "text": "Read more"
         }
       ],
-      "originalSummary": "Architecture studio Herzog & de Meuron has completed the Memphis Art Museum in Tennessee, USA, clad in a slim, sandy brick and with a wide platform informed by the bluffs of the Mississippi River. The building is primarily made up of a trapezoidal base and a rectangular top with an expansive courtyard at the centre that drops down into a communal stair. Located at 55 Front Stre"
+      "originalSummary": "Architecture studio Herzog & de Meuron has completed the Memphis Art Museum in Tennessee, USA, clad in a slim, sandy brick and with a wide platform informed by the bluffs of the Mississippi River. The building is primarily made up of a trapezoidal base and a rectangular top with an expansive courtyard at the centre that drops down into a communal stair. Located at 55 Front Stre",
+      "id": "3359e5f7"
     },
     {
       "title": "我拍了一部关于失去感觉能力的电影",
@@ -30087,7 +30232,8 @@
           "text": "Only recently did I realize why “The Hairdresser’s Husband” had devastated me at sixteen. A woman walks into a river at the height of a perfect marriage rather than live to watch its happiness fade. She chooses certainty. The film breaks your heart by showing what it costs."
         }
       ],
-      "originalSummary": "Yaniv Raz wrote and directed the feature film “ Eternal Return ” for Macro Studios, which premiered at the 2025 Toronto International Film Festival. He previously adapted and directed the award-winning feature “Dr. Bird’s Advice for Sad Poets,” now streaming on Amazon and Hulu. Raz has written screenplays and developed television projects for Universal, Sony, Warner Bros., Netf"
+      "originalSummary": "Yaniv Raz wrote and directed the feature film “ Eternal Return ” for Macro Studios, which premiered at the 2025 Toronto International Film Festival. He previously adapted and directed the award-winning feature “Dr. Bird’s Advice for Sad Poets,” now streaming on Amazon and Hulu. Raz has written screenplays and developed television projects for Universal, Sony, Warner Bros., Netf",
+      "id": "6589cb4f"
     },
     {
       "title": "改变我的时刻：我在一场火灾中失去了一切——并发现了我真正的朋友是谁",
@@ -30217,7 +30363,8 @@
           "text": "Now, almost six months after losing everything, what I still have are my friendships and myself, and that’s a lot more valuable than anything I lost (except maybe my laptop). Relying on other people can feel mortifying, but I was lucky enough to have friends who helped me find the funny even in catastrophe. Who made me feel normal. We’ve all asked ourselves what we’d save in a fire. A better question is, who would you turn to when your world comes crashing down? Chances are, it might not be who you expect."
         }
       ],
-      "originalSummary": "Homeless and running out of money, I didn’t know where to start when people asked me how they could help. I’m so grateful to everyone who took the initiative I t was 6am on the morning after one of the hottest days of the year when I lost everything. My boyfriend and I woke up at dawn to the smell of smoke. I ran up the stairs of the flat I was renting, banged on my flatmates’ "
+      "originalSummary": "Homeless and running out of money, I didn’t know where to start when people asked me how they could help. I’m so grateful to everyone who took the initiative I t was 6am on the morning after one of the hottest days of the year when I lost everything. My boyfriend and I woke up at dawn to the smell of smoke. I ran up the stairs of the flat I was renting, banged on my flatmates’ ",
+      "id": "9db3aa5e"
     },
     {
       "title": "直播：黄仁勋公共委员会听证会今天举行",
@@ -30437,7 +30584,8 @@
           "type": "p",
           "text": "\"In order for America to be able to innovate freely, we have to have open models. This is the reason why Nvidia has dedicated so much funding into open models, both investing in start-up companies as well as tens of billions of dollars ourselves to create Nemotron…"
         }
-      ]
+      ],
+      "id": "3e8464f3"
     },
     {
       "title": "9.44 亿，投向光量子计算与模块化容错架构",
@@ -30538,7 +30686,8 @@
       "originGroup": "开发者与创投社区",
       "category": "science",
       "categoryLabel": "奇趣与科学",
-      "publishedAt": "2026-12-03T17:05:33.223548+00:00"
+      "publishedAt": "2026-12-03T17:05:33.223548+00:00",
+      "id": "99bf95c8"
     },
     {
       "title": "罗斯班克油田决定可能推迟至 2027 年",
@@ -30716,7 +30865,8 @@
           "text": "On the other side, dozens of MPs , many of them representing seats north of the border, are calling for it to be approved as a sign of Burnham’s commitment to Scotland."
         }
       ],
-      "originalSummary": "Energy secretary has not yet told regulators whether she wants to approve project that has split Labour party The energy secretary has not yet told regulators whether she wants to approve the Rosebank oilfield, the Guardian has learned, meaning the final decision will most likely be postponed until 2027. Government sources had said Miatta Fahnbulleh would announce the final dec"
+      "originalSummary": "Energy secretary has not yet told regulators whether she wants to approve project that has split Labour party The energy secretary has not yet told regulators whether she wants to approve the Rosebank oilfield, the Guardian has learned, meaning the final decision will most likely be postponed until 2027. Government sources had said Miatta Fahnbulleh would announce the final dec",
+      "id": "dc2b86da"
     },
     {
       "title": "乐鑫开源 AI 编程技能库，提升嵌入式开发效率",
@@ -30797,7 +30947,8 @@
       "originGroup": "科技评论与专栏",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-03T17:05:28.869806+00:00"
+      "publishedAt": "2026-12-03T17:05:28.869806+00:00",
+      "id": "1529b3a2"
     },
     {
       "title": "“设计师需要注意他们的灵感来源，”Jaume Ramírez 说道",
@@ -31017,7 +31168,8 @@
           "text": "To learn more about Marset’s collection , visit its website ."
         }
       ],
-      "originalSummary": "Storytelling and experimentation should be at the forefront of the design process, said Spanish designer Jaume Ramírez, who spoke about his Fragile lighting collection for Barcelona-based lighting brand Marset at a talk in New York. This design , which debuted in 2023, has now expanded into a new full collection that includes pendant and chandelier versions, wall sconces, and n"
+      "originalSummary": "Storytelling and experimentation should be at the forefront of the design process, said Spanish designer Jaume Ramírez, who spoke about his Fragile lighting collection for Barcelona-based lighting brand Marset at a talk in New York. This design , which debuted in 2023, has now expanded into a new full collection that includes pendant and chandelier versions, wall sconces, and n",
+      "id": "a126d0ba"
     },
     {
       "title": "从医疗保健成本到人工智能替代品，美国演员是否落后了？",
@@ -31249,7 +31401,8 @@
           "text": "How hard can you haggle over the potential use of your own face when you can barely afford to turn down work? Bringing more productions home could give American actors more chances. Still, our future film and TV stars will need to survive long enough if audiences are going to recognize their worth."
         }
       ],
-      "originalSummary": "On Monday, more than 5,000 members of Britain’s Equity union asked the U.K. government for a new kind of protection. They want the legal rights to their faces, voices, mannerisms, and movements, so that artificial intelligence can’t freely make them say or do things they never did. The open letter, signed by Judi Dench, Cate Blanchett, Olivia Colman , Kate Winslet , and many mo"
+      "originalSummary": "On Monday, more than 5,000 members of Britain’s Equity union asked the U.K. government for a new kind of protection. They want the legal rights to their faces, voices, mannerisms, and movements, so that artificial intelligence can’t freely make them say or do things they never did. The open letter, signed by Judi Dench, Cate Blanchett, Olivia Colman , Kate Winslet , and many mo",
+      "id": "5d912bd8"
     },
     {
       "title": "手腕上的三个按钮",
@@ -31365,7 +31518,8 @@
       "originGroup": "科技评论与专栏",
       "category": "lifestyle",
       "categoryLabel": "生活与心理",
-      "publishedAt": "2026-12-02T15:40:39.022633+00:00"
+      "publishedAt": "2026-12-02T15:40:39.022633+00:00",
+      "id": "a905594e"
     },
     {
       "title": "《GTA 6》一如既往地备受争议，但 Rockstar 必须寻找新的主题：“向人们展示爱情成为我们能做的最具颠覆性的事情”",
@@ -31621,7 +31775,8 @@
           "type": "p",
           "text": "• 3 Razer Huntsman V3 HE Magnetic 8 KHz Tenkeyless review"
         }
-      ]
+      ],
+      "id": "66d5b50a"
     },
     {
       "title": "巴菲特没写过一个方程，凭什么复杂系统科学反倒能解释他？",
@@ -31752,7 +31907,8 @@
       "originGroup": "科技评论与专栏",
       "category": "science",
       "categoryLabel": "奇趣与科学",
-      "publishedAt": "2026-12-02T15:40:17.915852+00:00"
+      "publishedAt": "2026-12-02T15:40:17.915852+00:00",
+      "id": "f19e5fb8"
     },
     {
       "title": "徕卡 Q3 43 相机现推出售价 8,500 美元的黑白版本",
@@ -31885,7 +32041,8 @@
           "text": "• Google says its new Gemini 4 voice model is faster — and can speak before you do"
         }
       ],
-      "originalSummary": "The 43mm offshoot of the Q3 is getting its own Monochrom offshoot, plus a $9,900 limited edition. Leica is announcing the Q3 43 Monochrom, an $8,500 black-and-white-only digital camera based on its current 43mm Q3 variant . This is the third Monochrom offering of Leica’s current portfolio, after the M11 Monochrom and Q3 Monochrom . The new Q3 43 Monochrom follows the same formu"
+      "originalSummary": "The 43mm offshoot of the Q3 is getting its own Monochrom offshoot, plus a $9,900 limited edition. Leica is announcing the Q3 43 Monochrom, an $8,500 black-and-white-only digital camera based on its current 43mm Q3 variant . This is the third Monochrom offering of Leica’s current portfolio, after the M11 Monochrom and Q3 Monochrom . The new Q3 43 Monochrom follows the same formu",
+      "id": "1dcbd09a"
     },
     {
       "title": "Toonflow：开源短剧创作神器，小说秒变短剧",
@@ -31961,7 +32118,8 @@
       "originGroup": "科技评论与专栏",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-03T17:05:28.869806+00:00"
+      "publishedAt": "2026-12-03T17:05:28.869806+00:00",
+      "id": "51d8eef5"
     },
     {
       "title": "格里姆肖与阿曼植物园一起扩大生物群落建设遗产",
@@ -32181,7 +32339,8 @@
           "text": "Project credits: Architect: Grimshaw Client: Government of the Sultanate of Oman, represented by The Diwan of Royal Court, the Ministry of Heritage and Tourism, the Muscat Municipality Engineering: Arup Landscape architecture: Arup Interpretation and wayfinding: Haley Sharpe Design Local architect and site supervision support: COWI Water features: The Fountain Workshop Soil specialist: Tim O'Hare"
         }
       ],
-      "originalSummary": "A pair of crescent-shaped greenhouses feature at Oman Botanic Garden, an expansive ecological destination by architecture studio Grimshaw in collaboration with engineering firm Arup . Nestled at the base of the Al Hajar Mountains, the project replicates eight distinct Omani habitats across an 496 hectares landscape to tell the story of the sultanate's biodiversity. Among its ei"
+      "originalSummary": "A pair of crescent-shaped greenhouses feature at Oman Botanic Garden, an expansive ecological destination by architecture studio Grimshaw in collaboration with engineering firm Arup . Nestled at the base of the Al Hajar Mountains, the project replicates eight distinct Omani habitats across an 496 hectares landscape to tell the story of the sultanate's biodiversity. Among its ei",
+      "id": "4502359b"
     },
     {
       "title": "《傲慢与偏见》评论：Netflix 流畅但肤浅的改编努力打造完美匹配",
@@ -32365,7 +32524,8 @@
           "text": "You may also like"
         }
       ],
-      "originalSummary": "Shortly after Elizabeth Bennet (Emma Corrin) forms her aptly scathing first impression of Mr. Fitzwilliam Darcy ( Jack Lowden ), the two find themselves forced together once again — among polite company, no less. While visiting her budding suitor, Mr. Bingley ( Daryl McCormack ), Elizabeth’s sister Jane (Freya Mavor) catches a cold and is sentenced to bedrest. Elizabeth rushes "
+      "originalSummary": "Shortly after Elizabeth Bennet (Emma Corrin) forms her aptly scathing first impression of Mr. Fitzwilliam Darcy ( Jack Lowden ), the two find themselves forced together once again — among polite company, no less. While visiting her budding suitor, Mr. Bingley ( Daryl McCormack ), Elizabeth’s sister Jane (Freya Mavor) catches a cold and is sentenced to bedrest. Elizabeth rushes ",
+      "id": "c2b97742"
     },
     {
       "title": "父母如何从大型科技公司手中夺回掌控权",
@@ -32481,7 +32641,8 @@
       "originGroup": "科技评论与专栏",
       "category": "lifestyle",
       "categoryLabel": "生活与心理",
-      "publishedAt": "2026-12-02T15:40:39.032258+00:00"
+      "publishedAt": "2026-12-02T15:40:39.032258+00:00",
+      "id": "4fec634b"
     },
     {
       "title": "RTX 5070 是目前最受欢迎的显卡，这次是真的",
@@ -32713,7 +32874,8 @@
           "type": "p",
           "text": "• 3 Razer Huntsman V3 HE Magnetic 8KHz TKL gaming keyboard review"
         }
-      ]
+      ],
+      "id": "a6a30837"
     },
     {
       "title": "清代禁书作者唐甄：骂皇帝是贼的思想家",
@@ -32809,7 +32971,8 @@
       "originGroup": "科技评论与专栏",
       "category": "science",
       "categoryLabel": "奇趣与科学",
-      "publishedAt": "2026-12-02T15:40:17.923855+00:00"
+      "publishedAt": "2026-12-02T15:40:17.923855+00:00",
+      "id": "90c7294e"
     },
     {
       "title": "沃伦·巴菲特 1998 佛罗里达演讲",
@@ -32925,7 +33088,8 @@
       "originGroup": "科技评论与专栏",
       "category": "business",
       "categoryLabel": "商业与产业",
-      "publishedAt": "2026-12-02T15:40:17.922855+00:00"
+      "publishedAt": "2026-12-02T15:40:17.922855+00:00",
+      "id": "be7d4297"
     },
     {
       "title": "递归 AI 模型 Flint 1.1 发布：40B 参数，256K 上下文",
@@ -33011,7 +33175,8 @@
       "originGroup": "科技评论与专栏",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-03T17:05:28.870806+00:00"
+      "publishedAt": "2026-12-03T17:05:28.870806+00:00",
+      "id": "0c62e6d0"
     },
     {
       "title": "美国国会委员会呼吁在华盛顿特区建立国家级亚太裔美国人博物馆",
@@ -33117,7 +33282,8 @@
       "originGroup": "科技评论与专栏",
       "category": "design_travel",
       "categoryLabel": "旅行与设计",
-      "publishedAt": "2026-12-02T15:40:39.038258+00:00"
+      "publishedAt": "2026-12-02T15:40:39.038258+00:00",
+      "id": "2a05cc3d"
     },
     {
       "title": "《沙丘：第三部分》第一反应：丹尼斯·维伦纽夫以“令人敬畏的奇观”和两极分化的时间跳跃结束了他的三部曲",
@@ -33214,7 +33380,8 @@
           "text": "You may also like"
         }
       ],
-      "originalSummary": "By this point in the year, film critics and industry members have often seen all of the year’s major releases . But once in a while, a massive title skips the festival circuit and remains a mystery going into its holiday release. Such is the case with “Dune: Part Three,” which has been a question mark on everyone’s early Oscar ballots until now. Denis Villeneuve ‘s final entry "
+      "originalSummary": "By this point in the year, film critics and industry members have often seen all of the year’s major releases . But once in a while, a massive title skips the festival circuit and remains a mystery going into its holiday release. Such is the case with “Dune: Part Three,” which has been a question mark on everyone’s early Oscar ballots until now. Denis Villeneuve ‘s final entry ",
+      "id": "2631884d"
     },
     {
       "title": "启鸣达人联席 CEO 李牧青：当 Agent 走进人与人之间——从二元协作到三元协作，探索 AI 如何理解人、支持人丨 36 氪 2026WISE 商业之王大会",
@@ -33325,7 +33492,8 @@
       "originGroup": "科技评论与专栏",
       "category": "lifestyle",
       "categoryLabel": "生活与心理",
-      "publishedAt": "2026-12-02T15:40:17.910485+00:00"
+      "publishedAt": "2026-12-02T15:40:17.910485+00:00",
+      "id": "eeb36dbd"
     },
     {
       "title": "如何在 GTA 6 中获得恩人杜布斯塔",
@@ -33557,7 +33725,8 @@
           "text": "• 4 Apple Studio Display XDR monitor review"
         }
       ],
-      "originalSummary": "Randy often calls with tips on where to find the expensive cars on his wishlist, but he won't say much to help you get the Benefactor Dubsta in GTA 6 . Unlike the Infernus at the police station, it doesn't have a guaranteed spawn location triggered by a conversation with him, but it's an easy car to find if you're in the right area. Look for the Benefactor Dubsta in rich areas "
+      "originalSummary": "Randy often calls with tips on where to find the expensive cars on his wishlist, but he won't say much to help you get the Benefactor Dubsta in GTA 6 . Unlike the Infernus at the police station, it doesn't have a guaranteed spawn location triggered by a conversation with him, but it's an easy car to find if you're in the right area. Look for the Benefactor Dubsta in rich areas ",
+      "id": "7c904c90"
     },
     {
       "title": "相比人工智能，我们的智能从何而来?",
@@ -33663,7 +33832,8 @@
       "originGroup": "科技评论与专栏",
       "category": "science",
       "categoryLabel": "奇趣与科学",
-      "publishedAt": "2026-12-02T15:40:17.906485+00:00"
+      "publishedAt": "2026-12-02T15:40:17.906485+00:00",
+      "id": "ef0d9f20"
     },
     {
       "title": "Ars Technica 供应链观察：全球人形机器人硬件高度依赖中国精密零部件产业链",
@@ -33859,7 +34029,8 @@
           "text": "But US government efforts to boost domestic production of robots have a long way to go—and US tech companies still rely heavily on foreign robotic supply chains in the meantime. For example, US chip champion Intel sought and received an FCC waiver to ensure that it could continue importing foreign-made robotic vehicles made in Japan or South Korea that it has used in its semiconductor manufacturing plants for years."
         }
       ],
-      "originalSummary": "China announced new restrictions on exports of robots and related robotics hardware and software technologies to take effect by year’s end. The export controls could make it more difficult for foreign customers to access China’s unparalleled robotics supply chain—even as Tesla and other US tech companies still rely heavily on robotics components made in China. In a November 30 "
+      "originalSummary": "China announced new restrictions on exports of robots and related robotics hardware and software technologies to take effect by year’s end. The export controls could make it more difficult for foreign customers to access China’s unparalleled robotics supply chain—even as Tesla and other US tech companies still rely heavily on robotics components made in China. In a November 30 ",
+      "id": "b45ad0d9"
     },
     {
       "title": "以下是我们对中国最近进行的太空武器试验的了解",
@@ -34043,13 +34214,14 @@
       "category": "ai",
       "categoryLabel": "AI 与科技",
       "publishedAt": "2026-12-03T00:54:35+00:00",
-      "origCoverImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2268527287-1152x648.jpg"
+      "origCoverImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2268527287-1152x648.jpg",
+      "id": "1538b60c"
     },
     {
       "title": "亚特兰蒂斯是真实存在的吗？柏拉图失落的文明及其遗迹的寻找",
       "originalTitle": "Was Atlantis Real? Plato’s Lost Civilization and the Search for Its Ruins",
       "summary": "历史, 哲学 | 博士2026 年 12 月 3 日 发表评论",
-      "coverImage": "",
+      "coverImage": "/global-news/data/media/11729af9b26d4729.webp",
       "blocks": [
         {
           "type": "p",
@@ -34263,7 +34435,8 @@
           "type": "p",
           "text": "• Patti Smith Reads Virginia Woolf"
         }
-      ]
+      ],
+      "id": "a3d3ec13"
     },
     {
       "title": "拒绝加入工会的 Rockstar 员工表示，他们对工会的条件感到满意，但对工会的一些信息感到失望",
@@ -34489,7 +34662,8 @@
           "text": "• 2 Best gaming laptops 2026: We've reviewed the best gaming laptops of this generation and these are our favorites"
         }
       ],
-      "originalSummary": "Last week, Rockstar staff voted against unionizing with the Independent Workers' Union of Great Britain. 75% of the nearly 1,600 workers who voted opted against IWGB representation. Citing anonymous sources within the company, a new report by Bloomberg's Jason Schreier outlines some of the reasons the vote went the way it did, describing both staunch anti-union sentiment among "
+      "originalSummary": "Last week, Rockstar staff voted against unionizing with the Independent Workers' Union of Great Britain. 75% of the nearly 1,600 workers who voted opted against IWGB representation. Citing anonymous sources within the company, a new report by Bloomberg's Jason Schreier outlines some of the reasons the vote went the way it did, describing both staunch anti-union sentiment among ",
+      "id": "cbdaa846"
     },
     {
       "title": "移动端 AI 功能的成本与延迟预算：哪些在设备端运行，哪些需要付费",
@@ -34605,7 +34779,8 @@
       "originGroup": "科技评论与专栏",
       "category": "business",
       "categoryLabel": "商业与产业",
-      "publishedAt": "2026-12-02T15:40:39.037258+00:00"
+      "publishedAt": "2026-12-02T15:40:39.037258+00:00",
+      "id": "4a015f60"
     },
     {
       "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
@@ -34721,13 +34896,14 @@
       "originGroup": "开发者与创投社区",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-03T17:05:33.217548+00:00"
+      "publishedAt": "2026-12-03T17:05:33.217548+00:00",
+      "id": "f2f5dc50"
     },
     {
       "title": "革命已数字化：在线查看 2,400 张激进政治海报",
       "originalTitle": "The Revolution Has Been Digitized: View 2,400 Radical Political Posters Online",
       "summary": "in Archives , History , Politics | 2026 年 12 月 3 日 发表评论",
-      "coverImage": "",
+      "coverImage": "/global-news/data/media/ff8f5a6d5b819e9a.webp",
       "blocks": [
         {
           "type": "p",
@@ -34923,7 +35099,8 @@
           "text": "• Patti Smith Reads Virginia Woolf"
         }
       ],
-      "originalSummary": "in Archives , History , Politics | December 3rd, 2026 Leave a Comment I recent­ly heard some­one say his col­lege-bound nephew asked him, “What’s a union?” Whether you love unions, loathe them, or remain indif­fer­ent, the fact that an osten­si­bly edu­cat­ed young per­son might have such a sig­nif­i­cant gap in their knowl­edge should cause con­cern. A his­toric labor con­flic"
+      "originalSummary": "in Archives , History , Politics | December 3rd, 2026 Leave a Comment I recent­ly heard some­one say his col­lege-bound nephew asked him, “What’s a union?” Whether you love unions, loathe them, or remain indif­fer­ent, the fact that an osten­si­bly edu­cat­ed young per­son might have such a sig­nif­i­cant gap in their knowl­edge should cause con­cern. A his­toric labor con­flic",
+      "id": "6bb3653b"
     },
     {
       "title": "《巫师 4》将在游戏颁奖典礼上正式揭晓",
@@ -35026,7 +35203,8 @@
           "text": "The Game Awards 2026 will be held on Thursday, Dec. 10 at 4:30 p.m. PT / 7:30 p.m. ET. The Witcher 4 is up for one award at the show : Most Anticipated Game. The Witcher 4 is slated for release in 2028 on PC, PS5, and Xbox Series X."
         }
       ],
-      "originalSummary": "Two years after the game was first revealed, CD Projekt Red is teasing a new look at The Witcher 4 during next week's The Game Awards . The Game Awards host and creator Geoff Keighley teased Thursday, \"Witcher fans, you might want to keep an eye on [The Game Awards]\" when it airs next week, and included a brief shot of a clockwork-like mechanism in motion. CD Projekt Red quickl"
+      "originalSummary": "Two years after the game was first revealed, CD Projekt Red is teasing a new look at The Witcher 4 during next week's The Game Awards . The Game Awards host and creator Geoff Keighley teased Thursday, \"Witcher fans, you might want to keep an eye on [The Game Awards]\" when it airs next week, and included a brief shot of a clockwork-like mechanism in motion. CD Projekt Red quickl",
+      "id": "6ef94555"
     },
     {
       "title": "对话无穷：做国民级零食，从把鸡养好开始",
@@ -35142,7 +35320,8 @@
       "originGroup": "科技评论与专栏",
       "category": "business",
       "categoryLabel": "商业与产业",
-      "publishedAt": "2026-12-02T15:40:17.907485+00:00"
+      "publishedAt": "2026-12-02T15:40:17.907485+00:00",
+      "id": "5fea241c"
     },
     {
       "title": "企业 AI 的下一场硬仗，在数据层",
@@ -35263,13 +35442,14 @@
       "originGroup": "开发者与创投社区",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-03T17:05:33.219548+00:00"
+      "publishedAt": "2026-12-03T17:05:33.219548+00:00",
+      "id": "12eeef27"
     },
     {
       "title": "你无法看到一切：关于内森·菲尔德的伊丽莎白·霍姆斯纪录片和了解他人的局限性的视频文章",
       "originalTitle": "You Can’t See Everything: A Video Essay on Nathan Fielder’s Elizabeth Holmes Documentary and the Limits of Knowing Other People",
       "summary": "电影 | 2026 年 12 月 2 日 发表评论",
-      "coverImage": "",
+      "coverImage": "/global-news/data/media/db1f7c7009ad92ef.webp",
       "blocks": [
         {
           "type": "p",
@@ -35501,7 +35681,8 @@
           "text": "• Patti Smith Reads Virginia Woolf"
         }
       ],
-      "originalSummary": "in Film | December 2nd, 2026 Leave a Comment In addi­tion to mak­ing more than $100 mil­lion at the box office, You Can See Every­thing is the most talked-about doc­u­men­tary film in years, and maybe even decades. That sure­ly owes some­thing to its choice of sub­ject: Eliz­a­beth Holmes, the founder and pub­lic face of the med­ical tech­nol­o­gy com­pa­ny Ther­a­nos, whose dr"
+      "originalSummary": "in Film | December 2nd, 2026 Leave a Comment In addi­tion to mak­ing more than $100 mil­lion at the box office, You Can See Every­thing is the most talked-about doc­u­men­tary film in years, and maybe even decades. That sure­ly owes some­thing to its choice of sub­ject: Eliz­a­beth Holmes, the founder and pub­lic face of the med­ical tech­nol­o­gy com­pa­ny Ther­a­nos, whose dr",
+      "id": "ac20f824"
     },
     {
       "title": "如何在《深海迷航2》中获得蝌蚪海蛙底盘",
@@ -35676,7 +35857,8 @@
           "text": "If you need help finding materials, we explain how to get the sonic resonator , which you'll want to mine tons of materials. We have guides on where to find these resources, like lead , sulfur , copper , quartz , and gold ."
         }
       ],
-      "originalSummary": "The Tadpole Seafrog Chassis in Subnautica 2 transforms your tadpole submarine into an underwater mech suit, which is very useful against obstacles and aggressive fish. Luckily, the fragments that form the Seafrog Chassis blueprint are found at the same wreck, so you won't have to travel to different locations. Less lucky, however, is the presence of a Collector Leviathan. Here'"
+      "originalSummary": "The Tadpole Seafrog Chassis in Subnautica 2 transforms your tadpole submarine into an underwater mech suit, which is very useful against obstacles and aggressive fish. Luckily, the fragments that form the Seafrog Chassis blueprint are found at the same wreck, so you won't have to travel to different locations. Less lucky, however, is the presence of a Collector Leviathan. Here'",
+      "id": "361244c5"
     },
     {
       "title": "AWS 首次支持在本地部署 Anthropic Claude",
@@ -35767,7 +35949,8 @@
       "originGroup": "科技评论与专栏",
       "category": "business",
       "categoryLabel": "商业与产业",
-      "publishedAt": "2026-12-02T15:40:39.023633+00:00"
+      "publishedAt": "2026-12-02T15:40:39.023633+00:00",
+      "id": "c7421792"
     },
     {
       "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
@@ -35888,13 +36071,14 @@
       "originGroup": "开发者与创投社区",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-03T17:05:33.219548+00:00"
+      "publishedAt": "2026-12-03T17:05:33.219548+00:00",
+      "id": "e1ea36d2"
     },
     {
       "title": "儿子带回家阅读华氏 451 度的许可单后，父亲写了一封关于审查制度的精彩信",
       "originalTitle": "Father Writes a Brilliant Letter About Censorship After Son Brings Home Permission Slip to Read Fahrenheit 451",
       "summary": "教育、文学、政治2026 年 12 月 2 日 发表评论",
-      "coverImage": "",
+      "coverImage": "/global-news/data/media/1746a6893bece6e5.webp",
       "blocks": [
         {
           "type": "p",
@@ -36108,7 +36292,8 @@
           "text": "• Walter Kaufmann on Existentialism"
         }
       ],
-      "originalSummary": "in Education , Literature , Politics | December 2nd, 2026 Leave a Comment How does cen­sor­ship come about in advanced, osten­si­bly demo­c­ra­t­ic soci­eties? In some cas­es, through insti­tu­tions col­lud­ing in ways that go unno­ticed by the gen­er­al pub­lic. As Noam Chom­sky argued for decades, state agen­cies often col­lude with the press to spread cer­tain nar­ra­tives a"
+      "originalSummary": "in Education , Literature , Politics | December 2nd, 2026 Leave a Comment How does cen­sor­ship come about in advanced, osten­si­bly demo­c­ra­t­ic soci­eties? In some cas­es, through insti­tu­tions col­lud­ing in ways that go unno­ticed by the gen­er­al pub­lic. As Noam Chom­sky argued for decades, state agen­cies often col­lude with the press to spread cer­tain nar­ra­tives a",
+      "id": "72167409"
     },
     {
       "title": "《博德之门 3》本月正式回归，带来全新 D&D 冒险",
@@ -36211,7 +36396,8 @@
           "text": "Dungeon Masters’ next adventure, Heroes of Baldur’s Gate , premieres Dec. 9 at 6:30 p.m. PST​​​​​​​ on Dungeons & Dragons’ YouTube and Twitch channels, with new episodes every Wednesday."
         }
       ],
-      "originalSummary": "When Larian Studios debuted its role-playing game Baldur’s Gate 3 in 2023, nobody could have predicted how successful it would become. Set in the Dungeons & Dragons world of Faerûn , Larian introduced both D&D newbies and returning fans to a memorable cast of characters, from the aristocratic and haughty vampire spawn Astarion, to the lean, mean and green killing machine, githy"
+      "originalSummary": "When Larian Studios debuted its role-playing game Baldur’s Gate 3 in 2023, nobody could have predicted how successful it would become. Set in the Dungeons & Dragons world of Faerûn , Larian introduced both D&D newbies and returning fans to a memorable cast of characters, from the aristocratic and haughty vampire spawn Astarion, to the lean, mean and green killing machine, githy",
+      "id": "ffbecd57"
     },
     {
       "title": "中概股全线走强，但科技领涨四个字才是重点。 金龙指数收涨 3... | 欧易",
@@ -36317,7 +36503,8 @@
       "originGroup": "科技评论与专栏",
       "category": "business",
       "categoryLabel": "商业与产业",
-      "publishedAt": "2026-12-02T15:40:39.030258+00:00"
+      "publishedAt": "2026-12-02T15:40:39.030258+00:00",
+      "id": "07ff76e4"
     },
     {
       "title": "Anthropic 详解 Claude Code 如何利用 AI 实现代码评审自动化",
@@ -36423,13 +36610,14 @@
       "originGroup": "开发者与创投社区",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-03T17:05:33.220548+00:00"
+      "publishedAt": "2026-12-03T17:05:33.220548+00:00",
+      "id": "c25c58f2"
     },
     {
       "title": "人类已经存在了三十万年。那么为什么文明在一万二千年前才出现呢？",
       "originalTitle": "Humans Have Existed for 300,000 Years. So Why Did Civilization Emerge Only 12,000 Years Ago?",
       "summary": "考古学、生物学、历史学| 2026 年 12 月 1 日 3 条评论",
-      "coverImage": "",
+      "coverImage": "/global-news/data/media/186e7aa8cdc91b48.webp",
       "blocks": [
         {
           "type": "p",
@@ -36656,7 +36844,8 @@
           "text": "• Walter Kaufmann on Existentialism"
         }
       ],
-      "originalSummary": "in Archaeology , Biology , History | December 1st, 2026 4 Comments You may have heard of some­thing called Dun­bar’s num­ber , which esti­mates how many rela­tion­ships a human being can simul­ta­ne­ous­ly main­tain at 150. Its name­sake, anthro­pol­o­gist Robin Dun­bar, some­times frames it as “the num­ber of peo­ple you would not feel embar­rassed about join­ing unin­vit­ed f"
+      "originalSummary": "in Archaeology , Biology , History | December 1st, 2026 4 Comments You may have heard of some­thing called Dun­bar’s num­ber , which esti­mates how many rela­tion­ships a human being can simul­ta­ne­ous­ly main­tain at 150. Its name­sake, anthro­pol­o­gist Robin Dun­bar, some­times frames it as “the num­ber of peo­ple you would not feel embar­rassed about join­ing unin­vit­ed f",
+      "id": "82be4c57"
     },
     {
       "title": "克里斯托弗·诺兰向迈克尔·凯恩透露了他最大的科幻秘密",
@@ -36804,7 +36993,8 @@
           "text": "When I first saw Inception , I was furious at Nolan for where he cut the ending. I wanted clarity. I wanted closure. But the older I get, the more I understand the creative choice. Miles asked Cobb to come back to reality, and Cobb told him what was real to him: two kids waiting for their dad. I like that Caine gets to be there when they finally turn around. And I love the idea that Cobb’s love for his children is more important than answering the mystery of whether or not he’s still dreaming. Because his waking life is now a dream come true."
         }
       ],
-      "originalSummary": "Fans have debated the ending of Christopher Nolan ’s Inception since its release in 2010. Who can blame them? Nolan wants the audience to question the very nature of reality as the film plunges through multiple layers of dreams. Despite the warped dreamscape we see in plenty of scenes, it’s sometimes difficult to tell what’s “real” and what’s not — even for the characters in th"
+      "originalSummary": "Fans have debated the ending of Christopher Nolan ’s Inception since its release in 2010. Who can blame them? Nolan wants the audience to question the very nature of reality as the film plunges through multiple layers of dreams. Despite the warped dreamscape we see in plenty of scenes, it’s sometimes difficult to tell what’s “real” and what’s not — even for the characters in th",
+      "id": "c9c8e260"
     },
     {
       "title": "TinyGo v0.45.0：用 Go 语言开发单片机固件，省去 C/C++ 的繁琐内存管理与底层文档",
@@ -36880,7 +37070,8 @@
       "originGroup": "科技评论与专栏",
       "category": "business",
       "categoryLabel": "商业与产业",
-      "publishedAt": "2026-12-02T15:40:44.911640+00:00"
+      "publishedAt": "2026-12-02T15:40:44.911640+00:00",
+      "id": "75c2e999"
     },
     {
       "title": "技术人年终总结怎么写？先去 AICon 北京站把 6 个参考答案看完",
@@ -36976,7 +37167,8 @@
       "originGroup": "开发者与创投社区",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-03T17:05:33.221548+00:00"
+      "publishedAt": "2026-12-03T17:05:33.221548+00:00",
+      "id": "90489dd7"
     },
     {
       "title": "迈克尔·凯恩 (Michael Caine) 最喜欢的电影是 40 年代永恒的经典",
@@ -37124,7 +37316,8 @@
           "text": "Christopher Nolan's and Caine's collaborations include the \"Dark Knight\" trilogy, \"The Prestige,\" \"Inception,\" \"Interstellar,\" \"Dunkirk,\" and \"Tenet.\" Caine was Nolan's secret weapon in his Batman movies , in particular, so I suppose all these films are tied for fifth place."
         }
       ],
-      "originalSummary": "The late Michael Caine starred in multiple classics, a lot of trash, and everything in between. He was a professional who took his craft seriously, had a deep, abiding love for acting, and was very willing to share. (Be sure to watch Caine's \"Acting in Film\" special sometime.) He loved watching movies, too, and was equally unguarded in sharing some of his favorites. Once, in an"
+      "originalSummary": "The late Michael Caine starred in multiple classics, a lot of trash, and everything in between. He was a professional who took his craft seriously, had a deep, abiding love for acting, and was very willing to share. (Be sure to watch Caine's \"Acting in Film\" special sometime.) He loved watching movies, too, and was equally unguarded in sharing some of his favorites. Once, in an",
+      "id": "8ed3d316"
     },
     {
       "title": "5 部关于圣诞节的最佳花生漫画",
@@ -37284,7 +37477,8 @@
           "text": "For one, it’s a good little joke. But more importantly, this comic isn't just a funny visual gag; it tells you who Charlie Brown is.​​​​​​​ He’s a sincere kid who wants to send a message of kindness to the world, but he can't even pull off the simplest task without something going wrong."
         }
       ],
-      "originalSummary": "For more than half a century, the Peanuts gang has been synonymous with Christmas. Much of this is because of the enduring popularity of the 1965 TV special A Charlie Brown Christmas , but that special wasn’t Charles Schulz’s only contribution to the holiday. While Schulz didn’t acknowledge Christmas during his first year drawing Peanuts (1950), beginning in 1951, he began crea"
+      "originalSummary": "For more than half a century, the Peanuts gang has been synonymous with Christmas. Much of this is because of the enduring popularity of the 1965 TV special A Charlie Brown Christmas , but that special wasn’t Charles Schulz’s only contribution to the holiday. While Schulz didn’t acknowledge Christmas during his first year drawing Peanuts (1950), beginning in 1951, he began crea",
+      "id": "7e709063"
     },
     {
       "title": "alibaba/open-code-review：阿里大规模实战验证的混合架构代码审查工具",
@@ -37507,7 +37701,8 @@
           "text": "• Fine-grained rule matching — Matches review rules to each file's characteristics, keeping the model's attention sharply focused and eliminating information noise at the source. Compared to purely language-driven rule guidance, template-engine-based rule matching is more stable and predictable."
         }
       ],
-      "originalSummary": "English | 简体中文 | 日本語 | 한국어 | Русский | Türkçe | Français | Tiếng Việt Open Code Review is an AI-powered code review CLI tool. It originated as Alibaba Group's internal official AI code review assistant — over the past two years, it has served tens of thousands of developers and identified millions of code defects. After thorough validation at massive scale, we incubated it into"
+      "originalSummary": "English | 简体中文 | 日本語 | 한국어 | Русский | Türkçe | Français | Tiếng Việt Open Code Review is an AI-powered code review CLI tool. It originated as Alibaba Group's internal official AI code review assistant — over the past two years, it has served tens of thousands of developers and identified millions of code defects. After thorough validation at massive scale, we incubated it into",
+      "id": "c489e6fb"
     },
     {
       "title": "OpenAI、苹果、微软等 8 大科技巨头联名，美国三大部门联合发声，加速后量子密码迁移",
@@ -37628,7 +37823,8 @@
       "originGroup": "开发者与创投社区",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-03T17:05:33.222548+00:00"
+      "publishedAt": "2026-12-03T17:05:33.222548+00:00",
+      "id": "837ad346"
     },
     {
       "title": "“有北极熊监狱的迷人地方”：小镇与顶级掠食者共存的斗争内部",
@@ -37848,7 +38044,8 @@
           "text": "Weisman reflects: “We knew about him because his son had been killed, and the entire community was traumatised by this event. For years, they had been saying the worst is going to happen – someone’s going to die because these bears coming from Churchill are no longer afraid of people. We never thought that Mike could be the narrator of the film, given what he had experienced."
         }
       ],
-      "originalSummary": "In the unusual award-winning documentary Nuisance Bear, tensions in the remote Canadian town of Churchill and its ‘polar bear jail’ come to a head W elcome to the polar bear capital of the world . Each year tourists flock to Churchill, a remote port town on the western shore of Hudson Bay in Canada, hoping to spot these white behemoths as they roam the vast windswept tundra. Bu"
+      "originalSummary": "In the unusual award-winning documentary Nuisance Bear, tensions in the remote Canadian town of Churchill and its ‘polar bear jail’ come to a head W elcome to the polar bear capital of the world . Each year tourists flock to Churchill, a remote port town on the western shore of Hudson Bay in Canada, hoping to spot these white behemoths as they roam the vast windswept tundra. Bu",
+      "id": "223219e8"
     },
     {
       "title": "印象：《异度神剑 3》在 Switch 2 上获得了出色的升级，但《英雄避难所》却让人失望",
@@ -37978,7 +38175,8 @@
           "text": "What score would you give Xenoblade Chronicles 3 - Nintendo Switch 2 Edition (Switch 2)? (36 ratings)"
         }
       ],
-      "originalSummary": "With the launch of Xenoblade Chronicles 3 - Nintendo Switch 2 Edition , the entirety of Monolith Soft’s RPG series is now available on Nintendo’s latest console less than two years after launch. That alone is awesome , and it’s indicative of Nintendo’s confidence in both Monolith Soft and Xenoblade Chronicles as an IP. Yes, a few lingering concerns remain (looking at you, X ), "
+      "originalSummary": "With the launch of Xenoblade Chronicles 3 - Nintendo Switch 2 Edition , the entirety of Monolith Soft’s RPG series is now available on Nintendo’s latest console less than two years after launch. That alone is awesome , and it’s indicative of Nintendo’s confidence in both Monolith Soft and Xenoblade Chronicles as an IP. Yes, a few lingering concerns remain (looking at you, X ), ",
+      "id": "545dd292"
     },
     {
       "title": "出口成本上涨！马士基全球订舱收费调整，特种箱费用直接翻倍，中国货代紧急重算成本",
@@ -38074,7 +38272,8 @@
       "originGroup": "科技评论与专栏",
       "category": "business",
       "categoryLabel": "商业与产业",
-      "publishedAt": "2026-12-02T15:40:17.911485+00:00"
+      "publishedAt": "2026-12-02T15:40:17.911485+00:00",
+      "id": "93bf803f"
     },
     {
       "title": "八大巨头联合催促，后量子迁移不能再等！",
@@ -38175,7 +38374,8 @@
       "originGroup": "开发者与创投社区",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-03T17:05:33.223548+00:00"
+      "publishedAt": "2026-12-03T17:05:33.223548+00:00",
+      "id": "fcd358ad"
     },
     {
       "title": "Maceo Parker，James Brown、Prince、Funkadelic 等乐队的放克萨克斯演奏家去世，享年 83 岁",
@@ -38314,7 +38514,8 @@
           "text": "Outside of that regular gig there were other collaborations, with artists including Bryan Ferry and Dave Matthews Band. Parker made repeat recordings with singer-songwriter Ani DiFranco, whom he cited as his favourite collaborator: “Her sharing her love for music and performing, that puts her as No 1 over everyone – other than maybe Ray Charles,” he said in a 2013 interview. Charles was Parker’s idol, and he paid tribute to him by touring with the Ray Charles Orchestra later in life."
         }
       ],
-      "originalSummary": "The North Carolina-born musician was also courted by artists including Keith Richards, De La Soul and James Taylor Maceo Parker, the US saxophonist who enhanced the funk of James Brown , Parliament-Funkadelic, Prince and many more, has died aged 83. A brief statement on his Facebook page reads: “Our beloved shining light, our beautiful Maceo has left us. We are all a little poo"
+      "originalSummary": "The North Carolina-born musician was also courted by artists including Keith Richards, De La Soul and James Taylor Maceo Parker, the US saxophonist who enhanced the funk of James Brown , Parliament-Funkadelic, Prince and many more, has died aged 83. A brief statement on his Facebook page reads: “Our beloved shining light, our beautiful Maceo has left us. We are all a little poo",
+      "id": "b360d3f7"
     },
     {
       "title": "《碧蓝幻想：Relink Switch 2》更新和新服装现已推出，以下是所有详细信息",
@@ -38534,7 +38735,8 @@
           "text": "• Fixed an intermittent bug that caused the Rock Golem foe to become immune to debuffs."
         }
       ],
-      "originalSummary": "Cygames is back with another update for the catchily titled Granblue Fantasy: Relink - Endless Ragnarok , and it's launching some new paid character outfits to mark the occasion. We'll start with the free update, now available to all players. Ver. 2.1.1 actually makes some pretty neat tweaks, including 'Backup Reserve' characters (which will automatically fill any empty slots o"
+      "originalSummary": "Cygames is back with another update for the catchily titled Granblue Fantasy: Relink - Endless Ragnarok , and it's launching some new paid character outfits to mark the occasion. We'll start with the free update, now available to all players. Ver. 2.1.1 actually makes some pretty neat tweaks, including 'Backup Reserve' characters (which will automatically fill any empty slots o",
+      "id": "25323724"
     },
     {
       "title": "Hugging Face 发布 2026 秋季开源生态报告：开源模型仅落后数月，成本十分之一",
@@ -38615,7 +38817,8 @@
       "originGroup": "科技评论与专栏",
       "category": "business",
       "categoryLabel": "商业与产业",
-      "publishedAt": "2026-12-02T15:40:44.914640+00:00"
+      "publishedAt": "2026-12-02T15:40:44.914640+00:00",
+      "id": "ac6391ab"
     },
     {
       "title": "构建下一个认知网络",
@@ -38835,7 +39038,8 @@
           "text": "Other emerging but still highly experimental paradigms include thermodynamic and oscillatory computing, which both harness natural physical dynamics to solve complex problems by letting a system settle into a minimal energy or synchronized state."
         }
       ],
-      "originalSummary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for insta"
+      "originalSummary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for insta",
+      "id": "2e90d8a4"
     },
     {
       "title": "Maceo Parker：让 James Brown、Parliament 和 Prince 的音乐充满放克气息的萨克斯手，享年 83 岁",
@@ -38936,7 +39140,8 @@
       "originGroup": "科技评论与专栏",
       "category": "culture",
       "categoryLabel": "影视与文化",
-      "publishedAt": "2026-12-02T15:40:39.023633+00:00"
+      "publishedAt": "2026-12-02T15:40:39.023633+00:00",
+      "id": "bd93cc85"
     },
     {
       "title": "《妖怪手表 4》的本地化“很严重”——前 5 级员工解释为什么第四个条目在西方被取消",
@@ -39069,7 +39274,8 @@
           "text": "[source lizardy.site , via nintendoeverything.com ]"
         }
       ],
-      "originalSummary": "Yo-kai Watch 4 never got its local release in the end, and if you're wondering what happened, former Level-5 Abby graphics designer Matt Matoba has now reportedly shed some light on the situation. Speaking to Lizardy recently , Matoba (who worked at Level-5's US branch 'Level-5 Abby' before it got shut down in 2020) claims the localisation announcement of the fourth game was a "
+      "originalSummary": "Yo-kai Watch 4 never got its local release in the end, and if you're wondering what happened, former Level-5 Abby graphics designer Matt Matoba has now reportedly shed some light on the situation. Speaking to Lizardy recently , Matoba (who worked at Level-5's US branch 'Level-5 Abby' before it got shut down in 2020) claims the localisation announcement of the fourth game was a ",
+      "id": "db7e67a4"
     },
     {
       "title": "n8n-io/nod：自带独立电脑环境、关键操作前先请示你的开源个人 Agent",
@@ -39292,7 +39498,8 @@
           "text": "• Keys stay out of the sandbox. Provider keys never enter the workspace or the browser."
         }
       ],
-      "originalSummary": "It chases invoices, preps your calls and cancels trials, on real websites. It runs on your machine with the model you choose, and asks before it acts for you. macOS 14+ (Apple silicon or Intel ) · Windows 11 preview · Linux x64 preview · Free and open source · ChatGPT Plus or Pro, or an AI key On your machine · The hard ones · Memory · Your rules · Measured · Under the hood · N"
+      "originalSummary": "It chases invoices, preps your calls and cancels trials, on real websites. It runs on your machine with the model you choose, and asks before it acts for you. macOS 14+ (Apple silicon or Intel ) · Windows 11 preview · Linux x64 preview · Free and open source · ChatGPT Plus or Pro, or an AI key On your machine · The hard ones · Memory · Your rules · Measured · Under the hood · N",
+      "id": "8b1c7ec3"
     },
     {
       "title": "福特能否实现免提驾驶的民主化？",
@@ -39512,7 +39719,8 @@
           "text": "• Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress"
         }
       ],
-      "originalSummary": "Built by its Latitude AI subsidiary, Ford’s next-gen BlueCruise system ditches lidar and pricey cloud servers to debut on the 2027 Fathom — even if true point-to-point driving will require extra cameras later on.﻿ When it goes on sale next year, Ford’s all-new Fathom electric truck will have some unexpected perks, like bidirectional charging , embedded Apple Maps , and a sleek,"
+      "originalSummary": "Built by its Latitude AI subsidiary, Ford’s next-gen BlueCruise system ditches lidar and pricey cloud servers to debut on the 2027 Fathom — even if true point-to-point driving will require extra cameras later on.﻿ When it goes on sale next year, Ford’s all-new Fathom electric truck will have some unexpected perks, like bidirectional charging , embedded Apple Maps , and a sleek,",
+      "id": "ea4fea20"
     },
     {
       "title": "论文之道 第三百七十一期（2026.11.30）｜科学奇谭、跨类实验和后工业美学：中国科幻电影主题范式的世纪演变与历史经验（1925-2025）",
@@ -39623,7 +39831,8 @@
       "originGroup": "科技评论与专栏",
       "category": "culture",
       "categoryLabel": "影视与文化",
-      "publishedAt": "2026-12-02T15:40:17.909485+00:00"
+      "publishedAt": "2026-12-02T15:40:17.909485+00:00",
+      "id": "b40a33f8"
     },
     {
       "title": "“我们的工作室现在面临着超过 8 万美元的债务”：Food Devils 开发者详细介绍了 Steam 审批积压导致其发布延迟的后果",
@@ -39699,7 +39908,8 @@
           "text": "That debt has led Kamon to take the drastic measure of selling his house just so he can pay his staff, and to \"give our studio a chance to make it to the v1.0 launch.\" There are still plans to stick to the game's roadmap, despite these financial difficulties. Mostly what this whole situation reveals is how damaging Valve's inaction in dealing with the use of genAI on Steam actually is. Plenty of devs have already expressed concern at the cancellation of next February's Next Fest, so Valve really need to get off their asses and implement some much firmer policies regarding genAI. It's never been sustainable, and it never will be. Perhaps in the meantime, a few of us could "
         }
       ],
-      "originalSummary": "Last month, the devs behind the slightly Fire Emblemy and relatively raunchy Food Devils received an, at the time, indefinite delay . Developer Studio Daimon cited the now common knowledge backlog Valve are currently dealing with (a backlog that's caused Valve to cancel February 2027's Steam Next Fest , and one likely caused by an influx of games that use genAI ). Now, the game"
+      "originalSummary": "Last month, the devs behind the slightly Fire Emblemy and relatively raunchy Food Devils received an, at the time, indefinite delay . Developer Studio Daimon cited the now common knowledge backlog Valve are currently dealing with (a backlog that's caused Valve to cancel February 2027's Steam Next Fest , and one likely caused by an influx of games that use genAI ). Now, the game",
+      "id": "d45a1bc7"
     },
     {
       "title": "今年 CES，我们想找 50 个团队做路演！",
@@ -39785,7 +39995,8 @@
       "originGroup": "科技评论与专栏",
       "category": "business",
       "categoryLabel": "商业与产业",
-      "publishedAt": "2026-12-02T15:40:17.923855+00:00"
+      "publishedAt": "2026-12-02T15:40:17.923855+00:00",
+      "id": "319b8f70"
     },
     {
       "title": "Railway 融资 1 亿美元，利用 AI 原生云基础设施挑战 AWS",
@@ -40005,7 +40216,8 @@
           "text": "From side projects to Fortune 500 deployments: Railway's unlikely corporate expansion"
         }
       ],
-      "originalSummary": "Railway , a San Francisco-based cloud platform that has quietly amassed two million developers without spending a dollar on marketing, announced Thursday that it raised $100 million in a Series B funding round, as surging demand for artificial intelligence applications exposes the limitations of legacy cloud infrastructure. TQ Ventures led the round, with participation from FPV"
+      "originalSummary": "Railway , a San Francisco-based cloud platform that has quietly amassed two million developers without spending a dollar on marketing, announced Thursday that it raised $100 million in a Series B funding round, as surging demand for artificial intelligence applications exposes the limitations of legacy cloud infrastructure. TQ Ventures led the round, with participation from FPV",
+      "id": "7f910271"
     },
     {
       "title": "21 世纪十部最棒的科幻电影大盘点 你都全看过没？_新浪游戏_手机新浪网",
@@ -40101,7 +40313,8 @@
       "originGroup": "科技评论与专栏",
       "category": "culture",
       "categoryLabel": "影视与文化",
-      "publishedAt": "2026-12-02T15:40:17.904485+00:00"
+      "publishedAt": "2026-12-02T15:40:17.904485+00:00",
+      "id": "e342ccd5"
     },
     {
       "title": "Itch.io 正在举办“新游戏、演示和更多节日”，尽管名字很无聊，但听起来它可能是 Steam Next Fest 的盛大替代品",
@@ -40165,7 +40378,8 @@
           "text": "In any case, overall it does seem like it should be a nice alternative to Steam Next Fest, one with hopefully some juicy indie goodness. It does also appear to be part of a broader push to curate more on the site, given that the first itch.io showcase aired over the weekend highlighting almost two hours worth of games. Though, I do consider that to be a bit of a problem too; itch.io have a bit of a tendency to prioritise highlighting as much as possible without thinking about the knock on effect of other games, a fear I do have for their festival too. I'll cut them some slack because I know how tiny a team it is, and it's fine for projects like this to be a work in progre"
         }
       ],
-      "originalSummary": "Just this week, Valve announced that they are cancelling the February 2027 edition of Steam Next Fest . They put it down to there being a recent \"substantial increase\" in game submissions, meanwhile failing to mention how there have been almost three times as many games released with AI disclosures in 2026 compared to 2025. That might be your problem, Valve! A number of indie d"
+      "originalSummary": "Just this week, Valve announced that they are cancelling the February 2027 edition of Steam Next Fest . They put it down to there being a recent \"substantial increase\" in game submissions, meanwhile failing to mention how there have been almost three times as many games released with AI disclosures in 2026 compared to 2025. That might be your problem, Valve! A number of indie d",
+      "id": "a20c635a"
     },
     {
       "title": "红杉资本、Index Ventures 和 Bessemer 投资 Ora，押注 7500 万美元让网络为 AI 智能体做好准备",
@@ -40266,7 +40480,8 @@
       "originGroup": "科技评论与专栏",
       "category": "business",
       "categoryLabel": "商业与产业",
-      "publishedAt": "2026-12-02T15:40:39.027255+00:00"
+      "publishedAt": "2026-12-02T15:40:39.027255+00:00",
+      "id": "1badf84e"
     },
     {
       "title": "Claude Code 每月费用高达 200 美元。 Goose 免费做同样的事情。",
@@ -40274,12 +40489,6 @@
       "summary": "人工智能编码革命有一个问题：成本高昂。",
       "coverImage": "/global-news/data/media/5f670557007c2e8c.webp",
       "blocks": [
-        {
-          "type": "image",
-          "url": "/global-news/data/media/d75ce264d41bc33b.webp",
-          "text": "",
-          "origUrl": "https://venturebeat.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fjdtwqhzvc2n1%2F1U9H8GLIqoGqKpitVfgw3T%2Fba56292f99409eca709dac0b176ec245%2Fnuneybits_Vector_art_of_white_goose_silhouette_flying_through_c_8100d5a7-9e36-4ed6-a188-016470e1d0e1.webp%3Fw%3D1000%26q%3D100&w=3840&q=85"
-        },
         {
           "type": "p",
           "text": "人工智能编码革命有一个问题：成本高昂。"
@@ -40413,12 +40622,6 @@
       "origCoverImage": "https://images.ctfassets.net/jdtwqhzvc2n1/1U9H8GLIqoGqKpitVfgw3T/ba56292f99409eca709dac0b176ec245/nuneybits_Vector_art_of_white_goose_silhouette_flying_through_c_8100d5a7-9e36-4ed6-a188-016470e1d0e1.webp?w=1200&q=80",
       "originalBlocks": [
         {
-          "type": "image",
-          "url": "/global-news/data/media/d75ce264d41bc33b.webp",
-          "text": "",
-          "origUrl": "https://venturebeat.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fjdtwqhzvc2n1%2F1U9H8GLIqoGqKpitVfgw3T%2Fba56292f99409eca709dac0b176ec245%2Fnuneybits_Vector_art_of_white_goose_silhouette_flying_through_c_8100d5a7-9e36-4ed6-a188-016470e1d0e1.webp%3Fw%3D1000%26q%3D100&w=3840&q=85"
-        },
-        {
           "type": "p",
           "text": "The artificial intelligence coding revolution comes with a catch: it's expensive."
         },
@@ -40516,7 +40719,8 @@
           "text": "\"I use Ollama all the time on planes — it's a lot of fun!\" Sareen noted during a demonstration, highlighting how local models free developers from the constraints of internet connectivity."
         }
       ],
-      "originalSummary": "The artificial intelligence coding revolution comes with a catch: it's expensive. Claude Code , Anthropic's terminal-based AI agent that can write, debug, and deploy code autonomously, has captured the imagination of software developers worldwide. But its pricing — ranging from $20 to $200 per month depending on usage — has sparked a growing rebellion among the very programmers"
+      "originalSummary": "The artificial intelligence coding revolution comes with a catch: it's expensive. Claude Code , Anthropic's terminal-based AI agent that can write, debug, and deploy code autonomously, has captured the imagination of software developers worldwide. But its pricing — ranging from $20 to $200 per month depending on usage — has sparked a growing rebellion among the very programmers",
+      "id": "99a74fa8"
     },
     {
       "title": "为什么这部电影，是成年人最不敢二刷的科幻神作？",
@@ -40617,7 +40821,8 @@
       "originGroup": "科技评论与专栏",
       "category": "culture",
       "categoryLabel": "影视与文化",
-      "publishedAt": "2026-12-02T15:40:17.913485+00:00"
+      "publishedAt": "2026-12-02T15:40:17.913485+00:00",
+      "id": "f9a65a12"
     },
     {
       "title": "尽管 Rockstar 采取了盒装代码策略，但《GTA 6》仍然是继《塞尔达传说：王国之泪》之后美国最畅销的实体游戏",
@@ -40708,7 +40913,8 @@
           "text": "The split between digital and physical game sales has been under more scrutiny in recent months, largely due to Sony's decision to end the production of new PlayStation discs in January 2028 . Boycotts and internet backlash followed, but Sony seemingly isn't budging."
         }
       ],
-      "originalSummary": "The enormously popular and unfortunately disc-less GTA 6 continues to set records, this time by becoming the best-selling physical game of the year in the US. You might not need me to tell you that GTA 6 is a huge success because, well, it's almost inescapable right now - Take-Two announced the game made $3.79 billion by the end of its first full day , selling 32.5m before its "
+      "originalSummary": "The enormously popular and unfortunately disc-less GTA 6 continues to set records, this time by becoming the best-selling physical game of the year in the US. You might not need me to tell you that GTA 6 is a huge success because, well, it's almost inescapable right now - Take-Two announced the game made $3.79 billion by the end of its first full day , selling 32.5m before its ",
+      "id": "62f4ad1b"
     },
     {
       "title": "股权融资各轮资金用途全解析",
@@ -40819,7 +41025,8 @@
       "originGroup": "科技评论与专栏",
       "category": "business",
       "categoryLabel": "商业与产业",
-      "publishedAt": "2026-12-02T15:40:17.914485+00:00"
+      "publishedAt": "2026-12-02T15:40:17.914485+00:00",
+      "id": "0d2c9fe2"
     },
     {
       "title": "Simon Willison 实测：让大模型写代码生成矢量插图，比专用生图模型更实用",
@@ -41042,7 +41249,8 @@
           "text": "More recent articles"
         }
       ],
-      "originalSummary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you’re very likely to get a useful result, and you may even get one that’s aesthetically impressiv"
+      "originalSummary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you’re very likely to get a useful result, and you may even get one that’s aesthetically impressiv",
+      "id": "dd05f6b6"
     },
     {
       "title": "这 10 部科幻片，每一部都在挑战你的脑子",
@@ -41153,7 +41361,8 @@
       "originGroup": "科技评论与专栏",
       "category": "culture",
       "categoryLabel": "影视与文化",
-      "publishedAt": "2026-12-02T15:40:17.904485+00:00"
+      "publishedAt": "2026-12-02T15:40:17.904485+00:00",
+      "id": "f9c78c13"
     },
     {
       "title": "EA 终于让我们在明天“真实”地看到漫威的《钢铁侠》，距其首次宣布四年后",
@@ -41229,7 +41438,8 @@
           "text": "Last month, sweeping job cuts across EA's network of studios also impacted Motive . EA recently laid off around 400 workers and completely shut down BioWare , weeks after Saudi Arabia's Public Investment Fund, private equity company Affinity Partners and investment firm Silver Lake took the publisher private in a leveraged buyout worth $55bn ."
         }
       ],
-      "originalSummary": "Marvel's Iron Man is finally getting its first gameplay trailer tomorrow, EA has announced, four years after the superhero romp's initial reveal and weeks after unfinished footage from the game seemingly leaked online. \"Alright, let's do this. For real this time,\" the game's official social media handles wrote earlier today. A very brief teaser trailer then showed genius billio"
+      "originalSummary": "Marvel's Iron Man is finally getting its first gameplay trailer tomorrow, EA has announced, four years after the superhero romp's initial reveal and weeks after unfinished footage from the game seemingly leaked online. \"Alright, let's do this. For real this time,\" the game's official social media handles wrote earlier today. A very brief teaser trailer then showed genius billio",
+      "id": "1518f344"
     },
     {
       "title": "全球八大航运组织集体发声！",
@@ -41325,7 +41535,8 @@
       "originGroup": "科技评论与专栏",
       "category": "business",
       "categoryLabel": "商业与产业",
-      "publishedAt": "2026-12-02T15:40:17.912485+00:00"
+      "publishedAt": "2026-12-02T15:40:17.912485+00:00",
+      "id": "0e316be7"
     },
     {
       "title": "将单元测试从 XCTest 迁移到 Swift Testing 的经验总结",
@@ -41421,7 +41632,8 @@
       "originGroup": "科技评论与专栏",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-02T15:40:39.032258+00:00"
+      "publishedAt": "2026-12-02T15:40:39.032258+00:00",
+      "id": "7ec31000"
     },
     {
       "title": "《All of a Sudden》影评：激进的关怀与反资本主义，成就年度最佳影片之一 - SlashFilm",
@@ -41527,7 +41739,8 @@
       "originGroup": "科技评论与专栏",
       "category": "culture",
       "categoryLabel": "影视与文化",
-      "publishedAt": "2026-12-02T15:40:39.029258+00:00"
+      "publishedAt": "2026-12-02T15:40:39.029258+00:00",
+      "id": "e3d0db06"
     },
     {
       "title": "《腐烂国度 3》与 Xbox 分离后找到了新发行商，并于明年 3 月进入 PC 抢先体验",
@@ -41586,7 +41799,8 @@
       "category": "games",
       "categoryLabel": "游戏世界",
       "publishedAt": "2026-12-02T17:52:30+00:00",
-      "origCoverImage": "https://assetsio.gnwcdn.com/State-of-decay-3-jugg.png?width=690&quality=85&format=jpg&auto=webp"
+      "origCoverImage": "https://assetsio.gnwcdn.com/State-of-decay-3-jugg.png?width=690&quality=85&format=jpg&auto=webp",
+      "id": "80b27bc8"
     },
     {
       "title": "再见了 Cursor，AI 创业的草莽时代结束了",
@@ -41687,7 +41901,8 @@
       "originGroup": "科技评论与专栏",
       "category": "business",
       "categoryLabel": "商业与产业",
-      "publishedAt": "2026-12-02T15:40:17.917856+00:00"
+      "publishedAt": "2026-12-02T15:40:17.917856+00:00",
+      "id": "c247fd6a"
     },
     {
       "title": "2026 年 100 张最佳专辑",
@@ -41773,7 +41988,8 @@
       "originGroup": "科技评论与专栏",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-02T15:40:39.024633+00:00"
+      "publishedAt": "2026-12-02T15:40:39.024633+00:00",
+      "id": "3c8709d7"
     },
     {
       "title": "Rockstar 联合创始人兼前 GTA 首席编剧 Dan Houser 宣布推出另一款新的 3A 开放世界游戏，尽管他的第一款游戏尚未推出",
@@ -41827,7 +42043,8 @@
       "category": "games",
       "categoryLabel": "游戏世界",
       "publishedAt": "2026-12-02T17:32:20+00:00",
-      "origCoverImage": "https://assetsio.gnwcdn.com/sam-houser-rockstar-absurd-ventures.jpg?width=690&quality=85&format=jpg&auto=webp"
+      "origCoverImage": "https://assetsio.gnwcdn.com/sam-houser-rockstar-absurd-ventures.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "id": "5762194d"
     },
     {
       "title": "Uber 以模块化架构和流量隔离重构广告交易平台",
@@ -41918,7 +42135,8 @@
       "originGroup": "科技评论与专栏",
       "category": "business",
       "categoryLabel": "商业与产业",
-      "publishedAt": "2026-12-02T15:40:39.021633+00:00"
+      "publishedAt": "2026-12-02T15:40:39.021633+00:00",
+      "id": "4428faf8"
     },
     {
       "title": "刚刚，Claude 宣布推迟新模型训练，ChatGPT 也开始劝大家别卷了",
@@ -42034,7 +42252,8 @@
       "originGroup": "科技评论与专栏",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-02T15:40:17.918856+00:00"
+      "publishedAt": "2026-12-02T15:40:17.918856+00:00",
+      "id": "200589b4"
     },
     {
       "title": "GTA VI 中七个美丽的景点，从山间小道到动物园的下午时光",
@@ -42128,7 +42347,8 @@
       "category": "games",
       "categoryLabel": "游戏世界",
       "publishedAt": "2026-12-03T06:06:09.053365+00:00",
-      "origCoverImage": "https://i.guim.co.uk/img/media/e073b5dc68966a3a675901d0d0f068fb9f7c01d5/44_0_2326_1860/master/2326.jpg?width=700&quality=85&auto=format&fit=max&s=1d34d805228cc96e6cbcd586f4c2fe26"
+      "origCoverImage": "https://i.guim.co.uk/img/media/e073b5dc68966a3a675901d0d0f068fb9f7c01d5/44_0_2326_1860/master/2326.jpg?width=700&quality=85&auto=format&fit=max&s=1d34d805228cc96e6cbcd586f4c2fe26",
+      "id": "b2b5c2ca"
     },
     {
       "title": "硅谷刚跑出一个 140 亿独角兽，腾讯字节就把它做成了免费功能",
@@ -42239,7 +42459,8 @@
       "originGroup": "科技评论与专栏",
       "category": "business",
       "categoryLabel": "商业与产业",
-      "publishedAt": "2026-12-02T15:40:17.921855+00:00"
+      "publishedAt": "2026-12-02T15:40:17.921855+00:00",
+      "id": "7a308d14"
     },
     {
       "title": "联合国是为多极世界而建立的",
@@ -42355,7 +42576,8 @@
       "originGroup": "科技评论与专栏",
       "category": "ai",
       "categoryLabel": "AI 与科技",
-      "publishedAt": "2026-12-02T15:40:39.026752+00:00"
+      "publishedAt": "2026-12-02T15:40:39.026752+00:00",
+      "id": "dd68e9e7"
     },
     {
       "title": "Lenny｜Simon Willison：编程问题已解决时，现在我们该做什么？",
@@ -42471,7 +42693,8 @@
       "originGroup": "科技评论与专栏",
       "category": "games",
       "categoryLabel": "游戏世界",
-      "publishedAt": "2026-12-02T15:40:17.916856+00:00"
+      "publishedAt": "2026-12-02T15:40:17.916856+00:00",
+      "id": "6079acbf"
     },
     {
       "title": "Motional 在拉斯维加斯推出完全无人驾驶服务",
@@ -42552,7 +42775,8 @@
       "originGroup": "科技评论与专栏",
       "category": "business",
       "categoryLabel": "商业与产业",
-      "publishedAt": "2026-12-02T15:40:39.028258+00:00"
+      "publishedAt": "2026-12-02T15:40:39.028258+00:00",
+      "id": "d4067a58"
     }
   ]
 }
