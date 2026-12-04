@@ -1,0 +1,25 @@
+{
+  "title": "AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型",
+  "source": "AI 前线 / InfoQ 中文",
+  "publishedAt": "2026-12-04T00:00:00Z",
+  "url": "https://www.infoq.cn/article/keBc1W1jA3yC3lf48Zt2",
+  "paragraphs": [
+    "AWS Lambda 新增 GPU 支持，允许函数在 G 系列 EC2 实例（G4dn 至 G6e）上以容器镜像方式运行，复用现有事件源与托管实例架构。定价为 EC2 按需费率加 9.75% 管理费，叠加标准请求费用。",
+    "支持 OCI 镜像部署，自动处理 GPU 驱动、CUDA 版本与实例调度，免集群运维；托管实例现完整覆盖 GPU 场景；实例选择策略优先最新代、容量不足时自动降级。",
+    "亚马逊云科技为 AWS Lambda 增加了 GPU 支持 ：在 Lambda 托管实例 上运行的事件函数现在可以运行在 EC2 G 系列实例（上线时包括 G4dn、G5、G6、G6f、Gr6、Gr6f 和 G6e）上，以容器镜像形式部署，并可由与其他函数相同的事件源触发。该功能已经在同时提供托管实例和 G 系列实例的商业区域全面开放。其定价为 EC2 按需费率加上 9.75% 的管理费，以及每百万次请求 0.20 美元的标准费用。",
+    "正如 InfoQ 去年 12 月报道 的那样，托管实例允许函数在客户选择并支付费用的 EC2 资源上运行，由 Lambda 负责资源配置、补丁更新和弹性扩展，而且多个调用可共享一个执行环境。在当时的首发版本中，该服务尚不支持 GPU。亚马逊云科技高级解决方案架构师 Daniel Abib 描述了这次变更对运营商的影响：",
+    "你构建一个 OCI 镜像，将函数指向该镜像，然后让 Lambda 负责资源配置、弹性扩展和事件集成。无需协调 GPU 驱动程序、CUDA 版本或 AMI，也无需管理集群或设备插件。",
+    "资源提供商会列出允许的实例类型、VPC 以及 vCPU 上限；Lambda 会优先选择具备可用容量的最新一代实例，当最新一代实例不足时，则回退到较旧的实例：",
+    "\"InstanceRequirements\" : { \"AllowedInstanceTypes\" : [ \"g5.2xlarge\" , \"g6.2xlarge\" , \"g6e.2xlarge\" ] }, \"CapacityProviderScalingConfig\" : { \"ScalingMode\" : \"Auto\" , \"MaxVCpuCount\" : 96 } 复制代码",
+    "该函数通过一个新增的 AcceleratorConfig 块声明其 GPU 内存。该配置块与内存、超时、存储以及按环境设置的并发数并列在一起：",
+    "\"MemorySize\" : 16384 , \"Timeout\" : 900 , \"EphemeralStorage\" : { \"Size\" : 32768 }, \"Environment\" : { \"Variables\" : { \"MODEL_ID\" : \"Qwen/Qwen2.5-1.5B-Instruct\" } }, \"CapacityProviderConfig\" : { \"LambdaManagedInstancesCapacityProviderConfig\" : { \"CapacityProviderArn\" : \"arn:aws:lambda:us-east-2:111122223333:capacity-provider:lmi-gpu-cp\" , \"ExecutionEnvironmentMemoryGiBPerVCpu\" : 4 , \"PerExecutionEnvironmentMaxConcurrency\" : 4 } }, \"AcceleratorConfig\" : { \"AcceleratorMemorySize\" : 16 } 复制代码",
+    "同一环境中的并发调用共享 GPU 内存中模型的同一副本，每个环境最多支持 48 个，其扩展性取决于 GPU 利用率、CPU 利用率和并发度。发布新版本时，系统会配置环境、下载权重，并在首个事件到达前预热引擎； Seekable OCI 延迟加载技术可以将环境启动时间缩短多达 70%。",
+    "亚马逊云科技提供了五种 GPU 基础镜像 ：仅 CUDA、CuPy、PyTorch、vLLM 和 SGLang。两个推理服务器无需编写任何处理程序代码；通过 MODEL_ID 变量指向 Hugging Face 或 ModelScope 存储库、S3 前缀或本地路径，模型切换只需修改配置并发布新版本即可：",
+    "aws lambda update- function - configuration \\ -- function - name my - gpu - function \\ --environment 'Variables ={MODEL_ID=s3: //amzn-s3-demo-bucket/models/Qwen2.5-1.5B-Instruct/,VLLM_LOAD_FORMAT=runai_streamer}' 复制代码",
+    "发布公告中说明了具体的限制：容器镜像大小上限为 32 GB，临时存储空间为 32 GB，内存为 2 至 32 GB，加速器内存为 3 至 48 GB，每个容量提供者支持 15000 个 vCPU，异步调用和事件源映射调用的超时时间最长为 90 分钟。Abib 用一句话划清了与竞争对手的界限：那些隐藏了相同工作负载的无服务器 GPU 服务“通常位于你的 AWS 环境之外，缺少原生的事件源、身份验证或网络连接能力”。",
+    "不到一天，首批实测报告便出炉了。来自 Classmethod 的 Akaike 曾在去年 12 月修正过一场技术会议演讲——当时他发现该服务不支持任何 G 系列实例。这次他 逐一测试了 us-east-1 区域内的所有加速实例类型 ，发现 81 个实例中有 37 个被接受，且均为 G 系列；P 系列、G7、Inferentia、Trainium 以及基于 Graviton 的 g5g 均被拒绝，zip 压缩包同样被拒。在 L4 上运行的 PyTorch 基准测试，速度比在该实例的 CPU 上快约 66 倍。不过，Terraform 和 Cloud Control 提供商目前均尚未支持 AcceleratorConfig，而且新账户的 GPU vCPU 配额为零：“如果你使用 g6.xlarge（4 个 vCPU）并配置了默认的三个实例，就需要 12 个 vCPU 的配额。” 名为 sasidhar-aws 的用户于 11 月 16 日提交的一个 Terraform 提供程序问题 及拉取请求，连同他的另一份拉取请求，目前仍处于未解决状态。",
+    "另一项测试是由一位名为 xbill 的 AWS 社区建设者开展的：他通过 vLLM 镜像，在单台 g6.2xlarge 实例上运行 Gemma 4 E2B 。该镜像大小为 9 GB，其中集成了谷歌的 4 位量化感知训练（QAT）权重以及一个投机解码草稿模型（speculative-decoding drafter）。该环境成功处理了全部 48 个并发请求，417 次调用全部成功，单个请求的处理速度约为每秒 130 个 token，48 个并发请求时的处理速度在 3400 至 3600 个 token 之间。瓶颈在于处理流程而非 GPU：从发布到版本生效耗时 484 秒；Docker 镜像索引在以单平台清单形式推送前一直被 Lambda 拒绝；处理程序返回的是完整响应，因此无法测量“首 token 延迟”。他的结论严格限定在这一范围内：",
+    "对于事件、队列或其他 AWS 服务背后的模型而言，Lambda GPU 函数是更简便的选择：一个镜像、一个函数，而 Lambda 负责保持服务器运行并路由请求。在需要与少量用户实时聊天时，可以保留草稿模型；而在处理大量批处理负载时，则可以在发布时将其去掉。"
+  ],
+  "isExcerpt": true
+}

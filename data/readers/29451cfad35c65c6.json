@@ -1,0 +1,19 @@
+{
+  "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+  "source": "OpenAI",
+  "publishedAt": "2026-12-02T00:00:00Z",
+  "url": "https://openai.com/business/customer-stories/godaddy",
+  "paragraphs": [
+    "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+    "GoDaddy helps millions of entrepreneurs build and grow their businesses, from securing a domain and establishing a web presence to accepting payments. To protect those businesses, GoDaddy has built an AI-assisted penetration-testing platform powered by OpenAI Daybreak. The platform automates security testing for every new product or major enhancement, making testing part of product delivery.",
+    "GoDaddy relies on Daybreak Blue and Red for different parts of its security workflow. Daybreak Blue assists developers with code review and vulnerability triage, identifying potential security issues and assessing which need attention. Daybreak Red enables security teams to test for weaknesses from an attacker’s perspective. Together, they give GoDaddy a fuller view of security risks, from weaknesses in its code to the ways attackers could exploit them.",
+    "GoDaddy engineers are producing code and releasing products at a pace that security teams cannot match through manual effort alone. In response, the company is using AI to assess security from the earliest stages of product development. Reviewing designs and potential threats as systems take shape allows engineering teams to address risks while they build. For GoDaddy, the goal is to sustain delivery speed without allowing security risks to grow alongside it.",
+    "GoDaddy puts this approach into practice through its penetration-testing platform, which automates security checks as its teams introduce new products and major enhancements. It sits within a broader AI-assisted security workflow that spans system design, threat modeling, and code review.",
+    "GoDaddy’s teams determine where automation can act and which decisions require human judgment. Geethakumar says teams must weigh the consequences of an action, whether it can be reversed, and its potential impact on customers.",
+    "GoDaddy is also working to extend its AI-assisted security capabilities to legacy systems. These older systems remain critical to the business, but unresolved vulnerabilities can build up over time. Identifying and addressing those weaknesses is essential to protecting the infrastructure GoDaddy and its customers rely on.",
+    "For GoDaddy, this also means extending the work beyond code to the networks, systems, and products that make up the business. These systems depend on one another, so a compromise in one can affect others connected to it. Understanding those dependencies gives GoDaddy’s security teams a clearer view of how an attack could spread and which systems and customers could be affected.",
+    "Product updates, practical guides, upcoming events, and more.",
+    "By subscribing, you agree to receive emails from OpenAI. You can unsubscribe at any time. Read our Privacy Policy<!-- -->⁠ ."
+  ],
+  "isExcerpt": true
+}

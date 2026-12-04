@@ -1,0 +1,193 @@
+{
+  "updatedAt": "2026-12-04T12:45:37.076912Z",
+  "items": [
+    {
+      "title": "Claude Code 被曝其“不再询问”功能会泄露密钥",
+      "summary": "智能体安全厂商 Apiiro 发现，Claude Code 会将密钥存至开发者本地文件以实现“不再询问”功能，导致密钥泄露至公共代码仓库。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/OequZ00OwqBQwNlcaJgz",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "score": 29.36,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/5d8a0f2ff32b17aa.json"
+    },
+    {
+      "title": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
+      "summary": "谷歌推出托管服务 Agent Compute Engine，可在隔离微虚拟机里运行 AI 智能体，支持检查点，能够挂起、恢复执行环境。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "score": 25.36,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/246582ba961bd094.json"
+    },
+    {
+      "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
+      "summary": "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514932.html",
+      "publishedAt": "2026-12-04T14:17:48Z",
+      "score": 24.0,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/2ecc3555a539c0af.json"
+    },
+    {
+      "title": "Agoda 借助模块化架构将 API 代码评审时长缩短 64%",
+      "summary": "Agoda 在其预订后 API 中引入模块化单体框架，无需重写现有服务，即可降低代码耦合、明确领域边界。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/tUCLKSBhEe0g6vxGgbOp",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "score": 23.36,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/6b4c71234b7080d3.json"
+    },
+    {
+      "title": "AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型",
+      "summary": "AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/keBc1W1jA3yC3lf48Zt2",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "score": 23.36,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/f790138fa5bdf6c8.json"
+    },
+    {
+      "title": "早咖啡 Day 4｜直击 re:Invent 2026，AI 正在重塑底层技术",
+      "summary": "聚焦亚马逊云科技 re:Invent 2026 Technical Innovations Keynote，直击芯片量化、数据中心建设、云存储与 Agent 安全等底层技术新突破，解读 AI 时代工程创新的新趋势，感受中国品牌的国际化风采与全球开发者的创新热情。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/JDTj4iFwxifPf4rLXsbG",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "score": 23.36,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/ae66cc7ff11d0d0b.json"
+    },
+    {
+      "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+      "summary": "",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "score": 22.16,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/105fe250e849ac20.json"
+    },
+    {
+      "title": "Agent 能不能真正用到机器人上？杭擎智能探索总结",
+      "summary": "未来有可能借助大模型写代码的能力，让机器人自己“编程”，这件事已经有人在做了。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/gR8h8g0pDgycSMZLE4MJ",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "score": 22.16,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/1eecf32cb276c189.json"
+    },
+    {
+      "title": "撕碎算力封锁！深度实测MiniMax M4：3T开源旗舰硬刚硅谷",
+      "summary": "终于放大招了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515034.html",
+      "publishedAt": "2026-12-04T16:56:51Z",
+      "score": 22.0,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/6302cdcff7f902f9.json"
+    },
+    {
+      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+      "summary": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514926.html",
+      "publishedAt": "2026-12-04T11:57:24Z",
+      "score": 21.96,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/df791f5568cdf12a.json"
+    },
+    {
+      "title": "开题报告技术路线图与系统架构图 Mermaid 实战模板大全（可直接复制）-腾讯云开发者社区-腾讯云",
+      "summary": "Mermaid代码替代Word/PPT手绘图表，支持开题报告、论文和RFC文档，提供5套可复制模板：技术路线图、实验对比流程、系统架构、时序图和甘特图，含4个常见语法排雷技巧，可导出SVG高清图并附开源仓库。",
+      "source": "腾讯云开发者社区 · 软件架构",
+      "url": "https://developer.cloud.tencent.com/article/2801874",
+      "publishedAt": "2026-12-04T11:32:10Z",
+      "score": 21.94,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/ecc746b5aabc17d6.json"
+    },
+    {
+      "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+      "summary": "许华哲创业最新交卷",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514914.html",
+      "publishedAt": "2026-12-04T11:23:36Z",
+      "score": 21.93,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/10476ed510f2676f.json"
+    },
+    {
+      "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+      "summary": "让认知与“感知行动”高效协作",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514888.html",
+      "publishedAt": "2026-12-04T09:39:44Z",
+      "score": 21.85,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/12278f0f23cdd52d.json"
+    },
+    {
+      "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+      "summary": "",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514860.html",
+      "publishedAt": "2026-12-03T21:41:53Z",
+      "score": 21.25,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/bdcbd095fab7880c.json"
+    },
+    {
+      "title": "小鹏用世界模型搭建了一座虚拟城市：有时空记忆",
+      "summary": "小鹏图灵世界模型完成重要升级",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514773.html",
+      "publishedAt": "2026-12-03T20:28:22Z",
+      "score": 21.19,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/1b47f2e1eecc16f9.json"
+    },
+    {
+      "title": "The demand for frontier intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "publishedAt": "2026-12-02T20:00:00Z",
+      "score": 26.96,
+      "language": "en",
+      "track": "regular",
+      "readerFile": "./data/readers/b29cd02dde08de01.json"
+    },
+    {
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "score": 21.96,
+      "language": "en",
+      "track": "regular",
+      "readerFile": "./data/readers/29451cfad35c65c6.json"
+    }
+  ],
+  "background": "./assets/backgrounds/paper-signal.png"
+}

@@ -1,0 +1,25 @@
+{
+  "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+  "source": "量子位",
+  "publishedAt": "2026-12-04T09:39:44Z",
+  "url": "https://www.qbitai.com/2026/12/514888.html",
+  "paragraphs": [
+    "让具身智能体（智能机器人）在开放环境中围绕外部任务与内在需求连续自主运行，需要兼顾持续感知、认知能力、响应速度与计算成本。",
+    "为此，腾讯Robotics X、福田实验室与混元团队联合发布 Hy-Embodied-Apexio-1.0 （简称Apexio，即Always-on Perceptual Embodied X-agent for Interactive Operations）。",
+    "系统在长程任务中保持高成功率的同时显著降低了认知成本，扩展机器人与人类操作预训练数据，也进一步提升了操作表现。",
+    "△Hy-Embodied-Apexio-1.0的分层具身架构总览。目标由上而下委派，需求由下而上提出；认知层、感知行动层与底层执行层在不同时间尺度上协同运作。",
+    "项目主页：https://tairos.tencent.com/openSourceModels/hy-embodied-apexio-1.0 代码：https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0 模型：https://huggingface.co/collections/tencent/hy-embodied-apexio-10",
+    "这些目标既包括来自用户任务的外在目标（Extrinsic Goals），也包括面向自身安全、能耗管理与探索学习的内在目标（Intrinsic Goals）。",
+    "目标决定行动方向。机器人通过外部感受（Exteroception）、本体感受（Proprioception）与内部感受（Interoception）持续获取环境与自身状态，并根据执行反馈动态调整行动策略、推进目标实现。",
+    "它以高频闭环持续完成感知、行动与后果预测，据此识别环境变化与执行异常，并生成事件触发信号；更低层的执行层（Execution）承担高频肢体控制与物理反馈。",
+    "受《思考，快与慢》（Thinking, Fast and Slow）[1] 启发，结合视觉感知与推理规划的特点，认知层划分为两类互补能力：",
+    "Router负责按需分配认知算力。这一设计遵循资源理性（resource rationality）的思路，在有限算力下兼顾决策收益与计算成本 [2]：常规、可直接执行的请求直达Sys1，复杂或意外情况再交由Sys2深入规划，避免无差别调用高成本推理。",
+    "△功能架构与跨层信息流。Router将Trigger信息分流至Sys1与Sys2；Sys1将目标锚定为缓存目标表征（Goal Tokens）供动作层复用；PerAction持续感知、行动与预测，经 Event Trigger将携带当前多模态上下文的事件信号按需上报至Router。",
+    "△按需处理与PerAction自闭环。新的目标或需求经Router分流：常规请求直达Sys1，复杂请求先由Sys2规划；PerAction在现场符合预期时自闭环执行，出现偏差或子目标接近完成时再回传Router。",
+    "Router统一承接内外请求，按需引入慢思考。无论是来自用户的外部指令，还是PerAction在运行中监测并上报的事件信号，都进入同一条分层协作主线。",
+    "当前Router基于独立VLM模型对任务难度进行分类，未来可作为Cognition-Sys1的一部分，通过端到端训练学习路由策略。",
+    "△Hy-Embodied-Apexio-1.0模型实现。认知层按需运行并缓存场景锚定的目标表征；常驻 PerAction在同一混合Transformer（MoT）主干内统一组织感知、行动与预测三个专家，事件信号经Event Trigger上报至Router。",
+    "在具体模型实现上，慢思考Cognition-Sys2采用 GPT6-Astra 承担低频深度推理与子目标规划；快思考Cognition-Sys1采用4B的具身视觉语言模型 HY-Embodied-0.5 ，将指令与多视角画面编码为32个场景锚定的缓存目标表征（Cached Goal Tokens）。"
+  ],
+  "isExcerpt": true
+}

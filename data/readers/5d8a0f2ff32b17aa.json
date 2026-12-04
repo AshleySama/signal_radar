@@ -1,0 +1,23 @@
+{
+  "title": "Claude Code 被曝其“不再询问”功能会泄露密钥",
+  "source": "AI 前线 / InfoQ 中文",
+  "publishedAt": "2026-12-04T00:00:00Z",
+  "url": "https://www.infoq.cn/article/OequZ00OwqBQwNlcaJgz",
+  "paragraphs": [
+    "智能体安全厂商 Apiiro 发现，Claude Code 会将密钥存至开发者本地文件以实现“不再询问”功能，导致密钥泄露至公共代码仓库。",
+    "Claude Code 的 “Don’t Ask Again” 功能将命令审批规则连同嵌入的密钥写入本地 settings.local.json，该文件未被项目级 .gitignore 有效保护，导致大量凭证意外提交至公共仓库。Apiiro 在相关路径及 Git 历史中发现超 2200 个泄露密钥。",
+    "密钥泄露源于本地配置文件未纳入项目级 gitignore，仅依赖全局忽略规则；审批规则与敏感凭证耦合存储，违反最小权限设计原则；.claude 目录未被默认纳入仓库级忽略，跨环境同步时风险放大。",
+    "智能体安全厂商 Apiiro 发现，Claude Code 一直在公共代码仓库中暴露密钥 ，原因是为了实现 “Don’t Ask Again（不再询问）” 功能，它会把这些内容以某种方式存储在开发者机器上的本地文件中。Apiiro 在 claude/settings.local.json 文件中检出 1122 个密钥，另外还在 git 历史、被故意提交共享的 settings.json 以及存储在代码仓库中的智能体聊天记录里发现了 1160 个密钥。",
+    "问题出在 Claude Code 的命令审批机制上。当开发者回复 “Yes, and don’t ask again（是的，并且不要再询问）” 来批准一条 shell 命令时，Claude Code 会将其保存为永久权限规则，写入 .claude/settings.local.json 本地配置文件，而这个文件可能会在无意间包含嵌入的凭证、密码和 API 令牌。",
+    "当 Claude Code 在 git 仓库内创建该文件时，它会把这个文件加入开发者的全局 git ignore 清单中。这能覆盖常见场景，但存在例外：某个文件夹后来才加入仓库、另一台机器上的克隆副本或者某个已经被别人提交过的文件。该规则永远不会进入仓库的 .gitignore，因此不会跟随项目一起迁移保护文件。",
+    "研究人员发现，在某些情况下，Claude Code 甚至自己提交这个文件。总体来看，共有 63 个组织受到影响，暴露的密钥包括云 API 密钥、生产密码、访问令牌和 npm 令牌。像 gitleaks 和 TruffleHog 这样的通用密钥扫描工具未能标记出所有暴露的密钥，主要是因为密钥被内嵌在 Shell 命令文本当中。",
+    "这种“命令中夹带密码”模式会出现在智能体记录其所运行内容的任何地方：对话日志、记忆文件、交接备注；而针对常见密钥格式做匹配的扫描器全都检测不到。",
+    "研究人员还指出，Claude Code 管理密钥的方式本身就是一个安全缺口：对恶意软件来说，“它就是一份清单，标明开发者能到达哪些系统，以及打开这些系统的密码，而且只需一次文件检索就能拿到”，并且在每个项目里的路径都相同。",
+    "Apiiro 的发现随后得到 GitGuardian 的印证。 GitGuardian 在 Claude Code 公共 GitHub 仓库的 .claude/settings.local.json 文件中发现了 31088 个密钥 ，其中 5343 个在检测时仍然有效；此外还在 Docker Hub 镜像中发现了另外 613 个。GitGuardian 此前曾警告：“ Cursor、Claude Code 和 GitHub Copilot 会把凭证散落在配置文件、日志和 shell 历史记录中 ”。",
+    "Reddit 用户 T_Thriller_T 在评论这件事时提到 ：“早就有人说过， AI 厂商正在忽视基本的网络安全原则 ”。",
+    "我已经完全不再把 AI 文件加入到项目仓库中了。也就是不加 settings、CLAUDE.md、AGENTS.md 或任何其他文件。我甚至关闭了 Claude 的记忆功能。现在我通过 MCP 搭建独立的记忆/任务/文档服务，很好地解决了这类文档带来的安全问题。",
+    "Apiiro 给出的最低限度处置方案：使用 git rm --cached .claude/settings.local.json 取消跟踪该 json 文件，并将其加入仓库的 .gitignore ；同时轮换在该文件里出现过的每一个凭证。稳妥起见，研究人员还建议检查该文件，删除任何包含密钥的规则，避免直接在命令中输入密钥，改用环境变量引用它们。",
+    "查看英文原文： https://www.infoq.com/news/2026/11/claude-code-leaking-secrets/"
+  ],
+  "isExcerpt": true
+}

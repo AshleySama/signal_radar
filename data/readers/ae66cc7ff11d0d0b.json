@@ -1,0 +1,15 @@
+{
+  "title": "早咖啡 Day 4｜直击 re:Invent 2026，AI 正在重塑底层技术",
+  "source": "AI 前线 / InfoQ 中文",
+  "publishedAt": "2026-12-04T00:00:00Z",
+  "url": "https://www.infoq.cn/article/JDTj4iFwxifPf4rLXsbG",
+  "paragraphs": [
+    "聚焦亚马逊云科技 re:Invent 2026 Technical Innovations Keynote，直击芯片量化、数据中心建设、云存储与 Agent 安全等底层技术新突破，解读 AI 时代工程创新的新趋势，感受中国品牌的国际化风采与全球开发者的创新热情。",
+    "re:Invent 2026 进入第四天，Technical Innovations Keynote 将视角深入 AI 时代的底层技术创新。从芯片架构、数据中心建设到云存储与安全防护，如何通过持续的工程创新，让 AI 运行得更高效、更经济、更安全，成为本场演讲关注的核心议题。",
+    "🚀 底层技术再迎突破！Amazon Trainium 4 引入 CPTC 量化技术，4-bit 有效精度达到 98%；亚马逊云科技将软件工程理念引入数据中心建设，交付周期从约 30 个月缩短至约 12 个月；Amazon EBS 推出 Adaptive Volumes，让用户按照实际使用的存储容量付费。",
+    "🔥 AI 效率与安全迎来新思路！Amazon Bedrock Guardrails 新增安全检测能力，在 Agent 行动前识别潜在风险；从 Token 到 Task，亚马逊云科技提出新的 AI 效率与成本衡量方式，将关注点转向成功完成一项任务所需的整体时间与成本。",
+    "走出 Keynote 会场，包括霸王茶姬在内的六家中国企业亮相大中华区展台，向全球参会者展示中国品牌的创新实力与国际化探索。开放式技术课堂、宛如机场的创意行业展区，以及身穿金色战袍的开发者们，也展现出 re:Invent 开放、多元、充满活力的一面。",
+    "☕ 四天，四杯早咖啡！我们见证了前沿技术的突破，也记录了全球开发者的热情与创造力。感谢一路相伴，本次《早咖啡》迎来收官，但对技术创新的探索仍在继续。更多大会精彩内容与深度洞察，敬请关注 InfoQ 后续报道！"
+  ],
+  "isExcerpt": true
+}
