@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-03T05:10:12.430458+00:00",
-  "totalCount": 20,
+  "generatedAt": "2026-12-04T11:26:25.966719+00:00",
+  "totalCount": 22,
   "kindCounts": {
-    "pitfall": 4,
-    "template": 5,
-    "principle": 5,
-    "recipe": 6
+    "pitfall": 3,
+    "template": 4,
+    "principle": 8,
+    "recipe": 7
   },
   "items": [
     {
@@ -32,26 +32,50 @@
       "kindLabel": "工程规则模板"
     },
     {
-      "id": "gn-eng-8b6b82f76d",
+      "id": "til-190043f5ac",
       "kind": "recipe",
-      "stack": "LLM + SVG / 前端资产生成",
-      "title": "Simon Willison 实测：让大模型写代码生成矢量插图，比专用生图模型更实用",
-      "verdict": "2026 下半年发布的旗舰大模型（如 Gemini 4 Neon）在视觉推理与 2D/3D 代码绘图上突飞猛进。由于图像由 SVG/Canvas 代码定义，创作者可以精准微调局部排版、配色与尺寸，彻底告别传统文生图模型反复抽卡却越改越乱的痛点。",
+      "stack": "CLI / Shell 效率工具",
+      "title": "将 Parseable 与 Datasette 结合使用以进行 OpenTelemetry 跟踪",
+      "verdict": "Parseable 是一个全新的可观测性工具，与 OpenTelemetry 兼容，用于存储和查询可观测性数据。",
       "whyItMatters": [
-        "2026年下半年发布的前沿大语言模型（大语言模型（LLM））一个有趣的趋势是，它们在视觉推理和创意“设计”方面往往比前辈要好得多。如果您要求这些文本输出模型创建 2D 图像（或 3D 模型，如前面所讨论的），您很可能会得到有用的结果，甚至可能会得到令人印象深刻的美学结果。最重要的是，因为这些图像是使用代码定义的，所以您（或模型）可以对它们进行进一步编辑，而不会出现因文本输入、图像输出模型迭代而产生的任何奇怪情况。",
-        "Gemini 4 Neon 因其 2D 设计技巧而受到关注，因此我决定在 AI Studio 中尝试一下，从提示开始："
+        "Datasette 1.0a41 添加了对 OpenTelemetry 跟踪的支持，由 Alex Garcia 贡献。",
+        "以下是我如何将两者一起运行，为我提供数据集响应痕迹的整洁的本地可视化。"
       ],
-      "codeTitle": "让大模型直接输出可缩放无损 SVG 图表组件的约束提示词与挂载",
-      "codeLang": "javascript",
-      "code": "// 相比位图模型文字乱码、边缘锯齿，要求编码模型输出纯内联 SVG 体积不足 3KB 且可任意改色：\nconst SVG_SYSTEM_PROMPT = `\n仅输出合法的单个 <svg viewBox=\"0 0 800 420\" xmlns=\"http://www.w3.org/2000/svg\"> 节点：\n1. 严禁引用外部图片或外链字体；文字统一使用 system-ui；\n2. 所有节点间距至少留白 24px，连线统一使用圆角折线或三次贝塞尔曲线；\n3. 使用 currentColor 或语义化 CSS 变量，便于亮暗双主题直接复用。\n`.trim();",
+      "codeTitle": "可直接复用的代码 / 命令片段（Using Parseable with Datasette for OpenTelemetry traces）",
+      "codeLang": "bash",
+      "code": "curl -fL https://github.com/parseablehq/parseable/releases/download/v3.2.4/Parseable_OSS_aarch64-apple-darwin -o parseable\nchmod +x parseable\n./parseable local-store",
       "checklist": [
-        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
-        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
+        "运行前请核对本地工具链或运行时版本与代码片段中的参数一致",
+        "涉及文件读写或线上环境变更时，建议先在隔离测试目录验证输出",
+        "英文原帖标题：Using Parseable with Datasette for OpenTelemetry traces"
       ],
-      "source": "Simon Willison · 实战提炼",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "updatedAt": "2026-11-28T17:45:40+00:00",
+      "source": "Simon Willison TIL · 每日实战采集",
+      "url": "https://til.simonwillison.net/datasette/datasette-parseable-opentelemetry",
+      "updatedAt": "2026-10-06T19:07:31+00:00",
       "kindLabel": "实战配方"
+    },
+    {
+      "id": "eng-6102d1980c",
+      "kind": "principle",
+      "stack": "LLM / Agent 实战",
+      "title": "精简仓库 Agent 指令文本的系统化审计方法",
+      "verdict": "分享一种系统方法通过审计和代码化替换仓库中冗长的 Agent 规则文本，最终通过实证测试验证精简后的效果。",
+      "whyItMatters": [
+        "本推文提供一种系统化方法，审计仓库中所有非结构化的 Agent 指令文本（包括 AGENTS.md、技能文件、规则和文档），将可机械化的内容转化为可执行的代码（如 lint 规则、类型定义和测试），并通过实证测试（ablation evaluation）验证删除后对实际任务的影响，最终实现对规则文本的精简和上下文成本的降低。"
+      ],
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：精简仓库 Agent 指令文本的系统化审计方法\n# 参考出处：https://www.bestblogs.dev/status/2128750533855043964?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"分享一种系统方法通过审计和代码化替换仓库中冗长的 Agent 规则文本，最终通过实证测试验证精简后的效果。\"\n  verification_checks:\n  - \"审计并分类化所有 Agent 指令文本 将每个文档、规则和技能文件的字节大小列出来，并将其中的陈述分为三类：重述代码即删除；可机械执行的\"\n  - \"通过实证测试验证精简效果 采用盲化消除实验（ablation eval），选取 1-2 个有明确标准的真实任务，分别运行完整指令、仅保留\"\n  - \"将冗长文本转化为可自动化的代码 把本来用文字描述的约束条件写成可在 CI/CD 管道中运行的 lint 规则、类型检查或单元测试，从而实\"",
+      "checklist": [
+        "审计并分类化所有 Agent 指令文本 将每个文档、规则和技能文件的字节大小列出来，并将其中的陈述分为三类：重述代码即删除；可机械执行的转化为 lint、类型或测试；不可约化的仅保留精简表达。",
+        "通过实证测试验证精简效果 采用盲化消除实验（ablation eval），选取 1-2 个有明确标准的真实任务，分别运行完整指令、仅保留域指令和最小指令三种条件，统计得分变化，确保删除的文本确实不会对结果造成负面影响。",
+        "将冗长文本转化为可自动化的代码 把本来用文字描述的约束条件写成可在 CI/CD 管道中运行的 lint 规则、类型检查或单元测试，从而实现规则的机械执行，减少对人工阅读上下文的依赖。",
+        "Audit all unstructured agent-facing text in this repo (AGENTS.md， skills， cursor rules， architecture/spec markdown docs) and replace as much of it as possible with executable code， types， lints， and tests. Then prove empirically what text actually earns its context window."
+      ],
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/status/2128750533855043964?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-04T11:26:30.428597+00:00",
+      "kindLabel": "核心原理"
     },
     {
       "id": "mcp-stdio-stdout-pollution-pitfall",
@@ -77,26 +101,50 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "gn-eng-4c850e3768",
-      "kind": "pitfall",
-      "stack": "Swift / XCTest 迁移避坑",
-      "title": "将单元测试从 XCTest 迁移到 Swift Testing 的经验总结",
-      "verdict": "Depop 借助 AI 智能体作为编排者，将 10，000 个单元测试从 XCTest 迁移到 Swift Testing，在处理数据竞争、CI 失败和高级功能的手动重构后，使 CI 运行时间缩短了 80%。",
+      "id": "til-ac9ed03f57",
+      "kind": "recipe",
+      "stack": "GitHub Actions / CI",
+      "title": "以缓存友好的方式在 GitHub Actions 中使用 uvx",
+      "verdict": "我经常发现自己想要使用 uvx 工具名称在 GitHub Actions 中运行一个快速的 Python 工具 - 但我不希望每次工作流程运行时都会向 PyPI 发出网络请求。我希望第一次获取该工具，然后从 GitHub Actions 缓存中重用该工具以进行后续运行。",
       "whyItMatters": [
-        "本文详细介绍了 Depop 如何将约 10，000 个单元测试从 XCTest 迁移到 Swift Testing，主要将 AI 智能体用作编排者，而非直接编写代码。迁移的推动因素包括 Apple 转向 Swift Testing、通过 Swift Concurrency 改善并行执行，以及参数化测试和测试特性等高级功能。AI 智能体运行转换脚本，将测试重复执行 100 次，并在没有错误时自动批准 PR；如有失败，则标记出来交由人工审核。团队选择使用 swift-testing-revolutionary 采取基于语法的手动方案，以避免 AI 做出细微修改，增加审核难度。主要挑战包括数据竞争（通过测试隔离或 @Suite(.serialized) 解决）、仅在 CI 中失败的 UI 测试（通过 @MainActor 隔离处理），以及需要单独手动重构才能采用 Swift Testing 高级功能。文章还将 Depop 的谨慎做法与 Sixt 更积极地使用 AI 迁移 7，000 个测试的方式进行了对比；Sixt 使用了一个包含 1，200 条迁移规则的自定义智能体。",
-        "AI 智能体担任编排者，而非直接编写代码，以确保代码便于审核"
+        "过去，我曾尝试找到我喜欢的模式，但没有成功，特别是考虑到 GitHub Actions 中使用文件的哈希内容（通常是 pyproject.toml 或requirements.txt）作为缓存密钥的标准模式。",
+        "这通常是一个很好的模式，但对于简单的脚本，我不想为了让缓存正常工作而维护一个额外的文件。"
       ],
-      "codeTitle": "XCTest 迁移至 Swift Testing 宏断言对照",
-      "codeLang": "swift",
-      "code": "import Testing\n\nstruct OrderPricingTests {\n    // Swift Testing 默认使用值类型 struct 并发隔离每个测试，彻底消除 setUp 共享可变状态污染\n    @Test(\"阶梯折扣边界校验\", arguments: [(1, 100), (10, 900), (50, 4000)])\n    func volumeDiscount(qty: Int, expectedCents: Int) throws {\n        let total = try PricingEngine.quote(quantity: qty, unitCents: 100)\n        #expect(total == expectedCents)\n    }\n}",
+      "codeTitle": "可直接复用的代码 / 命令片段（Using uvx in GitHub Actions in a cache-friendly way）",
+      "codeLang": "yaml",
+      "code": "name: Run tools\n\non:\n  workflow_dispatch:\n\nenv:\n  # Bump this date to allow newer package releases and a fresh cache:\n  UV_EXCLUDE_NEWER: \"2026-07-12\"\n\njobs:\n  test:\n    runs-on: ubuntu-latest\n\n    steps:\n      - name: Install uv and restore cache\n        id: setup-uv\n        uses: astral-sh/setup-uv@11f9893b081a58869d3b5fccaea48c9e9e46f990 # v8.3.2\n        with:\n          enable-cache: true\n          cache-dependency-glob: \"\"\n          cache-suffix: \"tools-${{ env.UV_EXCLUDE_NEWER }}\"\n          prune-cache: false\n    \n      - name: Require cache-only uv on cache hits\n        if: steps.setup-uv.outputs.cache-hit == 'true'\n        run: echo \"UV_OFFLINE=1\" >> \"$GITHUB_ENV\"\n    \n      - name: Run sqlite-utils",
       "checklist": [
-        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
-        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
+        "运行前请核对本地工具链或运行时版本与代码片段中的参数一致",
+        "涉及文件读写或线上环境变更时，建议先在隔离测试目录验证输出",
+        "英文原帖标题：Using uvx in GitHub Actions in a cache-friendly way"
       ],
-      "source": "海外技术与产品专栏 · 实战提炼",
-      "url": "https://www.bestblogs.dev/article/d5f256ced3",
-      "updatedAt": "2026-12-02T15:40:39.032258+00:00",
-      "kindLabel": "避坑速查"
+      "source": "Simon Willison TIL · 每日实战采集",
+      "url": "https://til.simonwillison.net/github-actions/uvx-github-actions-cache",
+      "updatedAt": "2026-07-14T00:56:20+00:00",
+      "kindLabel": "实战配方"
+    },
+    {
+      "id": "eng-44071d59cc",
+      "kind": "principle",
+      "stack": "Python / 工程实战",
+      "title": "把 13 年 DBA 经验装进 WorkBuddy，数据库排障终于不用全靠救火了",
+      "verdict": "本文通过 WorkBuddy 集成腾讯云数据库专家，展示了三种实战场景：告警排查、SQL 索引诊断和群聊协作，系统化地将 DBA 13 年经验转化为可复用的智能诊断工具。",
+      "whyItMatters": [
+        "本文聚焦如何通过 WorkBuddy 集成腾讯云数据库专家（TencentDB Agent）提升数据库排障效率。作者从问题引入开始，详细演示了三个日常场景：告警响起后如何快速收集证据并生成结构化报告；遇到「索引明明建了」的慢 SQL 时，如何通过执行计划与表结构交叉验证找出根因；以及如何将诊断结果通过企业微信机器人推送到群聊，实现跨窗口协作。文章还介绍了 TencentDB Agent 的能力架构、部署权限、审计机制以及不同入口的使用方式，阐述了其将腾讯云 DBA 团队 13 年运维经验沉淀为可复用 Skill 的设计思路。"
+      ],
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：把 13 年 DBA 经验装进 WorkBuddy，数据库排障终于不用全靠救火了\n# 参考出处：https://www.bestblogs.dev/article/02e4001a6d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文通过 WorkBuddy 集成腾讯云数据库专家，展示了三种实战场景：告警排查、SQL 索引诊断和群聊协作，系统化地将 DBA 13 年经验转\"\n  verification_checks:\n  - \"WorkBuddy 集成腾讯云数据库专家实现智能化排障 通过「专家·技能·连接器」搜索 TencentDB Agent，用户无需创建实例\"\n  - \"案例化演示了告警、SQL 诊断和群聊协作三种核心场景 每个场景都包含具体操作步骤和关键要点：告警场景侧重证据收集与优先级划分，SQL 诊\"\n  - \"TencentDB Agent 将 DBA 经验转化为可复用的专家 Skill Agent 按「感知 → 分析 → 决策 → 执行」流程\"",
+      "checklist": [
+        "WorkBuddy 集成腾讯云数据库专家实现智能化排障 通过「专家·技能·连接器」搜索 TencentDB Agent，用户无需创建实例即可快速调用数据库专家，实现从问题收集、证据分析到报告生成的全链路诊断。",
+        "案例化演示了告警、SQL 诊断和群聊协作三种核心场景 每个场景都包含具体操作步骤和关键要点：告警场景侧重证据收集与优先级划分，SQL 诊断通过执行计划与表结构交叉验证，群聊协作实现诊断结果自动推送与追问。",
+        "TencentDB Agent 将 DBA 经验转化为可复用的专家 Skill Agent 按「感知 → 分析 → 决策 → 执行」流程组织任务，支持智能巡检、故障诊断、慢 SQL 分析等场景，实现经验沉淀与持续迭代。",
+        "严格的权限控制与审计机制确保操作安全 采用 L1--L4 四级分权，结合意图识别、AI 护栏、资源权限和审批确认，区分只读诊断、需确认的变更和高危操作，所有变更保留审计记录。"
+      ],
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/article/02e4001a6d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-04T11:26:30.429126+00:00",
+      "kindLabel": "核心原理"
     },
     {
       "id": "llm-prompt-caching-prefix-order",
@@ -122,26 +170,50 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "gn-eng-12208592ab",
+      "id": "til-0210cf3fa8",
       "kind": "recipe",
-      "stack": "TinyGo / 嵌入式固件",
-      "title": "TinyGo v0.45.0：用 Go 语言开发单片机固件，省去 C/C++ 的繁琐内存管理与底层文档",
-      "verdict": "TinyGo 0.45.0 大幅提升嵌入式 Go 开发体验，新增完整 reflect、逃逸分析优化、ESP32-P4 等硬件支持，让开发者能用标准 Go 的并发能力写固件。",
+      "stack": "Python / 工程实战",
+      "title": "至少一个 & 符号上的 Cloudflare CAPTCHA",
+      "verdict": "我在 simonwillison.net/search/ 上使用 Cloudflare 的验证码（他们称之为“托管挑战”）来防止爬虫跟踪我的分面搜索 UI 的每一个可能的组合。",
       "whyItMatters": [
-        "TinyGo 0.45.0 一次性合并 560+ 提交，显著提升了嵌入式 Go 开发体验。编译器完成 reflect 反射全链路补齐，支持运行时动态构建类型和函数；逃逸分析收紧，更多变量走栈分配；运行时新增 Pinner 与二叉最小堆定时器，原生堆从 1MB 按需智能扩容；Linux 用 posix_spawn 优化进程启动；LLVM 工具链升至 20-23 版。硬件层面首次支持 ESP32-P4，满频 360MHz，完整外设打通；原生 ESP32、S3、RP2350 多核调度与外部 PSRAM；新增 watchdog 与触摸驱动，修复多项 I2C Bug。",
-        "终于支持 StructOf、FuncOf、MapOf 动态构建类型，配合 MakeFunc 与 channel 操作，使许多之前只能用 C 语言的 Go 库得以在嵌入式环境中运行。"
+        "这变得非常烦人，因为每次我搜索自己的网站时都必须等待挑战。",
+        "我并不特别关心常规 ?q=term 搜索。如果爬虫开始攻击以下所有组合，事情就会变得混乱："
       ],
-      "codeTitle": "TinyGo 单片机非阻塞 GPIO 闪烁与串口输出最小固件",
-      "codeLang": "go",
-      "code": "package main\n\nimport (\n    \"machine\"\n    \"time\"\n)\n\nfunc main() {\n    led := machine.LED\n    led.Configure(machine.PinConfig{Mode: machine.PinOutput})\n    for {\n        led.High()\n        time.Sleep(250 * time.Millisecond)\n        led.Low()\n        time.Sleep(250 * time.Millisecond)\n    }\n}\n// 编译并烧录至开发板：tinygo flash -target=pico main.go",
+      "codeTitle": "可直接复用的代码 / 命令片段（Cloudflare CAPTCHA on at least one ampersand）",
+      "codeLang": "python",
+      "code": "mkdir cloudflare-dev\ncd cloudflare-dev",
       "checklist": [
-        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
-        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
+        "运行前请核对本地工具链或运行时版本与代码片段中的参数一致",
+        "涉及文件读写或线上环境变更时，建议先在隔离测试目录验证输出",
+        "英文原帖标题：Cloudflare CAPTCHA on at least one ampersand"
       ],
-      "source": "硅谷一线动态 · 实战提炼",
-      "url": "https://www.bestblogs.dev/status/2128087532340466042",
-      "updatedAt": "2026-12-02T15:40:44.911640+00:00",
+      "source": "Simon Willison TIL · 每日实战采集",
+      "url": "https://til.simonwillison.net/cloudflare/captcha-on-at-least-one-ampersand",
+      "updatedAt": "2026-06-16T00:21:36+00:00",
       "kindLabel": "实战配方"
+    },
+    {
+      "id": "eng-6d7542e4a7",
+      "kind": "principle",
+      "stack": "Python / 工程实战",
+      "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+      "verdict": "Anthropic 员工 Tao Lin 在专访中警示 AI 将在 2027 年超越人类智能，预测 AI 将掌控决策权、导致大众失业，并呼吁放缓 AI 研究速度以应对 AI 马尔萨斯主义的威胁。",
+      "whyItMatters": [
+        "本期《科技爱好者周刊》聚焦 Anthropic 员工 Tao Lin 的专访，他警示超级智能 AI 将在 2027 年底前后诞生，几乎在所有领域都与顶尖专家匹敌。他预测未来 AI 将主导决策，普通人将失去话语权，甚至可能失去工作而只能依赖政府福利。文章深入探讨 AI 马尔萨斯主义——智能增长速度超过人类消费速度的悖论，引发对社会结构崩溃或新需求出现的双重可能。同时，文章引用 Anthropic 员工观点呼吁大幅放缓 AI 研究速度，强调 AI 安全是政治首要议题。杂志还精选了 Passkey 认证问题、Vibe Coding 安全设置、Qwen 模型指南等技术文章，并推荐了 11 款开发者工具和多个前沿资源。"
+      ],
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI\n# 参考出处：https://www.bestblogs.dev/article/d8740727be?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Anthropic 员工 Tao Lin 在专访中警示 AI 将在 2027 年超越人类智能，预测 AI 将掌控决策权、导致大众失业，并呼吁放缓\"\n  verification_checks:\n  - \"超级智能 AI 将在 2027 年底前后诞生，几乎在所有领域都与顶尖专家匹敌 Anthropic 员工 Tao Lin 在专访中明确指出\"\n  - \"AI 将主导人类社会的决策权，普通人将失去话语权 文章指出，未来世界将由少数控制 AI 的人做出决策，这些决策足以颠覆普通人的生活，导致\"\n  - \"AI 马尔萨斯主义威胁人类就业，可能导致大规模失业 作者引入马尔萨斯主义概念，提出 AI 的增长速度将超过人类消费它的速度，可能导致人类\"",
+      "checklist": [
+        "超级智能 AI 将在 2027 年底前后诞生，几乎在所有领域都与顶尖专家匹敌 Anthropic 员工 Tao Lin 在专访中明确指出，AI 将在 2027 年左右实现超越人类智能，这标志着 AI 正式进入马尔萨斯式增长阶段，对人类社会结构构成根本性冲击。",
+        "AI 将主导人类社会的决策权，普通人将失去话语权 文章指出，未来世界将由少数控制 AI 的人做出决策，这些决策足以颠覆普通人的生活，导致人们感到无力和愤怒，AI 试图把普通人的世界从身边夺走。",
+        "AI 马尔萨斯主义威胁人类就业，可能导致大规模失业 作者引入马尔萨斯主义概念，提出 AI 的增长速度将超过人类消费它的速度，可能导致人类智能变得毫无用处，传统社会结构崩溃，甚至出现大规模失业和对政府福利的依赖。",
+        "呼吁大幅放缓 AI 研究速度以应对 AI 安全风险 Tao Lin 认为 AI 公司应该将 AI 研究速度降到目前水平的四分之一，这是应对 AI 马尔萨斯主义和防止超级智能威胁人类的关键措施。"
+      ],
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/article/d8740727be?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-04T11:26:30.429804+00:00",
+      "kindLabel": "核心原理"
     },
     {
       "id": "vram-kv-cache-sizing-formula",
@@ -167,26 +239,50 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "gn-eng-f7cfdfd7bc",
-      "kind": "template",
-      "stack": "AI Code Review / CI 门禁",
-      "title": "alibaba/open-code-review：阿里大规模实战验证的混合架构代码审查工具",
-      "verdict": "Go 语言开发，本周飙升 +1,761 Stars。采用“确定性静态分析管线 + LLM 智能体”混合架构，支持行级精准批注，内置空指针、线程安全、XSS 与 SQL 注入等多语言规则集，兼容 OpenAI 与 Anthropic 接口。",
+      "id": "til-a521d313d5",
+      "kind": "recipe",
+      "stack": "LLM / Agent 实战",
+      "title": "在 AgentsView 中为模型设置自定义价格",
+      "verdict": "我最近接触过 AgentsView，这是 Wes McKinney（之前因 Pandas 而出名）的 Python 工具包，用于分析来自您自己的计算机的编码智能体的转录本。",
       "whyItMatters": [
-        "英语 | 简体中文 | 日本语 | 한국어 | Русский | 俄罗斯土耳其 |法语 |越南",
-        "Open Code Review 是一款基于 AI 的代码审查 CLI 工具。它最初是阿里巴巴集团内部官方的人工智能代码审查助手，两年来已服务了数万名开发者，发现了数百万条代码缺陷。经过大规模彻底验证后，我们将其孵化为社区的开源项目。只需配置模型端点即可开始。"
+        "AgentsView 可以根据这些转录本跨多个不同的编码智能体（Claude Code、Codex、Pi 等）计算您的代币支出。",
+        "您可以通过 uvx 运行它，如下所示，以在终端中获取支出数字的 ASCII 表："
       ],
-      "codeTitle": "PR 自动化代码审查过滤规则配置（聚焦高危缺陷，屏蔽格式噪音）",
-      "codeLang": "yaml",
-      "code": "code_review_policy:\n  ignore_paths:\n    - \"**/*.lock\"\n    - \"**/dist/**\"\n    - \"**/*.min.js\"\n  severity_gate: \"high\"\n  focus_dimensions:\n    - \"SQL 注入、命令拼接与越权访问漏洞\"\n    - \"未设超时的外部网络调用与并发竞态\"\n    - \"循环内 N+1 查询与大对象内存驻留\"\n  suppress_style_nitpicks: true  # 缩进与命名交给 Linter，禁止 AI 刷屏低价值评论",
+      "codeTitle": "可直接复用的代码 / 命令片段（Setting a custom price for a model in AgentsView）",
+      "codeLang": "python",
+      "code": "DATE        INPUT     OUTPUT   CACHE_CR  CACHE_RD    COST      MODELS\n----        -----     ------   --------  --------    ----      ------\n...\n2026-06-04  5248968   387578   149428    78087993    $77.72    gpt-5.5, claude-opus-4-8\n2026-06-05  963595    115773   0         8383360     $8.62     gpt-5.5, gpt-5.4-mini, deepseek/deepseek-v4-flash, meta-llama/llama-3.2-3b-instruct:free, nvidia/nemotron-nano-9b-v2:free\n2026-06-06  324888    36869    0         3231872     $4.35     gpt-5.5\n2026-06-07  669027    46379    0         7486464     $8.48     gpt-5.5\n2026-06-08  3346262   253637   0         49214208    $48.95    gpt-5.5\n2026-06-09  787043    427018   1098673   78305086    $97.79    claude-fable-5, gpt-5.5, claude-haiku-4-5-20251001\n----        -----     ------   --------  --------    ----      ------\nTOTAL       73610282  7260576  4399393   1717538611  $1472.87",
       "checklist": [
-        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
-        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
+        "运行前请核对本地工具链或运行时版本与代码片段中的参数一致",
+        "涉及文件读写或线上环境变更时，建议先在隔离测试目录验证输出",
+        "英文原帖标题：Setting a custom price for a model in AgentsView"
       ],
-      "source": "GitHub Weekly · 实战提炼",
-      "url": "https://github.com/alibaba/open-code-review",
-      "updatedAt": "2026-12-02T12:40:30.713230+00:00",
-      "kindLabel": "工程规则模板"
+      "source": "Simon Willison TIL · 每日实战采集",
+      "url": "https://til.simonwillison.net/llms/agentsview-custom-model-price",
+      "updatedAt": "2026-06-09T21:35:31+00:00",
+      "kindLabel": "实战配方"
+    },
+    {
+      "id": "eng-aeb918ddb2",
+      "kind": "principle",
+      "stack": "LLM / Agent 实战",
+      "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
+      "verdict": "文章介绍了美团 AIDE 数据研发 Agent 的实践，通过人机协同、规范配置和知识沉淀，实现从需求澄清到可信交付的全流程自动化，显著提升数据开发效率和交付质量。",
+      "whyItMatters": [
+        "本文聚焦美团 AIDE 数据研发 Agent 的实践，阐述了将跨多个系统的数据研发工作组织为面向 Agent 的流程。文章回顾了数据研发从平台化到 AI 智能 SQL，再到数据垂域 Agent 的演进过程。核心在于解决数据开发场景下通用的 Agent 痛点：架构趋同、能力局限和知识管理薄弱。AIDE 的核心理念包括人机协同而非全自动、规范即配置、过程即资产。系统设计划分 User 体系、Rule 体系和资产体系三类信息协同使用。通过人机协同方式执行，保留关键决策的人工确认，实现可信交付。知识构建通过场景知识建设与召回策略组合，准确率从 73%提升至 90%+。评测体系覆盖 L1-L3 三个层次。实践表现为 7 日留存率约 70%+，数据开发角色留存率约 90%+，累计完成约 13 万次安全生产，回滚率与人工相当。"
+      ],
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践\n# 参考出处：https://www.bestblogs.dev/article/d42f9029f5?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章介绍了美团 AIDE 数据研发 Agent 的实践，通过人机协同、规范配置和知识沉淀，实现从需求澄清到可信交付的全流程自动化，显著提升数据开\"\n  verification_checks:\n  - \"AIDE 通过人机协同实现数据研发全流程自动化 将可重复操作交给工具，保留关键业务判断环节人工确认，形成明确的人机边界，确保可信交付。研\"\n  - \"知识构建与召回策略提升 Agent 准确率 知识按场景、分工或主题组织，通过纳入范围、标签和排除规则圈定适用内容。准确率从 73%提升至\"\n  - \"三层评测体系保障交付质量 L1 回归测试看已知能力是否退化，L2 端到端评测看真实任务达成交付质量，L3 线上运行中通过会话采集、信号检\"",
+      "checklist": [
+        "AIDE 通过人机协同实现数据研发全流程自动化 将可重复操作交给工具，保留关键业务判断环节人工确认，形成明确的人机边界，确保可信交付。研发操作从 20+次简化为 5 个命令，标准化绑定从 30+步骤压缩为 3 步批量完成。",
+        "知识构建与召回策略提升 Agent 准确率 知识按场景、分工或主题组织，通过纳入范围、标签和排除规则圈定适用内容。准确率从 73%提升至 90%+，支持多个知识服务复用，形成可追溯的开发上下文。",
+        "三层评测体系保障交付质量 L1 回归测试看已知能力是否退化，L2 端到端评测看真实任务达成交付质量，L3 线上运行中通过会话采集、信号检测和 LLM Judge 定位根因，确保持续改进。",
+        "数据总线统一记录任务执行过程 将会话、任务、代码版本、工具返回和用户反馈关联统一化，支持任务回放、关键决策依据追溯和最终交付状态对应，关注过程而非仅结果。"
+      ],
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/article/d42f9029f5?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-04T11:26:30.430224+00:00",
+      "kindLabel": "核心原理"
     },
     {
       "id": "nginx-fastapi-sse-buffering-pitfall",
@@ -212,25 +308,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "gn-eng-7044a228cc",
+      "id": "eng-1252851639",
       "kind": "principle",
-      "stack": "高并发微服务 / 流量隔离",
-      "title": "Uber 以模块化架构和流量隔离重构广告交易平台",
-      "verdict": "Uber 以模块化三层架构重构广告交易平台，将供给、编排和需求分离，并引入 AdSpec 配置广告格式，以及为 Eats、Rider 和站外广告设置独立流量集群。",
+      "stack": "Python / 工程实战",
+      "title": "企业 AI 的下一场硬仗，在数据层",
+      "verdict": "文章分析了 AI Agent 时代数据基础设施的挑战与演进，重点阐述了 Amazon Aurora 的数据分支和数据组功能、DuckDB 集成到 Athena、Amazon Context 构建企业业务上下文、以及 Data Grants 等数据治理机制的设计理念。",
       "whyItMatters": [
-        "Uber 重构了广告交易平台，以支持 Eats、Rider 和站外广告中的多种广告格式、供给来源及购买模式。新架构将供给、交易市场编排和需求方拆分为不同层，使产品团队能够添加工作流，而无需在核心系统中嵌入特定产品逻辑。核心组件 AdSpec 用于描述广告格式、符合条件的提供方、定价和竞价配置，同时将交易市场决策与广告投放细节分离。平台通过请求扩展传递特定产品的上下文，并为 Eats、Rider 和站外广告设置相互隔离的流量集群；各集群拥有独立的部署、发布流程、告警和仪表盘。与 IAB Tech Lab 的 OpenRTB 规范不同，这种设计旨在协调内部供给入口与需求方，并允许组件之间传递更丰富的上下文信息。",
-        "这种分层让产品团队可以添加工作流，而无需在核心交易市场中嵌入特定产品逻辑，从而降低部署复杂度，并明确 Eats、Rider 和站外广告入口之间的职责边界。"
+        "本文聚焦 AI Agent 时代数据基础设施的演进，指出 Agent 在生产环境创造价值高度依赖数据层支撑。文章系统阐述了四大核心方向：首先，Amazon Aurora 引入数据库分支（Database Branching）功能，使开发者能基于生产数据创建隔离分支进行测试；其次，Aurora Data Groups 允许一个集群容纳上千个数据组，共享资源降低成本；第三，亚马逊推出 Amazon Context 服务，通过上下文图谱、智能检索和持续学习机制，让 Agent 能理解企业业务规则；第四，Data Grants 机制将权限策略与数据解耦，实现细粒度访问控制。文章通过达美航空、考克斯汽车等企业案例，说明构建共享基础设施、统一身份管理和数据治理的工程思路，为企业 AI 转型提供决策参考。"
       ],
-      "codeTitle": "核心交易链路与影子/长尾流量舱壁隔离（Bulkhead）配额示例",
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "traffic_isolation_lanes:\n  critical_checkout_lane:\n    worker_pool_share: 0.70\n    upstream_timeout_ms: 180\n    circuit_breaker_error_rate: 0.05\n  batch_and_experiment_lane:\n    worker_pool_share: 0.30\n    upstream_timeout_ms: 600\n    shed_load_on_cpu_pct: 75  # 非核心实验流量优先降级，严禁拖垮主干池",
+      "code": "# 实战主题：企业 AI 的下一场硬仗，在数据层\n# 参考出处：https://www.bestblogs.dev/article/2e7a6b50d9?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章分析了 AI Agent 时代数据基础设施的挑战与演进，重点阐述了 Amazon Aurora 的数据分支和数据组功能、DuckDB 集成到\"\n  verification_checks:\n  - \"Agent 时代的数据库设计挑战驱动 Aurora 功能创新 AI Coding 带来大量并行小规模实验需求，传统数据库难以应对。Aur\"\n  - \"DuckDB 集成提升数据分析效率，支持 Agent 嵌入式分析 亚马逊将开源分析引擎 DuckDB 引入 Athena，实现数据目录重\"\n  - \"Amazon Context 构建企业业务上下文，提升 Agent 决策准确性 Context 服务通过 Context Graph 推\"",
       "checklist": [
-        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
-        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
+        "Agent 时代的数据库设计挑战驱动 Aurora 功能创新 AI Coding 带来大量并行小规模实验需求，传统数据库难以应对。Aurora 通过 Database Branching 实现基于生产数据的隔离分支测试，降低实验成本；Data Groups 允许一个集群容纳上千个数据组，显著降低大量小型应用的数据库资源成本。",
+        "DuckDB 集成提升数据分析效率，支持 Agent 嵌入式分析 亚马逊将开源分析引擎 DuckDB 引入 Athena，实现数据目录重构和跨服务分析。超过 95%的数据查询可在单机完成，DuckDB 可直接嵌入 Agent 运行环境，使 Agent 能在 Harness、浏览器或业务应用中直接进行数据分析。",
+        "Amazon Context 构建企业业务上下文，提升 Agent 决策准确性 Context 服务通过 Context Graph 推断数据源关联，识别冲突规则；智能检索让 Agent 定位业务定义、查找数据并返回带来源答案；持续学习机制将 Agent 实践转化为可复用 Skills。案例显示，未接入 Context 的 Agent 误判发票逾期规则，工具调用 18 次仍错；接入后仅需 9 次调用，准确率提升。",
+        "Data Grants 机制解耦权限策略，实现细粒度数据访问控制 传统权限策略在存储层表达能力有限，在计算引擎绑定则受限。Data Grants 将策略与数据直接关联，存储层负责边界守护，可信计算引擎执行过滤。例如 Agent 仅获授权读取某列时，S3 拒绝完整读取，转由 Athena 等引擎完成过滤，兼顾表达力与覆盖范围。"
       ],
-      "source": "海外技术与产品专栏 · 实战提炼",
-      "url": "https://www.bestblogs.dev/article/5db18ac392",
-      "updatedAt": "2026-12-02T15:40:39.021633+00:00",
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/article/2e7a6b50d9?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-04T11:26:30.431000+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -257,28 +354,6 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "gn-eng-7321119503",
-      "kind": "recipe",
-      "stack": "Agent 观测 / Token 压缩",
-      "title": "压缩 Agent Trace 可降低 80%Token 成本：系统化评估方法指南",
-      "verdict": "Composio 团队通过系统化压缩 Agent Trace，实现 80%Token 成本降低，提供「A Practical Guide to Evaluating Agent Traces」指南，展示多种评估方法与成本效益分析。",
-      "whyItMatters": [
-        "Composio 团队 Jayesh Sharma 通过 5300 多次运行的 Agent Trace 评估，找到压缩方案可将 token 成本降低约 80%。原始序列化轨迹 3397 万字符（约 3400 万 token），压缩后降至 24.4 万 token（约 1/139）。提供「A Practical Guide to Evaluating Agent Traces」指南，阐述多种评估方法：摘要压缩、按时间裁剪、类型分类、语义切片等。测试显示压缩视图输入 token 约占全文 48%，费用约为一半，决策率 85.8%；二次查看解决 33 个未决事项。",
-        "压缩 Agent Trace 可降低约 80%的 token 成本"
-      ],
-      "codeTitle": "Agent Trace 历史上下文分级压缩骨架",
-      "codeLang": "python",
-      "code": "def compact_agent_trace(steps: list[dict], keep_recent: int = 3) -> list[dict]:\n    # 最近 N 步保留完整工具原始返回，早期步骤仅保留工具名、退出码与 120 字摘要，立省 75%+ Token\n    compacted = []\n    cutoff = max(0, len(steps) - keep_recent)\n    for idx, step in enumerate(steps):\n        if idx >= cutoff:\n            compacted.append(step)\n        else:\n            compacted.append({\n                \"tool\": step[\"tool\"],\n                \"ok\": step.get(\"ok\", True),\n                \"digest\": str(step.get(\"output\", \"\"))[:120] + \" …[archived]\",\n            })\n    return compacted",
-      "checklist": [
-        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
-        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
-      ],
-      "source": "硅谷一线动态 · 实战提炼",
-      "url": "https://www.bestblogs.dev/status/2127973688553414738",
-      "updatedAt": "2026-12-02T15:40:44.917640+00:00",
-      "kindLabel": "实战配方"
-    },
-    {
       "id": "agent-tool-loop-breaker-idempotency",
       "kind": "pitfall",
       "stack": "AI Agent / 工具调用工程",
@@ -300,28 +375,6 @@
       "url": "https://www.anthropic.com/research/building-effective-agents",
       "updatedAt": "2026-12-03T03:50:00Z",
       "kindLabel": "避坑速查"
-    },
-    {
-      "id": "gn-eng-7480da07b3",
-      "kind": "principle",
-      "stack": "Agent 评估 / 路由与质量解耦",
-      "title": "评估 Agent Skill 需先测路由再看质量：渐进式披露导致评估难点",
-      "verdict": "Langfuse 团队指出评估 Agent Skill 与提示词不同：Skill 采用渐进式披露，需先验证路由准确性再测质量提升，建议拆解为路由与质量两个评估维度。",
-      "whyItMatters": [
-        "Langfuse 团队 Lotte Verheyden 指出评估 Agent Skill 需区别于传统提示词评估：Skill 采用渐进式披露机制，初始仅有 frontmatter，需确认是否触发加载；行为更复杂，需拆解为路由与质量两个维度。路由评估需构建数据集验证 Agent 选取的 Skill 是否正确；质量评估需强制使用该 Skill 并与基线对比，关注结果与轨迹效率。文章提供具体评估方法、数据集构建思路和实践案例。",
-        "Skill 评估需区别于提示词评估：采用渐进式披露而非完整上下文"
-      ],
-      "codeTitle": "Agent Skill 路由召回率与执行质量双指标评估器",
-      "codeLang": "python",
-      "code": "def eval_agent_skills(cases: list[dict]) -> dict:\n    # 将「是否选对 Skill（Routing）」与「选对后输出是否达标（Execution）」拆开统计，精准定位短板\n    route_hits = [c for c in cases if c[\"predicted_skill\"] == c[\"expected_skill\"]]\n    exec_hits  = [c for c in route_hits if c[\"output_passed\"]]\n    return {\n        \"routing_recall\": round(len(route_hits) / max(1, len(cases)), 3),\n        \"conditional_exec_pass\": round(len(exec_hits) / max(1, len(route_hits)), 3),\n        \"end_to_end_pass\": round(len(exec_hits) / max(1, len(cases)), 3),\n    }",
-      "checklist": [
-        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
-        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
-      ],
-      "source": "硅谷一线动态 · 实战提炼",
-      "url": "https://www.bestblogs.dev/status/2127955026308178239",
-      "updatedAt": "2026-12-02T15:40:44.919640+00:00",
-      "kindLabel": "核心原理"
     },
     {
       "id": "sqlite-wal-busy-timeout-production",
