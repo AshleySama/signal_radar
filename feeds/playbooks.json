@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05T11:30:09.526495+00:00",
-  "totalCount": 17,
+  "generatedAt": "2026-12-05T16:09:15.304709+00:00",
+  "totalCount": 22,
   "kindCounts": {
     "pitfall": 3,
     "template": 4,
-    "principle": 3,
+    "principle": 8,
     "recipe": 7
   },
   "items": [
@@ -55,6 +55,29 @@
       "kindLabel": "实战配方"
     },
     {
+      "id": "eng-249d4b3e8e",
+      "kind": "principle",
+      "stack": "Python / 工程实战",
+      "title": "AI 驱动的童话牧羊游戏《Sunlit Fold》：80 FPS 浏览器实时渲染",
+      "verdict": "《Sunlit Fold》是一款由 AI Agents 制作的治愈系 3D 牧羊游戏，在浏览器中以 80 FPS 运行，玩家引导羊群在充满阳光和紫色花海的童话世界中漫步，画面极具审美吸引力。",
+      "whyItMatters": [
+        "该推文介绍了《Sunlit Fold》，一个基于 AI 协作的网页游戏项目。游戏呈现了一个梦幻般的乡村世界，玩家通过键盘控制引导一群羊穿越美丽的自然风景。整个环境由 AI 分析图库中的概念艺术并生成一致的 3D 资产，包括羊的物理行为、场景布局、天空光照和植被。游戏在 Chrome 上运行，帧率可达 80 FPS。作者特别强调了游戏的高品质美术风格，尽管玩法简单，但视觉吸引力极强，这表明 AI 辅助开发已能产出具有商业潜力的游戏体验。"
+      ],
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：AI 驱动的童话牧羊游戏《Sunlit Fold》：80 FPS 浏览器实时渲染\n# 参考出处：https://www.bestblogs.dev/status/2129168916882579751?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"《Sunlit Fold》是一款由 AI Agents 制作的治愈系 3D 牧羊游戏，在浏览器中以 80 FPS 运行，玩家引导羊群在充满阳光和\"\n  verification_checks:\n  - \"AI 协助创作的 3D 童话世界 游戏通过 AI 分析概念图库并生成统一的 3D 资源，创建了一个视觉一致、充满魅力的童话乡村环境，其中\"\n  - \"80 FPS 实时渲染性能 游戏在标准笔记本电脑上的 Chrome 浏览器中运行，能够达到 80 FPS，这表明即使是复杂的光栅化 3D\"\n  - \"审美与玩法结合的成功案例 尽管游戏玩法很简单（只是引导羊群），但其高品质的美术风格和一致的视觉语言为其赢得了高度赞誉，证明了 AI 辅助\"",
+      "checklist": [
+        "AI 协助创作的 3D 童话世界 游戏通过 AI 分析概念图库并生成统一的 3D 资源，创建了一个视觉一致、充满魅力的童话乡村环境，其中包含动态的植被、光照和羊的物理运动。",
+        "80 FPS 实时渲染性能 游戏在标准笔记本电脑上的 Chrome 浏览器中运行，能够达到 80 FPS，这表明即使是复杂的光栅化 3D 场景，也能在现代 Web 环境中实现高流畅度。",
+        "审美与玩法结合的成功案例 尽管游戏玩法很简单（只是引导羊群），但其高品质的美术风格和一致的视觉语言为其赢得了高度赞誉，证明了 AI 辅助开发在创造商业级产品中的可行性。",
+        "And the best part is， the whole thing was made by AI Agents — they read the instruction， analysed the image library， and generated all the 3D assets， animations， and physics simulations."
+      ],
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/status/2129168916882579751?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-05T16:09:19.931639+00:00",
+      "kindLabel": "核心原理"
+    },
+    {
       "id": "mcp-stdio-stdout-pollution-pitfall",
       "kind": "pitfall",
       "stack": "MCP Server / Node.js / Python",
@@ -99,6 +122,28 @@
       "url": "https://til.simonwillison.net/github-actions/uvx-github-actions-cache",
       "updatedAt": "2026-07-14T00:56:20+00:00",
       "kindLabel": "实战配方"
+    },
+    {
+      "id": "eng-b9e1766483",
+      "kind": "principle",
+      "stack": "Python / 工程实战",
+      "title": "FlowPick：一键抓取网页媒体资源的开源利器",
+      "verdict": "FlowPick 是一款浏览器扩展，专门用于嗅探和批量下载网页中的流媒体、视频、音频、图片、PDF 和字幕资源，支持 M3U8/MPD 等格式并提供清晰度选择。",
+      "whyItMatters": [
+        "在网页上寻找保存素材时，经常遇到右键失效或开发者工具中碎片化文件的问题。FlowPick 通过自动化扫描，将所有可用资源集中显示，并提供预览和一键下载功能，极大地简化了这一过程。"
+      ],
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：FlowPick：一键抓取网页媒体资源的开源利器\n# 参考出处：https://www.bestblogs.dev/status/2129153822589436160?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"FlowPick 是一款浏览器扩展，专门用于嗅探和批量下载网页中的流媒体、视频、音频、图片、PDF 和字幕资源，支持 M3U8/MPD 等格式并\"\n  verification_checks:\n  - \"高效资源嗅探 该扩展能够自动扫描网页，识别并过滤出六类主要媒体资源，避免用户在开发者工具中逐一搜索隐藏的流文件。\"\n  - \"友好用户界面 FlowPick 提供了简洁的侧边栏视图，每种资源类型都有对应的图标和排序，同时具备暂停/恢复列表和防误触保护功能。\"\n  - \"流媒体高级处理 对于 M3U8 和 MPD 格式，工具会隐藏底层分片，直接显示主入口和可用的清晰度选项，同时估算时长和体积，并提供首帧预\"",
+      "checklist": [
+        "高效资源嗅探 该扩展能够自动扫描网页，识别并过滤出六类主要媒体资源，避免用户在开发者工具中逐一搜索隐藏的流文件。",
+        "友好用户界面 FlowPick 提供了简洁的侧边栏视图，每种资源类型都有对应的图标和排序，同时具备暂停/恢复列表和防误触保护功能。",
+        "流媒体高级处理 对于 M3U8 和 MPD 格式，工具会隐藏底层分片，直接显示主入口和可用的清晰度选项，同时估算时长和体积，并提供首帧预览。"
+      ],
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/status/2129153822589436160?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-05T16:09:19.931900+00:00",
+      "kindLabel": "核心原理"
     },
     {
       "id": "llm-prompt-caching-prefix-order",
@@ -147,6 +192,29 @@
       "kindLabel": "实战配方"
     },
     {
+      "id": "eng-3a16bf19ec",
+      "kind": "principle",
+      "stack": "Python / 工程实战",
+      "title": "使用 Tailscale 和 PVE 搭建无公网 IP 内网穿透方案",
+      "verdict": "通过在 Proxmox VE 中部署 Debian LXC 容器并运行 Tailscale，作者实现了无需公网 IP 的全屋设备互联和远程访问，解决了以往依赖 FRP 内网穿透的瓶颈。",
+      "whyItMatters": [
+        "推文中，作者分享了利用 Tailscale 构建内网穿透的经验。他使用了 Gemini 4 Neon 在 Proxmox VE（PVE）上安装了一个 256MB RAM 的 Debian LXC 容器，并将其用作 Tailscale 的子网路由。通过在 OpenWrt 路由器上添加一个专门的 UDP 放行规则，他成功地将家庭中的其他设备连接到 Tailscale 网络，实现了无需公网 IP 的远程访问和内联网格，认为这相比传统 FRP 打洞是一种更优的解决方案。"
+      ],
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：使用 Tailscale 和 PVE 搭建无公网 IP 内网穿透方案\n# 参考出处：https://www.bestblogs.dev/status/2129121515799187802?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"通过在 Proxmox VE 中部署 Debian LXC 容器并运行 Tailscale，作者实现了无需公网 IP 的全屋设备互联和远程访问，\"\n  verification_checks:\n  - \"尾巴路由（Tailscale）作为无公网 IP 的穿透方案 Tailscale 基于 WireGuard，能够通过建立安全的网格连接，使\"\n  - \"轻量化部署在 PVE 中 作者选择了将 Tailscale 运行在 Proxmox VE 的一个轻量级 Linux 容器（256MB L\"\n  - \"替代 FRP 的优势 相比 Fast Reverse Proxy（FRP）需要复杂的端口转发和打洞策略，Tailscale 提供了更简单\"",
+      "checklist": [
+        "尾巴路由（Tailscale）作为无公网 IP 的穿透方案 Tailscale 基于 WireGuard，能够通过建立安全的网格连接，使得位于不同内网的设备可以直接通信，而不需要依赖公共 IP 地址或者第三方打洞服务。",
+        "轻量化部署在 PVE 中 作者选择了将 Tailscale 运行在 Proxmox VE 的一个轻量级 Linux 容器（256MB LXC）中，这意味着它可以在几乎任何具有虚拟化能力的硬件上运行，而不增加额外的物理资源成本。",
+        "替代 FRP 的优势 相比 Fast Reverse Proxy（FRP）需要复杂的端口转发和打洞策略，Tailscale 提供了更简单的配置界面和更高的安全性，因为所有通信都通过加密的网格隧道进行，无需暴露路由器端口。",
+        "彻底告别 FRP 打洞，这应该是全屋无公网 IP 内网穿透最优解了吧。"
+      ],
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/status/2129121515799187802?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-05T16:09:19.932313+00:00",
+      "kindLabel": "核心原理"
+    },
+    {
       "id": "vram-kv-cache-sizing-formula",
       "kind": "principle",
       "stack": "Local LLM / vLLM / Ollama / 硬件选型",
@@ -193,6 +261,29 @@
       "kindLabel": "实战配方"
     },
     {
+      "id": "eng-2c07b87cdf",
+      "kind": "principle",
+      "stack": "Python / 工程实战",
+      "title": "MacNativeGames：将 Switch 游戏原生移植到苹果芯片 Mac",
+      "verdict": "MacNativeGames 开源项目成功将《王国之泪》和《旷野之息》从 Switch 逆向移植到苹果芯片 Mac，通过重写游戏代码和图形接口，使得经典任天堂游戏能够以原生 4K 分辨率在 Mac 上流畅运行。",
+      "whyItMatters": [
+        "MacNativeGames 通过利用 Switch 和苹果芯片共同的 ARM64 架构，逆向分析游戏代码并重写渲染管线，将原本基于 OpenGL ES 的游戏转换为 Metal 加速的 Mac 原生应用。该项目支持多款经典任天堂游戏，并提供图形化工具简化安装，但需注意必须配合正版游戏和自用 Switch 才能实现。"
+      ],
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：MacNativeGames：将 Switch 游戏原生移植到苹果芯片 Mac\n# 参考出处：https://www.bestblogs.dev/status/2129063237241155943?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"MacNativeGames 开源项目成功将《王国之泪》和《旷野之息》从 Switch 逆向移植到苹果芯片 Mac，通过重写游戏代码和图形接口，\"\n  verification_checks:\n  - \"架构兼容性 Switch 和苹果芯片均基于 ARM64 架构，这使得游戏代码在理论上可以直接移植，无需依赖通用 x86 架构的模拟器。\"\n  - \"图形优化 项目重建了 Switch 的图形 API，将基于 OpenGL ES 的游戏图形转换为苹果的 Metal API，从而实现更高\"\n  - \"生态扩展 除了《王国之泪》，该项目还支持 Animal Crossing、Mario Odyssey、Super Smash Bros \"",
+      "checklist": [
+        "架构兼容性 Switch 和苹果芯片均基于 ARM64 架构，这使得游戏代码在理论上可以直接移植，无需依赖通用 x86 架构的模拟器。",
+        "图形优化 项目重建了 Switch 的图形 API，将基于 OpenGL ES 的游戏图形转换为苹果的 Metal API，从而实现更高的渲染效率和更低的延迟。",
+        "生态扩展 除了《王国之泪》，该项目还支持 Animal Crossing、Mario Odyssey、Super Smash Bros 等经典游戏，极大地扩展了 Mac 作为游戏平台的可能性。",
+        "多屏体验 游戏可以串流到 iPhone、iPad，甚至 Oculus Quest 3，为玩家提供了多种不同的游玩方式，包括 VR 模式。"
+      ],
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/status/2129063237241155943?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-05T16:09:19.932963+00:00",
+      "kindLabel": "核心原理"
+    },
+    {
       "id": "nginx-fastapi-sse-buffering-pitfall",
       "kind": "pitfall",
       "stack": "Nginx / FastAPI / 流式接口",
@@ -214,6 +305,29 @@
       "url": "https://nginx.org/en/docs/http/ngx_http_proxy_module.html#proxy_buffering",
       "updatedAt": "2026-12-03T04:55:00Z",
       "kindLabel": "避坑速查"
+    },
+    {
+      "id": "eng-ed9d88e0b2",
+      "kind": "principle",
+      "stack": "Python / 工程实战",
+      "title": "3AGameFactory-Motion: 用 AI 编写 3D 角色动画程序",
+      "verdict": "北京大学 DCAI 团队开源 3AGameFactory-Motion，让 AI 分析 3D 模型、拆解复杂动作、编写参数化动画程序，并驱动多种角色的运动，旨在降低游戏开发者制作异形生物动画的成本。",
+      "whyItMatters": [
+        "3AGameFactory-Motion 是一套由北京大学 DCAI 团队开发的动画生成框架，它利用 AI 来自动化 3D 角色动画的制作流程。该系统通过识别 3D 模型的结构生成骨骼，将复杂的运动（如巨龙起飞）拆解为多个阶段，并使用大语言模型编写控制这些阶段的参数化动画程序。最终，通过运动学求解，系统能够驱动包括巨龙、蛇、坦克等多种生物形状的 3D 模型进行逼真的运动，从而有可能显著降低游戏开发者制作非人形生物动画的成本和复杂度。"
+      ],
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：3AGameFactory-Motion: 用 AI 编写 3D 角色动画程序\n# 参考出处：https://www.bestblogs.dev/status/2129063220203618729?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"北京大学 DCAI 团队开源 3AGameFactory-Motion，让 AI 分析 3D 模型、拆解复杂动作、编写参数化动画程序，并驱动多种\"\n  verification_checks:\n  - \"自动化动画制作流程 该系统将原本需要大量人工干预的动画制作步骤（如骨骼绑定、动作分解、程序编写）自动化，使得创建复杂角色动画更加高效。\"\n  - \"支持异形生物动画 不同于专注于人形动画的技术，3AGameFactory-Motion 专门针对拥有多种身体结构的生物（如多足昆虫、蛇、\"\n  - \"程序化而非视频生成 系统生成的是控制动画的程序，而不是预渲染的视频，这意味着游戏开发者可以根据具体游戏场景和要求对动作进行参数修改，增加\"",
+      "checklist": [
+        "自动化动画制作流程 该系统将原本需要大量人工干预的动画制作步骤（如骨骼绑定、动作分解、程序编写）自动化，使得创建复杂角色动画更加高效。",
+        "支持异形生物动画 不同于专注于人形动画的技术，3AGameFactory-Motion 专门针对拥有多种身体结构的生物（如多足昆虫、蛇、机械坦克），为幻想 RPG 等类型的游戏提供了宝贵的动画制作方案。",
+        "程序化而非视频生成 系统生成的是控制动画的程序，而不是预渲染的视频，这意味着游戏开发者可以根据具体游戏场景和要求对动作进行参数修改，增加动画的灵活性和适应性。",
+        "以前 AI 帮我们生成不会动的 3D 怪物，现在开始尝试让 AI 理解这些怪物应该怎么运动，并直接生成控制它们的动画程序。"
+      ],
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/status/2129063220203618729?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-05T16:09:19.933208+00:00",
+      "kindLabel": "核心原理"
     },
     {
       "id": "rag-hybrid-bm25-rrf-fusion",
