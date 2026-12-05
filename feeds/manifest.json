@@ -1,11 +1,11 @@
 {
-  "builtAt": "2026-12-04T19:40:57.462112+00:00",
+  "builtAt": "2026-12-05T04:02:46.917430+00:00",
   "commit": "e60b05141f45aa76dbb88d8494790d5328dc65bb",
-  "releaseZipSha256": "f6cc92d2fd570ffbf2cd73bb44c8e7fc44366eca77b6859c3360aeb3a82bc162",
-  "globalNewsUpdatedAt": "2026-12-04T19:40:48.316515+00:00",
+  "releaseZipSha256": "99a8960aace7dc16e189cd52241196d78f4e0af158b6b795cc71db2fda075a01",
+  "globalNewsUpdatedAt": "2026-12-04T06:05:35.489867+00:00",
   "globalNewsCount": 260,
-  "playbooksUpdatedAt": "2026-12-04T19:40:48.696606+00:00",
-  "playbooksCount": 17,
-  "techRadarUpdatedAt": "2026-12-04T19:39:37.866613+00:00",
+  "playbooksUpdatedAt": "",
+  "playbooksCount": 10,
+  "techRadarUpdatedAt": "2026-12-05T04:02:43.603171+00:00",
   "techRadarCount": 34
 }
