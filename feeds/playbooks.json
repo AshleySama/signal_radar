@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T03:41:53.553669+00:00",
-  "totalCount": 22,
+  "generatedAt": "2026-12-06T11:22:59.147654+00:00",
+  "totalCount": 17,
   "kindCounts": {
     "pitfall": 3,
     "template": 4,
-    "principle": 8,
+    "principle": 3,
     "recipe": 7
   },
   "items": [
@@ -55,29 +55,6 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-4693614cc7",
-      "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "Windows 电脑使用自带无线网卡实现 AirDrop 收发",
-      "verdict": "通过软件优化，Windows 10/11 可以使用内置的 Intel、MediaTek 或 Realtek 无线网卡原生支持 AirDrop，实现与其他苹果设备的快速文件传输。实测显示，使用 Intel AX201 网卡可以稳定传输 53 MB/s，并能够同时处理多个无线通信协议，包括安卓互传、Quick Share、华为分享和 LocalSend。",
-      "whyItMatters": [
-        "推文中重点介绍了在 Windows 操作系统上使用内置无线网络适配器进行 AirDrop 文件传输的可行性。该方法通过软件优化，使得常见的网卡型号（如 Intel、MediaTek 和 Realtek）能够理解并参与 AirDrop 的数据交换。测试表明，这些适配器不仅能够实现稳定的高带宽传输（最高 53 MB/s），还能在不干扰 Wi-Fi 互联网连接的情况下，同时支持其他多种近场通信协议和服务，为跨平台数据交换提供了便利。"
-      ],
-      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
-      "codeLang": "yaml",
-      "code": "# 实战主题：Windows 电脑使用自带无线网卡实现 AirDrop 收发\n# 参考出处：https://www.bestblogs.dev/status/2129236957134045547?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"通过软件优化，Windows 10/11 可以使用内置的 Intel、MediaTek 或 Realtek 无线网卡原生支持 AirDrop，实\"\n  verification_checks:\n  - \"软件优化使 Windows 支持 AirDrop 通过特定软件的干预，Windows 操作系统中的内置无线网卡驱动能够识别和处理 Air\"\n  - \"高性能与多协议兼容 测试表明，优化后的网卡表现出色，能够维持较高的传输速度（最高 53 MB/s），并在同一时间内支持多个无线通信标准。\"\n  - \"Windows 10/11 电脑也能用自带的 Intel、MediaTek 或 Realtek 无线网卡原生收发 AirDrop。\"",
-      "checklist": [
-        "软件优化使 Windows 支持 AirDrop 通过特定软件的干预，Windows 操作系统中的内置无线网卡驱动能够识别和处理 AirDrop 协议，实现对苹果设备的无缝连接。这意味着用户不需要购买额外的硬件或订阅服务，即可利用现有的设备进行跨平台文件分享。",
-        "高性能与多协议兼容 测试表明，优化后的网卡表现出色，能够维持较高的传输速度（最高 53 MB/s），并在同一时间内支持多个无线通信标准。这些协议包括但不限于安卓互传、Quick Share、华为分享和 LocalSend，证明了这种兼容是全面且实用的。",
-        "Windows 10/11 电脑也能用自带的 Intel、MediaTek 或 Realtek 无线网卡原生收发 AirDrop。",
-        "Intel AX201 实测双向 53 MB/s，单卡并发兼顾 AirDrop 与 Wi-Fi 上网。"
-      ],
-      "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2129236957134045547?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-06T03:41:56.818367+00:00",
-      "kindLabel": "核心原理"
-    },
-    {
       "id": "mcp-stdio-stdout-pollution-pitfall",
       "kind": "pitfall",
       "stack": "MCP Server / Node.js / Python",
@@ -122,29 +99,6 @@
       "url": "https://til.simonwillison.net/github-actions/uvx-github-actions-cache",
       "updatedAt": "2026-07-14T00:56:20+00:00",
       "kindLabel": "实战配方"
-    },
-    {
-      "id": "eng-f454af2148",
-      "kind": "principle",
-      "stack": "Web 前端 / 浏览器工程",
-      "title": "Glisse：最佳 Apple Liquid Glass React 实现复刻",
-      "verdict": "作者推荐名称为 Glisse 的 React 实现，可复刻 Apple Liquid Glass 视觉效果，靠反编译 Metal 着色器并用 WebGL2 重写，获得高度认可。",
-      "whyItMatters": [
-        "本推文介绍了名为 Glisse 的 React 实现方案，成功复刻了 Apple Liquid Glass 的视觉效果。作者指出其核心技术是反编译 macOS 的 Metal 着色器转为伪代码，再用 WebGL2 重写，实现了高度还原，并借助云端 Agent 进行像素级验证。"
-      ],
-      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
-      "codeLang": "yaml",
-      "code": "# 实战主题：Glisse：最佳 Apple Liquid Glass React 实现复刻\n# 参考出处：https://www.bestblogs.dev/status/2129218312332869753?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者推荐名称为 Glisse 的 React 实现，可复刻 Apple Liquid Glass 视觉效果，靠反编译 Metal 着色器并用 W\"\n  verification_checks:\n  - \"Glisse 实现了 Apple Liquid Glass 的高度复刻 通过反编译 Metal 着色器并用 WebGL2 重写，Glis\"\n  - \"采用云端 Agent 进行像素级验证 在技术实现之外，作者提到利用 AI Agent 对比验证像素级效果，确保复刻的准确性，这体现了 A\"\n  - \"技术实现创新：从底层着色器到 Web 前端的转化 从 Metal 着色器到 WebGL2 的转化过程是本项目的核心技术突破，展示了跨平台\"",
-      "checklist": [
-        "Glisse 实现了 Apple Liquid Glass 的高度复刻 通过反编译 Metal 着色器并用 WebGL2 重写，Glisse 在视觉效果上与 Apple Liquid Glass 实现了一比一的还原，提供了在 Web 端体验该效果的可能。",
-        "采用云端 Agent 进行像素级验证 在技术实现之外，作者提到利用 AI Agent 对比验证像素级效果，确保复刻的准确性，这体现了 AI 技术在前端开发中的辅助作用。",
-        "技术实现创新：从底层着色器到 Web 前端的转化 从 Metal 着色器到 WebGL2 的转化过程是本项目的核心技术突破，展示了跨平台、跨技术栈的高级开发实践。",
-        "这应该是做的最棒的 Apple Liquid Glass 的 React 的实现， 名字叫 Glisse，非常炫酷"
-      ],
-      "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2129218312332869753?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-06T03:41:56.818824+00:00",
-      "kindLabel": "核心原理"
     },
     {
       "id": "llm-prompt-caching-prefix-order",
@@ -193,28 +147,6 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-27226803c5",
-      "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "Kitesurf：基于 Workers 的轻量级浏览器引擎",
-      "verdict": "Kitesurf 是 Cloudflare 开源的实验性浏览器引擎，运行在 Workers 运行时上，提供网页解析、样式渲染、脚本执行和截图功能，作为 Chrome 的轻量替代方案。",
-      "whyItMatters": [
-        "用于网页截图和自动化测试的传统 Chrome 容器占用大量内存并启动缓慢。Kitesurf 提供了一种更轻巧的替代方案，运行在 Cloudflare Workers 环境中，无需安装 Chrome。它兼容 Chrome 调试协议，允许开发者使用 Playwright 或 Puppeteer 进行自动化测试，并提供内置的开发者工具前端。该项目可以本地使用 Docker 镜像进行压力测试，也可以部署在 Cloudflare 的付费版动态 Workers 服务上。"
-      ],
-      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
-      "codeLang": "yaml",
-      "code": "# 实战主题：Kitesurf：基于 Workers 的轻量级浏览器引擎\n# 参考出处：https://www.bestblogs.dev/status/2129206673948709291?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Kitesurf 是 Cloudflare 开源的实验性浏览器引擎，运行在 Workers 运行时上，提供网页解析、样式渲染、脚本执行和截图功能\"\n  verification_checks:\n  - \"轻量化替代 与运行完整 Chrome 容器相比，Kitesurf 作为一个独立的项目，显著降低了资源的占用。它基于 Workers 运行\"\n  - \"开发人员友好 Kitesurf 完全兼容 Chrome 调试协议 (CDP)，这意味着开发者可以继续使用他们熟悉的 Playwright\"\n  - \"部署灵活性 虽然 Kitesurf 基于 Cloudflare 的技术，但它也可以完全独立运行。开发者可以下载 Docker 镜像在本地\"",
-      "checklist": [
-        "轻量化替代 与运行完整 Chrome 容器相比，Kitesurf 作为一个独立的项目，显著降低了资源的占用。它基于 Workers 运行时构建，专门针对需要执行 JavaScript 解析和样式渲染的网页测试场景进行优化。",
-        "开发人员友好 Kitesurf 完全兼容 Chrome 调试协议 (CDP)，这意味着开发者可以继续使用他们熟悉的 Playwright 或 Puppeteer 接口，而无需重构现有的测试代码。项目还包括一个内置的开发者工具前端，用于远程检查网页。",
-        "部署灵活性 虽然 Kitesurf 基于 Cloudflare 的技术，但它也可以完全独立运行。开发者可以下载 Docker 镜像在本地进行测试，或者将其部署到 Cloudflare 的付费版动态 Workers 服务上，用于生产环境的自动化任务。"
-      ],
-      "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2129206673948709291?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-06T03:41:56.819223+00:00",
-      "kindLabel": "核心原理"
-    },
-    {
       "id": "vram-kv-cache-sizing-formula",
       "kind": "principle",
       "stack": "Local LLM / vLLM / Ollama / 硬件选型",
@@ -261,29 +193,6 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-249d4b3e8e",
-      "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "AI 驱动的童话牧羊游戏《Sunlit Fold》：80 FPS 浏览器实时渲染",
-      "verdict": "《Sunlit Fold》是一款由 AI Agents 制作的治愈系 3D 牧羊游戏，在浏览器中以 80 FPS 运行，玩家引导羊群在充满阳光和紫色花海的童话世界中漫步，画面极具审美吸引力。",
-      "whyItMatters": [
-        "该推文介绍了《Sunlit Fold》，一个基于 AI 协作的网页游戏项目。游戏呈现了一个梦幻般的乡村世界，玩家通过键盘控制引导一群羊穿越美丽的自然风景。整个环境由 AI 分析图库中的概念艺术并生成一致的 3D 资产，包括羊的物理行为、场景布局、天空光照和植被。游戏在 Chrome 上运行，帧率可达 80 FPS。作者特别强调了游戏的高品质美术风格，尽管玩法简单，但视觉吸引力极强，这表明 AI 辅助开发已能产出具有商业潜力的游戏体验。"
-      ],
-      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
-      "codeLang": "yaml",
-      "code": "# 实战主题：AI 驱动的童话牧羊游戏《Sunlit Fold》：80 FPS 浏览器实时渲染\n# 参考出处：https://www.bestblogs.dev/status/2129168916882579751?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"《Sunlit Fold》是一款由 AI Agents 制作的治愈系 3D 牧羊游戏，在浏览器中以 80 FPS 运行，玩家引导羊群在充满阳光和\"\n  verification_checks:\n  - \"AI 协助创作的 3D 童话世界 游戏通过 AI 分析概念图库并生成统一的 3D 资源，创建了一个视觉一致、充满魅力的童话乡村环境，其中\"\n  - \"80 FPS 实时渲染性能 游戏在标准笔记本电脑上的 Chrome 浏览器中运行，能够达到 80 FPS，这表明即使是复杂的光栅化 3D\"\n  - \"审美与玩法结合的成功案例 尽管游戏玩法很简单（只是引导羊群），但其高品质的美术风格和一致的视觉语言为其赢得了高度赞誉，证明了 AI 辅助\"",
-      "checklist": [
-        "AI 协助创作的 3D 童话世界 游戏通过 AI 分析概念图库并生成统一的 3D 资源，创建了一个视觉一致、充满魅力的童话乡村环境，其中包含动态的植被、光照和羊的物理运动。",
-        "80 FPS 实时渲染性能 游戏在标准笔记本电脑上的 Chrome 浏览器中运行，能够达到 80 FPS，这表明即使是复杂的光栅化 3D 场景，也能在现代 Web 环境中实现高流畅度。",
-        "审美与玩法结合的成功案例 尽管游戏玩法很简单（只是引导羊群），但其高品质的美术风格和一致的视觉语言为其赢得了高度赞誉，证明了 AI 辅助开发在创造商业级产品中的可行性。",
-        "And the best part is， the whole thing was made by AI Agents — they read the instruction， analysed the image library， and generated all the 3D assets， animations， and physics simulations."
-      ],
-      "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2129168916882579751?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-06T03:41:56.820044+00:00",
-      "kindLabel": "核心原理"
-    },
-    {
       "id": "nginx-fastapi-sse-buffering-pitfall",
       "kind": "pitfall",
       "stack": "Nginx / FastAPI / 流式接口",
@@ -305,28 +214,6 @@
       "url": "https://nginx.org/en/docs/http/ngx_http_proxy_module.html#proxy_buffering",
       "updatedAt": "2026-12-03T04:55:00Z",
       "kindLabel": "避坑速查"
-    },
-    {
-      "id": "eng-b9e1766483",
-      "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "FlowPick：一键抓取网页媒体资源的开源利器",
-      "verdict": "FlowPick 是一款浏览器扩展，专门用于嗅探和批量下载网页中的流媒体、视频、音频、图片、PDF 和字幕资源，支持 M3U8/MPD 等格式并提供清晰度选择。",
-      "whyItMatters": [
-        "在网页上寻找保存素材时，经常遇到右键失效或开发者工具中碎片化文件的问题。FlowPick 通过自动化扫描，将所有可用资源集中显示，并提供预览和一键下载功能，极大地简化了这一过程。"
-      ],
-      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
-      "codeLang": "yaml",
-      "code": "# 实战主题：FlowPick：一键抓取网页媒体资源的开源利器\n# 参考出处：https://www.bestblogs.dev/status/2129153822589436160?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"FlowPick 是一款浏览器扩展，专门用于嗅探和批量下载网页中的流媒体、视频、音频、图片、PDF 和字幕资源，支持 M3U8/MPD 等格式并\"\n  verification_checks:\n  - \"高效资源嗅探 该扩展能够自动扫描网页，识别并过滤出六类主要媒体资源，避免用户在开发者工具中逐一搜索隐藏的流文件。\"\n  - \"友好用户界面 FlowPick 提供了简洁的侧边栏视图，每种资源类型都有对应的图标和排序，同时具备暂停/恢复列表和防误触保护功能。\"\n  - \"流媒体高级处理 对于 M3U8 和 MPD 格式，工具会隐藏底层分片，直接显示主入口和可用的清晰度选项，同时估算时长和体积，并提供首帧预\"",
-      "checklist": [
-        "高效资源嗅探 该扩展能够自动扫描网页，识别并过滤出六类主要媒体资源，避免用户在开发者工具中逐一搜索隐藏的流文件。",
-        "友好用户界面 FlowPick 提供了简洁的侧边栏视图，每种资源类型都有对应的图标和排序，同时具备暂停/恢复列表和防误触保护功能。",
-        "流媒体高级处理 对于 M3U8 和 MPD 格式，工具会隐藏底层分片，直接显示主入口和可用的清晰度选项，同时估算时长和体积，并提供首帧预览。"
-      ],
-      "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2129153822589436160?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-06T03:41:56.820387+00:00",
-      "kindLabel": "核心原理"
     },
     {
       "id": "rag-hybrid-bm25-rrf-fusion",
