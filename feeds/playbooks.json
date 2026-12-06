@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T11:22:59.147654+00:00",
-  "totalCount": 17,
+  "generatedAt": "2026-12-06T16:11:40.119200+00:00",
+  "totalCount": 22,
   "kindCounts": {
     "pitfall": 3,
     "template": 4,
-    "principle": 3,
+    "principle": 8,
     "recipe": 7
   },
   "items": [
@@ -55,6 +55,29 @@
       "kindLabel": "实战配方"
     },
     {
+      "id": "eng-d59d2168cb",
+      "kind": "principle",
+      "stack": "Python / 工程实战",
+      "title": "NeDO：处理角色服装布料仿真的 AI 技术方案",
+      "verdict": "介绍一款由英伟达和大连理工团队合作开发的 NeDO 系统，能够实时计算服装随人体动作的布料变形，支持多层穿搭。",
+      "whyItMatters": [
+        "本推文作者分享了 NeDO（Real-time Garment Simulation with AI）系统的技术实现原理。该系统由英伟达和大连理工大学团队合作研发，旨在解决角色视频或换装游戏中服装随人体动作变化的仿真问题。作者通过视频演示说明：先准备服装模型、面料参数和人物动作，NeDO 利用碰撞检测逐帧计算布料弯折、顶起的效果。团队据称仅用 15 件单层服装和 56 段人体动作训练，即可支持多层穿搭场景，测试 10 段角色动画未检测到穿插问题。计算开销也被视频标出，彩色长裙踢腿约 14 帧/秒，背带裤舞步约 56 帧/秒。最后作者提出实用价值：若预算有限，可选择为主角添加新皮肤，或提升现有服装的真实感。"
+      ],
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：NeDO：处理角色服装布料仿真的 AI 技术方案\n# 参考出处：https://www.bestblogs.dev/status/2129531297957589103?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"介绍一款由英伟达和大连理工团队合作开发的 NeDO 系统，能够实时计算服装随人体动作的布料变形，支持多层穿搭。\"\n  verification_checks:\n  - \"解决服装随动作变形的核心问题 传统动画中，导演修改走路为踢腿动作后，需重新修正裙摆姿态。NeDO 可自动计算布料随骨骼动作的物理响应，大\"\n  - \"支持复杂多层穿搭场景 团队只需 15 种单层衣服和 56 段人体动作训练，即可覆盖多层穿搭，如毛衣套上背带裤时，背带与袖子贴合滑动都能正\"\n  - \"提供实际帧率数据与决策参考 视频中标注背带裤约 56 帧/秒，彩色长裙约 14 帧/秒，帮助开发者在性能与效果间权衡。\"",
+      "checklist": [
+        "解决服装随动作变形的核心问题 传统动画中，导演修改走路为踢腿动作后，需重新修正裙摆姿态。NeDO 可自动计算布料随骨骼动作的物理响应，大幅减少返工。",
+        "支持复杂多层穿搭场景 团队只需 15 种单层衣服和 56 段人体动作训练，即可覆盖多层穿搭，如毛衣套上背带裤时，背带与袖子贴合滑动都能正确仿真。",
+        "提供实际帧率数据与决策参考 视频中标注背带裤约 56 帧/秒，彩色长裙约 14 帧/秒，帮助开发者在性能与效果间权衡。",
+        "实用价值：资源投入策略建议 作者指出若预算有限，开发者可在‘给主角添新皮肤’与‘提升现有服装真实感’之间做选择，NeDO 帮助后者变得可行。"
+      ],
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/status/2129531297957589103?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-06T16:11:44.604601+00:00",
+      "kindLabel": "核心原理"
+    },
+    {
       "id": "mcp-stdio-stdout-pollution-pitfall",
       "kind": "pitfall",
       "stack": "MCP Server / Node.js / Python",
@@ -99,6 +122,29 @@
       "url": "https://til.simonwillison.net/github-actions/uvx-github-actions-cache",
       "updatedAt": "2026-07-14T00:56:20+00:00",
       "kindLabel": "实战配方"
+    },
+    {
+      "id": "eng-562b11808a",
+      "kind": "principle",
+      "stack": "Python / 工程实战",
+      "title": "Vefects VFX Ultra Bundle：300 多套通用特效缓解独立游戏视觉制作负担",
+      "verdict": "推荐合计包含 300 多种常用游戏特效的 Vefects VFX Ultra Bundle，讨论其在独立 RPG 类游戏开发中的价值与局限，以及如何在预算有限时合理复用素材。",
+      "whyItMatters": [
+        "推文介绍了 Vefects 的 VFX Ultra Bundle，包含 8 个资源包和音效，涵盖魔法攻击特效、火焰护盾、装备掉落光柱等常见 RPG 元素。作者指出，这类素材包的价值在于帮助小团队省去重复的视觉制作工作，使有限的美术预算能集中在真正具辨识度的招牌技能上。同时提醒需注意 Unity Built-in 渲染管线的兼容性问题，若使用 URP/HDRP 需要提前确认适配情况。"
+      ],
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：Vefects VFX Ultra Bundle：300 多套通用特效缓解独立游戏视觉制作负担\n# 参考出处：https://www.bestblogs.dev/status/2129440700995375379?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"推荐合计包含 300 多种常用游戏特效的 Vefects VFX Ultra Bundle，讨论其在独立 RPG 类游戏开发中的价值与局限，以及\"\n  verification_checks:\n  - \"通用特效的重复价值 基础火球、掉落光柱等特效在多款游戏中重复使用，成熟素材可显著降低制作成本，释放美术资源用于核心设计。\"\n  - \"渲染管线兼容性的关键风险 需提前确认资源包是否适用于当前项目使用的 URP、HDRP 或 Built-in 管线，否则即使效果炫观也难以\"\n  - \"玩家最终记住的，是战斗够不够爽、技能有没有辨识度，而不是每个基础粒子是不是开发者亲手制作的。\"",
+      "checklist": [
+        "通用特效的重复价值 基础火球、掉落光柱等特效在多款游戏中重复使用，成熟素材可显著降低制作成本，释放美术资源用于核心设计。",
+        "渲染管线兼容性的关键风险 需提前确认资源包是否适用于当前项目使用的 URP、HDRP 或 Built-in 管线，否则即使效果炫观也难以在项目中正确呈现。",
+        "玩家最终记住的，是战斗够不够爽、技能有没有辨识度，而不是每个基础粒子是不是开发者亲手制作的。",
+        "这些通用效果完全可以复用成熟素材，把有限的美术预算集中到真正能代表游戏特色的招牌技能上。"
+      ],
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/status/2129440700995375379?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-06T16:11:44.605159+00:00",
+      "kindLabel": "核心原理"
     },
     {
       "id": "llm-prompt-caching-prefix-order",
@@ -147,6 +193,29 @@
       "kindLabel": "实战配方"
     },
     {
+      "id": "eng-1247767980",
+      "kind": "principle",
+      "stack": "Python / 工程实战",
+      "title": "700 万行引擎用 AI 几周重写 5 遍、性能暴涨 900 倍：智能体只改进 1%，游戏的灵魂依然靠手写",
+      "verdict": "AI 通过 Agent 重写 700 万行游戏引擎实现 900 倍性能提升，但架构决策仍需人类主导，AI 擅长局部优化而人类负责寻找下一座值得攀登的山，游戏的‘好玩’本质仍由人类把握。",
+      "whyItMatters": [
+        "本文通过 Spawn 游戏引擎开发案例，揭示了 AI 在软件开发中的局限性。AI Agent 能高效完成局部优化任务，5 次重写将引擎性能提升 900 倍，但缺乏全局架构判断能力。作者指出，AI 像“局部优化机器”，擅长攀爬眼前的山，而人类负责寻找下一座值得攀登的山。游戏的核心价值在于‘好玩’，这需要人类的直觉判断和反复试玩。文章探讨了 Agent 集群协作、Stigmergy 机制、AI 原生运营模式以及人类在架构决策中的不可替代角色，最终得出结论：2027 年将出现由人类亲手打造的“超人类游戏”。"
+      ],
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：700 万行引擎用 AI 几周重写 5 遍、性能暴涨 900 倍：智能体只改进 1%，游戏的灵魂依然靠手写\n# 参考出处：https://www.bestblogs.dev/article/89c81911a7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"AI 通过 Agent 重写 700 万行游戏引擎实现 900 倍性能提升，但架构决策仍需人类主导，AI 擅长局部优化而人类负责寻找下一座值得攀\"\n  verification_checks:\n  - \"AI Agent 擅长局部优化但缺乏全局架构判断 Spawn 团队通过 5 次引擎重写实现 900 倍性能提升，但每次重写都发现 AI \"\n  - \"AI 擅长攀爬眼前的山，人类负责寻找下一座值得攀登的山 AI 可以不知疲倦地优化单个组件，每天攒下 1-2% 的提升，甚至优化到物理极限\"\n  - \"游戏的‘好玩’本质仍由人类把握 AI 能开发游戏，但未必知道什么才叫‘好玩’。创作者在反复试玩后发现问题、产生新点子，这些直觉判断难以在\"",
+      "checklist": [
+        "AI Agent 擅长局部优化但缺乏全局架构判断 Spawn 团队通过 5 次引擎重写实现 900 倍性能提升，但每次重写都发现 AI 的架构决策不理想，最终决定由人类勾勒整体架构，Agent 负责具体实现。",
+        "AI 擅长攀爬眼前的山，人类负责寻找下一座值得攀登的山 AI 可以不知疲倦地优化单个组件，每天攒下 1-2% 的提升，甚至优化到物理极限，但很少抬起头思考该问题是否值得解决，或该组件是否存在。",
+        "游戏的‘好玩’本质仍由人类把握 AI 能开发游戏，但未必知道什么才叫‘好玩’。创作者在反复试玩后发现问题、产生新点子，这些直觉判断难以在开发初期写进提示词。",
+        "Agent 集群通过 Stigmergy 实现间接协作 Spawn 采用蚂蚁协作机制，将代码和产品作为共享环境，Agent 无需直接交流，通过修改环境传递信息，实现高效协作。"
+      ],
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/article/89c81911a7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-06T16:11:44.606143+00:00",
+      "kindLabel": "核心原理"
+    },
+    {
       "id": "vram-kv-cache-sizing-formula",
       "kind": "principle",
       "stack": "Local LLM / vLLM / Ollama / 硬件选型",
@@ -193,6 +262,29 @@
       "kindLabel": "实战配方"
     },
     {
+      "id": "eng-03e180d145",
+      "kind": "principle",
+      "stack": "LLM / Agent 实战",
+      "title": "中美算力差 16 倍，模型却只差半年：OpenAI、Anthropic 核心供应商揭秘 5 亿美元“隐形捷径”",
+      "verdict": "文章揭示中美大模型训练算力差距达 16 倍，但模型能力差距仅 6.5 个月，归因于中国厂商年均投入约 5 亿美元购买高质量专家后训练数据，若美方切断数据供应，代差可能再扩大 3 至 5 个月。",
+      "whyItMatters": [
+        "文章通过 micro1 报告，系统分析了中美大模型训练的算力与数据差距。报告指出，中国可用 AI 算力约为美国的 1/16，而前沿模型能力代差仅 6.5 个月。关键在于中国头部实验室年均花费约 5 亿美元采购美国数据商的专家后训练数据和强化学习环境。若美方切断数据供应，模型代差可能再扩大 3 至 5 个月。文章进一步探讨了数据采购背后的成本结构，包括高保真软件沙盒、复杂任务设计及专家标注费用，以及美国 AI 行业内部的双轨产线。同时指出，中国缺乏工业级数据公司组织能力，导致高学历人才难以转化为可规模化的数据生产能力。"
+      ],
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：中美算力差 16 倍，模型却只差半年：OpenAI、Anthropic 核心供应商揭秘 5 亿美元“隐形捷径”\n# 参考出处：https://www.bestblogs.dev/article/ca233f1f4d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章揭示中美大模型训练算力差距达 16 倍，但模型能力差距仅 6.5 个月，归因于中国厂商年均投入约 5 亿美元购买高质量专家后训练数据，若美方\"\n  verification_checks:\n  - \"中美训练算力差距达 16 倍 根据 IFP 与 micro1 报告测算，2026 年底中国全口径可调动的 AI 算力约为 460 万片等\"\n  - \"模型代差仅 6.5 个月 尽管算力相差悬殊，实际中美前沿模型能力代差仅 6.5 个月左右，主要得益于中国厂商通过高额采购数据弥补算力不足\"\n  - \"数据采购是弥补代差的关键路径 中国前六家 AI 实验室年均花费约 5 亿美元向美国数据商采购专家后训练数据和强化学习环境，这些数据支撑了\"",
+      "checklist": [
+        "中美训练算力差距达 16 倍 根据 IFP 与 micro1 报告测算，2026 年底中国全口径可调动的 AI 算力约为 460 万片等效 H100，美国单次前沿训练集群的投入规模是其 16 倍。",
+        "模型代差仅 6.5 个月 尽管算力相差悬殊，实际中美前沿模型能力代差仅 6.5 个月左右，主要得益于中国厂商通过高额采购数据弥补算力不足。",
+        "数据采购是弥补代差的关键路径 中国前六家 AI 实验室年均花费约 5 亿美元向美国数据商采购专家后训练数据和强化学习环境，这些数据支撑了模型在后训练阶段的快速进步。",
+        "美方封堵可能进一步扩大代差 若美方切断跨境数据交易，模型代差可能再拉大 3 至 5 个月；同时，美国通过限制芯片出口、租卡渠道和强制定位软件等手段，进一步收窄了国内厂商获取算力的渠道。"
+      ],
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/article/ca233f1f4d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-06T16:11:44.606598+00:00",
+      "kindLabel": "核心原理"
+    },
+    {
       "id": "nginx-fastapi-sse-buffering-pitfall",
       "kind": "pitfall",
       "stack": "Nginx / FastAPI / 流式接口",
@@ -214,6 +306,29 @@
       "url": "https://nginx.org/en/docs/http/ngx_http_proxy_module.html#proxy_buffering",
       "updatedAt": "2026-12-03T04:55:00Z",
       "kindLabel": "避坑速查"
+    },
+    {
+      "id": "eng-34b917b13b",
+      "kind": "principle",
+      "stack": "Python / 工程实战",
+      "title": "GitHub 能流畅打开百万行 PR 了，但人类审查 200 行就开始掉质量",
+      "verdict": "GitHub 重构 Copilot 应用的 Diff 界面，通过拆分固定高度代码区域和动态区块两类内容、指纹追踪和批量测量技术，实现百万行 Pull Request 的流畅浏览，解决了 AI 生成代码审查质量下降的核心瓶颈。",
+      "whyItMatters": [
+        "GitHub 工程团队通过重构 Copilot 应用的 Diff 界面，解决了 AI 生成巨型 Pull Request 审查效率问题。文章阐述，当前 AI 编码智能体生成的 Pull Request 速度远超审查人员消化能力，审查成为新瓶颈。团队采用拆分固定高度代码区域和动态区块（如 Markdown 文本、 区域、图片）的策略，利用指纹追踪和浏览器空闲时批量测量技术，实现对包含 2200 个文件、100 万行变更的 Pull Request 流畅浏览。该设计建立在 2026 年 4 月的文件变更界面优化基础上，目标应对 AI 生成的大规模变更，提升审查质量。"
+      ],
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：GitHub 能流畅打开百万行 PR 了，但人类审查 200 行就开始掉质量\n# 参考出处：https://www.bestblogs.dev/article/8268bb30a7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"GitHub 重构 Copilot 应用的 Diff 界面，通过拆分固定高度代码区域和动态区块两类内容、指纹追踪和批量测量技术，实现百万行 Pu\"\n  verification_checks:\n  - \"AI 生成 Pull Request 审查成为新瓶颈 AI 编码智能体的生成速度远超人类审查消化能力，传统 Diff 界面在面对百万行变\"\n  - \"拆分固定高度代码与动态区块实现高效渲染 将 Diff 界面分为两类区域：固定高度的代码行（可预计算几何布局）和动态区块（Markdown\"\n  - \"指纹追踪和批量测量提升动态区块性能 动态区块通过指纹识别（文件、行、侧边）而非像素位置进行标识，浏览器空闲时批量读取视口前后 2400 \"",
+      "checklist": [
+        "AI 生成 Pull Request 审查成为新瓶颈 AI 编码智能体的生成速度远超人类审查消化能力，传统 Diff 界面在面对百万行变更时会导致审查质量下降，瓶颈从编写代码转移到审查环节。",
+        "拆分固定高度代码与动态区块实现高效渲染 将 Diff 界面分为两类区域：固定高度的代码行（可预计算几何布局）和动态区块（Markdown 文本、 区域、图片等），分别处理，避免同时渲染导致性能问题。",
+        "指纹追踪和批量测量提升动态区块性能 动态区块通过指纹识别（文件、行、侧边）而非像素位置进行标识，浏览器空闲时批量读取视口前后 2400 像素内区块的有效高度，减少测量成本。",
+        "响应式布局修正不抢占用户滚动 布局修正锚定在用户当前查看内容上，确保界面在用户主动滚动时不会与用户动作冲突，维持流畅体验。"
+      ],
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/article/8268bb30a7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-06T16:11:44.607053+00:00",
+      "kindLabel": "核心原理"
     },
     {
       "id": "rag-hybrid-bm25-rrf-fusion",
