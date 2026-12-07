@@ -1,218 +1,74 @@
 {
-  "generatedAt": "2026-12-06T19:07:52.322263+00:00",
-  "totalCount": 22,
-  "kindCounts": {
-    "pitfall": 3,
-    "template": 4,
-    "principle": 8,
-    "recipe": 7
-  },
+  "updatedAt": "2026-12-07T03:58:12.170870+00:00",
+  "section": "practice",
   "items": [
     {
-      "id": "claude-cursor-anti-hallucination-rules",
-      "kind": "template",
-      "stack": "Claude Code / Cursor / Windsurf",
-      "title": "AI 编码智能体防幻觉与最小改动工程规则模板（CLAUDE.md / .cursorrules）",
-      "verdict": "直接放入仓库根目录，强制编码 Agent「先读测试再改代码、禁止私自造轮子、禁止吞异常与破坏性重写」，将返工率降低 70% 以上。",
-      "whyItMatters": [
-        "大模型在长会话中极易出现三类失控行为：① 不查现有工具函数就重复新建近似文件；② 遇到类型或测试报错时用 try/except pass 或删断言糊弄过关；③ 修改一处小逻辑顺手格式化或重构半个仓库。",
-        "有效的工程规则文件绝不能写「请写出高质量代码」这类空话，必须明确划定仓库目录职责、验证命令闭环与红线禁令，且总行数控制在 120 行以内，防止挤占有效上下文注意力。"
+      "title": "LLM UI smells and how to avoid them",
+      "summary": "全球极客社区热度 820 赞 · 290 条深度讨论。",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "Hacker News · 全球极客热榜",
+      "label": "PRACTICE",
+      "focus": "可动手验证的技术路径",
+      "verdict": "全球极客社区热度 820 赞 · 290 条深度讨论。",
+      "points": [
+        "确认环境、依赖与前置条件。",
+        "把关键步骤和可观察结果对应起来。",
+        "记录失败路径、清理方式与可复用结论。"
       ],
-      "codeTitle": "CLAUDE.md / .cursorrules 生产级根目录模板",
-      "codeLang": "markdown",
-      "code": "# Project Engineering Rules (CLAUDE.md)\n\n## 1. 修改前必做（Read Before Write）\n- 新增任何工具函数、组件或 API 前，先全局检索现有实现，严禁重复造出第二套近似模块。\n- 修改公共接口或数据结构前，必须先列出所有引用方（callers）并评估兼容性。\n\n## 2. 最小爆炸半径原则（Minimal Blast Radius）\n- 只修改与当前任务直接相关的代码行；严禁顺手重排无关导入、批量改名或更改未触及文件的缩进。\n- 严禁删除现有测试用例或放宽断言条件来让构建“变绿”。\n- 严禁使用空 `catch {}` / `except Exception: pass` 静默吞掉运行期错误；所有外部 I/O 必须带超时与明确错误上下文。\n\n## 3. 交付验收闭环（Verification Gate）\n- 每次改动完成后必须执行最小相关单测与类型检查：\n  - Backend: `pytest -q tests/`\n  - Frontend / Node: `npm test && npx tsc --noEmit`\n- 若无法在本地复现验证，必须在回复中明确列出未覆盖风险点，不得谎称已验证。",
-      "checklist": [
-        "规则文件控制在 80–150 行内，过长会导致模型在中段发生注意力衰减（Lost in the Middle）",
-        "把项目真实的单测、Lint 与启动命令替换进第 3 节，让 Agent 每次改完自动自检",
-        "巨型单体仓库（Monorepo）建议按子目录拆分局部 CLAUDE.md，按需加载减少无效 Token 消耗"
-      ],
-      "source": "Anthropic Claude Code Best Practices",
-      "url": "https://docs.anthropic.com/en/docs/claude-code/memory",
-      "updatedAt": "2026-12-03T06:30:00Z",
-      "kindLabel": "工程规则模板"
+      "action": "先在隔离环境完成最小复现，保留命令、结果和遇到的问题。",
+      "publishedAt": "2026-12-06T13:36:11+00:00",
+      "readerFile": "./data/readers/a433a1cb678b1666.json"
     },
     {
-      "id": "til-190043f5ac",
-      "kind": "recipe",
-      "stack": "CLI / Shell 效率工具",
-      "title": "将 Parseable 与 Datasette 结合使用以进行 OpenTelemetry 跟踪",
-      "verdict": "Parseable 是一个全新的可观测性工具，与 OpenTelemetry 兼容，用于存储和查询可观测性数据。",
-      "whyItMatters": [
-        "Datasette 1.0a41 添加了对 OpenTelemetry 跟踪的支持，由 Alex Garcia 贡献。",
-        "以下是我如何将两者一起运行，为我提供数据集响应痕迹的整洁的本地可视化。"
+      "title": "ty 1.0 正式发布：Rust 编写的 Python 类型检查器、已被 OpenAI 广泛部署使用",
+      "summary": "知名开源企业 Astral 宣布推出 ty 1.0 正式版，ty 是采用 Rust 写的 Python 类型检查器兼语言服务器，定位是 mypy、Pyright、Pyrefly 的替代品。和 uv、Ruff 出自同一家公司。 今年 3 月，OpenAI 收购 Astral，将其开源 Python 工具生态整合进 Codex。交易完成后，Astral 团队将加入 OpenAI 的 Codex 团队。 公告里说，t...",
+      "url": "https://www.oschina.net/news/503991/astral-ty-1-0",
+      "source": "开源中国 · 开源工具动态",
+      "label": "FIELD NOTE",
+      "focus": "部署、运维与可复现步骤",
+      "verdict": "知名开源企业 Astral 宣布推出 ty 1.0 正式版，ty 是采用 Rust 写的 Python 类型检查器兼语言服务器，定位是 mypy、Pyright、Pyrefly 的替代品。和 uv、Ruff 出自同一家公司。 今年 3 月，OpenAI 收购 Astral，将其开源 Python 工具生态整合进 Codex。交易完成后，Astral 团队将加",
+      "points": [
+        "确认环境、依赖与前置条件。",
+        "把关键步骤和可观察结果对应起来。",
+        "记录失败路径、清理方式与可复用结论。"
       ],
-      "codeTitle": "可直接复用的代码 / 命令片段（Using Parseable with Datasette for OpenTelemetry traces）",
-      "codeLang": "bash",
-      "code": "curl -fL https://github.com/parseablehq/parseable/releases/download/v3.2.4/Parseable_OSS_aarch64-apple-darwin -o parseable\nchmod +x parseable\n./parseable local-store",
-      "checklist": [
-        "运行前请核对本地工具链或运行时版本与代码片段中的参数一致",
-        "涉及文件读写或线上环境变更时，建议先在隔离测试目录验证输出",
-        "英文原帖标题：Using Parseable with Datasette for OpenTelemetry traces"
-      ],
-      "source": "Simon Willison TIL · 每日实战采集",
-      "url": "https://til.simonwillison.net/datasette/datasette-parseable-opentelemetry",
-      "updatedAt": "2026-10-06T19:07:31+00:00",
-      "kindLabel": "实战配方"
+      "action": "先在隔离环境完成最小复现，保留命令、结果和遇到的问题。",
+      "publishedAt": "2026-12-02T07:03:23+00:00",
+      "readerFile": "./data/readers/5543a8b9fd3c548a.json"
     },
     {
-      "id": "eng-ed731241b9",
-      "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "Neon 全方位代码审查：半成品游戏优化神器",
-      "verdict": "作者亲测 Neon 在代码库全链路 review 方面效果惊艳，生成几千字深度报告并快速完成浏览器测试，强烈推荐用于提升项目质量。",
-      "whyItMatters": [
-        "作者分享了自己半成品游戏的优化经历：原模型（grok）调试困难、bug 繁多。后采用 Neon 进行全方位代码审查，涵盖架构、玩法平衡、蒙特卡洛实测、bug 查找及技术债务评估。Neon 输出几千字深度报告，给出 4 个改进计划；浏览器测试快速高效，反复优化效果显著。作者总结认为无需复杂 prompt，Neon 即可带来项目质的飞跃。"
+      "title": "Ars Live: How to make sure AI benefits society",
+      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "Ars Technica · 深度硬科技与工程",
+      "label": "PRACTICE",
+      "focus": "可动手验证的技术路径",
+      "verdict": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "points": [
+        "确认环境、依赖与前置条件。",
+        "把关键步骤和可观察结果对应起来。",
+        "记录失败路径、清理方式与可复用结论。"
       ],
-      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
-      "codeLang": "yaml",
-      "code": "# 实战主题：Neon 全方位代码审查：半成品游戏优化神器\n# 参考出处：https://www.bestblogs.dev/status/2129566276976771167?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者亲测 Neon 在代码库全链路 review 方面效果惊艳，生成几千字深度报告并快速完成浏览器测试，强烈推荐用于提升项目质量。\"\n  verification_checks:\n  - \"全链路视角审查 Neon 从架构设计到玩法平衡、蒙特卡洛实测再到 bug 排查，提供全局性的代码质量评估，避免盲目优化。\"\n  - \"深度报告与实操方案 生成数千字的结构化报告，包含 7 个维度分析和 4 大改进计划，为开发团队提供可落地的优化路径。\"\n  - \"高效的浏览器实测 通过 Neon 的浏览器测试功能，实现快速实机跑通，缩短传统手动测试的周期，提升迭代速度。\"",
-      "checklist": [
-        "全链路视角审查 Neon 从架构设计到玩法平衡、蒙特卡洛实测再到 bug 排查，提供全局性的代码质量评估，避免盲目优化。",
-        "深度报告与实操方案 生成数千字的结构化报告，包含 7 个维度分析和 4 大改进计划，为开发团队提供可落地的优化路径。",
-        "高效的浏览器实测 通过 Neon 的浏览器测试功能，实现快速实机跑通，缩短传统手动测试的周期，提升迭代速度。"
-      ],
-      "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2129566276976771167?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-06T19:07:56.811680+00:00",
-      "kindLabel": "核心原理"
+      "action": "先在隔离环境完成最小复现，保留命令、结果和遇到的问题。",
+      "publishedAt": "2026-12-04T19:48:39+00:00",
+      "readerFile": "./data/readers/f2210d108895ddba.json"
     },
     {
-      "id": "mcp-stdio-stdout-pollution-pitfall",
-      "kind": "pitfall",
-      "stack": "MCP Server / Node.js / Python",
-      "title": "自定义 MCP Server 启动即断连或报 JSON 解析失败：标准输出（stdout）污染排查",
-      "verdict": "基于 stdio 传输的 MCP 服务严禁在任何地方调用 console.log() 或默认 print()，所有日志必须强制重定向至 stderr，否则会直接击穿 JSON-RPC 帧协议。",
-      "whyItMatters": [
-        "MCP（Model Context Protocol）本地进程通信直接复用操作系统的标准输入输出管道（stdin / stdout）传输 JSON-RPC 2.0 消息帧。",
-        "只要业务代码或第三方依赖库（如 dotenv、ORM 初始化横幅、调试 print）往 stdout 打印哪怕半行非 JSON 字符（例如 `[dotenv] injecting env`），宿主客户端（Claude Desktop / Cursor / 自研 Agent）就会因 JSON 解析崩溃立即杀死子进程。"
+      "title": "Qwen4-35B-A3B 开源发布：支持百万上下文、可自托管部署",
+      "summary": "阿里通义千问团队今天开源发布 Qwen4-35B-A3B。参数 35B，但每次推理只激活 3B，原生多模态，支持百万上下文。 官方给的定位是“面向真实世界的生产力”——这句话放在开源公告里有点虚，但后面那些具体设计确实在说明同一件事：让它在普通硬件上跑得动。 先把参数说清楚，因为这个名字有点绕。 主模型参数量 35B，但它额...",
+      "url": "https://www.oschina.net/news/504062",
+      "source": "开源中国 · 开源工具动态",
+      "label": "FIELD NOTE",
+      "focus": "部署、运维与可复现步骤",
+      "verdict": "阿里通义千问团队今天开源发布 Qwen4-35B-A3B。参数 35B，但每次推理只激活 3B，原生多模态，支持百万上下文。 官方给的定位是“面向真实世界的生产力”——这句话放在开源公告里有点虚，但后面那些具体设计确实在说明同一件事：让它在普通硬件上跑得动。 先把参数说清楚，因为这个名字有点绕。 主模型参数量 35B，但它额...",
+      "points": [
+        "确认环境、依赖与前置条件。",
+        "把关键步骤和可观察结果对应起来。",
+        "记录失败路径、清理方式与可复用结论。"
       ],
-      "codeTitle": "Python & TypeScript 双语言防污染入口守卫",
-      "codeLang": "python",
-      "code": "# --- Python MCP Server 入口首行强制接管 ---\nimport logging\nimport sys\n\n# 1. 将全局默认日志流强制绑定到 sys.stderr（绝不可用默认 stdout）\nlogging.basicConfig(\n    level=logging.INFO,\n    format=\"%(asctime)s [%(levelname)s] %(name)s: %(message)s\",\n    stream=sys.stderr,\n)\n\n# 2. 防止第三方库内部直接调用 print() 破坏 JSON-RPC 管道\n_raw_stdout = sys.stdout\nsys.stdout = sys.stderr  # 业务期所有裸 print 全部落入 stderr\n# 初始化 FastMCP 时再把真实 _raw_stdout 显式传给传输层或仅在 transport 内部放行\n\n# --- Node.js / TypeScript MCP Server 入口首行守卫 ---\n# console.log = (...args) => console.error('[MCP-LOG]', ...args);\n# dotenv v17+ 务必开启静默：require('dotenv').config({ quiet: true });",
-      "checklist": [
-        "重点排查 dotenv v17+（默认会往 stdout 打印注入提示，必须加 quiet: true）",
-        "本地排障直接用管道自检：echo '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"initialize\",\"params\":{}}' | python server.py 观察首字节是否为纯正 `{`",
-        "子进程调用 CLI 工具（如 git / ffmpeg）时必须显式设置 stdout=subprocess.PIPE 捕获输出，禁止继承父进程 stdout"
-      ],
-      "source": "Model Context Protocol Spec",
-      "url": "https://modelcontextprotocol.io/docs/tools/debugging",
-      "updatedAt": "2026-12-03T06:15:00Z",
-      "kindLabel": "避坑速查"
-    },
-    {
-      "id": "til-ac9ed03f57",
-      "kind": "recipe",
-      "stack": "GitHub Actions / CI",
-      "title": "以缓存友好的方式在 GitHub Actions 中使用 uvx",
-      "verdict": "我经常发现自己想要使用 uvx 工具名称在 GitHub Actions 中运行一个快速的 Python 工具 - 但我不希望每次工作流程运行时都会向 PyPI 发出网络请求。我希望第一次获取该工具，然后从 GitHub Actions 缓存中重用该工具以进行后续运行。",
-      "whyItMatters": [
-        "过去，我曾尝试找到我喜欢的模式，但没有成功，特别是考虑到 GitHub Actions 中使用文件的哈希内容（通常是 pyproject.toml 或requirements.txt）作为缓存密钥的标准模式。",
-        "这通常是一个很好的模式，但对于简单的脚本，我不想为了让缓存正常工作而维护一个额外的文件。"
-      ],
-      "codeTitle": "可直接复用的代码 / 命令片段（Using uvx in GitHub Actions in a cache-friendly way）",
-      "codeLang": "yaml",
-      "code": "name: Run tools\n\non:\n  workflow_dispatch:\n\nenv:\n  # Bump this date to allow newer package releases and a fresh cache:\n  UV_EXCLUDE_NEWER: \"2026-07-12\"\n\njobs:\n  test:\n    runs-on: ubuntu-latest\n\n    steps:\n      - name: Install uv and restore cache\n        id: setup-uv\n        uses: astral-sh/setup-uv@11f9893b081a58869d3b5fccaea48c9e9e46f990 # v8.3.2\n        with:\n          enable-cache: true\n          cache-dependency-glob: \"\"\n          cache-suffix: \"tools-${{ env.UV_EXCLUDE_NEWER }}\"\n          prune-cache: false\n    \n      - name: Require cache-only uv on cache hits\n        if: steps.setup-uv.outputs.cache-hit == 'true'\n        run: echo \"UV_OFFLINE=1\" >> \"$GITHUB_ENV\"\n    \n      - name: Run sqlite-utils",
-      "checklist": [
-        "运行前请核对本地工具链或运行时版本与代码片段中的参数一致",
-        "涉及文件读写或线上环境变更时，建议先在隔离测试目录验证输出",
-        "英文原帖标题：Using uvx in GitHub Actions in a cache-friendly way"
-      ],
-      "source": "Simon Willison TIL · 每日实战采集",
-      "url": "https://til.simonwillison.net/github-actions/uvx-github-actions-cache",
-      "updatedAt": "2026-07-14T00:56:20+00:00",
-      "kindLabel": "实战配方"
-    },
-    {
-      "id": "eng-91df434858",
-      "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "extract skill：从心仪设计提取可交互画布的逆向工程方法",
-      "verdict": "作者介绍的 extract skill 能将喜欢的设计元素（网站、图片、视频等）提取为可交互的 canvas 标准，便于后续 AI 代理按此风格生成代码。",
-      "whyItMatters": [
-        "该推文推荐了名为'extract skill'的技术方案，通过输入喜欢的设计（包括网站、图片、视频等），可提炼出包含调色板、字体层次、设计标志性要素、UI 状态元素、动效及风格范例的可交互 canvas 标准。后续的 AI 代理可据此标准编写代码，确保输出作品与参考设计风格高度一致。作者认为该方法是一种高效借鉴自己心仪设计思路的实践。"
-      ],
-      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
-      "codeLang": "yaml",
-      "code": "# 实战主题：extract skill：从心仪设计提取可交互画布的逆向工程方法\n# 参考出处：https://www.bestblogs.dev/status/2129547055110754653?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者介绍的 extract skill 能将喜欢的设计元素（网站、图片、视频等）提取为可交互的 canvas 标准，便于后续 AI 代理按此风格\"\n  verification_checks:\n  - \"可交互 canvas 标准化 将设计元素抽象为结构化的 canvas，包含 Palette 色板、Fonts+Type scale 字体\"\n  - \"AI 代理风格一致性 后续让 AI 代理按照该 canvas 标准编写代码，可显著提升输出作品的视觉一致性与参考网站的风格还原度。\"\n  - \"逆向工程设计思路 通过技术手段复刻优秀设计语言，为个人或团队提供可复用的设计规范，降低从二次创作到实现的学习成本。\"",
-      "checklist": [
-        "可交互 canvas 标准化 将设计元素抽象为结构化的 canvas，包含 Palette 色板、Fonts+Type scale 字体、Signature 设计要点、关键 UI 元素状态、动效及风格范例，实现对设计的系统化提取。",
-        "AI 代理风格一致性 后续让 AI 代理按照该 canvas 标准编写代码，可显著提升输出作品的视觉一致性与参考网站的风格还原度。",
-        "逆向工程设计思路 通过技术手段复刻优秀设计语言，为个人或团队提供可复用的设计规范，降低从二次创作到实现的学习成本。",
-        "canvas 里面有 Palette 色板，Fonts + Type scale 字体，Signature 设计最亮眼的点，有各种状态的关键 UI 元素，motion 动效，然后最后还有一个很好的点，用这套风格做的一个新场景，这样就可以让用户感觉是否完美还原了参考网站的风格"
-      ],
-      "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2129547055110754653?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-06T19:07:56.812119+00:00",
-      "kindLabel": "核心原理"
-    },
-    {
-      "id": "llm-prompt-caching-prefix-order",
-      "kind": "principle",
-      "stack": "LLM API / 成本与延迟优化",
-      "title": "Prompt Caching 命中率从 12% 提到 92%：提示词静态前缀排列铁律",
-      "verdict": "把「系统指令 + 工具定义 Schema + 固定领域知识库」严格锁死在消息数组最前端，任何动态时间戳、用户画像或检索片段一律后置，可直接砍掉最高 90% 输入成本与 65% 首字延迟（TTFT）。",
-      "whyItMatters": [
-        "无论是 OpenAI、Anthropic 还是 DeepSeek 的服务端 KV Cache 复用，底层均基于「字节级精确前缀哈希匹配（Exact Prefix Match）」——只要前 1024 个 Token 里改了哪怕一个字符（例如在 System Prompt 第一行塞了 `当前时间：2026-12-03 12:01:05`），后面整整 2 万字的文档与工具定义缓存会瞬间全部失效！",
-        "多轮 Agent 循环中，工具列表（Tools）每次排序不一致或 JSON 序列化键顺序抖动，同样会导致全量重算 Prefill。"
-      ],
-      "codeTitle": "高命中率消息栈构造模板（零前缀抖动）",
-      "codeLang": "python",
-      "code": "import json\n\ndef build_cache_friendly_messages(\n    static_system_rules: str,\n    static_domain_docs: str,\n    rag_snippets: list[str],\n    user_query: str,\n    today_date: str,  # 注意：只精确到「天」，绝不精确到秒！\n) -> list[dict]:\n    # 第 1 层（100% 跨请求恒定）：核心规则 + 大块静态参考文档 -> 稳定命中 KV Cache\n    system_prefix = f\"{static_system_rules}\\n\\n## 固定参考规范\\n{static_domain_docs}\"\n\n    # 第 2 层（按天低频变动 + 本轮动态上下文）：全部放到最后一轮 user 消息内！\n    dynamic_context = \"\\n---\\n\".join(rag_snippets)\n    user_payload = (\n        f\"<session_meta>日期: {today_date}</session_meta>\\n\"\n        f\"<retrieved_context>\\n{dynamic_context}\\n</retrieved_context>\\n\\n\"\n        f\"用户问题：{user_query}\"\n    )\n\n    return [\n        {\"role\": \"system\", \"content\": system_prefix},\n        {\"role\": \"user\", \"content\": user_payload},\n    ]\n\n# 工具 Schema 列表务必按 name 固定排序，杜绝字典遍历顺序导致的缓存击穿：\ndef normalize_tools(tools: list[dict]) -> list[dict]:\n    return sorted(tools, key=lambda t: t[\"function\"][\"name\"])",
-      "checklist": [
-        "严禁在 System Prompt 头部拼入精确到分秒的 `datetime.now()` 或随机 `request_id`",
-        "多工具场景下务必对 `tools` 数组做稳定排序，且 JSON 序列化保持确定性键序",
-        "每次上线后检查接口返回的 `usage.prompt_tokens_details.cached_tokens` 占比，低于 60% 说明前缀存在隐式抖动"
-      ],
-      "source": "OpenAI & Anthropic Engineering",
-      "url": "https://platform.openai.com/docs/guides/prompt-caching",
-      "updatedAt": "2026-12-03T05:50:00Z",
-      "kindLabel": "核心原理"
-    },
-    {
-      "id": "til-0210cf3fa8",
-      "kind": "recipe",
-      "stack": "Python / 工程实战",
-      "title": "至少一个 & 符号上的 Cloudflare CAPTCHA",
-      "verdict": "我在 simonwillison.net/search/ 上使用 Cloudflare 的验证码（他们称之为“托管挑战”）来防止爬虫跟踪我的分面搜索 UI 的每一个可能的组合。",
-      "whyItMatters": [
-        "这变得非常烦人，因为每次我搜索自己的网站时都必须等待挑战。",
-        "我并不特别关心常规 ?q=term 搜索。如果爬虫开始攻击以下所有组合，事情就会变得混乱："
-      ],
-      "codeTitle": "可直接复用的代码 / 命令片段（Cloudflare CAPTCHA on at least one ampersand）",
-      "codeLang": "python",
-      "code": "mkdir cloudflare-dev\ncd cloudflare-dev",
-      "checklist": [
-        "运行前请核对本地工具链或运行时版本与代码片段中的参数一致",
-        "涉及文件读写或线上环境变更时，建议先在隔离测试目录验证输出",
-        "英文原帖标题：Cloudflare CAPTCHA on at least one ampersand"
-      ],
-      "source": "Simon Willison TIL · 每日实战采集",
-      "url": "https://til.simonwillison.net/cloudflare/captcha-on-at-least-one-ampersand",
-      "updatedAt": "2026-06-16T00:21:36+00:00",
-      "kindLabel": "实战配方"
-    },
-    {
-      "id": "eng-d59d2168cb",
-      "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "NeDO：处理角色服装布料仿真的 AI 技术方案",
-      "verdict": "介绍一款由英伟达和大连理工团队合作开发的 NeDO 系统，能够实时计算服装随人体动作的布料变形，支持多层穿搭。",
-      "whyItMatters": [
-        "本推文作者分享了 NeDO（Real-time Garment Simulation with AI）系统的技术实现原理。该系统由英伟达和大连理工大学团队合作研发，旨在解决角色视频或换装游戏中服装随人体动作变化的仿真问题。作者通过视频演示说明：先准备服装模型、面料参数和人物动作，NeDO 利用碰撞检测逐帧计算布料弯折、顶起的效果。团队据称仅用 15 件单层服装和 56 段人体动作训练，即可支持多层穿搭场景，测试 10 段角色动画未检测到穿插问题。计算开销也被视频标出，彩色长裙踢腿约 14 帧/秒，背带裤舞步约 56 帧/秒。最后作者提出实用价值：若预算有限，可选择为主角添加新皮肤，或提升现有服装的真实感。"
-      ],
-      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
-      "codeLang": "yaml",
-      "code": "# 实战主题：NeDO：处理角色服装布料仿真的 AI 技术方案\n# 参考出处：https://www.bestblogs.dev/status/2129531297957589103?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"介绍一款由英伟达和大连理工团队合作开发的 NeDO 系统，能够实时计算服装随人体动作的布料变形，支持多层穿搭。\"\n  verification_checks:\n  - \"解决服装随动作变形的核心问题 传统动画中，导演修改走路为踢腿动作后，需重新修正裙摆姿态。NeDO 可自动计算布料随骨骼动作的物理响应，大\"\n  - \"支持复杂多层穿搭场景 团队只需 15 种单层衣服和 56 段人体动作训练，即可覆盖多层穿搭，如毛衣套上背带裤时，背带与袖子贴合滑动都能正\"\n  - \"提供实际帧率数据与决策参考 视频中标注背带裤约 56 帧/秒，彩色长裙约 14 帧/秒，帮助开发者在性能与效果间权衡。\"",
-      "checklist": [
-        "解决服装随动作变形的核心问题 传统动画中，导演修改走路为踢腿动作后，需重新修正裙摆姿态。NeDO 可自动计算布料随骨骼动作的物理响应，大幅减少返工。",
-        "支持复杂多层穿搭场景 团队只需 15 种单层衣服和 56 段人体动作训练，即可覆盖多层穿搭，如毛衣套上背带裤时，背带与袖子贴合滑动都能正确仿真。",
-        "提供实际帧率数据与决策参考 视频中标注背带裤约 56 帧/秒，彩色长裙约 14 帧/秒，帮助开发者在性能与效果间权衡。",
-        "实用价值：资源投入策略建议 作者指出若预算有限，开发者可在‘给主角添新皮肤’与‘提升现有服装真实感’之间做选择，NeDO 帮助后者变得可行。"
-      ],
-      "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2129531297957589103?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-06T19:07:56.812627+00:00",
-      "kindLabel": "核心原理"
+      "action": "先在隔离环境完成最小复现，保留命令、结果和遇到的问题。",
+      "publishedAt": "2026-12-04T06:23:02+00:00",
+      "readerFile": "./data/readers/66d540952f07b8b4.json"
     },
     {
       "id": "vram-kv-cache-sizing-formula",
@@ -238,210 +94,26 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "til-a521d313d5",
+      "id": "gn-eng-7321119503",
       "kind": "recipe",
-      "stack": "LLM / Agent 实战",
-      "title": "在 AgentsView 中为模型设置自定义价格",
-      "verdict": "我最近接触过 AgentsView，这是 Wes McKinney（之前因 Pandas 而出名）的 Python 工具包，用于分析来自您自己的计算机的编码智能体的转录本。",
+      "stack": "Agent 观测 / Token 压缩",
+      "title": "压缩 Agent Trace 可降低 80%Token 成本：系统化评估方法指南",
+      "verdict": "Composio 团队通过系统化压缩 Agent Trace，实现 80%Token 成本降低，提供「A Practical Guide to Evaluating Agent Traces」指南，展示多种评估方法与成本效益分析。",
       "whyItMatters": [
-        "AgentsView 可以根据这些转录本跨多个不同的编码智能体（Claude Code、Codex、Pi 等）计算您的代币支出。",
-        "您可以通过 uvx 运行它，如下所示，以在终端中获取支出数字的 ASCII 表："
+        "Composio 团队 Jayesh Sharma 通过 5300 多次运行的 Agent Trace 评估，找到压缩方案可将 token 成本降低约 80%。原始序列化轨迹 3397 万字符（约 3400 万 token），压缩后降至 24.4 万 token（约 1/139）。提供「A Practical Guide to Evaluating Agent Traces」指南，阐述多种评估方法：摘要压缩、按时间裁剪、类型分类、语义切片等。测试显示压缩视图输入 token 约占全文 48%，费用约为一半，决策率 85.8%；二次查看解决 33 个未决事项。",
+        "压缩 Agent Trace 可降低约 80%的 token 成本"
       ],
-      "codeTitle": "可直接复用的代码 / 命令片段（Setting a custom price for a model in AgentsView）",
+      "codeTitle": "Agent Trace 历史上下文分级压缩骨架",
       "codeLang": "python",
-      "code": "DATE        INPUT     OUTPUT   CACHE_CR  CACHE_RD    COST      MODELS\n----        -----     ------   --------  --------    ----      ------\n...\n2026-06-04  5248968   387578   149428    78087993    $77.72    gpt-5.5, claude-opus-4-8\n2026-06-05  963595    115773   0         8383360     $8.62     gpt-5.5, gpt-5.4-mini, deepseek/deepseek-v4-flash, meta-llama/llama-3.2-3b-instruct:free, nvidia/nemotron-nano-9b-v2:free\n2026-06-06  324888    36869    0         3231872     $4.35     gpt-5.5\n2026-06-07  669027    46379    0         7486464     $8.48     gpt-5.5\n2026-06-08  3346262   253637   0         49214208    $48.95    gpt-5.5\n2026-06-09  787043    427018   1098673   78305086    $97.79    claude-fable-5, gpt-5.5, claude-haiku-4-5-20251001\n----        -----     ------   --------  --------    ----      ------\nTOTAL       73610282  7260576  4399393   1717538611  $1472.87",
+      "code": "def compact_agent_trace(steps: list[dict], keep_recent: int = 3) -> list[dict]:\n    # 最近 N 步保留完整工具原始返回，早期步骤仅保留工具名、退出码与 120 字摘要，立省 75%+ Token\n    compacted = []\n    cutoff = max(0, len(steps) - keep_recent)\n    for idx, step in enumerate(steps):\n        if idx >= cutoff:\n            compacted.append(step)\n        else:\n            compacted.append({\n                \"tool\": step[\"tool\"],\n                \"ok\": step.get(\"ok\", True),\n                \"digest\": str(step.get(\"output\", \"\"))[:120] + \" …[archived]\",\n            })\n    return compacted",
       "checklist": [
-        "运行前请核对本地工具链或运行时版本与代码片段中的参数一致",
-        "涉及文件读写或线上环境变更时，建议先在隔离测试目录验证输出",
-        "英文原帖标题：Setting a custom price for a model in AgentsView"
+        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
+        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
       ],
-      "source": "Simon Willison TIL · 每日实战采集",
-      "url": "https://til.simonwillison.net/llms/agentsview-custom-model-price",
-      "updatedAt": "2026-06-09T21:35:31+00:00",
+      "source": "硅谷一线动态 · 实战提炼",
+      "url": "https://www.bestblogs.dev/status/2127973688553414738",
+      "updatedAt": "2026-12-02T15:40:44.917640+00:00",
       "kindLabel": "实战配方"
-    },
-    {
-      "id": "eng-562b11808a",
-      "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "Vefects VFX Ultra Bundle：300 多套通用特效缓解独立游戏视觉制作负担",
-      "verdict": "推荐合计包含 300 多种常用游戏特效的 Vefects VFX Ultra Bundle，讨论其在独立 RPG 类游戏开发中的价值与局限，以及如何在预算有限时合理复用素材。",
-      "whyItMatters": [
-        "推文介绍了 Vefects 的 VFX Ultra Bundle，包含 8 个资源包和音效，涵盖魔法攻击特效、火焰护盾、装备掉落光柱等常见 RPG 元素。作者指出，这类素材包的价值在于帮助小团队省去重复的视觉制作工作，使有限的美术预算能集中在真正具辨识度的招牌技能上。同时提醒需注意 Unity Built-in 渲染管线的兼容性问题，若使用 URP/HDRP 需要提前确认适配情况。"
-      ],
-      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
-      "codeLang": "yaml",
-      "code": "# 实战主题：Vefects VFX Ultra Bundle：300 多套通用特效缓解独立游戏视觉制作负担\n# 参考出处：https://www.bestblogs.dev/status/2129440700995375379?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"推荐合计包含 300 多种常用游戏特效的 Vefects VFX Ultra Bundle，讨论其在独立 RPG 类游戏开发中的价值与局限，以及\"\n  verification_checks:\n  - \"通用特效的重复价值 基础火球、掉落光柱等特效在多款游戏中重复使用，成熟素材可显著降低制作成本，释放美术资源用于核心设计。\"\n  - \"渲染管线兼容性的关键风险 需提前确认资源包是否适用于当前项目使用的 URP、HDRP 或 Built-in 管线，否则即使效果炫观也难以\"\n  - \"玩家最终记住的，是战斗够不够爽、技能有没有辨识度，而不是每个基础粒子是不是开发者亲手制作的。\"",
-      "checklist": [
-        "通用特效的重复价值 基础火球、掉落光柱等特效在多款游戏中重复使用，成熟素材可显著降低制作成本，释放美术资源用于核心设计。",
-        "渲染管线兼容性的关键风险 需提前确认资源包是否适用于当前项目使用的 URP、HDRP 或 Built-in 管线，否则即使效果炫观也难以在项目中正确呈现。",
-        "玩家最终记住的，是战斗够不够爽、技能有没有辨识度，而不是每个基础粒子是不是开发者亲手制作的。",
-        "这些通用效果完全可以复用成熟素材，把有限的美术预算集中到真正能代表游戏特色的招牌技能上。"
-      ],
-      "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2129440700995375379?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-06T19:07:56.813189+00:00",
-      "kindLabel": "核心原理"
-    },
-    {
-      "id": "nginx-fastapi-sse-buffering-pitfall",
-      "kind": "pitfall",
-      "stack": "Nginx / FastAPI / 流式接口",
-      "title": "大模型流式接口本地丝滑、一上 Nginx 反向代理就卡顿成「整段蹦出」：三层缓冲关闭清单",
-      "verdict": "线上 SSE 流式打字机失效 95% 是反向代理开启了默认响应缓冲或 Gzip 攒包，必须在响应头显式返回 `X-Accel-Buffering: no` 并关闭代理层缓冲。",
-      "whyItMatters": [
-        "本地直连 uvicorn/Node 时 TCP 包直接回传浏览器；一旦经过宝塔 Nginx、Cloudflare 或云厂商 ALB，Nginx 默认会把后端小块 chunk 攒满 `proxy_buffers`（通常 4KB~32KB，约合上千个汉字）才统一刷给客户端，导致用户白屏干等十几秒后整篇文字瞬间砸出。",
-        "此外，如果后端使用同步阻塞函数写在 `async def` 路由里，还会直接卡死整个 Python 事件循环，导致所有并发用户的流同时冻住。"
-      ],
-      "codeTitle": "FastAPI 零缓冲 SSE 响应头 + Nginx 专配片段",
-      "codeLang": "python",
-      "code": "from fastapi import FastAPI\nfrom fastapi.responses import StreamingResponse\nimport json\n\napp = FastAPI()\n\n@app.post(\"/api/chat/stream\")\nasync def stream_chat():\n    async def event_gen():\n        # 首包立刻发送注释心跳，打通代理首字节计时器（TTFB）\n        yield \": stream-open\\n\\n\"\n        async for chunk in async_llm_tokens():\n            payload = json.dumps({\"delta\": chunk}, ensure_ascii=False)\n            yield f\"data: {payload}\\n\\n\"\n        yield \"data: [DONE]\\n\\n\"\n\n    return StreamingResponse(\n        event_gen(),\n        media_type=\"text/event-stream; charset=utf-8\",\n        headers={\n            \"Cache-Control\": \"no-cache, no-transform\",  # no-transform 防止 CDN 二次压缩攒包\n            \"Connection\": \"keep-alive\",\n            \"X-Accel-Buffering\": \"no\",                  # 核心：通知 Nginx 立即逐块透传！\n        },\n    )\n\n# --- 对应宝塔 / Nginx location 必加三行 ---\n# proxy_http_version 1.1;\n# proxy_set_header Connection \"\";\n# proxy_buffering off;",
-      "checklist": [
-        "响应头必须同时带 `X-Accel-Buffering: no` 与 `Cache-Control: no-cache, no-transform`",
-        "在 `async def` 生成器内严禁调用同步 `requests.post` 或同步 SDK，必须使用 `AsyncOpenAI` / `httpx.AsyncClient`",
-        "前端解析 SSE 流切忌直接按单次 `reader.read()` 做 `JSON.parse`，必须用行缓冲区处理跨 TCP 包截断的半行数据"
-      ],
-      "source": "FastAPI & Nginx Production Playbook",
-      "url": "https://nginx.org/en/docs/http/ngx_http_proxy_module.html#proxy_buffering",
-      "updatedAt": "2026-12-03T04:55:00Z",
-      "kindLabel": "避坑速查"
-    },
-    {
-      "id": "eng-1247767980",
-      "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "700 万行引擎用 AI 几周重写 5 遍、性能暴涨 900 倍：智能体只改进 1%，游戏的灵魂依然靠手写",
-      "verdict": "AI 通过 Agent 重写 700 万行游戏引擎实现 900 倍性能提升，但架构决策仍需人类主导，AI 擅长局部优化而人类负责寻找下一座值得攀登的山，游戏的‘好玩’本质仍由人类把握。",
-      "whyItMatters": [
-        "本文通过 Spawn 游戏引擎开发案例，揭示了 AI 在软件开发中的局限性。AI Agent 能高效完成局部优化任务，5 次重写将引擎性能提升 900 倍，但缺乏全局架构判断能力。作者指出，AI 像“局部优化机器”，擅长攀爬眼前的山，而人类负责寻找下一座值得攀登的山。游戏的核心价值在于‘好玩’，这需要人类的直觉判断和反复试玩。文章探讨了 Agent 集群协作、Stigmergy 机制、AI 原生运营模式以及人类在架构决策中的不可替代角色，最终得出结论：2027 年将出现由人类亲手打造的“超人类游戏”。"
-      ],
-      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
-      "codeLang": "yaml",
-      "code": "# 实战主题：700 万行引擎用 AI 几周重写 5 遍、性能暴涨 900 倍：智能体只改进 1%，游戏的灵魂依然靠手写\n# 参考出处：https://www.bestblogs.dev/article/89c81911a7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"AI 通过 Agent 重写 700 万行游戏引擎实现 900 倍性能提升，但架构决策仍需人类主导，AI 擅长局部优化而人类负责寻找下一座值得攀\"\n  verification_checks:\n  - \"AI Agent 擅长局部优化但缺乏全局架构判断 Spawn 团队通过 5 次引擎重写实现 900 倍性能提升，但每次重写都发现 AI \"\n  - \"AI 擅长攀爬眼前的山，人类负责寻找下一座值得攀登的山 AI 可以不知疲倦地优化单个组件，每天攒下 1-2% 的提升，甚至优化到物理极限\"\n  - \"游戏的‘好玩’本质仍由人类把握 AI 能开发游戏，但未必知道什么才叫‘好玩’。创作者在反复试玩后发现问题、产生新点子，这些直觉判断难以在\"",
-      "checklist": [
-        "AI Agent 擅长局部优化但缺乏全局架构判断 Spawn 团队通过 5 次引擎重写实现 900 倍性能提升，但每次重写都发现 AI 的架构决策不理想，最终决定由人类勾勒整体架构，Agent 负责具体实现。",
-        "AI 擅长攀爬眼前的山，人类负责寻找下一座值得攀登的山 AI 可以不知疲倦地优化单个组件，每天攒下 1-2% 的提升，甚至优化到物理极限，但很少抬起头思考该问题是否值得解决，或该组件是否存在。",
-        "游戏的‘好玩’本质仍由人类把握 AI 能开发游戏，但未必知道什么才叫‘好玩’。创作者在反复试玩后发现问题、产生新点子，这些直觉判断难以在开发初期写进提示词。",
-        "Agent 集群通过 Stigmergy 实现间接协作 Spawn 采用蚂蚁协作机制，将代码和产品作为共享环境，Agent 无需直接交流，通过修改环境传递信息，实现高效协作。"
-      ],
-      "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/89c81911a7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-06T19:07:56.814220+00:00",
-      "kindLabel": "核心原理"
-    },
-    {
-      "id": "rag-hybrid-bm25-rrf-fusion",
-      "kind": "principle",
-      "stack": "RAG / 混合检索 / 知识库",
-      "title": "为什么纯向量检索查不准型号、报错码与人名？25 行代码实现 BM25 + 向量 RRF 倒数秩融合",
-      "verdict": "稠密向量擅长语义泛化但会模糊精确字面量（如错误码 `ERR_SSL_PROTOCOL`、零件号 `ESP32-S3-WROOM`）；生产级知识库必须用「全文关键词 + 向量检索」经 RRF 融合，无需调参即可通吃精确与语义查询。",
-      "whyItMatters": [
-        "Embedding 模型把整段话压缩成固定维度浮点数时，罕见缩写、订单编号、API 函数名会被平滑稀释，出现“搜 `v0.45.0` 却召回 `v0.42.0`”的致命幻觉源头。",
-        "为什么用 RRF（Reciprocal Rank Fusion）而不是把两边分数直接相加？因为 BM25 分数无上限（0~30+），而余弦相似度在 0~1 之间，直接加权极易失衡；RRF 只看各自排名的倒数 `1 / (k + rank)`（常数 `k=60`），天然免疫量纲差异，工业界实测最稳。"
-      ],
-      "codeTitle": "零依赖生产级 RRF 混合检索重排实现",
-      "codeLang": "python",
-      "code": "from collections import defaultdict\n\ndef reciprocal_rank_fusion(\n    ranked_lists: list[list[str]],\n    weights: list[float] | None = None,\n    k: int = 60,\n    top_n: int = 8,\n) -> list[tuple[str, float]]:\n    \"\"\"将多路检索结果（如 [bm25_doc_ids, vector_doc_ids]）无量纲融合排序。\"\"\"\n    if weights is None:\n        weights = [1.0] * len(ranked_lists)\n\n    scores: dict[str, float] = defaultdict(float)\n    for doc_list, weight in zip(ranked_lists, weights):\n        for rank, doc_id in enumerate(doc_list, start=1):\n            scores[doc_id] += weight / (k + rank)\n\n    return sorted(scores.items(), key=lambda x: x[1], reverse=True)[:top_n]\n\n# 实战用法：代码/工单库可给关键词检索略高权重（1.2 : 1.0）\nbm25_hits   = [\"doc_esp32_s3\", \"doc_uart_pin\", \"doc_wifi_ota\"]\nvector_hits = [\"doc_wifi_ota\", \"doc_esp32_s3\", \"doc_ble_power\"]\nprint(reciprocal_rank_fusion([bm25_hits, vector_hits], weights=[1.2, 1.0], top_n=3))",
-      "checklist": [
-        "中文 BM25 切词注意保留英文连字符与数字型号整体（如 `ESP32-S3`、`GPT-4o`），防止被标点切碎",
-        "融合取出 Top-20 后若预算允许，再接一层轻量 Cross-Encoder Reranker（如 `bge-reranker-v2-m3`）取 Top-5 喂给模型",
-        "切块（Chunking）时把文档所属「章节面包屑标题」拼入每个切片头部，召回准确率可立涨 15%~25%"
-      ],
-      "source": "Cormack et al. RRF Paper & Pocket Memory 检索实践",
-      "url": "https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf",
-      "updatedAt": "2026-12-03T04:20:00Z",
-      "kindLabel": "核心原理"
-    },
-    {
-      "id": "agent-tool-loop-breaker-idempotency",
-      "kind": "pitfall",
-      "stack": "AI Agent / 工具调用工程",
-      "title": "Agent 在生产环境把同一报错工具连续重试 40 次烧光账单：死循环熔断与结构化错误回传",
-      "verdict": "永远不要向 Agent 直接抛裸堆栈或只返回「调用失败」四个字；必须做「相同入参指纹去重熔断（≤2 次）」并把错误改写为带修正指引的结构化提示。",
-      "whyItMatters": [
-        "当工具返回模糊错误（如 `500 Internal Error` 或空结果）时，主流推理模型会本能地认为“再试一次或微调空格就能成功”，在无人值守后台短短几分钟循环几十轮，既打挂下游接口又烧穿 Token 额度。",
-        "根治方案分两步：① 运行时对 `(tool_name, canonical_json(args))` 计算哈希，同一会话重复调用第 2 次直接拦截；② 工具报错返回明确告诉模型「不要原样重试，请改用 X 参数或向用户说明缺失条件」。"
-      ],
-      "codeTitle": "Agent 工具执行器防死循环熔断包装器",
-      "codeLang": "python",
-      "code": "import hashlib\nimport json\nfrom collections import Counter\n\nclass SafeToolRunner:\n    def __init__(self, max_total_steps: int = 12, max_same_call: int = 2):\n        self.max_total_steps = max_total_steps\n        self.max_same_call = max_same_call\n        self.total_steps = 0\n        self.call_counts: Counter[str] = Counter()\n\n    def execute(self, tool_fn, tool_name: str, args: dict) -> str:\n        self.total_steps += 1\n        if self.total_steps > self.max_total_steps:\n            return json.dumps({\n                \"ok\": False,\n                \"halt\": True,\n                \"instruction\": \"已达单次任务工具调用上限，请立即基于现有信息向用户汇总进展，停止继续调用工具。\"\n            }, ensure_ascii=False)\n\n        fingerprint = hashlib.sha1(\n            f\"{tool_name}:{json.dumps(args, sort_keys=True, ensure_ascii=False)}\".encode()\n        ).hexdigest()[:16]\n        self.call_counts[fingerprint] += 1\n\n        if self.call_counts[fingerprint] > self.max_same_call:\n            return json.dumps({\n                \"ok\": False,\n                \"duplicate_blocked\": True,\n                \"instruction\": f\"已拦截对 {tool_name} 相同参数的重复调用。请更换查询条件或直接告知用户该数据不可用。\"\n            }, ensure_ascii=False)\n\n        try:\n            result = tool_fn(**args)\n            return json.dumps({\"ok\": True, \"data\": result}, ensure_ascii=False)\n        except Exception as exc:\n            return json.dumps({\n                \"ok\": False,\n                \"error_type\": type(exc).__name__,\n                \"reason\": str(exc)[:300],\n                \"instruction\": \"请检查参数格式后再试；若属权限或外部服务离线，请直接如实告知用户，勿原样重试。\"\n            }, ensure_ascii=False)",
-      "checklist": [
-        "写操作工具（发邮件、扣款、删改数据库）必须要求传入 `idempotency_key` 并在高危动作前挂起等待人工确认（Human-in-the-loop）",
-        "工具单次返回文本务必做长度截断（如上限 8,000 字符），防止一条巨型日志直接把 Agent 上下文撑爆",
-        "同时设置单次会话总步数硬顶（`max_total_steps`）与单次会话美元预算硬顶"
-      ],
-      "source": "Anthropic Building Effective Agents",
-      "url": "https://www.anthropic.com/research/building-effective-agents",
-      "updatedAt": "2026-12-03T03:50:00Z",
-      "kindLabel": "避坑速查"
-    },
-    {
-      "id": "sqlite-wal-busy-timeout-production",
-      "kind": "template",
-      "stack": "SQLite / Python / 本地优先应用",
-      "title": "SQLite 并发一写就报 `database is locked`：4 条必开 PRAGMA 让单机吞吐翻 10 倍",
-      "verdict": "默认回滚日志模式下读写互斥且无等待超时；连接初始化时固定开启 `WAL + busy_timeout=5000 + synchronous=NORMAL`，单机即可轻松抗住每秒数千次并发读写。",
-      "whyItMatters": [
-        "绝大多数开发者以为 SQLite 不能用于 Web 后端或桌面多线程应用，其实是因为用了默认配置：默认 `DELETE` 日志模式在写入时会锁死整张库表，且默认 `busy_timeout=0` 只要撞上 1 毫秒锁竞争就立刻抛异常。",
-        "开启 `WAL`（Write-Ahead Logging）后，读操作与写操作完全并发互不阻塞；配合 `busy_timeout` 内核级自旋等待与 `IMMEDIATE` 写事务，足以稳稳支撑中小型线上服务与本地 AI 知识库。"
-      ],
-      "codeTitle": "Python SQLite 生产级连接工厂模板",
-      "codeLang": "python",
-      "code": "import sqlite3\nfrom contextlib import contextmanager\nfrom pathlib import Path\n\ndef create_tuned_connection(db_path: str | Path) -> sqlite3.Connection:\n    conn = sqlite3.connect(str(db_path), timeout=5.0, isolation_level=None)\n    conn.row_factory = sqlite3.Row\n    # 每次新建连接必须执行的 5 条黄金 PRAGMA：\n    conn.execute(\"PRAGMA journal_mode = WAL;\")          # 读写并发不互锁\n    conn.execute(\"PRAGMA synchronous = NORMAL;\")        # WAL 下兼顾掉电安全与极速落盘\n    conn.execute(\"PRAGMA busy_timeout = 5000;\")         # 写锁竞争最多排队等 5 秒而非秒崩\n    conn.execute(\"PRAGMA foreign_keys = ON;\")           # 默认外键是关的，必须显式打开！\n    conn.execute(\"PRAGMA cache_size = -32000;\")         # 分配 32MB 页缓存加速热查询\n    return conn\n\n@contextmanager\ndef write_tx(conn: sqlite3.Connection):\n    # 关键避坑：写事务一律用 BEGIN IMMEDIATE 提前拿写锁，杜绝读升级写导致的死锁！\n    conn.execute(\"BEGIN IMMEDIATE\")\n    try:\n        yield conn\n        conn.execute(\"COMMIT\")\n    except Exception:\n        conn.execute(\"ROLLBACK\")\n        raise",
-      "checklist": [
-        "严禁将开启 WAL 的 SQLite 数据库放在 NFS / SMB 网络共享盘上（共享文件系统不支持 mmap 共享内存锁，必坏库）",
-        "先读后写的事务务必显式使用 `BEGIN IMMEDIATE`，否则两个连接同时从 `DEFERRED` 读事务升级为写事务会触发立即死锁且无视 `busy_timeout`",
-        "部署定时备份时使用 `sqlite3.Connection.backup()` 在线热备 API，切忌直接裸 `cp` 正在写入的库文件"
-      ],
-      "source": "SQLite Official WAL Documentation",
-      "url": "https://www.sqlite.org/wal.html",
-      "updatedAt": "2026-12-03T03:10:00Z",
-      "kindLabel": "工程规则模板"
-    },
-    {
-      "id": "structured-json-evidence-verification",
-      "kind": "template",
-      "stack": "Structured Outputs / 数据抽取验收",
-      "title": "让大模型抽取结构化数据「零编造」：强制带回原文逐字证据（Quote Grounding）模板",
-      "verdict": "单靠 JSON Schema 只能保证「字段类型合法」，防不住数值张冠李戴；在 Schema 中强制每个抽取项附带 `exact_quote` 原文子串并用 6 行确定性代码做反向包含断言，可 100% 拦截编造。",
-      "whyItMatters": [
-        "做合同金额提取、病历归档、财报指标或工单结构化时，最怕模型在长文里把 A 公司的营收安到 B 公司头上，且输出的 JSON 完全符合 Schema 校验，人工极难抽检。",
-        "工程界最高性价比解法是「模型负责语义定位，确定性代码负责事实验证」：要求模型一并输出支撑该结论的原文原句切片，后端直接断言 `quote in source_text`，不匹配立即打回重抽或标红转人工。"
-      ],
-      "codeTitle": "带原文溯源的 JSON Schema + 确定性防篡改校验器",
-      "codeLang": "python",
-      "code": "EXTRACTION_SCHEMA = {\n    \"type\": \"object\",\n    \"properties\": {\n        \"records\": {\n            \"type\": \"array\",\n            \"items\": {\n                \"type\": \"object\",\n                \"properties\": {\n                    \"metric_name\": {\"type\": \"string\"},\n                    \"value\": {\"type\": \"string\"},\n                    \"exact_quote\": {\n                        \"type\": \"string\",\n                        \"description\": \"必须逐字复制原文中包含该数值的完整原句，严禁改写哪怕一个标点\"\n                    }\n                },\n                \"required\": [\"metric_name\", \"value\", \"exact_quote\"],\n                \"additionalProperties\": False,\n            },\n        }\n    },\n    \"required\": [\"records\"],\n    \"additionalProperties\": False,\n}\n\ndef verify_grounded_records(source_text: str, records: list[dict]) -> tuple[list[dict], list[dict]]:\n    norm_src = \" \".join(source_text.split())\n    verified, rejected = [], []\n    for item in records:\n        quote = \" \".join(item.get(\"exact_quote\", \"\").split())\n        if len(quote) >= 6 and quote in norm_src and str(item.get(\"value\", \"\")) in quote:\n            verified.append(item)\n        else:\n            rejected.append(item)  # 原文找不到原句或数值不在原句内 -> 100% 判定为幻觉/错配\n    return verified, rejected",
-      "checklist": [
-        "校验前统一把原文与 `exact_quote` 的连续空白符折叠为单空格（避免 PDF 换行符导致合法原句误判失败）",
-        "Schema 中务必声明 `additionalProperties: False`，开启 OpenAI / Claude 严格受限解码（Strict Structured Outputs）",
-        "抽取温度统一设为 `temperature = 0`，降低多次运行间的边界波动"
-      ],
-      "source": "Simon Willison LLM Schemas & Production Extraction",
-      "url": "https://simonwillison.net/2025/Feb/28/llm-schemas/",
-      "updatedAt": "2026-12-03T02:40:00Z",
-      "kindLabel": "工程规则模板"
-    },
-    {
-      "id": "uv-docker-multistage-python-slim",
-      "kind": "template",
-      "stack": "Python / uv / Docker 部署",
-      "title": "Python AI 服务 Docker 镜像从 1.8GB 瘦身至 190MB 且构建提速 8 倍：uv 多阶段生产模板",
-      "verdict": "弃用慢速 `pip install` 与臃肿单阶段构建，改用 `uv sync --locked` 配合缓存挂载与非 root 运行阶段，彻底解决依赖漂移、信号无法优雅停机与镜像拉取缓慢三大顽疾。",
-      "whyItMatters": [
-        "传统 Python Dockerfile 有三个常见坑：① 每次改一行应用代码都会使 `pip install` 层缓存失效，重装几分钟；② 编译期 `gcc / build-essential` 被一起打进最终生产镜像；③ 用 shell 格式写 `CMD uvicorn ...` 导致容器内 PID 1 是 `/bin/sh`，K8s/Docker 发送 `SIGTERM` 时服务无法优雅收尾正在生成的流式请求。"
-      ],
-      "codeTitle": "Dockerfile（uv 字节码预编译 + 缓存挂载 + PID 1 优雅停机）",
-      "codeLang": "dockerfile",
-      "code": "# syntax=docker/dockerfile:1.7\nFROM ghcr.io/astral-sh/uv:python3.12-bookworm-slim AS builder\nENV UV_COMPILE_BYTECODE=1 UV_LINK_MODE=copy\nWORKDIR /app\n\n# 1. 先只复制锁文件安装依赖：业务代码改动 100% 命中此层缓存！\nCOPY pyproject.toml uv.lock ./\nRUN --mount=type=cache,target=/root/.cache/uv \\\n    uv sync --locked --no-install-project --no-dev\n\n# 2. 再复制业务源码\nCOPY . /app\nRUN --mount=type=cache,target=/root/.cache/uv \\\n    uv sync --locked --no-dev\n\n# --- 极简生产运行阶段（不含 uv 与任何编译工具链） ---\nFROM python:3.12-slim-bookworm AS runtime\nRUN useradd --create-home --uid 10001 appuser\nWORKDIR /app\nCOPY --from=builder --chown=appuser:appuser /app/.venv /app/.venv\nCOPY --from=builder --chown=appuser:appuser /app /app\n\nENV PATH=\"/app/.venv/bin:$PATH\" PYTHONUNBUFFERED=1\nUSER appuser\nEXPOSE 8000\n# 必须用 exec 数组格式，确保 uvicorn 直接作为 PID 1 接收 SIGTERM 优雅关闭连接！\nCMD [\"uvicorn\", \"app.main:app\", \"--host\", \"0.0.0.0\", \"--port\", \"8000\", \"--timeout-graceful-shutdown\", \"20\"]",
-      "checklist": [
-        "务必配置 `.dockerignore` 排除 `.git`、`.venv`、`__pycache__`、本地模型权重与测试数据目录",
-        "`ENV PYTHONUNBUFFERED=1` 必加，否则 Python 容器标准输出会缓冲积压，线上崩溃前最后几十行日志看不到",
-        "CMD 严格使用 JSON 数组（Exec Form），绝不用字符串 Shell Form，确保优雅停机生效"
-      ],
-      "source": "Astral uv Official Docker Guide",
-      "url": "https://docs.astral.sh/uv/guides/integration/docker/",
-      "updatedAt": "2026-12-03T02:10:00Z",
-      "kindLabel": "工程规则模板"
     },
     {
       "id": "uv-inline-script-dependencies-recipe",
@@ -464,50 +136,6 @@
       "source": "Simon Willison TIL & PEP 723 Spec",
       "url": "https://docs.astral.sh/uv/guides/scripts/",
       "updatedAt": "2026-12-03T06:05:00Z",
-      "kindLabel": "实战配方"
-    },
-    {
-      "id": "git-worktree-parallel-coding-agents",
-      "kind": "recipe",
-      "stack": "Git / Claude Code / 并行开发",
-      "title": "同时开 3 个编码 Agent 并行改需求互不覆盖：Git Worktree 零克隆多工作区配方",
-      "verdict": "不用复制几 GB 的仓库与 `.git` 历史，用 `git worktree add` 1 秒切出共享底层对象库的独立物理目录，让多个终端 Agent 同时在不同分支改代码、跑测试互不污染。",
-      "whyItMatters": [
-        "在同一个目录里既让编码智能体跑重构，自己又想切分支修线上紧急 Bug，文件树未提交改动与测试端口会立刻打架；而重新 `git clone` 一份大型项目又慢又占磁盘。",
-        "`git worktree` 让所有工作目录共享同一份 `.git/objects` 存储，创建和销毁都是毫秒级，是当前硅谷高产工程师并行驱动多个 Claude Code / Codex 会话的标准工作流。"
-      ],
-      "codeTitle": "并行 Agent 隔离工作区创建、依赖软链与清理命令",
-      "codeLang": "bash",
-      "code": "# 1. 基于 main 新建独立分支与同级隔离目录（1 秒完成，零重复克隆）\ngit worktree add -b feat/agent-auth ../proj-auth main\ngit worktree add -b fix/sse-timeout ../proj-sse main\n\n# 2. 进入隔离目录独立启动编码智能体（各自拥有独立工作树与测试进程）\ncd ../proj-auth\nclaude  # 或 cursor .\n\n# 3. 查看当前所有活跃的并行工作树状态\ngit worktree list\n\n# 4. 分支合并上线后，一行命令干净回收目录与工作树引用\ngit worktree remove ../proj-auth\ngit branch -d feat/agent-auth",
-      "checklist": [
-        "同一个分支名不能被两个 worktree 同时检出（Git 内置防写冲突保护），务必加 `-b` 创建专属任务分支",
-        "多个工作区同时跑集成测试时，用环境变量错开本地数据库文件名与监听端口（如 `PORT=8001` / `8002`）",
-        "不要直接手工 `rm -rf` 工作树文件夹，优先用 `git worktree remove` 同步清理 `.git/worktrees` 元数据"
-      ],
-      "source": "Git SCM & Agentic Coding Workflow",
-      "url": "https://git-scm.com/docs/git-worktree",
-      "updatedAt": "2026-12-03T05:35:00Z",
-      "kindLabel": "实战配方"
-    },
-    {
-      "id": "playwright-network-abort-fast-scrape-recipe",
-      "kind": "recipe",
-      "stack": "Playwright / 自动化测试与采集",
-      "title": "Playwright 端到端测试与网页正文提取提速 4 倍：路由级拦截字体、视频与埋点请求",
-      "verdict": "无头浏览器慢且吃内存，80% 时间耗在下载广告脚本、WebFont 和大图上；用 `page.route` 在网络栈直接熔断非核心资源，单页加载可从 4.8 秒压至 0.9 秒。",
-      "whyItMatters": [
-        "跑自动化巡检或动态网页正文渲染时，我们只需要 HTML DOM 与核心业务 JSON 接口；但默认 Chromium 会完整拉取几十 MB 的字体包、第三方统计代码与高清背景视频。"
-      ],
-      "codeTitle": "Playwright Python 极速只读渲染路由拦截器",
-      "codeLang": "python",
-      "code": "from playwright.async_api import async_playwright\n\nBLOCKED_TYPES = {\"image\", \"media\", \"font\"}\nBLOCKED_DOMAINS = (\"googletagmanager.com\", \"google-analytics.com\", \"doubleclick.net\", \"hotjar.com\")\n\nasync def fetch_clean_dom(url: str) -> str:\n    async with async_playwright() as p:\n        browser = await p.chromium.launch(headless=True)\n        context = await browser.new_context(viewport={\"width\": 1280, \"height\": 800})\n\n        async def intercept(route):\n            req = route.request\n            if req.resource_type in BLOCKED_TYPES or any(d in req.url for d in BLOCKED_DOMAINS):\n                await route.abort()\n            else:\n                await route.continue_()\n\n        await context.route(\"**/*\", intercept)\n        page = await context.new_page()\n        # 用 domcontentloaded 替代极易被长轮询卡死的 networkidle！\n        await page.goto(url, wait_until=\"domcontentloaded\", timeout=12000)\n        html_content = await page.content()\n        await browser.close()\n        return html_content",
-      "checklist": [
-        "做视觉回归截图对比（Visual Regression）时切勿拦截 `font` 和 `image`，仅在正文提取与功能流测试中开启",
-        "线上页面常含 WebSocket 或心跳长轮询，导航等待策略优先用 `domcontentloaded` + 显式 `locator.wait_for()`，少用易超时的 `networkidle`"
-      ],
-      "source": "Playwright Performance Guide",
-      "url": "https://playwright.dev/python/docs/network#abort-requests",
-      "updatedAt": "2026-12-03T04:05:00Z",
       "kindLabel": "实战配方"
     }
   ]
