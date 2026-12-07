@@ -1,0 +1,25 @@
+{
+  "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+  "source": "量子位",
+  "publishedAt": "2026-12-06T12:13:24Z",
+  "url": "https://www.qbitai.com/2026/12/515599.html",
+  "paragraphs": [
+    "把精心设计的Agent脚手架全拆了，只留一个bash终端，居然比OpenAI、Anthropic和Google官方的原生框架还能打！",
+    "最近，来自微软亚洲研究院 （MSRA） 联合西安交通大学、浙江大学、复旦大学的研究团队，推出了一款开源Agent Harness ——",
+    "在Freehand中，团队去掉了动辄几千词的系统提示词规矩、几十个预设专用工具，以及固定阈值的自动上下文压缩。",
+    "取而代之的是 只给大模型约200词的运行说明、一个可自设超时的 bash 工具、一份模型可自行编辑的本地记忆文件，外加每轮一行实时显示开销的资源仪表盘。",
+    "在横跨5大领域基准、3大前沿模型 （GPT-6-astra、Claude Opus 5.5、Gemini 4 Carbon） 的全面评测中，Freehand的平均得分不仅高出各家官方Harness （Codex、Claude Code、Gemini CLI） 5.1%，还将单任务平均成本砍掉了49% ，更在同机同步复测中跑出了最快的平均速度。",
+    "与强化学习之父Sutton在《苦涩的教训》里「人工规则终将被通用方法超越」的判断相呼应，Freehand团队指出，当前的Agent框架几乎都在做加法：系统提示词越堆越长，专用工具越包越多，上下文满了就再套一层外部压缩逻辑。",
+    "而为了摸清当下的Agent脚手架到底混杂了多少人工先验，研究团队通过源码审读与API抓包，审计了Codex CLI、Claude Code、Gemini CLI、DeepSeek Harness、OpenCode、Pi等主流框架。",
+    "但对如今已经足够智能的前沿模型来说，面对具体的报错信息与测试反馈，这些写死的条条框框反而成了限制与束缚，每轮交互还要白白烧掉大笔静态Token。",
+    "系统提示词只客观说明循环如何运转、有哪些工具、如何修改记忆文件以及状态栏各项数字的含义，不规定具体工作流，运行途中也不插入额外提醒。",
+    "只暴露一个bash (command, timeout_s?) 接口，由模型自行指定超时参数 （默认120秒，可在1到86,400秒间选择） 。遇到长耗时任务，模型可一次等完或转入后台；需要特定解析器或批处理脚本时，模型可直接现场编写。",
+    "每轮结束后，Freehand把当前完整对话按原生API消息格式写入transcript.json。后续执行bash时，模型可以用脚本直接修改该文件以清理日志或压缩历史。遇到需要查看截图时，也可以直接把图片以原生image block塞入该文件，无需单独的视觉工具入口。",
+    "[harness] turn | context tokens | total in (cached ) out | $ | min elapsed",
+    "而在面向用户交互这一侧，，Freehand则支持终端流式Markdown、打断、会话续接、按轮次撤回、供应商切换，并提供浏览器界面和桌面客户端。",
+    "不过，值得注意的是，Freehand目前没有内置沙箱和执行审批弹窗，命令以本地用户权限运行，想尝试的朋友最好在容器或虚拟机中进行隔离测试。",
+    "在实验阶段，为了验证这套思路的正确性，团队在隔离Docker容器和QEMU/KVM虚拟机中，在 Terminal-Bench 4 （终端操控任务） 、 Terminal-Bench Science （前沿科学计算） 、 Agents’Last Exam/ALE （高难度知识工作） 、 OSWorld 2.1 （Ubuntu桌面GUI系统级计算机操控） 以及 AutomationBench （端到端复杂工作流自动化） 上展开了评测。",
+    "涉及的模型则覆盖 GPT-6-astra、Claude Opus 5.5、Gemini 4 Carbon ，对阵各家官方原厂Harness以及OpenCode、Pi、DeepSeek Harness等第三方框架。"
+  ],
+  "isExcerpt": true
+}

@@ -1,0 +1,17 @@
+{
+  "title": "从故障经验到可控进化：京东GOC Self-Evolving Agent 实践｜AICon北京",
+  "source": "AI 前线 / InfoQ 中文",
+  "publishedAt": "2026-12-07T00:00:00Z",
+  "url": "https://www.infoq.cn/article/rI6Uw9Zo7girCUlV9aBX",
+  "paragraphs": [
+    "AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者。当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险。",
+    "12 月 18 日-19 日， 2026 年 AICon 人工智能开发与应用大会 · 北京站 将在北京新云南皇冠假日酒店举办。本届大会以「探索 AI 应用边界」为主题，设置 13 大技术专题，全日程共计近 60 场演讲，覆盖大模型后训练、推理优化、Agent 工程、知识工程、智能体评测与安全、自进化系统、AI 软件交付、原生架构及组织变革等核心方向。来自阿里巴巴、腾讯、蚂蚁集团、快手、京东、淘天、微软、华为、火山引擎、荣耀、携程、货拉拉、商汤、网易、科大讯飞、飞猪，以及清华大学、北京大学等高校与科研机构等一线技术专家，将系统分享 AI 在真实生产环境中的系统规模、任务效果、人工介入、运行成本、失败经验与架构取舍。",
+    "京东算法专家张奇已确认出席 “ Self-Evolving Agents｜从经验学习到可控进化 ” 专题，并发表题为 《 从故障经验到可控进化：京东GOC Self-Evolving Agent 实践 》 的主题分享。",
+    "现状: 变更 / 日志 / 链路 / 容量 /DB 多系统割裂, 人工串行排查,MTTR 高、强依赖专家, 传统告警只能\"发现\", 不能\"定位\"; 规则化脚本难以覆盖复杂故障；",
+    "张奇，中国科学院自动化研究所博士，现负责京东技术风险算法建设，推动大模型 Agent 与自进化技术在故障应急、风险分析等场景中的应用与落地。研究与实践方向涵盖智能体、强化学习、知识图谱及智能运维，在专家经验建模与业务系统落地方面积累了实践经验。在 AAAI、ACL、IJCAI、IEEE TPAMI、Pattern Recognition 等顶级会议与期刊发表多篇论文，持续探索从任务经验到可复用智能体能力的工程路径。",
+    "基于 oxygent 框架的 Multi-Agent 编排:main_agent → app_agent →(dispatch → analysis)",
+    "基于 Hermes 框架，结合现场上下文、知识与 Skills，主动推进信息采集、人员协同、处置跟进和恢复收口",
+    "除此之外，本次大会还策划了 Post-Training Engineering｜数据、奖励与模型能力塑造 、 大模型推理与算力调度实践 、 Knowledge Engineering｜让 Agent 理解企业 、 Multi-Agent Systems 、 智能体评测与生产可靠性探索 、 Agent Security｜身份、权限与行动安全 、 AgentOps｜企业 Agent 全生命周期管理 、 Self-Evolving Agents｜从经验学习到可控进化 、 Agentic Software Engineering｜从代码生成到软件交付 、 Personal Agent 、 AI 原生架构的演进与治理 、 AI 时代的组织重构 、 AI × Industries ｜产业智能化 等 13 个专题论坛，届时将有来自不同行业、不同领域、不同企业的资深专家在现场带来前沿技术洞察和一线实践经验。"
+  ],
+  "isExcerpt": true
+}
