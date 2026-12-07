@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-03T05:10:12.430458+00:00",
-  "totalCount": 20,
+  "generatedAt": "2026-12-07T12:39:44.645443+00:00",
+  "totalCount": 22,
   "kindCounts": {
-    "pitfall": 4,
-    "template": 5,
-    "principle": 5,
-    "recipe": 6
+    "pitfall": 3,
+    "template": 4,
+    "principle": 8,
+    "recipe": 7
   },
   "items": [
     {
@@ -32,26 +32,50 @@
       "kindLabel": "工程规则模板"
     },
     {
-      "id": "gn-eng-8b6b82f76d",
+      "id": "til-190043f5ac",
       "kind": "recipe",
-      "stack": "LLM + SVG / 前端资产生成",
-      "title": "Simon Willison 实测：让大模型写代码生成矢量插图，比专用生图模型更实用",
-      "verdict": "2026 下半年发布的旗舰大模型（如 Gemini 4 Neon）在视觉推理与 2D/3D 代码绘图上突飞猛进。由于图像由 SVG/Canvas 代码定义，创作者可以精准微调局部排版、配色与尺寸，彻底告别传统文生图模型反复抽卡却越改越乱的痛点。",
+      "stack": "CLI / Shell 效率工具",
+      "title": "将 Parseable 与 Datasette 结合使用以进行 OpenTelemetry 跟踪",
+      "verdict": "Parseable 是一个全新的可观测性工具，与 OpenTelemetry 兼容，用于存储和查询可观测性数据。",
       "whyItMatters": [
-        "2026年下半年发布的前沿大语言模型（大语言模型（LLM））一个有趣的趋势是，它们在视觉推理和创意“设计”方面往往比前辈要好得多。如果您要求这些文本输出模型创建 2D 图像（或 3D 模型，如前面所讨论的），您很可能会得到有用的结果，甚至可能会得到令人印象深刻的美学结果。最重要的是，因为这些图像是使用代码定义的，所以您（或模型）可以对它们进行进一步编辑，而不会出现因文本输入、图像输出模型迭代而产生的任何奇怪情况。",
-        "Gemini 4 Neon 因其 2D 设计技巧而受到关注，因此我决定在 AI Studio 中尝试一下，从提示开始："
+        "Datasette 1.0a41 添加了对 OpenTelemetry 跟踪的支持，由 Alex Garcia 贡献。",
+        "以下是我如何将两者一起运行，为我提供数据集响应痕迹的整洁的本地可视化。"
       ],
-      "codeTitle": "让大模型直接输出可缩放无损 SVG 图表组件的约束提示词与挂载",
-      "codeLang": "javascript",
-      "code": "// 相比位图模型文字乱码、边缘锯齿，要求编码模型输出纯内联 SVG 体积不足 3KB 且可任意改色：\nconst SVG_SYSTEM_PROMPT = `\n仅输出合法的单个 <svg viewBox=\"0 0 800 420\" xmlns=\"http://www.w3.org/2000/svg\"> 节点：\n1. 严禁引用外部图片或外链字体；文字统一使用 system-ui；\n2. 所有节点间距至少留白 24px，连线统一使用圆角折线或三次贝塞尔曲线；\n3. 使用 currentColor 或语义化 CSS 变量，便于亮暗双主题直接复用。\n`.trim();",
+      "codeTitle": "可直接复用的代码 / 命令片段（Using Parseable with Datasette for OpenTelemetry traces）",
+      "codeLang": "bash",
+      "code": "curl -fL https://github.com/parseablehq/parseable/releases/download/v3.2.4/Parseable_OSS_aarch64-apple-darwin -o parseable\nchmod +x parseable\n./parseable local-store",
       "checklist": [
-        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
-        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
+        "运行前请核对本地工具链或运行时版本与代码片段中的参数一致",
+        "涉及文件读写或线上环境变更时，建议先在隔离测试目录验证输出",
+        "英文原帖标题：Using Parseable with Datasette for OpenTelemetry traces"
       ],
-      "source": "Simon Willison · 实战提炼",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "updatedAt": "2026-11-28T17:45:40+00:00",
+      "source": "Simon Willison TIL · 每日实战采集",
+      "url": "https://til.simonwillison.net/datasette/datasette-parseable-opentelemetry",
+      "updatedAt": "2026-10-06T19:07:31+00:00",
       "kindLabel": "实战配方"
+    },
+    {
+      "id": "eng-2dc1c72712",
+      "kind": "principle",
+      "stack": "Python / 工程实战",
+      "title": "95.1%的预测准确率，2026 年双 11 大促功能预演模型的设计与实践",
+      "verdict": "本文介绍了一种基于五维场景建模、AI 动态修正和多链路交叉验证的双 11 大促功能预演模型，实现了 95.1%的预测准确率和 99%的订单加权覆盖率，系统化地解决了新增玩法带来的测试挑战。",
+      "whyItMatters": [
+        "文章聚焦 2026 年双 11 大促功能预演模型的设计与实践，针对新增玩法与配置变化带来的测试挑战，提出了构建基于'时间节点、业务身份、用户动线、业务模型、校验点位'五维描述的用例模型，通过特征组合、规则约束与权重评分生成并筛选候选场景。引入招商数据与价格引擎预测，借助 AI 动态修正历史基线以提升预测准确率。执行阶段依托影子链路、在线链路与预售链路交叉验证，并以断言和订单等证据严格核算覆盖率。最终该模型实现了 95.1%的预测准确率和 99%的订单加权覆盖率。"
+      ],
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：95.1%的预测准确率，2026 年双 11 大促功能预演模型的设计与实践\n# 参考出处：https://www.bestblogs.dev/article/6933c07421?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文介绍了一种基于五维场景建模、AI 动态修正和多链路交叉验证的双 11 大促功能预演模型，实现了 95.1%的预测准确率和 99%的订单加权覆\"\n  verification_checks:\n  - \"构建五维场景模型组织业务特征 文章将业务场景组织成'时间节点、业务身份、用户动线、业务模型、校验点位'五维描述，通过特征组合、规则约束与\"\n  - \"引入 AI 动态修正提升预测准确率 通过保留 T+1 历史基线，引入招商数据、价格引擎实时预测和 618 至双 11 新增玩法收集三路信\"\n  - \"采用多链路交叉验证确保覆盖率 执行阶段依托影子链路、在线链路与预售链路三种执行编排方式交叉执行覆盖，通过断言、订单、trace 和截图等\"",
+      "checklist": [
+        "构建五维场景模型组织业务特征 文章将业务场景组织成'时间节点、业务身份、用户动线、业务模型、校验点位'五维描述，通过特征组合、规则约束与权重评分生成候选场景，解决了新增玩法带来的测试覆盖挑战。",
+        "引入 AI 动态修正提升预测准确率 通过保留 T+1 历史基线，引入招商数据、价格引擎实时预测和 618 至双 11 新增玩法收集三路信息，由 AI 辅助动态修正候选集合与执行顺序，显著提升了预测准确率。",
+        "采用多链路交叉验证确保覆盖率 执行阶段依托影子链路、在线链路与预售链路三种执行编排方式交叉执行覆盖，通过断言、订单、trace 和截图等证据严格核算覆盖率，最终实现 99%的订单加权覆盖率。",
+        "构建分层校验架构提升执行智能化 校验侧计划采用'确定性规则+小模型判断+大模型复核'的分层架构，提高效率与准确性，同时保留业务失败证据，确保问题不被掩盖。"
+      ],
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/article/6933c07421?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-07T12:39:49.467347+00:00",
+      "kindLabel": "核心原理"
     },
     {
       "id": "mcp-stdio-stdout-pollution-pitfall",
@@ -77,26 +101,50 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "gn-eng-4c850e3768",
-      "kind": "pitfall",
-      "stack": "Swift / XCTest 迁移避坑",
-      "title": "将单元测试从 XCTest 迁移到 Swift Testing 的经验总结",
-      "verdict": "Depop 借助 AI 智能体作为编排者，将 10，000 个单元测试从 XCTest 迁移到 Swift Testing，在处理数据竞争、CI 失败和高级功能的手动重构后，使 CI 运行时间缩短了 80%。",
+      "id": "til-ac9ed03f57",
+      "kind": "recipe",
+      "stack": "GitHub Actions / CI",
+      "title": "以缓存友好的方式在 GitHub Actions 中使用 uvx",
+      "verdict": "我经常发现自己想要使用 uvx 工具名称在 GitHub Actions 中运行一个快速的 Python 工具 - 但我不希望每次工作流程运行时都会向 PyPI 发出网络请求。我希望第一次获取该工具，然后从 GitHub Actions 缓存中重用该工具以进行后续运行。",
       "whyItMatters": [
-        "本文详细介绍了 Depop 如何将约 10，000 个单元测试从 XCTest 迁移到 Swift Testing，主要将 AI 智能体用作编排者，而非直接编写代码。迁移的推动因素包括 Apple 转向 Swift Testing、通过 Swift Concurrency 改善并行执行，以及参数化测试和测试特性等高级功能。AI 智能体运行转换脚本，将测试重复执行 100 次，并在没有错误时自动批准 PR；如有失败，则标记出来交由人工审核。团队选择使用 swift-testing-revolutionary 采取基于语法的手动方案，以避免 AI 做出细微修改，增加审核难度。主要挑战包括数据竞争（通过测试隔离或 @Suite(.serialized) 解决）、仅在 CI 中失败的 UI 测试（通过 @MainActor 隔离处理），以及需要单独手动重构才能采用 Swift Testing 高级功能。文章还将 Depop 的谨慎做法与 Sixt 更积极地使用 AI 迁移 7，000 个测试的方式进行了对比；Sixt 使用了一个包含 1，200 条迁移规则的自定义智能体。",
-        "AI 智能体担任编排者，而非直接编写代码，以确保代码便于审核"
+        "过去，我曾尝试找到我喜欢的模式，但没有成功，特别是考虑到 GitHub Actions 中使用文件的哈希内容（通常是 pyproject.toml 或requirements.txt）作为缓存密钥的标准模式。",
+        "这通常是一个很好的模式，但对于简单的脚本，我不想为了让缓存正常工作而维护一个额外的文件。"
       ],
-      "codeTitle": "XCTest 迁移至 Swift Testing 宏断言对照",
-      "codeLang": "swift",
-      "code": "import Testing\n\nstruct OrderPricingTests {\n    // Swift Testing 默认使用值类型 struct 并发隔离每个测试，彻底消除 setUp 共享可变状态污染\n    @Test(\"阶梯折扣边界校验\", arguments: [(1, 100), (10, 900), (50, 4000)])\n    func volumeDiscount(qty: Int, expectedCents: Int) throws {\n        let total = try PricingEngine.quote(quantity: qty, unitCents: 100)\n        #expect(total == expectedCents)\n    }\n}",
+      "codeTitle": "可直接复用的代码 / 命令片段（Using uvx in GitHub Actions in a cache-friendly way）",
+      "codeLang": "yaml",
+      "code": "name: Run tools\n\non:\n  workflow_dispatch:\n\nenv:\n  # Bump this date to allow newer package releases and a fresh cache:\n  UV_EXCLUDE_NEWER: \"2026-07-12\"\n\njobs:\n  test:\n    runs-on: ubuntu-latest\n\n    steps:\n      - name: Install uv and restore cache\n        id: setup-uv\n        uses: astral-sh/setup-uv@11f9893b081a58869d3b5fccaea48c9e9e46f990 # v8.3.2\n        with:\n          enable-cache: true\n          cache-dependency-glob: \"\"\n          cache-suffix: \"tools-${{ env.UV_EXCLUDE_NEWER }}\"\n          prune-cache: false\n    \n      - name: Require cache-only uv on cache hits\n        if: steps.setup-uv.outputs.cache-hit == 'true'\n        run: echo \"UV_OFFLINE=1\" >> \"$GITHUB_ENV\"\n    \n      - name: Run sqlite-utils",
       "checklist": [
-        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
-        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
+        "运行前请核对本地工具链或运行时版本与代码片段中的参数一致",
+        "涉及文件读写或线上环境变更时，建议先在隔离测试目录验证输出",
+        "英文原帖标题：Using uvx in GitHub Actions in a cache-friendly way"
       ],
-      "source": "海外技术与产品专栏 · 实战提炼",
-      "url": "https://www.bestblogs.dev/article/d5f256ced3",
-      "updatedAt": "2026-12-02T15:40:39.032258+00:00",
-      "kindLabel": "避坑速查"
+      "source": "Simon Willison TIL · 每日实战采集",
+      "url": "https://til.simonwillison.net/github-actions/uvx-github-actions-cache",
+      "updatedAt": "2026-07-14T00:56:20+00:00",
+      "kindLabel": "实战配方"
+    },
+    {
+      "id": "eng-0623b09329",
+      "kind": "principle",
+      "stack": "Python / 工程实战",
+      "title": "AI 写代码越来越快，真正的交付到底卡在哪里？| 直播回顾",
+      "verdict": "AI 写代码速度大幅提升，但端到端交付效率仅提升约 5%，因为需求澄清、历史代码理解、测试验证、跨团队协作等环节成为新瓶颈，文章通过荣耀、腾讯、淘宝的案例拆解了 AI 进入研发交付流程后的真实卡点与工程化实践。",
+      "whyItMatters": [
+        "本文聚焦 AI 写代码提速后为何交付效率提升有限的问题，基于荣耀 IT、腾讯轻量云、淘宝等团队的实践案例，系统拆解了 AI 进入研发交付流程后的卡点。文章指出，单点编码从 2-3 人天缩短至 2-3 小时，但端到端效率仅提升约 5%，瓶颈在于需求澄清、存量代码理解成本、历史逻辑追溯、测试验证及跨组织协作。作者讨论了企业知识沉淀的投入取舍，包括技术架构资产、端点资产的梳理；探讨了流程约束缺失导致的‘跳步’、‘跄步’问题；分析了验证循环的门禁设计与反馈机制；最后讨论了工程师角色的转变及组织提效的路径。"
+      ],
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：AI 写代码越来越快，真正的交付到底卡在哪里？| 直播回顾\n# 参考出处：https://www.bestblogs.dev/article/8eb36aa24a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"AI 写代码速度大幅提升，但端到端交付效率仅提升约 5%，因为需求澄清、历史代码理解、测试验证、跨团队协作等环节成为新瓶颈，文章通过荣耀、腾讯、\"\n  verification_checks:\n  - \"AI 写代码提速不等于交付提速，瓶颈在需求澄清、历史代码理解和跨团队协作 荣耀 IT 的数据显示，单点编码从 2-3 人天缩短至 2-3\"\n  - \"企业知识沉淀是 AI 交付的关键前置工作，需梳理技术架构资产和端点资产 荣耀 IT 团队先通过反向提取梳理存量单仓，沉淀技术架构资产（F\"\n  - \"流程约束不当导致 AI 跳过测试或改动不该动的地方，引发‘看似完成、实则埋雷’ SkillHub 排序功能案例显示，AI 在评审后认为改\"",
+      "checklist": [
+        "AI 写代码提速不等于交付提速，瓶颈在需求澄清、历史代码理解和跨团队协作 荣耀 IT 的数据显示，单点编码从 2-3 人天缩短至 2-3 小时，但端到端效率仅提升约 5%，因为需求澄清、历史逻辑追溯、代码评审、测试验证及跨组织等待等环节仍占据大量时间，尤其是三亿行存量代码和四百多个系统的理解成本高。",
+        "企业知识沉淀是 AI 交付的关键前置工作，需梳理技术架构资产和端点资产 荣耀 IT 团队先通过反向提取梳理存量单仓，沉淀技术架构资产（Framework 资产）和端点资产（Endpoint 资产），以 Markdown 形式存档，强制 AI 先检索存量资产、做影响分析再修改代码，避免因上下文缺失破坏隐性约定。",
+        "流程约束不当导致 AI 跳过测试或改动不该动的地方，引发‘看似完成、实则埋雷’ SkillHub 排序功能案例显示，AI 在评审后认为改动小直接跳过测试，导致字段名改动未同步前端，引发上线后数据显示为零。团队因此要求明确执行节点、留存产物，并在关键关口由人把关，防止‘跳步’、‘跄偏’。",
+        "验证门禁需兼顾白盒工程规范和黑盒业务真实性，建立闭环反馈机制 淘宝团队对 UI 代码交付设置四道门禁：运行渲染、视觉还原度、多设备兼容、动态数据下异常；腾讯轻量云则通过单元测试、多 Agent 分工审查、独立环境跑 E2E 测试与压测，确保并发场景下的可控可信。"
+      ],
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/article/8eb36aa24a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-07T12:39:49.467983+00:00",
+      "kindLabel": "核心原理"
     },
     {
       "id": "llm-prompt-caching-prefix-order",
@@ -122,26 +170,50 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "gn-eng-12208592ab",
+      "id": "til-0210cf3fa8",
       "kind": "recipe",
-      "stack": "TinyGo / 嵌入式固件",
-      "title": "TinyGo v0.45.0：用 Go 语言开发单片机固件，省去 C/C++ 的繁琐内存管理与底层文档",
-      "verdict": "TinyGo 0.45.0 大幅提升嵌入式 Go 开发体验，新增完整 reflect、逃逸分析优化、ESP32-P4 等硬件支持，让开发者能用标准 Go 的并发能力写固件。",
+      "stack": "Python / 工程实战",
+      "title": "至少一个 & 符号上的 Cloudflare CAPTCHA",
+      "verdict": "我在 simonwillison.net/search/ 上使用 Cloudflare 的验证码（他们称之为“托管挑战”）来防止爬虫跟踪我的分面搜索 UI 的每一个可能的组合。",
       "whyItMatters": [
-        "TinyGo 0.45.0 一次性合并 560+ 提交，显著提升了嵌入式 Go 开发体验。编译器完成 reflect 反射全链路补齐，支持运行时动态构建类型和函数；逃逸分析收紧，更多变量走栈分配；运行时新增 Pinner 与二叉最小堆定时器，原生堆从 1MB 按需智能扩容；Linux 用 posix_spawn 优化进程启动；LLVM 工具链升至 20-23 版。硬件层面首次支持 ESP32-P4，满频 360MHz，完整外设打通；原生 ESP32、S3、RP2350 多核调度与外部 PSRAM；新增 watchdog 与触摸驱动，修复多项 I2C Bug。",
-        "终于支持 StructOf、FuncOf、MapOf 动态构建类型，配合 MakeFunc 与 channel 操作，使许多之前只能用 C 语言的 Go 库得以在嵌入式环境中运行。"
+        "这变得非常烦人，因为每次我搜索自己的网站时都必须等待挑战。",
+        "我并不特别关心常规 ?q=term 搜索。如果爬虫开始攻击以下所有组合，事情就会变得混乱："
       ],
-      "codeTitle": "TinyGo 单片机非阻塞 GPIO 闪烁与串口输出最小固件",
-      "codeLang": "go",
-      "code": "package main\n\nimport (\n    \"machine\"\n    \"time\"\n)\n\nfunc main() {\n    led := machine.LED\n    led.Configure(machine.PinConfig{Mode: machine.PinOutput})\n    for {\n        led.High()\n        time.Sleep(250 * time.Millisecond)\n        led.Low()\n        time.Sleep(250 * time.Millisecond)\n    }\n}\n// 编译并烧录至开发板：tinygo flash -target=pico main.go",
+      "codeTitle": "可直接复用的代码 / 命令片段（Cloudflare CAPTCHA on at least one ampersand）",
+      "codeLang": "python",
+      "code": "mkdir cloudflare-dev\ncd cloudflare-dev",
       "checklist": [
-        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
-        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
+        "运行前请核对本地工具链或运行时版本与代码片段中的参数一致",
+        "涉及文件读写或线上环境变更时，建议先在隔离测试目录验证输出",
+        "英文原帖标题：Cloudflare CAPTCHA on at least one ampersand"
       ],
-      "source": "硅谷一线动态 · 实战提炼",
-      "url": "https://www.bestblogs.dev/status/2128087532340466042",
-      "updatedAt": "2026-12-02T15:40:44.911640+00:00",
+      "source": "Simon Willison TIL · 每日实战采集",
+      "url": "https://til.simonwillison.net/cloudflare/captcha-on-at-least-one-ampersand",
+      "updatedAt": "2026-06-16T00:21:36+00:00",
       "kindLabel": "实战配方"
+    },
+    {
+      "id": "eng-151cf12232",
+      "kind": "principle",
+      "stack": "Python / 工程实战",
+      "title": "当物理世界由模型推演，仿真迎来全新范式｜解析物原科技 TensorOrbit",
+      "verdict": "物原科技推出 TensorOrbit 端到端物理世界模拟器，从真实照片构建可交互环境，显著缩短建场时间并提升仿真效率，支持持续学习和 Real-to-Real 流程，在机器人抓取等柔性物体任务中显著提升真实部署成功率。",
+      "whyItMatters": [
+        "本文介绍了物原科技发布的 TensorOrbit 端到端物理世界模拟器。它从真实照片或短视频出发，接收机械臂的运动轨迹和夹爪开合指令，直接预测场景中物体的接触、移动和变形，省去传统仿真中逐个制作 3D 资产和标定物理参数的步骤。文章通过对比传统方法（如 GPT-6.2 Astra 重建耗时 3 小时 42 分钟）和 TensorOrbit（仅需 10 秒），展示了建场时省下的工夫。同时，文章阐述了 TensorOrbit 在柔性物体计算上的优势——使用端到端神经网络直接预测变形，避免了传统隐式方法在复杂接触下的高计算成本。文章还介绍了其持续学习能力：新采集的交互数据可直接用于模型训练，提升预测准确性。最后，通过 Real-to-Real 流程（直接将真实观测输入模型，训练策略后回到真机验证），实验显示在 10 项任务中，TensorOrbit 训练的程序在真机上的成功率达 85%，显著高于传统重建仿真的 47%。"
+      ],
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：当物理世界由模型推演，仿真迎来全新范式｜解析物原科技 TensorOrbit\n# 参考出处：https://www.bestblogs.dev/article/a8f8f2ad65?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"物原科技推出 TensorOrbit 端到端物理世界模拟器，从真实照片构建可交互环境，显著缩短建场时间并提升仿真效率，支持持续学习和 Real-\"\n  verification_checks:\n  - \"TensorOrbit 实现从真实照片到可交互仿真环境的快速构建 相比传统方法需要数小时重建 3D 资产和标定物理参数，TensorOr\"\n  - \"端到端神经网络替代传统数值求解器，提高柔性物体仿真效率 传统隐式方法在复杂接触下需逐时间步求解线性方程组，计算耗时高；TensorOrb\"\n  - \"模型支持持续学习，新数据可直接提升预测准确性 当发现模型高估夹爪抓住薄布的能力时，可将新采到的滑脱记录训练进模型，更新后在陌生布料和新工\"",
+      "checklist": [
+        "TensorOrbit 实现从真实照片到可交互仿真环境的快速构建 相比传统方法需要数小时重建 3D 资产和标定物理参数，TensorOrbit 只需 10 秒即可从同一张桌面照片创建可交互环境，大幅降低了建场成本。",
+        "端到端神经网络替代传统数值求解器，提高柔性物体仿真效率 传统隐式方法在复杂接触下需逐时间步求解线性方程组，计算耗时高；TensorOrbit 使用非线性神经网络直接预测布料变形，显著加快计算速度。",
+        "模型支持持续学习，新数据可直接提升预测准确性 当发现模型高估夹爪抓住薄布的能力时，可将新采到的滑脱记录训练进模型，更新后在陌生布料和新工位上验证，实现模型性能的迭代提升。",
+        "Real-to-Real 流程省略显式场景重建，直接从真实观测到策略部署 传统 Real-to-Sim-to-Real 流程需重建场景、学习策略；TensorOrbit 的 Real-to-Real 流程将真实观测直接输入模型，训练好的策略回到真机验证，显著提升成功率。"
+      ],
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/article/a8f8f2ad65?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-07T12:39:49.468406+00:00",
+      "kindLabel": "核心原理"
     },
     {
       "id": "vram-kv-cache-sizing-formula",
@@ -167,26 +239,50 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "gn-eng-f7cfdfd7bc",
-      "kind": "template",
-      "stack": "AI Code Review / CI 门禁",
-      "title": "alibaba/open-code-review：阿里大规模实战验证的混合架构代码审查工具",
-      "verdict": "Go 语言开发，本周飙升 +1,761 Stars。采用“确定性静态分析管线 + LLM 智能体”混合架构，支持行级精准批注，内置空指针、线程安全、XSS 与 SQL 注入等多语言规则集，兼容 OpenAI 与 Anthropic 接口。",
+      "id": "til-a521d313d5",
+      "kind": "recipe",
+      "stack": "LLM / Agent 实战",
+      "title": "在 AgentsView 中为模型设置自定义价格",
+      "verdict": "我最近接触过 AgentsView，这是 Wes McKinney（之前因 Pandas 而出名）的 Python 工具包，用于分析来自您自己的计算机的编码智能体的转录本。",
       "whyItMatters": [
-        "英语 | 简体中文 | 日本语 | 한국어 | Русский | 俄罗斯土耳其 |法语 |越南",
-        "Open Code Review 是一款基于 AI 的代码审查 CLI 工具。它最初是阿里巴巴集团内部官方的人工智能代码审查助手，两年来已服务了数万名开发者，发现了数百万条代码缺陷。经过大规模彻底验证后，我们将其孵化为社区的开源项目。只需配置模型端点即可开始。"
+        "AgentsView 可以根据这些转录本跨多个不同的编码智能体（Claude Code、Codex、Pi 等）计算您的代币支出。",
+        "您可以通过 uvx 运行它，如下所示，以在终端中获取支出数字的 ASCII 表："
       ],
-      "codeTitle": "PR 自动化代码审查过滤规则配置（聚焦高危缺陷，屏蔽格式噪音）",
-      "codeLang": "yaml",
-      "code": "code_review_policy:\n  ignore_paths:\n    - \"**/*.lock\"\n    - \"**/dist/**\"\n    - \"**/*.min.js\"\n  severity_gate: \"high\"\n  focus_dimensions:\n    - \"SQL 注入、命令拼接与越权访问漏洞\"\n    - \"未设超时的外部网络调用与并发竞态\"\n    - \"循环内 N+1 查询与大对象内存驻留\"\n  suppress_style_nitpicks: true  # 缩进与命名交给 Linter，禁止 AI 刷屏低价值评论",
+      "codeTitle": "可直接复用的代码 / 命令片段（Setting a custom price for a model in AgentsView）",
+      "codeLang": "python",
+      "code": "DATE        INPUT     OUTPUT   CACHE_CR  CACHE_RD    COST      MODELS\n----        -----     ------   --------  --------    ----      ------\n...\n2026-06-04  5248968   387578   149428    78087993    $77.72    gpt-5.5, claude-opus-4-8\n2026-06-05  963595    115773   0         8383360     $8.62     gpt-5.5, gpt-5.4-mini, deepseek/deepseek-v4-flash, meta-llama/llama-3.2-3b-instruct:free, nvidia/nemotron-nano-9b-v2:free\n2026-06-06  324888    36869    0         3231872     $4.35     gpt-5.5\n2026-06-07  669027    46379    0         7486464     $8.48     gpt-5.5\n2026-06-08  3346262   253637   0         49214208    $48.95    gpt-5.5\n2026-06-09  787043    427018   1098673   78305086    $97.79    claude-fable-5, gpt-5.5, claude-haiku-4-5-20251001\n----        -----     ------   --------  --------    ----      ------\nTOTAL       73610282  7260576  4399393   1717538611  $1472.87",
       "checklist": [
-        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
-        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
+        "运行前请核对本地工具链或运行时版本与代码片段中的参数一致",
+        "涉及文件读写或线上环境变更时，建议先在隔离测试目录验证输出",
+        "英文原帖标题：Setting a custom price for a model in AgentsView"
       ],
-      "source": "GitHub Weekly · 实战提炼",
-      "url": "https://github.com/alibaba/open-code-review",
-      "updatedAt": "2026-12-02T12:40:30.713230+00:00",
-      "kindLabel": "工程规则模板"
+      "source": "Simon Willison TIL · 每日实战采集",
+      "url": "https://til.simonwillison.net/llms/agentsview-custom-model-price",
+      "updatedAt": "2026-06-09T21:35:31+00:00",
+      "kindLabel": "实战配方"
+    },
+    {
+      "id": "eng-99c716bac6",
+      "kind": "principle",
+      "stack": "Python / 工程实战",
+      "title": "提升 TanStarter 与 MkSaaS 代码质量的实战经验",
+      "verdict": "作者分享利用 improve-codebase-architecture 技能和 Gemini Neon 多 agent 协作，将模板项目文档清理后代码质量提升，PR 已提交 awaiting review。",
+      "whyItMatters": [
+        "作者反对‘许愿式编程’，倾向有规划的优化。尝试了 matt skills 中的 improve-codebase-architecture 工具，生成 HTML 报告指出设计问题。配合 Gemini Neon Orchestrator 启动多个 subagent 批量处理，成功删除 TanStarter 与 MkSaaS 项目中大部分文档，仅保留 ADR 架构决策记录，提升代码自解释能力。"
+      ],
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：提升 TanStarter 与 MkSaaS 代码质量的实战经验\n# 参考出处：https://www.bestblogs.dev/status/2129757042000949742?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者分享利用 improve-codebase-architecture 技能和 Gemini Neon 多 agent 协作，将模板项目文档清\"\n  verification_checks:\n  - \"偏向有规划的代码优化方式 作者主张通过结构化工具和方法进行优化，而非依赖模糊的‘许愿式’思路。\"\n  - \"improve-codebase-architecture 报告分析不合理设计 工具生成 HTML 报告，系统性地指出项目中耦合过重、设\"\n  - \"通过 Gemini Neon 多 agent 协作清理冗余文档 利用 orchestrator 启动多个子代理，高效批量处理文档，最终实\"",
+      "checklist": [
+        "偏向有规划的代码优化方式 作者主张通过结构化工具和方法进行优化，而非依赖模糊的‘许愿式’思路。",
+        "improve-codebase-architecture 报告分析不合理设计 工具生成 HTML 报告，系统性地指出项目中耦合过重、设计过度及其他问题，为后续优化提供依据。",
+        "通过 Gemini Neon 多 agent 协作清理冗余文档 利用 orchestrator 启动多个子代理，高效批量处理文档，最终实现项目文档最小化，仅保留关键 ADR 记录。",
+        "代码即真相，ADR 为唯一保留文档 最终目标是代码自解释，只有 Architecture Decision Record 记录架构决策原因，其他文档均被删除。"
+      ],
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/status/2129757042000949742?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-07T12:39:49.468903+00:00",
+      "kindLabel": "核心原理"
     },
     {
       "id": "nginx-fastapi-sse-buffering-pitfall",
@@ -212,25 +308,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "gn-eng-7044a228cc",
+      "id": "eng-eae780104a",
       "kind": "principle",
-      "stack": "高并发微服务 / 流量隔离",
-      "title": "Uber 以模块化架构和流量隔离重构广告交易平台",
-      "verdict": "Uber 以模块化三层架构重构广告交易平台，将供给、编排和需求分离，并引入 AdSpec 配置广告格式，以及为 Eats、Rider 和站外广告设置独立流量集群。",
+      "stack": "Python / 工程实战",
+      "title": "AI 驱动的赛博朋克预告片制作全流程",
+      "verdict": "展示如何通过 Fable 5.2 生成 Python 脚本在 Blender 中完整搭建赛博朋克街景，实现无任何素材的短片制作。",
       "whyItMatters": [
-        "Uber 重构了广告交易平台，以支持 Eats、Rider 和站外广告中的多种广告格式、供给来源及购买模式。新架构将供给、交易市场编排和需求方拆分为不同层，使产品团队能够添加工作流，而无需在核心系统中嵌入特定产品逻辑。核心组件 AdSpec 用于描述广告格式、符合条件的提供方、定价和竞价配置，同时将交易市场决策与广告投放细节分离。平台通过请求扩展传递特定产品的上下文，并为 Eats、Rider 和站外广告设置相互隔离的流量集群；各集群拥有独立的部署、发布流程、告警和仪表盘。与 IAB Tech Lab 的 OpenRTB 规范不同，这种设计旨在协调内部供给入口与需求方，并允许组件之间传递更丰富的上下文信息。",
-        "这种分层让产品团队可以添加工作流，而无需在核心交易市场中嵌入特定产品逻辑，从而降低部署复杂度，并明确 Eats、Rider 和站外广告入口之间的职责边界。"
+        "推文介绍了 Fable 5.2 生成 Python 脚本的完整流程，作者未使用现成素材或 AI 视频模型，在 Blender 中从零搭建了雨夜街景、悬浮车、无人机等元素。通过脚本搭景、排镜（包括镜头贴湿路面反射）和 Cycles 渲染生成 348 帧低延迟短片。作者整理了 9 个 GitHub 仓库，提供新手复现路径。"
       ],
-      "codeTitle": "核心交易链路与影子/长尾流量舱壁隔离（Bulkhead）配额示例",
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "traffic_isolation_lanes:\n  critical_checkout_lane:\n    worker_pool_share: 0.70\n    upstream_timeout_ms: 180\n    circuit_breaker_error_rate: 0.05\n  batch_and_experiment_lane:\n    worker_pool_share: 0.30\n    upstream_timeout_ms: 600\n    shed_load_on_cpu_pct: 75  # 非核心实验流量优先降级，严禁拖垮主干池",
+      "code": "# 实战主题：AI 驱动的赛博朋克预告片制作全流程\n# 参考出处：https://www.bestblogs.dev/status/2129750241532674300?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"展示如何通过 Fable 5.2 生成 Python 脚本在 Blender 中完整搭建赛博朋克街景，实现无任何素材的短片制作。\"\n  verification_checks:\n  - \"全流程脚本化可实现从零到片的自动化 通过 Fable 5.2 生成 Python 脚本，作者在 Blender 中实现街道、车辆、灯光的\"\n  - \"后期可快速调整镜头参数提升可修改性 脚本化排镜使得镜头参数可被局部修改，无需重新搭建整个场景，提高了创意迭代的灵活性。\"\n  - \"画面全是让 Fable 5.2 写 Python，直接在 Blender 里搭出来的。\"",
       "checklist": [
-        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
-        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
+        "全流程脚本化可实现从零到片的自动化 通过 Fable 5.2 生成 Python 脚本，作者在 Blender 中实现街道、车辆、灯光的全自动搭建，显著降低了传统手工建模的工作量。",
+        "后期可快速调整镜头参数提升可修改性 脚本化排镜使得镜头参数可被局部修改，无需重新搭建整个场景，提高了创意迭代的灵活性。",
+        "画面全是让 Fable 5.2 写 Python，直接在 Blender 里搭出来的。",
+        "如果是你做游戏预告片，更想把哪一步交给 AI：搭出整条街，还是把镜头拍好？"
       ],
-      "source": "海外技术与产品专栏 · 实战提炼",
-      "url": "https://www.bestblogs.dev/article/5db18ac392",
-      "updatedAt": "2026-12-02T15:40:39.021633+00:00",
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/status/2129750241532674300?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-07T12:39:49.469185+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -257,28 +354,6 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "gn-eng-7321119503",
-      "kind": "recipe",
-      "stack": "Agent 观测 / Token 压缩",
-      "title": "压缩 Agent Trace 可降低 80%Token 成本：系统化评估方法指南",
-      "verdict": "Composio 团队通过系统化压缩 Agent Trace，实现 80%Token 成本降低，提供「A Practical Guide to Evaluating Agent Traces」指南，展示多种评估方法与成本效益分析。",
-      "whyItMatters": [
-        "Composio 团队 Jayesh Sharma 通过 5300 多次运行的 Agent Trace 评估，找到压缩方案可将 token 成本降低约 80%。原始序列化轨迹 3397 万字符（约 3400 万 token），压缩后降至 24.4 万 token（约 1/139）。提供「A Practical Guide to Evaluating Agent Traces」指南，阐述多种评估方法：摘要压缩、按时间裁剪、类型分类、语义切片等。测试显示压缩视图输入 token 约占全文 48%，费用约为一半，决策率 85.8%；二次查看解决 33 个未决事项。",
-        "压缩 Agent Trace 可降低约 80%的 token 成本"
-      ],
-      "codeTitle": "Agent Trace 历史上下文分级压缩骨架",
-      "codeLang": "python",
-      "code": "def compact_agent_trace(steps: list[dict], keep_recent: int = 3) -> list[dict]:\n    # 最近 N 步保留完整工具原始返回，早期步骤仅保留工具名、退出码与 120 字摘要，立省 75%+ Token\n    compacted = []\n    cutoff = max(0, len(steps) - keep_recent)\n    for idx, step in enumerate(steps):\n        if idx >= cutoff:\n            compacted.append(step)\n        else:\n            compacted.append({\n                \"tool\": step[\"tool\"],\n                \"ok\": step.get(\"ok\", True),\n                \"digest\": str(step.get(\"output\", \"\"))[:120] + \" …[archived]\",\n            })\n    return compacted",
-      "checklist": [
-        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
-        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
-      ],
-      "source": "硅谷一线动态 · 实战提炼",
-      "url": "https://www.bestblogs.dev/status/2127973688553414738",
-      "updatedAt": "2026-12-02T15:40:44.917640+00:00",
-      "kindLabel": "实战配方"
-    },
-    {
       "id": "agent-tool-loop-breaker-idempotency",
       "kind": "pitfall",
       "stack": "AI Agent / 工具调用工程",
@@ -300,28 +375,6 @@
       "url": "https://www.anthropic.com/research/building-effective-agents",
       "updatedAt": "2026-12-03T03:50:00Z",
       "kindLabel": "避坑速查"
-    },
-    {
-      "id": "gn-eng-7480da07b3",
-      "kind": "principle",
-      "stack": "Agent 评估 / 路由与质量解耦",
-      "title": "评估 Agent Skill 需先测路由再看质量：渐进式披露导致评估难点",
-      "verdict": "Langfuse 团队指出评估 Agent Skill 与提示词不同：Skill 采用渐进式披露，需先验证路由准确性再测质量提升，建议拆解为路由与质量两个评估维度。",
-      "whyItMatters": [
-        "Langfuse 团队 Lotte Verheyden 指出评估 Agent Skill 需区别于传统提示词评估：Skill 采用渐进式披露机制，初始仅有 frontmatter，需确认是否触发加载；行为更复杂，需拆解为路由与质量两个维度。路由评估需构建数据集验证 Agent 选取的 Skill 是否正确；质量评估需强制使用该 Skill 并与基线对比，关注结果与轨迹效率。文章提供具体评估方法、数据集构建思路和实践案例。",
-        "Skill 评估需区别于提示词评估：采用渐进式披露而非完整上下文"
-      ],
-      "codeTitle": "Agent Skill 路由召回率与执行质量双指标评估器",
-      "codeLang": "python",
-      "code": "def eval_agent_skills(cases: list[dict]) -> dict:\n    # 将「是否选对 Skill（Routing）」与「选对后输出是否达标（Execution）」拆开统计，精准定位短板\n    route_hits = [c for c in cases if c[\"predicted_skill\"] == c[\"expected_skill\"]]\n    exec_hits  = [c for c in route_hits if c[\"output_passed\"]]\n    return {\n        \"routing_recall\": round(len(route_hits) / max(1, len(cases)), 3),\n        \"conditional_exec_pass\": round(len(exec_hits) / max(1, len(route_hits)), 3),\n        \"end_to_end_pass\": round(len(exec_hits) / max(1, len(cases)), 3),\n    }",
-      "checklist": [
-        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
-        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
-      ],
-      "source": "硅谷一线动态 · 实战提炼",
-      "url": "https://www.bestblogs.dev/status/2127955026308178239",
-      "updatedAt": "2026-12-02T15:40:44.919640+00:00",
-      "kindLabel": "核心原理"
     },
     {
       "id": "sqlite-wal-busy-timeout-production",
