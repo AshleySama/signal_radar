@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:32:46.232035+00:00",
+  "updatedAt": "2026-12-08T00:23:55.871106+00:00",
   "section": "practice",
   "items": [
     {
@@ -52,6 +52,23 @@
       "action": "先在隔离环境完成最小复现，保留命令、结果和遇到的问题。",
       "publishedAt": "2026-12-07T08:13:23.650000+00:00",
       "readerFile": "./data/readers/91ba294a15331056.json"
+    },
+    {
+      "title": "The Verge’s 2026 fitness and wellness gift guide",
+      "summary": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new hobby or support healthy habits. With that in mind, we're […]",
+      "url": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
+      "source": "The Verge · 海外前沿产品与 AIGC",
+      "label": "PRACTICE",
+      "focus": "可动手验证的技术路径",
+      "verdict": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good g",
+      "points": [
+        "确认环境、依赖与前置条件。",
+        "把关键步骤和可观察结果对应起来。",
+        "记录失败路径、清理方式与可复用结论。"
+      ],
+      "action": "先在隔离环境完成最小复现，保留命令、结果和遇到的问题。",
+      "publishedAt": "2026-12-07T22:04:32+00:00",
+      "readerFile": "./data/readers/896a64a0686bcd72.json"
     },
     {
       "title": "Qwen4-35B-A3B 开源发布：支持百万上下文、可自托管部署",
