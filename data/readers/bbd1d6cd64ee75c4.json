@@ -1,0 +1,25 @@
+{
+  "title": "Why git blame is not enough to trace a production bug",
+  "source": "Stack Overflow Blog",
+  "publishedAt": "2026-12-07T21:39:08Z",
+  "url": "https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/",
+  "paragraphs": [
+    "Founded in 2008, Stack Overflow’s public platform is used by nearly everyone who codes to learn, share their knowledge, collaborate, and build their careers.",
+    "In November 2025, on the Stack Overflow podcast, Ryan Donovan asked: \"So, the most important command of the future is gonna be git blame?\" I hope not. The command shows who last changed a line, and that change is often not the one that caused the bug. To trace a production bug, you need the pull request that caused it, who or what wrote it, and who approved it.",
+    "His guest, Matias Madou, had just said it will be very important to know \"who or what created the software\". One command cannot tell you that. In <!--[-->a 2026 study of about 2,100 bug fixes<!--]--> with a recorded cause, git blame on the fixed lines returned 57% of those causes.",
+    "<!--[-->Git's documentation<!--]--> describes git blame in one line: \"Show what revision and author last modified each line of a file\". The same page states a limit: \"The report does not tell you anything about lines which have been deleted or replaced\".",
+    "Run a code formatter over a file, and the formatter's commit becomes the last change to every line it rewrapped. Move a function, and the commit that moved it can take the place of the commit that wrote it.",
+    "git blame -w -M -C --ignore-revs-file .git-blame-ignore-revs path/to/file -w ignores changes in whitespace. -M and -C follow lines that were moved or copied, inside one file or from other files changed in the same commit. --ignore-revs-file skips the commits listed in a file, for example the commit of a formatter run. <!--[-->GitHub's blame view<!--]--> reads a file of that name from the root of the repository.",
+    "With these flags, blame skips cosmetic changes. The harder problem stays, and no flag fixes it.",
+    "A fix often changes a different line from the one that introduced the bug, and sometimes it changes no existing line at all. Niklas Risse and Marcel Böhme are researchers at the German institutes MPI-SP and CISPA. <!--[-->Their 2026 paper on finding the commit that introduced a bug<!--]--> gives a common case. A commit adds a function that fails to validate its inputs, and the fix adds the validation check. The faulty code is unchanged, so there is no changed line to trace back.",
+    "The study of about 2,100 fixes shows how common this is. Its authors, at Queen's University in Canada, took fixes from the Linux kernel and from open-source projects on GitHub and at Apache. For each fix, the developers themselves had recorded which change introduced the bug.",
+    "Most of the causes that blame missed were of 2 kinds. About 28% of all the causes were commits that blame did not return, earlier or later in the history. For 14%, the fix had only added new code, so there was nothing to run blame on.",
+    "Even a hit needs a person. Where the cause was in the blame results, more than a third of the cases returned several commits, and someone had to choose among them. All of these projects are open source, written in C or Java. A private codebase in another language may show different shares.",
+    "When blame has nothing to offer, Git has a second command, git bisect. It \"uses a binary search algorithm to find which commit in your project's history introduced a bug\", says <!--[-->its documentation<!--]--> . You give it a version that works and one that fails, and it halves the range until one commit is left. It works only if you can show the bug on an old version.",
+    "On Linux kernel fixes, the classic automatic method is right about half the time. A 2026 AI agent is right in about 3 cases in 4.",
+    "Researchers automated this trace in 2005. Śliwerski, Zimmermann and Zeller published a method that starts from a fix, takes the lines the fix deleted, and asks version control which commits last changed them. It is automated git blame. Most later methods build on it.",
+    "Risse and Böhme tested it again, on fixes from the Linux kernel. Since 2013, kernel developers have written the commit that introduced a bug into the fix itself, on a line that starts with \"Fixes:\". So for the kernel, the right answer is on record.",
+    "On a sample of 200 fixes, about half of the commits that the 2005 method named were real causes, and it found 60% of the causes on record. The method they call the state of the art before theirs, from 2025, adds an AI model that judges each candidate. About 65% of the commits it named were real causes, and it found 64% of the causes on record."
+  ],
+  "isExcerpt": true
+}

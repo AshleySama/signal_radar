@@ -1,0 +1,25 @@
+{
+  "title": "Cloudflare 面向 AI 智能体开源 Kitesurf 浏览器引擎",
+  "source": "AI 前线 / InfoQ 中文",
+  "publishedAt": "2026-12-09T00:00:00Z",
+  "url": "https://www.infoq.cn/article/X9zGk2th5TVrLs90qAMN",
+  "paragraphs": [
+    "Cloudflare 基于 Apache 2.0 协议在 GitHub 上开源面向 AI 智能体的浏览器引擎 Kitesurf。",
+    "Cloudflare 开源 Kitesurf——一款基于 Rust/WASM 构建、运行于 Workers 的轻量浏览器引擎，兼容 CDP，专为 AI 智能体自动化场景优化。",
+    "采用 Blitz（HTML/DOM/布局）、Stylo（CSS）、Boa（JS）等模块化组件，内存与 CPU 占用显著低于 Chromium；所有组件可本地构建、调试并部署至 Workers；Apache 2.0 许可支持自由修改与私有化部署。",
+    "Cloudflare 最近 开源了 Kitesurf ——一款面向 AI 智能体的浏览器引擎——并放在 GitHub 上，采用 了 Apache 2.0 许可。该引擎运行在 Cloudflare Workers 上，而不是 Chromium 容器中，对外暴露 Chrome DevTools Protocol，并可通过 Wrangler 在本地构建和运行。",
+    "Cloudflare 在 8 月 推出了 Kitesurf，将其作为面向自动化工作负载的 Chromium 轻量替代方案。它基于 Blitz 和 Stylo 引擎构建，并让每个页面运行在自己的 Dynamic Worker 中。当时就有评论者询问公司是否会发布源代码。本次公告作者 Celso Martinho、Rui Figueira、Bernardo Pereira 和 Luís Duarte 对此作出回应：",
+    "这个承诺现在兑现了。Kitesurf 已在 GitHub 上开源，采用了 Apache 2.0 许可。你可以阅读代码、在本地运行、修改它，并把自己的实例部署到 Cloudflare Workers 上。",
+    "代码仓库中包含 Worker 与 CDP 服务器、页面运行时和 DOM 兼容层、一个编译为 WebAssembly 的 Rust 核心（用于布局、渲染绘制和 JavaScript 执行）、场景光栅化器以及终端客户端。其中，Blitz 负责 HTML 解析、DOM、布局和绘制；Stylo 负责 CSS 级联；Boa 是 JavaScript 引擎；Linebender 库处理文本和 2D 图形；Krilla 负责 PDF 输出。Cloudflare 的目标是打造一款能够加载页面、运行页面 JavaScript 并与之交互的浏览器，同时比 Chromium 这类完整浏览器占用更少的 CPU 和内存。",
+    "公告中的一张时序图展示了单次导航流经各个部分的过程：引擎通过 CDP WebSocket 接收 Page.navigate 指令，随后为 PageScript 启动一个独立隔离沙箱；PageScript 解析页面并在 Blitz 中运行 JavaScript；当收到 Page.startScreencast 时，PageRenderer 将每一帧光栅化为 JPEG，再由引擎返回。",
+    "本地构建会先编译 Rust 核心，之后 Wrangler 会在 8787 端口提供 CDP 端点，Puppeteer 或智能体 Harness 可以连接到该端点。部署到 Cloudflare 需要开通 Workers 付费套餐，因为每个页面都会获得一个隔离的 Dynamic Worker。README 还警告称，该引擎本身不带身份验证功能：“不要在未加身份验证的情况下部署 Kitesurf。”",
+    "import puppeteer from \"puppeteer-core\" ; const browser = await puppeteer.connect({ browserWSEndpoint: \"ws://127.0.0.1:8787/devtools/browser\" , }); try { const page = await browser.newPage(); await page. goto ( \"https://example.com/\" ); await page.screenshot({ path : \"page.png\" }); } finally { await browser.disconnect(); } 复制代码",
+    "Cloudflare 表示该项目仍在重度开发中，并提供了一个公开的 Web Platform Tests 页面 来展示它对 Web 标准的支持程度。贡献者需要先开 Issue，并在提交拉取请求前获得某位维护者的背书。",
+    "设计师 Jay Simons 在 LinkedIn 上发布了这条消息，并为已经在运行浏览器自动化的团队 划出了界限 ：",
+    "目前我会把这项实验与生产环境的浏览器任务分开。Cloudflare 也提到，Web 标准支持和渲染保真度仍在完善中。自托管部署还需要一层身份验证，因为 Kitesurf 本身没有内置鉴权能力；而且要在 Cloudflare 上运行，还需要 Workers 付费套餐。",
+    "在 Reddit 上 ，Hermes 智能体框架用户的讨论回到了 8 月发布时提出的问题。点赞最高的一条评论及其回复呈现了两种立场：",
+    "在 Hacker News 上，这次发布并没有引起太多关注。唯一一条评论提出了厂商锁定方面的担忧，称 Cloudflare 的技术会“把你困在他们的生态系统中”。Cloudflare 表示，该引擎会持续迭代更新，相关进展会发布在博客和变更日志； Browser Run 文档 说明了如何在托管 Chromium 之外选择 Kitesurf，条件和 8 月份发布时一样：不支持视频、不支持 WebGL、不支持需要真实 TLS 指纹的人机验证，也不支持长期存活的已认证会话。",
+    "查看英文原文： https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/"
+  ],
+  "isExcerpt": true
+}

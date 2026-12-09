@@ -1,0 +1,182 @@
+{
+  "updatedAt": "2026-12-09T09:20:31.587705Z",
+  "items": [
+    {
+      "title": "AgentCore 现已推出代理质量优化功能，目前处于预览阶段",
+      "summary": "gentCore 是一个用于大规模构建、连接和优化智能体的平台，其安全性在基础架构层得到强化。 AgentCore 新增多项功能，完善了智能体性能和质量的“观察、评估、改进”循环：提供性能建议以及两种验证方法。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/ruCp5dFRECoLSTqSI3d9",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "score": 25.53,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/5dec6c99f9644ba0.json"
+    },
+    {
+      "title": "把 AI 编程智能体装进同一个工作台：开源多 Agent 调度平台 Milletcode 实践",
+      "summary": "当 AI 开始承担更多研发任务之后，我们不仅需要更强大的 Agent，也需要一个管理 Agent 的工作台。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/Lo0V8Aefb8ofVGeE6lrZ",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "score": 25.13,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/e9eb71629a1bbeaf.json"
+    },
+    {
+      "title": "从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京",
+      "summary": "聚焦Agent规模化落地：强调真实生产环境中的系统规模、人工介入比例与架构取舍。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/VoTkApP0QAOtEV39F1xr",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "score": 23.53,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/5225c905f01de840.json"
+    },
+    {
+      "title": "生产级业务智能体评测：端到端可控架构与业务实践｜AICon北京",
+      "summary": "结合业务案例，为生产级业务智能体建立可复现、可追溯、风险可控的评测体系提供参考。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/N4z6iQidbP5vQJUCeBdy",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "score": 23.53,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/7b19623172161591.json"
+    },
+    {
+      "title": "当 Agent 轨迹成为核心数据：蚂蚁 Stargazer 数据引擎实践｜AICon北京",
+      "summary": "结合真实生产负载，介绍 Stargazer 围绕 Agent 轨迹的存储与查询架构实践。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/1aiAhllDfNvmrdI7eAmg",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "score": 23.53,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/06541cfec6bc7d05.json"
+    },
+    {
+      "title": "Cloudflare 面向 AI 智能体开源 Kitesurf 浏览器引擎",
+      "summary": "Cloudflare 基于 Apache 2.0 协议在 GitHub 上开源面向 AI 智能体的浏览器引擎 Kitesurf。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/X9zGk2th5TVrLs90qAMN",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "score": 23.53,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/fa6889e9d530c0c6.json"
+    },
+    {
+      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+      "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515914.html",
+      "publishedAt": "2026-12-08T10:50:12Z",
+      "score": 22.87,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/cf3c09445190847d.json"
+    },
+    {
+      "title": "千问创作上线HappyWan，首次生成限时免费",
+      "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516091.html",
+      "publishedAt": "2026-12-09T10:36:50Z",
+      "score": 22.0,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/b509d76c6a48e3b6.json"
+    },
+    {
+      "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+      "summary": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516116.html",
+      "publishedAt": "2026-12-09T16:26:20Z",
+      "score": 22.0,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/6eccba4407ee311e.json"
+    },
+    {
+      "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+      "summary": "代码能力专项TOP10 国模仅剩MiniMax M4",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516144.html",
+      "publishedAt": "2026-12-09T16:49:09Z",
+      "score": 22.0,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/3cb14e4ce29903c5.json"
+    },
+    {
+      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+      "summary": "全球大模型代码能力强弱分化明显",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516148.html",
+      "publishedAt": "2026-12-09T17:03:07Z",
+      "score": 22.0,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/e69e5c70b83d8d2a.json"
+    },
+    {
+      "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+      "summary": "还有福利可以领取",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515753.html",
+      "publishedAt": "2026-12-07T15:21:56Z",
+      "score": 21.9,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/e14a1ba1ef3fcc19.json"
+    },
+    {
+      "title": "AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营",
+      "summary": "本文将进一步探讨如何借助 Amazon Bedrock AgentCore 实施 AgentOps，加速 Agentic AI 工作负载进入生产环境，验证 Agent 及其工具的质量，并推动 Agentic AI 在企业内部的规模化应用。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/xO2db4iKuCfm1XISKOBh",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "score": 21.53,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/c0bd10a21eacdb5d.json"
+    },
+    {
+      "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+      "summary": "做出“影像云平台+大模型”长期运营新模式",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515891.html",
+      "publishedAt": "2026-12-08T09:01:02Z",
+      "score": 20.78,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/6dffcde38540171e.json"
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "publishedAt": "2026-12-08T05:00:00Z",
+      "score": 27.58,
+      "language": "en",
+      "track": "regular",
+      "readerFile": "./data/readers/9d9823e93f22dcd6.json"
+    },
+    {
+      "title": "Why git blame is not enough to trace a production bug",
+      "summary": "",
+      "source": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/",
+      "publishedAt": "2026-12-07T21:39:08Z",
+      "score": 16.22,
+      "language": "en",
+      "track": "developer",
+      "readerFile": "./data/readers/bbd1d6cd64ee75c4.json"
+    }
+  ],
+  "background": "./assets/backgrounds/scientific-archive.png"
+}

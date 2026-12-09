@@ -1,0 +1,25 @@
+{
+  "title": "AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营",
+  "source": "AI 前线 / InfoQ 中文",
+  "publishedAt": "2026-12-09T00:00:00Z",
+  "url": "https://www.infoq.cn/article/xO2db4iKuCfm1XISKOBh",
+  "paragraphs": [
+    "本文将进一步探讨如何借助 Amazon Bedrock AgentCore 实施 AgentOps，加速 Agentic AI 工作负载进入生产环境，验证 Agent 及其工具的质量，并推动 Agentic AI 在企业内部的规模化应用。",
+    "Agentic AI 的非确定性特性对传统 DevOps 提出挑战，AgentOps 作为新型运营实践体系，聚焦生产环境下的部署、治理与持续改进。本文基于 Amazon Bedrock AgentCore，提出覆盖治理与安全、构建与运维、评估、可观测性四大支柱的可调参考架构。",
+    "AgentOps 强调治理与安全、评估、可观测性三大刚性需求；参考架构需按企业实际业务调整，非开箱即用；原则普适，但实施示例绑定亚马逊云科技服务栈。",
+    "在构建 Agentic AI（智能体 AI）解决方案时，企业面临着一系列独特的运营挑战：Agent 的决策难以预测，成本可能意外攀升，非确定性故障也让问题排查变得异常困难。",
+    "与传统应用不同，Agentic AI 应用并非只是执行预先设定的工作流，而是能够进行推理、自主适应并作出决策。这意味着，传统的 DevOps 实践也需要随之调整。",
+    "结合真实项目的实施经验，我们将围绕四大支柱展开讨论：治理与安全、构建与运维、评估、可观测性与监控。同时，我们也将展示如何将云服务、人员和流程整合为一套可根据企业需求进行调整的参考架构。",
+    "需要说明的是，本文聚焦 Agent 的运营管理，而非 Agent 本身的设计。文中的实施示例基于 Amazon Bedrock AgentCore 及亚马逊云科技相关服务，但所讨论的原则具有广泛适用性。参考架构只是一个起点，企业需要根据自身业务需求进行调整。",
+    "采用多账户策略、确定性控制、推理控制和人在回路（Human-in-the-loop）机制，确保 Agent 在授权边界内运行，并使每一项操作均可追溯。",
+    "将每个 Agent、工具及记忆配置视为可进行版本管理、可独立部署的制品，并为其建立独立的 CI/CD 流水线。",
+    "在四个遥测层级建立数据采集机制，实现对 Agent 每一次决策的追踪，及时发现质量下降，并跟踪每次交互产生的成本。",
+    "Amazon Bedrock AgentCore 提供了一系列可以独立使用或组合使用的组件，帮助企业落实上述四大支柱。",
+    "作为亚马逊云科技面向 Agentic AI 的平台，Amazon Bedrock AgentCore 支持安全、规模化地构建、部署和运营 Agent。它兼容各类开源框架和大语言模型（LLM），使开发者无须自行管理基础设施，即可实现从本地开发到生产部署的过渡。",
+    "下表展示了 Agentic AI 如何影响 DevOps 流水线中的各个阶段，包括规划、开发、构建、测试、发布、部署、维护和监控。",
+    "产品负责人（Product Owner）将业务用例登记至集中式目录。法律与合规团队负责评估风险，并提供相应指导。",
+    "平台工程师使用基础设施即代码（Infrastructure as Code，IaC）部署相关环境，实施与安全团队共同确定的访问控制机制，并配置用于治理和成本跟踪的资源标签。",
+    "开发团队可以使用共享 AgentCore Gateway 后方已经获得批准的工具，以及 AWS Agent Registry 中注册的 Agent。"
+  ],
+  "isExcerpt": true
+}
