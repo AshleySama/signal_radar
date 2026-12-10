@@ -1,7 +1,24 @@
 {
-  "updatedAt": "2026-12-09T07:26:38.321632+00:00",
+  "updatedAt": "2026-12-10T01:22:07.383003+00:00",
   "section": "practice",
   "items": [
+    {
+      "title": "How to Future-Proof Careers in the Age of AI",
+      "summary": "Preuniversity students are watching the rise of artificial intelligence and are wondering: What can I study in college that is future-proof? The premise that AI will substantially reconfigure labor markets is well established. The 2025 World Economic Forum Future of Jobs Report —drawing on responses from more than 1,000 employers across 55 economies—projected that AI-driven structural labor-market churn would affect ",
+      "url": "https://spectrum.ieee.org/future-proof-careers-ai",
+      "source": "IEEE Spectrum · 全球制造与机器人",
+      "label": "PRACTICE",
+      "focus": "可动手验证的技术路径",
+      "verdict": "Preuniversity students are watching the rise of artificial intelligence and are wondering: What can I study in college that is future-proof? The premise that AI will substantially ",
+      "points": [
+        "确认环境、依赖与前置条件。",
+        "把关键步骤和可观察结果对应起来。",
+        "记录失败路径、清理方式与可复用结论。"
+      ],
+      "action": "先在隔离环境完成最小复现，保留命令、结果和遇到的问题。",
+      "publishedAt": "2026-12-09T19:00:02+00:00",
+      "readerFile": "./data/readers/ae2b6dd52cc2e9ac.json"
+    },
     {
       "title": "LLM UI Smells & How to Avoid Them",
       "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments : ",
@@ -20,38 +37,21 @@
       "readerFile": "./data/readers/9c2a900d50a2f11e.json"
     },
     {
-      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "source": "Ars Technica · 深度硬科技与工程",
+      "title": "The Verge’s 2026 gift guide for dads",
+      "summary": "Gone are the days when you could just buy your father a random tie or some leather-clad alcohol vessel or a shaving kit. Dads want - nay, deserve - something memorable. Luckily for you, it's not that hard to find something special that he'll approve of, and we're here to guide you. We've curated this […]",
+      "url": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
+      "source": "The Verge · 海外前沿产品与 AIGC",
       "label": "PRACTICE",
       "focus": "可动手验证的技术路径",
-      "verdict": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "verdict": "Gone are the days when you could just buy your father a random tie or some leather-clad alcohol vessel or a shaving kit. Dads want - nay, deserve - something memorable. Luckily for",
       "points": [
         "确认环境、依赖与前置条件。",
         "把关键步骤和可观察结果对应起来。",
         "记录失败路径、清理方式与可复用结论。"
       ],
       "action": "先在隔离环境完成最小复现，保留命令、结果和遇到的问题。",
-      "publishedAt": "2026-12-08T14:30:39+00:00",
-      "readerFile": "./data/readers/f2210d108895ddba.json"
-    },
-    {
-      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
-      "summary": "把中国智算实战经验带向全球",
-      "url": "https://www.qbitai.com/2026/12/516051.html",
-      "source": "量子位 · 国内 AI 与赛事精选",
-      "label": "PRACTICE",
-      "focus": "可动手验证的技术路径",
-      "verdict": "把中国智算实战经验带向全球",
-      "points": [
-        "确认环境、依赖与前置条件。",
-        "把关键步骤和可观察结果对应起来。",
-        "记录失败路径、清理方式与可复用结论。"
-      ],
-      "action": "先在隔离环境完成最小复现，保留命令、结果和遇到的问题。",
-      "publishedAt": "2026-12-08T23:42:49+00:00",
-      "readerFile": "./data/readers/9015ad1e7b24fd01.json"
+      "publishedAt": "2026-12-09T20:30:34+00:00",
+      "readerFile": "./data/readers/508b4d65dc568ac7.json"
     },
     {
       "title": "Qwen4-35B-A3B 开源发布：支持百万上下文、可自托管部署",
@@ -69,6 +69,23 @@
       "action": "先在隔离环境完成最小复现，保留命令、结果和遇到的问题。",
       "publishedAt": "2026-12-04T06:23:02+00:00",
       "readerFile": "./data/readers/66d540952f07b8b4.json"
+    },
+    {
+      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+      "summary": "把中国智算实战经验带向全球",
+      "url": "https://www.qbitai.com/2026/12/516051.html",
+      "source": "量子位 · 国内 AI 与赛事精选",
+      "label": "PRACTICE",
+      "focus": "可动手验证的技术路径",
+      "verdict": "把中国智算实战经验带向全球",
+      "points": [
+        "确认环境、依赖与前置条件。",
+        "把关键步骤和可观察结果对应起来。",
+        "记录失败路径、清理方式与可复用结论。"
+      ],
+      "action": "先在隔离环境完成最小复现，保留命令、结果和遇到的问题。",
+      "publishedAt": "2026-12-08T23:42:49+00:00",
+      "readerFile": "./data/readers/9015ad1e7b24fd01.json"
     },
     {
       "id": "vram-kv-cache-sizing-formula",
