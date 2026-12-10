@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T01:22:07.383003+00:00",
+  "updatedAt": "2026-12-10T17:41:54.430096+00:00",
   "section": "practice",
   "items": [
     {
@@ -37,55 +37,55 @@
       "readerFile": "./data/readers/9c2a900d50a2f11e.json"
     },
     {
-      "title": "The Verge’s 2026 gift guide for dads",
-      "summary": "Gone are the days when you could just buy your father a random tie or some leather-clad alcohol vessel or a shaving kit. Dads want - nay, deserve - something memorable. Luckily for you, it's not that hard to find something special that he'll approve of, and we're here to guide you. We've curated this […]",
-      "url": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
+      "title": "花 7 美元修复六台 Google WiFi 圆盘路由器：靠“橡皮鸭调试”让 Claude 越过重重障碍",
+      "summary": "Unbricking six Google WiFi pucks for 7, by rubberducking Claude past every wall",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "source": "Buzzing · 海外热议中文导读",
+      "label": "ENGINEERING LAB",
+      "focus": "测试、诊断与工程验证",
+      "verdict": "Unbricking six Google WiFi pucks for 7, by rubberducking Claude past every wall",
+      "points": [
+        "确认环境、依赖与前置条件。",
+        "把关键步骤和可观察结果对应起来。",
+        "记录失败路径、清理方式与可复用结论。"
+      ],
+      "action": "先在隔离环境完成最小复现，保留命令、结果和遇到的问题。",
+      "publishedAt": "2026-12-10T14:47:43.777000+00:00",
+      "readerFile": "./data/readers/d39c37fe7664e52c.json"
+    },
+    {
+      "title": "The Verge’s 2026 holiday gift guide for travelers",
+      "summary": "Everyone has that traveler in their life. That person who feels more at home on a 14-hour train ride than a quiet Sunday on the couch. They speak multiple languages, have a gut like a goat, and make friends wherever they go. Whether they're your kindred spirit or the person you live vicariously through, one […]",
+      "url": "https://www.theverge.com/gadgets/1021917/best-gifts-for-travelers-2026",
       "source": "The Verge · 海外前沿产品与 AIGC",
       "label": "PRACTICE",
       "focus": "可动手验证的技术路径",
-      "verdict": "Gone are the days when you could just buy your father a random tie or some leather-clad alcohol vessel or a shaving kit. Dads want - nay, deserve - something memorable. Luckily for",
+      "verdict": "Everyone has that traveler in their life. That person who feels more at home on a 14-hour train ride than a quiet Sunday on the couch. They speak multiple languages, have a gut lik",
       "points": [
         "确认环境、依赖与前置条件。",
         "把关键步骤和可观察结果对应起来。",
         "记录失败路径、清理方式与可复用结论。"
       ],
       "action": "先在隔离环境完成最小复现，保留命令、结果和遇到的问题。",
-      "publishedAt": "2026-12-09T20:30:34+00:00",
-      "readerFile": "./data/readers/508b4d65dc568ac7.json"
+      "publishedAt": "2026-12-10T16:24:55+00:00",
+      "readerFile": "./data/readers/ad65e2ff09e2b1e2.json"
     },
     {
-      "title": "Qwen4-35B-A3B 开源发布：支持百万上下文、可自托管部署",
-      "summary": "阿里通义千问团队今天开源发布 Qwen4-35B-A3B。参数 35B，但每次推理只激活 3B，原生多模态，支持百万上下文。 官方给的定位是“面向真实世界的生产力”——这句话放在开源公告里有点虚，但后面那些具体设计确实在说明同一件事：让它在普通硬件上跑得动。 先把参数说清楚，因为这个名字有点绕。 主模型参数量 35B，但它额...",
-      "url": "https://www.oschina.net/news/504062",
+      "title": "来开物基地做三天增长实战｜Mini 增长加速营",
+      "summary": "12.18-12.20，上海张江开物基地。Mini增长加速营团队招募进行中，导师阵容已就位！ 15-20支团队线下集结，用3天高密度驻留实战打磨出下一个增长点。",
+      "url": "https://www.oschina.net/news/504189",
       "source": "开源中国 · 开源工具动态",
-      "label": "FIELD NOTE",
-      "focus": "部署、运维与可复现步骤",
-      "verdict": "阿里通义千问团队今天开源发布 Qwen4-35B-A3B。参数 35B，但每次推理只激活 3B，原生多模态，支持百万上下文。 官方给的定位是“面向真实世界的生产力”——这句话放在开源公告里有点虚，但后面那些具体设计确实在说明同一件事：让它在普通硬件上跑得动。 先把参数说清楚，因为这个名字有点绕。 主模型参数量 35B，但它额...",
-      "points": [
-        "确认环境、依赖与前置条件。",
-        "把关键步骤和可观察结果对应起来。",
-        "记录失败路径、清理方式与可复用结论。"
-      ],
-      "action": "先在隔离环境完成最小复现，保留命令、结果和遇到的问题。",
-      "publishedAt": "2026-12-04T06:23:02+00:00",
-      "readerFile": "./data/readers/66d540952f07b8b4.json"
-    },
-    {
-      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
-      "summary": "把中国智算实战经验带向全球",
-      "url": "https://www.qbitai.com/2026/12/516051.html",
-      "source": "量子位 · 国内 AI 与赛事精选",
       "label": "PRACTICE",
       "focus": "可动手验证的技术路径",
-      "verdict": "把中国智算实战经验带向全球",
+      "verdict": "12.18-12.20，上海张江开物基地。Mini增长加速营团队招募进行中，导师阵容已就位！ 15-20支团队线下集结，用3天高密度驻留实战打磨出下一个增长点。",
       "points": [
         "确认环境、依赖与前置条件。",
         "把关键步骤和可观察结果对应起来。",
         "记录失败路径、清理方式与可复用结论。"
       ],
       "action": "先在隔离环境完成最小复现，保留命令、结果和遇到的问题。",
-      "publishedAt": "2026-12-08T23:42:49+00:00",
-      "readerFile": "./data/readers/9015ad1e7b24fd01.json"
+      "publishedAt": "2026-12-10T05:52:37+00:00",
+      "readerFile": "./data/readers/f8070c8cb34e325a.json"
     },
     {
       "id": "vram-kv-cache-sizing-formula",
