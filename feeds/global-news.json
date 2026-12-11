@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-11T06:10:18.023817+00:00",
+  "updatedAt": "2026-12-11T06:08:09.293772+00:00",
   "total": 513,
   "totalCount": 513,
-  "mediaCount": 391,
+  "mediaCount": 292,
   "averageChars": 1414,
   "categoryCounts": {
     "trending": 75,
@@ -1088,7 +1088,7 @@
         }
       ],
       "summary": "从阿姆斯特丹到美国，Amstel Light 在美国的受欢迎得益于其经典欧洲啤酒的清淡口味。 Amstel Light于1980年首次亮相美国，是一款符合当时消费者习惯的低热量、低酒精度啤酒。每 12 盎司瓶装含 95 卡路里热量，酒精含量为 3.5%，Amstel Light 仍然是我们适合节食饮用的低碳水化合物啤酒之一，比欧洲 Amstel 啤酒（酒精度为 4.1%）稍淡一些。在欧洲进口啤酒很少能广泛供应的时期，这种啤酒的欧洲特色使其对美国消费者具有高档的吸引力。",
-      "coverImage": "/global-news/data/media/cbed4570098c74e2.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -1449,7 +1449,7 @@
         }
       ],
       "summary": "该模型已被弃用。我们仍然对其性能进行基准测试，但频率较低：每 18 小时而不是每 6 小时。",
-      "coverImage": "/global-news/data/media/dcac6516ba780a1c.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -1608,7 +1608,7 @@
         }
       ],
       "summary": "劳森的机器人厨师在他们的技能清单中添加了五种新餐点。",
-      "coverImage": "/global-news/data/media/534e953f7b2eaebd.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -1917,7 +1917,7 @@
         }
       ],
       "summary": "我们可能会收到通过链接进行的购买的佣金。",
-      "coverImage": "/global-news/data/media/19d8b6bae2a4f2fe.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -2266,7 +2266,7 @@
         }
       ],
       "summary": "推理是智能体时代的瓶颈。客服人员通常需要花费数小时或数天的时间来阅读、计划和调用工具。他们以聊天从未达到的速度消耗代币。这些标记中的每一个都对模型进行完整的前向传递。在 Inco AI，我们正在构建适应未来代币经济的推理堆栈。这篇文章是一个先睹为快的文章。",
-      "coverImage": "/global-news/data/media/c52ec37b8eb4e336.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -2863,7 +2863,7 @@
         }
       ],
       "summary": "因为大多数人首先用眼睛吃饭，所以对于一道美味的菜肴来说，外观决定一切。尤其是在这个时代，人们可能会在用叉子吃食物之前先给食物拍张照片，人们可能会根据其在社交媒体上的感知价值来判断一个盘子——无论它是否被认为“适合在Instagram上发布”。然而，餐厅的一种不正当做法应该引起您的注意，那就是使用华丽或华丽的摆盘来掩盖食物本身的平淡无奇。一道看起来精致的菜肴，味道和看起来一样好，但如果你只记得摆盘，那就是一个危险信号。",
-      "coverImage": "/global-news/data/media/1102032da0d8709d.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -3218,7 +3218,7 @@
         }
       ],
       "summary": "我们正式陷入困境。如果您正在阅读此网站，您几乎不可能不知道内存价格已完全脱离现实。有些人称之为“RAMpocalypse”；有些人称之为“RAMpocalypse”；我更喜欢“RAMgeddon”。不过，无论你怎么称呼它，目前 PC 制造商面临的现实都是严峻的。为了正确看待这一点，只需看看我们的 RAM 价格跟踪帖子：",
-      "coverImage": "/global-news/data/media/22a5c2b1f7ef4f2a.webp",
+      "coverImage": "/global-news/data/media/c5aa4af2dc22249a.webp",
       "blocks": [
         {
           "type": "p",
@@ -3824,7 +3824,7 @@
         }
       ],
       "summary": "我的第二本关于 AI 的书《共存》于今天出版（您可以在此处获取），距离 2024 年初发布《Co-Intelligence》已经过去了 30 个月。回顾这些书之间的差距是了解 AI 进展的好方法。而且，多亏了人工智能，我可以用一些非常可爱的图表来描述这一进展。",
-      "coverImage": "/global-news/data/media/16986cdf449fb745.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -4030,7 +4030,7 @@
         }
       ],
       "summary": "我设法在四张 RTX 3060 12GB 卡上运行 143–144 GiB DeepSeek-V4-Flash-0731 UD-Q4\\_K\\_XL GGUF，同时保留 360k–376k 上下文窗口。",
-      "coverImage": "/global-news/data/media/b1fad4abb85f3ca3.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -4428,7 +4428,7 @@
         }
       ],
       "summary": "注册获取我们的新闻摘要 - 每周两次直接发送到您的收件箱。",
-      "coverImage": "/global-news/data/media/a1365f027c20044e.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "h2",
@@ -4647,7 +4647,7 @@
         }
       ],
       "summary": "我通常认为，在我写这个子堆栈的几年里，我在预测人工智能的方向和步伐方面做得很好，但我认为我最近犯了一些相当大的错误。去年，我一直在发布关于我怀疑人类如何作为经理与代理一起工作、决定如何将工作委派给代理并指定如何组织这些代理的文章。我认为让代理作为一个团队有效地工作需要仔细的构建，类似于建立一家公司，并且这需要时间来弄清楚。",
-      "coverImage": "/global-news/data/media/aa4475f63d63242b.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -4855,7 +4855,7 @@
         }
       ],
       "summary": "今天我要讲的是一项神奇的技术，那就是超宽带！",
-      "coverImage": "/global-news/data/media/031640f7b314f5d0.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -5166,7 +5166,7 @@
           "provider": "YouTube",
           "url": "https://www.youtube.com/watch?v=pDFKv81BxFU",
           "embedUrl": "https://www.youtube-nocookie.com/embed/pDFKv81BxFU?autoplay=1",
-          "thumb": "/global-news/data/media/ea722d42249f12c3.webp",
+          "thumb": "",
           "text": "",
           "origThumb": "https://i.ytimg.com/vi/pDFKv81BxFU/hqdefault.jpg"
         },
@@ -5235,7 +5235,7 @@
           "provider": "YouTube",
           "url": "https://www.youtube.com/watch?v=pDFKv81BxFU",
           "embedUrl": "https://www.youtube-nocookie.com/embed/pDFKv81BxFU?autoplay=1",
-          "thumb": "/global-news/data/media/ea722d42249f12c3.webp",
+          "thumb": "",
           "text": "",
           "origThumb": "https://i.ytimg.com/vi/pDFKv81BxFU/hqdefault.jpg"
         },
@@ -5406,7 +5406,7 @@
         }
       ],
       "summary": "平顶电炉可能会受到不好的评价，但像任何炉灶一样，它们也有其优点和缺点。多年来，人们普遍认为喜欢做饭的人更喜欢燃气灶。这通常取决于快速切换温度的能力，以及实际能够看到火焰的触感。虽然这些东西都是美好而真实的，但电炉有很多值得推荐的地方。与燃气灶相比，它们通常可以输出更强的热量，烘烤更强烈，为煨煮等食物提供更稳定的热量，并且易于清洁。 They also don't require a separate utility like a gas hookup if you don't already have one, and don't impact ai",
-      "coverImage": "/global-news/data/media/68835713a91646cf.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -5627,7 +5627,7 @@
         }
       ],
       "summary": "代理是采取行动的主动性。它将越来越多地决定人工智能接下来会发生什么，以及这对我们来说是好还是坏。但谁的机构呢？",
-      "coverImage": "/global-news/data/media/895b001762528fba.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -7036,7 +7036,7 @@
         }
       ],
       "summary": "在日本享受圣诞晚餐的新方式。",
-      "coverImage": "/global-news/data/media/cd56252150a400fc.webp",
+      "coverImage": "/global-news/data/media/09d52c92e0c388fa.webp",
       "blocks": [
         {
           "type": "p",
@@ -7180,7 +7180,7 @@
           "provider": "YouTube",
           "url": "https://www.youtube.com/watch?v=5UEfkZfBN6E",
           "embedUrl": "https://www.youtube-nocookie.com/embed/5UEfkZfBN6E?autoplay=1",
-          "thumb": "/global-news/data/media/18a9a58f6781237f.webp",
+          "thumb": "",
           "text": "",
           "origThumb": "https://i.ytimg.com/vi/5UEfkZfBN6E/hqdefault.jpg"
         },
@@ -7260,7 +7260,7 @@
           "provider": "YouTube",
           "url": "https://www.youtube.com/watch?v=5UEfkZfBN6E",
           "embedUrl": "https://www.youtube-nocookie.com/embed/5UEfkZfBN6E?autoplay=1",
-          "thumb": "/global-news/data/media/18a9a58f6781237f.webp",
+          "thumb": "",
           "text": "",
           "origThumb": "https://i.ytimg.com/vi/5UEfkZfBN6E/hqdefault.jpg"
         },
@@ -7751,7 +7751,7 @@
         }
       ],
       "summary": "将 Pandoc 3.14 嵌入到一个 8.98 MB Rust 二进制文件中，并具有不需要 TeX 的内置 PDF 引擎。",
-      "coverImage": "/global-news/data/media/2a0de9e7937fdbd3.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -8203,7 +8203,7 @@
         }
       ],
       "summary": "大多数食谱适合多人。在《我、我自己和晚餐》中，每道菜只提供一份。就是你！因为无论您是独居（几乎 30% 的美国人都是这样）还是独自享受一个夜晚，坐下来吃饭都应该是值得期待的事情。",
-      "coverImage": "/global-news/data/media/c9c986a5bcec00b3.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -9447,7 +9447,7 @@
         }
       ],
       "summary": "Nixorium 像管理一台机器一样管理一个房间的 Linux PC。",
-      "coverImage": "/global-news/data/media/6c90e11d2ca7afc0.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -10374,7 +10374,7 @@
         }
       ],
       "summary": "大家好！希望我不会因此而被嘲笑😅我在这里带来了一个有趣的小介绍视频。",
-      "coverImage": "/global-news/data/media/13cd27a6469313b1.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -10971,7 +10971,7 @@
         }
       ],
       "summary": "该功能依赖于设备上的模型来检测潜在的诈骗。",
-      "coverImage": "/global-news/data/media/ceaf63d7735be666.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -11285,7 +11285,7 @@
         }
       ],
       "summary": "最近，组织工程领域取得了许多令人兴奋的进展。就在几个月前，我们看到了第一例将实验室培养的心肌移植到患有心力衰竭的患者体内的商业移植，我们很高兴地报告她恢复得很好，感觉比手术前更好。",
-      "coverImage": "/global-news/data/media/1202be487fbe2e80.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -11575,7 +11575,7 @@
         }
       ],
       "summary": "新研究推翻了长期存在的神话，即肢体语言和语气占第一印象的 93%，而实际言语仅占 7%。该研究将 2000 多名参与者的人类评估与人工智能行为跟踪相结合，揭示了我们所说的内容、我们的说话方式以及我们的行为方式在塑造热情、能力和道德品质的认知方面发挥着平衡、专业的作用。",
-      "coverImage": "/global-news/data/media/0a56876e44d33726.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -11760,7 +11760,7 @@
         }
       ],
       "summary": "你真的不需要朋友发给你的所有表情包。",
-      "coverImage": "/global-news/data/media/106edecb97177c96.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -12211,7 +12211,7 @@
         }
       ],
       "summary": "新的研究表明，人脑并不是在单独的孤岛中处理语音的音乐旋律和语法句子结构，而是主动实时地将这两个流编织在一起。研究人员记录了 26 名聆听自然荷兰语故事的听众的大脑活动，展示了停顿和音调等声音提示如何与句法结构相互作用，以从日常对话中提取含义。",
-      "coverImage": "/global-news/data/media/1d88a2f9474b3a5c.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -12702,7 +12702,7 @@
         }
       ],
       "summary": "人群聚集在一起向当地地标告别，但这并不是永远的告别。",
-      "coverImage": "/global-news/data/media/df4740207419101f.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -13638,7 +13638,7 @@
         }
       ],
       "summary": "公主可能在另一个城堡里，但这个很棒的任天堂伙伴可能就在你家里。",
-      "coverImage": "/global-news/data/media/82163d0d74097e12.webp",
+      "coverImage": "/global-news/data/media/bee0654841e00e94.webp",
       "blocks": [
         {
           "type": "p",
@@ -13777,7 +13777,7 @@
         }
       ],
       "summary": "乐高艺术推出了 2027 年的第一套作品，这是与阿姆斯特丹文森特梵高博物馆的又一次合作，31222 文森特梵高 - 杏花！",
-      "coverImage": "/global-news/data/media/b719735b7dfdd345.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -14357,7 +14357,7 @@
         }
       ],
       "summary": "WordPress 的直接替代品，用 Rust 编写。",
-      "coverImage": "/global-news/data/media/9b6e3a0625c5e258.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -14688,7 +14688,7 @@
         }
       ],
       "summary": "乐高正式推出 11391 钟楼，这是 2027 年乐高模块化建筑，旨在纪念模块化建筑系列诞生 20 周年！",
-      "coverImage": "/global-news/data/media/42633833fc8bf4af.webp",
+      "coverImage": "/global-news/data/media/ebc9f4ccc7772faa.webp",
       "blocks": [
         {
           "type": "image",
@@ -14905,7 +14905,7 @@
         }
       ],
       "summary": "研究人员发现，下丘脑内有一个特定的神经回路，它可以协调身体对危险的全谱反应，协调战略性逃生行为，加速心脏功能，并消除挥之不去的免疫炎症。光遗传学研究表明，在直接威胁结束后，生理应激反应仍会持续很长时间，这为了解慢性焦虑和创伤后应激障碍如何影响身体健康提供了新线索。",
-      "coverImage": "/global-news/data/media/fa8670ca09ffb949.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -15227,7 +15227,7 @@
         }
       ],
       "summary": "上个月我没有那么多时间写作，因为我一直在 Interconnects 以及我新成立的培训后非营利组织 Trillium Labs 就我们的研究进行一系列演讲和讲座。这些录音和幻灯片都是可用的，并且可能是我的许多订阅者感兴趣的。总体而言，训练后和开放模型变得更加交织在一起，因为专业领域的情报所有权和训练后更高效的模型正在成为开放模型经济的核心产品。",
-      "coverImage": "/global-news/data/media/76fe73041aeccb3f.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -16969,7 +16969,7 @@
         }
       ],
       "summary": "上周，在包括 PHP2Shell 和长期存在的 GitLab 漏洞在内的一系列关键漏洞披露后，创造了“黑色十月”一词，标志着人工智能模型的网络风险开始显现的时刻。当我开始写这篇文章时，新闻周期似乎已经稳定了一些，但随后又出现了有关币安的另一起重大加密安全事件的消息。加密行业有着悠久的黑客历史，因此它并不是表明漏洞会转化为新的社会危害的最佳行业。尽管如此，我们仍然在经历这一转变的影响。",
-      "coverImage": "/global-news/data/media/4a518c9aa05bd42f.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -17264,7 +17264,7 @@
           "provider": "YouTube",
           "url": "https://www.youtube.com/watch?v=9et0Pm-Nn40",
           "embedUrl": "https://www.youtube-nocookie.com/embed/9et0Pm-Nn40?autoplay=1",
-          "thumb": "/global-news/data/media/fb8667ff071779f0.webp",
+          "thumb": "",
           "text": "",
           "origThumb": "https://i.ytimg.com/vi/9et0Pm-Nn40/hqdefault.jpg"
         },
@@ -17367,7 +17367,7 @@
           "provider": "YouTube",
           "url": "https://www.youtube.com/watch?v=9et0Pm-Nn40",
           "embedUrl": "https://www.youtube-nocookie.com/embed/9et0Pm-Nn40?autoplay=1",
-          "thumb": "/global-news/data/media/fb8667ff071779f0.webp",
+          "thumb": "",
           "text": "",
           "origThumb": "https://i.ytimg.com/vi/9et0Pm-Nn40/hqdefault.jpg"
         },
@@ -17942,7 +17942,7 @@
         }
       ],
       "summary": "爬山很容易，知道爬什么山却很难。提高分数的成本很高，但我们有一个比在当今人工智能真正前沿创建有意义的基准更清晰的剧本。",
-      "coverImage": "/global-news/data/media/7c5a3ef9dc3fbb3b.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -18971,7 +18971,7 @@
         }
       ],
       "summary": "《海贼王》系列于周四宣布，东京塔将以《海贼王》的世界之王尼罗娜一木……或者更确切地说，他的眼睛点亮，以庆祝《海贼王》漫画第 116 卷于 12 月 4 日发行。海贼王的社交媒体帐户发布了一张东京塔被尼罗娜魔法阵吞没的（想象的）图像，随后发布了东京塔的视频和（非常真实的）照片，召唤着海贼王的眼睛。尼罗娜伊姆：",
-      "coverImage": "/global-news/data/media/c78502490eee23a9.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -19283,7 +19283,7 @@
         }
       ],
       "summary": "大型零售商规模很大。为了让过道更容易通行，沃尔玛于 10 月份正式推出了发光标签，照亮购物者在货架上想要的产品。",
-      "coverImage": "/global-news/data/media/a821ce84f444bf55.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -20900,7 +20900,7 @@
         }
       ],
       "summary": "褪黑激素被广泛认为是一种安全、自然的获得更好睡眠的方法。然而，一项涉及超过 130,000 名患有慢性失眠症的成年人的大型初步研究引起了人们对这种补充剂的长期安全性的意外担忧，特别是在涉及心脏健康方面。",
-      "coverImage": "/global-news/data/media/2bce526299236f30.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -21585,7 +21585,7 @@
         }
       ],
       "summary": "异世界动漫比以往任何时候都更受欢迎，但尽管 2026 年推出了很多新的异世界系列，但并不是每部动漫都值得观看。然而，像《地狱模式》这样的动漫对于任何异世界类型的粉丝来说都是必看的系列，其中有新鲜的新想法和对陈旧比喻的有趣转折。",
-      "coverImage": "/global-news/data/media/08e5b6b95f36ccfb.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -22608,7 +22608,7 @@
         }
       ],
       "summary": "汽车人和霸天虎在每个《变形金刚》故事中占据主导地位，但该系列中最危险的生物却无法响应任何徽章。有些是在战前就已经存在的，有些是从中获利的，有些则完全忽视了它。他们每个人都拥有任何战场上任何派系军队都无法比拟的能力，而且他们都不需要领导者或事业来在战斗中证明自己。",
-      "coverImage": "/global-news/data/media/b78fe79411d57b2b.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -23640,7 +23640,7 @@
         }
       ],
       "summary": "奇幻是最著名的动漫类型之一。这些系列通常在其所描绘的魔法世界中拥有无限的自由。奇幻动漫中有很多反复出现的比喻和主题，但如何讲述这些故事并没有固定的规则。",
-      "coverImage": "/global-news/data/media/e5c9d6d224f86f8a.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -24531,7 +24531,7 @@
         }
       ],
       "summary": "•《超越蜘蛛侠：宇宙》编剧表示，尽管延迟了，三部曲的最终电影并没有太大变化&url=https://reactormag.com/beyond-the-spider-verse-writers-final-film-changes/\" target=\"_blank\" title=\"Twitter\">",
-      "coverImage": "/global-news/data/media/73b8f9abcc39e49d.webp",
+      "coverImage": "/global-news/data/media/204c171c6b6bb040.webp",
       "blocks": [
         {
           "type": "p",
@@ -24698,7 +24698,7 @@
         }
       ],
       "summary": "活到 100 岁及以上的人的肠道细菌可能为健康老龄化提供有价值的线索。加州大学圣地亚哥分校的研究人员发现了一种与人类超长寿命相关的独特微生物活动模式。当他们使用工程细菌来增强老年小鼠的相同活性时，这些动物的代谢健康状况得到了持久的改善。",
-      "coverImage": "/global-news/data/media/0c275d574746c2e3.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -25442,7 +25442,7 @@
         }
       ],
       "summary": "•《蜘蛛侠：超越蜘蛛侠宇宙》发布第一部预告片和完整配音&url=https://reactormag.com/trailer-spider-man-beyond-the-spider-verse/\" target=\"_blank\" title=\"Twitter\">",
-      "coverImage": "/global-news/data/media/2e320decc15bba73.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -26606,7 +26606,7 @@
         }
       ],
       "summary": "对于那些认真在家喝咖啡的人来说，这里有 51 种不同的饮料。",
-      "coverImage": "/global-news/data/media/c764eb6376da1329.webp",
+      "coverImage": "/global-news/data/media/6267b6871ba5bdbd.webp",
       "blocks": [
         {
           "type": "p",
@@ -27231,7 +27231,7 @@
         }
       ],
       "summary": "当布拉德·福特 (Brad Ford) 于 2014 年推出 Field + Supply 时，他已经营同名的纽约室内设计公司超过 15 年。受传统艺术和手工艺品博览会的启发，创客市场每年秋季和春季都会聚集哈德逊河谷的独立设计师和工匠。此后，福特将假日季节扩大到本周末（12 月 5 日至 6 日）在纽约市举办的年度假日市场活动。",
-      "coverImage": "/global-news/data/media/b96d7ac9c80ce0de.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -27452,7 +27452,7 @@
         }
       ],
       "summary": "这个哈利斯科州沿海小镇长期以来一直吸引着艺术家、名人和挑剔的旅行者。以下是正确的做法。",
-      "coverImage": "/global-news/data/media/4345fc2f3462cc0d.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -28486,7 +28486,7 @@
         }
       ],
       "summary": "享受新鲜的雪茄应该是一种爱好，而不是一件苦差事。",
-      "coverImage": "/global-news/data/media/ff7f6afb33bcfe91.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -28852,7 +28852,7 @@
         }
       ],
       "summary": "如果您想要一个宽敞的住所来招待朋友，Mini Brda 2 可能不适合您。然而，如果您更喜欢简单且价格实惠的经典 A 形框架风格的小木屋，那么它可能值得一看。",
-      "coverImage": "/global-news/data/media/3a97f6b694a3d31e.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -28975,7 +28975,7 @@
         }
       ],
       "summary": "Crunchyroll 继 2026 年 12 月 6 日周末在 CCXP Brazil 举办展示会后，已确认 2027 年流媒体时间表中的五部动漫作品和回归季。该名单将与计划于 2027 年 4 月开始播出的《天下一：旭日下最伟大的战士》、《SPY x FAMILY 第 4 季》、《神秘之王》第 2 季、《我在异世界获得了作弊技巧，在现实中无与伦比》配对。 《世界，也是》第二季，以及新收购的浪漫剧集《让它成为永恒！》",
-      "coverImage": "/global-news/data/media/0d4ce98c3739c111.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -30277,7 +30277,7 @@
         }
       ],
       "summary": "对于某些人来说，宠物不仅仅是伴侣。他们是家庭成员、最喜欢的同事，有时甚至是做出所有家庭决定的人。虽然我们的四足朋友可能不太关心好的设计，但共享房屋的人们肯定会关心。",
-      "coverImage": "/global-news/data/media/a6cdeaf4368cc883.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -31274,7 +31274,7 @@
         }
       ],
       "summary": "我们真的能掌控自己的生活吗？从第一天起，我们的处境似乎就很不利。我们无法选择我们的父母、编码我们身体的基因、我们称之为家的地方。哎呀，我们根本没有选择出生。我们早年的轨迹完全超出了我们的控制范围。",
-      "coverImage": "/global-news/data/media/b3cbb3a72e11d58c.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -31716,7 +31716,7 @@
         }
       ],
       "summary": "过去两年，我在 Ahead of AI 上写了很多关于推理模型的文章，包括最近一篇关于当代大语言模型（大语言模型（LLM））中控制推理努力水平的机制的文章。推理模型仍然一如既往地重要。事实上，当今几乎所有的当代大语言模型（大语言模型（LLM））都是推理模型或提供推理模式。",
-      "coverImage": "/global-news/data/media/88b23a6629b7479d.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -32459,7 +32459,7 @@
         }
       ],
       "summary": "多亏了你们这些格林奇，办公室假日聚会可能是借来的。",
-      "coverImage": "/global-news/data/media/0f2f801eb25d1b02.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -32670,7 +32670,7 @@
         }
       ],
       "summary": "最近发布的 Jev AI 模型在过去两周内在技术社区中引起了相当大的文化现象。",
-      "coverImage": "/global-news/data/media/53fb02dc567e5fb5.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -33080,7 +33080,7 @@
         }
       ],
       "summary": "欢迎来到本期的思维工具系列，我们采访了创始人，其使命是帮助我们更好地思考、更聪明地工作。 David Urbansky 博士是 Linkflare 的创始人，Linkflare 是一款通用书签管理器，可帮助您保存链接、不受干扰地阅读，并且永远不会忘记对您重要的信息。",
-      "coverImage": "/global-news/data/media/154fe56b5792ce6a.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -33531,7 +33531,7 @@
         }
       ],
       "summary": "过去几周发生了很多事情。我确信 OpenAI 的 GPT-6 Astra 现在是每个人的首要考虑。特别是对其性能、循环变压器/循环深度方面的思考，以及 Astra 正在“隐藏”其推理痕迹（即思想链）的传言。",
-      "coverImage": "/global-news/data/media/33a1d9d62720148d.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -34320,7 +34320,7 @@
         }
       ],
       "summary": "我最近发布了有关 Claude 新水印流程和实施的 Substack 说明。由于这是一个如此受欢迎的话题并引发了如此热烈的讨论，我认为在解释它的工作原理时更详细一些可能会很有趣。",
-      "coverImage": "/global-news/data/media/dda6d6fa8ccb100c.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -36306,7 +36306,7 @@
       "title": "《仁王 3》一半是充满活力的武士，一半是敏捷的忍者，是 2026 年最精彩的魂类游戏之一",
       "originalTitle": "Part spirited samurai, part nimble ninja, Nioh 3 is one of 2026's sharpest Soulslikes",
       "summary": "一些历史学家认为，日本早在 1552 年就首次庆祝圣诞节，这意味着如果我们仔细观察隔壁的比赛，我们可能会发现一些葡萄牙殖民者类型的人在一棵尖刺树周围唱歌。不过，不要盯着看得太紧，否则魔法武士最终可能会送给你两眼德川时代的狼牙棒。",
-      "coverImage": "/global-news/data/media/a1cf8824f080412f.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -36474,7 +36474,7 @@
         }
       ],
       "summary": "于是我决定做一个实验：根据自己的研究，在100个工作日内写100篇短文，试图将神经科学的概念转化为人们可以在日常生活中应用的实际东西。",
-      "coverImage": "/global-news/data/media/4ea8c86d25267ff5.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -37564,7 +37564,7 @@
         }
       ],
       "summary": "在过去的一年里，当我看到领导者（包括我的客户）尽可能多地在社交媒体上发帖，作为实现他们目标的途径时，我有一种挥之不去的不安感。他们发布了对时事的反应。他们在捐钱时发帖。当他们不敢相信混乱正在颠覆我们的国家时，他们发帖了。",
-      "coverImage": "/global-news/data/media/aa38c040659e20d6.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -38493,7 +38493,7 @@
         }
       ],
       "summary": "又到了必须送礼的季节。如果您正在为某个喜欢手工制品的人购物，但不知道从哪里开始，那么您就来了。这 11 件礼物是人类从 Maker Shed 中最受欢迎的物品中挑选出来的。很有可能你的生活中会有一些创造者。",
-      "coverImage": "/global-news/data/media/1d775f9e352ac922.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -38676,7 +38676,7 @@
         }
       ],
       "summary": "第 24 届迈阿密海滩巴塞尔艺术展已落下帷幕，国际艺术界齐聚一堂，开展展览、大型拍卖和文化活动。今年的展会迎来了来自40多个国家和地区的76,000名参观者和272家参展商。",
-      "coverImage": "/global-news/data/media/66d7d8de33dddc9f.webp",
+      "coverImage": "/global-news/data/media/972f1bc7ae25bf24.webp",
       "blocks": [
         {
           "type": "h2",
@@ -40467,7 +40467,7 @@
         }
       ],
       "summary": "狐狸长期以来在我们的集体文化中占有一席之地。从民间传说到童话故事，它们经常被描绘成狡猾甚至残忍的形象。例如，“鸡舍里的狐狸”一词指的是让一个不值得信任的人负责。但尽管这些刻板印象经久不衰，它们并不代表这些美丽的生物。正如摄影师 Roeselien Raimond 所展示的那样，现实是不同的。",
-      "coverImage": "/global-news/data/media/556cba7a75e9cad7.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "h2",
@@ -41080,7 +41080,7 @@
         }
       ],
       "summary": "伙伴关系可以是一件美好的事情，尤其是当每个成员的优势互补时。我想到的是花生酱和果冻、塞尔玛和路易丝，当然还有风能和太阳能。",
-      "coverImage": "/global-news/data/media/f9eaf7fa933e4a1d.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -42448,7 +42448,7 @@
       "title": "保罗·麦吉尼斯 (Paul McGuinness) 不仅带领 U2 打破常规在全球崛起，还发明了现代爱尔兰音乐事业",
       "originalTitle": "Paul McGuinness didn’t just manage U2’s norm-defying global ascent, he invented the modern Irish music biz",
       "summary": "用波诺的话说，U2 的创始人是“一家五人公司”，在爱尔兰工业刚刚起步的时候，他就着手将 U2 推向全球统治地位",
-      "coverImage": "/global-news/data/media/c7191f821191913a.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -42678,7 +42678,7 @@
         }
       ],
       "summary": "我们可能会收到通过链接进行的购买的佣金。",
-      "coverImage": "/global-news/data/media/e4e2f2bef93aea29.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -42900,7 +42900,7 @@
         }
       ],
       "summary": "SwitchBot Home Dashboard 是一种在 7.5 英寸电子纸显示屏上获取相关信息的简单且相对经济的方式。但就像当今的许多小工具一样，它与云服务绑定在一起，这意味着未来总是存在被抛弃的风险。普通消费者似乎并不关心这种可能性，但既然您正在阅读本文，我们就假设解放其中一个显示器的想法对您有吸引力。",
-      "coverImage": "/global-news/data/media/4ff7bc78307762ff.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -44372,7 +44372,7 @@
         }
       ],
       "summary": "AMD 在没有任何公告的情况下，为其 Ryzen 8000 台式机系列添加了七款新处理器。据 Wccftech 报道，新芯片将成为现有 Zen 4 系列的一部分。这些处理器是通过 AMD 网站上的新产品页面发现的。这七款新的 8000 系列芯片中的每一款都被赋予了“95”型号代码，并且时钟速度比同类产品低了 100 MHz。此举延长了 8000 系列的使用寿命，该系列于 2024 年 1 月首次亮相。",
-      "coverImage": "/global-news/data/media/1ccdc3f63ebdc456.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -44751,7 +44751,7 @@
         }
       ],
       "summary": "王亮，《居住的沉默》，布面油画，36×36英寸，2026年。",
-      "coverImage": "/global-news/data/media/507df56e1b60ad5a.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "h2",
@@ -44881,7 +44881,7 @@
       "title": "桑迪·托克斯维格在“令人眼花缭乱的无聊”烘焙大赛中“感觉没有受到很好的对待”",
       "originalTitle": "Sandi Toksvig ‘didn’t feel well treated’ on ‘eye-wateringly boring’ Bake Off",
       "summary": "第四频道节目的前主持人透露，她的妻子告诉她辞职，因为这份工作对她“影响”很大",
-      "coverImage": "/global-news/data/media/67cfc0f567e3635c.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -46376,7 +46376,7 @@
       "title": "自由漂浮的 DNA 会导致脑癌的治疗耐药性",
       "originalTitle": "Free-Floating DNA Drives Treatment Resistance in Brain Cancer",
       "summary": "研究人员发现，肿瘤细胞内储存的 HER2 基因的额外副本会极大地改变脑转移食管癌患者的生存和治疗反应。研究表明，HER2 拷贝固定在染色体内的患者平均存活 60 个月，而基因拷贝自由漂浮在环状染色体外 DNA 上的患者只能存活 8 个月。",
-      "coverImage": "/global-news/data/media/62452f0bd8a3e775.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -46714,7 +46714,7 @@
       "title": "新颖的实验扩大了对“超轻”暗物质的搜寻",
       "originalTitle": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
       "summary": "单击可告诉 Google 优先考虑 Quanta，并在您的搜索和 AI 结果中查看更多有关科学和数学的最佳报道。",
-      "coverImage": "/global-news/data/media/b5ef143f186fc0a0.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -46954,7 +46954,7 @@
         }
       ],
       "summary": "斯里兰卡拉贾玛哈精舍是宗教融合的最佳典范。该寺庙的历史可以追溯到公元 14 世纪，当时甘波拉王国信仰印度教和佛教。在那段时间，寺庙融合两种宗教的图像并不少见。从这方面来说，斯里兰卡拉贾马哈精舍在建造时并不是独一无二的，但它至今的幸存确实使它变得特别。",
-      "coverImage": "/global-news/data/media/0c14f28c1c062e5c.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -48271,7 +48271,7 @@
         }
       ],
       "summary": "“他闪亮的存在让人们疯狂！”",
-      "coverImage": "/global-news/data/media/8d6a1e965c133d3c.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "h2",
@@ -48498,7 +48498,7 @@
         }
       ],
       "summary": "圣安德鲁斯大学的研究人员发现了证据，表明老鹰捕食的狒狒体型与我们早期人类祖先的体型相当。这一令人惊讶的发现挑战了长期以来关于我们祖先所面临的掠食者的假设，并可能重塑我们对人类社会行为进化的重要性的理解。",
-      "coverImage": "/global-news/data/media/a2145154e141a033.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -49460,7 +49460,7 @@
         }
       ],
       "summary": "《蜘蛛侠：全新一天》在流媒体首映之前重返影院。与《复仇者联盟：终局之战安可》一样，漫威无法自拔，在《全新一天》的重新发行中添加了新的片尾场景。其中一个场景包括《复仇者联盟：世界末日》的大揭秘，而最新的一个场景似乎是在取笑漫威即将上映的《X战警》电影。",
-      "coverImage": "/global-news/data/media/9ac63670b0469fb3.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -50274,7 +50274,7 @@
       "title": "37 年后，《梦想之地》最著名的台词仍然是最伟大的体育电影台词",
       "originalTitle": "37 Years Later, Field Of Dreams' Most Famous Line Remains The Greatest Sports Movie Quote",
       "summary": "多年来，好莱坞的传统观点认为棒球电影是票房毒药。也有一些例外，例如《洋基队的骄傲》和 1976 年的《坏消息熊》，但进入 20 世纪 80 年代，制片厂倾向于避免拍摄有关民族消遣的电影。毕竟，如果罗伯特·雷德福无法将《自然》打造成热门影片（预算为 2800 万美元，票房为 4800 万美元），他们还有什么机会呢？",
-      "coverImage": "/global-news/data/media/534aa8cfdad741b2.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -51799,7 +51799,7 @@
         }
       ],
       "summary": "在海洋表面深处，被称为海猪的奇怪半透明生物在海底爬行。现在，东京大学的研究人员发现，这些不寻常的动物在它们的“皮肤”下面隐藏着更奇怪的东西。它们的体壁内生活着一种以前未知的细菌，它的基因组非常小，但其基因组却令人惊讶，它们负责产生巨大的蛋白质。",
-      "coverImage": "/global-news/data/media/4f74d5089b552ea8.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -53392,7 +53392,7 @@
         }
       ],
       "summary": "从购买唱片到不必要的自我介绍，《阿尔菲》、《祖鲁》和《意大利乔布》的明星无论走到哪里都结交了朋友",
-      "coverImage": "/global-news/data/media/9c8243670d132ea8.webp",
+      "coverImage": "/global-news/data/media/78cfa5f1511e8184.webp",
       "blocks": [
         {
           "type": "image",
@@ -53528,7 +53528,7 @@
       "title": "Joost Vandebrug 神秘的照片乳液转印捕捉到了记忆的模糊性",
       "originalTitle": "Joost Vandebrug’s Enigmatic Photo-Emulsion Transfers Capture the Slipperiness of Memory",
       "summary": "“一张照片可以非常精确地描述当时你面前的事物，但这不是我在作品中寻找的品质，”乔斯特·范德布鲁格说，他的实践探索了图像和感知的本质。他补充道，“有些东西会伴随你很多年，而另一些东西几乎立刻就消失了。我觉得这很美妙：当我们没有意识到我们已经改变了多少记忆时，我们会多么依恋它。”",
-      "coverImage": "/global-news/data/media/282427cc792d5cbe.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -54043,7 +54043,7 @@
         }
       ],
       "summary": "我们的年终筹款活动现已开始！我们现在比以往任何时候都更需要您的帮助。",
-      "coverImage": "/global-news/data/media/f978e227e2220b72.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -54133,7 +54133,7 @@
       "title": "Take-Two 在 GitHub 上发起版权搜查后，11 个非官方的 GTA 6 PC 移植工作停止了，理由是担心“控制台二进制文件泄露”",
       "originalTitle": "11 unofficial GTA 6 PC porting efforts taken off the streets after Take-Two launch copyright raid on GitHub, citing fears about \"leaked console binaries\"",
       "summary": "《GTA 6》开发商 Rockstar 的母公司 Take-Two 通过在代码托管网站 GitHub 上提交的一系列 DMCA 删除，迫使一系列将 crimsim 非正式移植到 PC 的尝试下线。由于 GitHub 已删除受影响的存储库，总共 11 个项目似乎受到了影响。 Take-Two 提出的许多索赔都提到了担心用户试图在 Windows 正式发布之前“反编译、翻译和重新编译……泄露的控制台二进制文件到未经授权的、可正常运行的 PC 版 [GTA 6]”。",
-      "coverImage": "/global-news/data/media/11e034f5e0bd4e20.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -54906,7 +54906,7 @@
       "title": "Dienke Dekker 精心将纸和芦苇编织成柔软的雕塑",
       "originalTitle": "Dienke Dekker Meticulously Weaves Paper and Reeds into Supple Sculptures",
       "summary": "“我一直对编织着迷，它既是一种技术，也是一种探索材料、结构和形式的方式，”迪恩克·德克 (Dienke Dekker) 说道，她在跨学科实践中借鉴了纺织品设计的背景。 “我喜欢相对简单的技术和重复的手势如何产生令人惊讶的复杂结构。”",
-      "coverImage": "/global-news/data/media/e08bdc180c38cc07.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -56368,7 +56368,7 @@
       "title": "雷切尔·罗迪 (Rachel Roddy) 的意大利节日糕点食谱 |罗马的厨房",
       "originalTitle": "Rachel Roddy’s recipe for panettone | A kitchen in Rome",
       "summary": "这种传统面包上撒满了蜜饯果皮，并涂上黄油和鸡蛋，呈金黄色，让人想起异教徒的冬至庆祝活动",
-      "coverImage": "/global-news/data/media/340c1b920f47901e.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -56810,7 +56810,7 @@
         }
       ],
       "summary": "人们用血和活山羊作为诱饵来引诱名为 T37 的大型猫科动物，该猫科动物在泰米尔纳德邦的一家动物园中被捕获，并被饲养在泰米尔纳德邦的一家动物园里，此前有报道称它杀死了两人",
-      "coverImage": "/global-news/data/media/3050d69ab2b0451e.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -56880,7 +56880,7 @@
       "title": "《GTA 6》一如既往地备受争议，但 Rockstar 必须寻找新的主题：“向人们展示爱情成为我们能做的最具颠覆性的事情”",
       "originalTitle": "GTA 6 is just as controversial as it's always been, but Rockstar had to find new subjects to mine: 'Showing people in love became the most subversive thing we could do'",
       "summary": "相当能说明问题的是，很多侠盗猎车手 6 玩家都对在邦妮和克莱德的犯罪故事中需要付出一点努力来维持两个主角之间的关系感到不安。",
-      "coverImage": "/global-news/data/media/76584643654d3d46.webp",
+      "coverImage": "/global-news/data/media/095fe41733285dc7.webp",
       "blocks": [
         {
           "type": "p",
@@ -57436,7 +57436,7 @@
       "title": "令人难以置信、优雅的 DNA 修复系统使基因编辑发挥作用",
       "originalTitle": "The Incredible, Elegant DNA Repair System Makes Gene Editing Work",
       "summary": "单击可告诉 Google 优先考虑 Quanta，并在您的搜索和 AI 结果中查看更多有关科学和数学的最佳报道。",
-      "coverImage": "/global-news/data/media/87188d66c69fca0c.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -57878,7 +57878,7 @@
       "title": "《动物庄园》、《蝇王》和《督察来电》将从 GCSE 英语课程中删除",
       "originalTitle": "Animal Farm, Lord of the Flies and An Inspector Calls set to be dropped from English GCSE curriculum",
       "summary": "英格兰中学从 1960 年开始对“现代”文学重新分类的计划草案，旨在让教育“更具吸引力”",
-      "coverImage": "/global-news/data/media/1efce934a2e0c740.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -58287,7 +58287,7 @@
         }
       ],
       "summary": "随着企业赋予 AI 智能体更多的自主权（无需人类批准每一步即可跨系统进行计划、决策和行动的能力），一个难题就成为了每次架构审查的核心：当代理试图完成一项从未被授权执行的操作时，实际上是什么阻止了它？",
-      "coverImage": "/global-news/data/media/c3d15e8e51261122.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -60430,7 +60430,7 @@
         }
       ],
       "summary": "Stanley Green, popularly known as the “Protein Man of London,” was one of Britain's most eccentric street campaigners.二十多年来，他穿着三明治板走在伦敦市中心的街道上，散发传单，敦促人们少吃蛋白质。格林认为，吃太多蛋白质会使人性兴奋、具有攻击性，而且通常难以控制自己的冲动。他认为，减少蛋白质消耗将使社会更加平静、更加克制、道德更加健康。",
-      "coverImage": "/global-news/data/media/2aa116e7038ee906.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -60540,7 +60540,7 @@
       "title": "“没有多少人知道这一点”：迈克尔·凯恩的最佳印象，从史蒂夫·库根到汤姆·汉克斯再到贾斯汀·汀布莱克",
       "originalTitle": "‘Not a lot of people know that’: the best Michael Caine impressions, from Steve Coogan to Tom Hanks to Justin Timberlake",
       "summary": "彼得·塞勒斯 (Peter Sellers) 发起了这个活动，很快每个人都玩得很开心，库根 (Coogan) 和罗布·布莱登 (Rob Brydon) 甚至为此展开了决斗。但凯恩最喜欢的征服世界的模仿者是谁呢？",
-      "coverImage": "/global-news/data/media/cb4263fc12e28a7c.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -61878,7 +61878,7 @@
         }
       ],
       "summary": "就原始爆炸威力而言，没有多少东西能与超新星爆炸相媲美。它们标志着整个恒星的灾难性终结。很少有东西可以与之匹敌。",
-      "coverImage": "/global-news/data/media/2c94657343849f07.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -63102,7 +63102,7 @@
       "title": "烤块根芹、马铃薯球、四川油封胡萝卜和豆芽沙拉：海伦·格雷厄姆的素食圣诞配菜 – 食谱",
       "originalTitle": "Roast celeriac, potato kugel, Sichuan confit carrots and sprout slaw: Helen Graham’s vegetarian Christmas sides – recipes",
       "summary": "配菜风味浓郁，色彩鲜艳，是煮豆芽的令人印象深刻的替代品",
-      "coverImage": "/global-news/data/media/532054400ed51a97.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -63849,7 +63849,7 @@
       "title": "《博德之门 3》本月正式回归，带来全新 D&D 冒险",
       "originalTitle": "Baldur's Gate 3 Officially Returns This Month With a New D&D Adventure",
       "summary": "当 Larian Studios 于 2023 年推出角色扮演游戏《博德之门 3》时，没有人能预料到它会取得如此成功。拉里安以费伦的龙与地下城世界为背景，向《龙与地下城》新手和回归粉丝们介绍了令人难忘的角色阵容，从贵族和傲慢的吸血鬼阿斯塔里奥，到精瘦、卑鄙和绿色的杀戮机器吉斯洋基战士莱泽尔。",
-      "coverImage": "/global-news/data/media/eac288e897467654.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -64423,7 +64423,7 @@
         }
       ],
       "summary": "在年度 I/O 开发者大会上，谷歌宣布对搜索框本身（每天数十亿次查询开始的文字文本字段）进行彻底重新设计，将其从简单的关键字输入转变为动态的、人工智能驱动的对话启动器，可以接受文本、图像、PDF、视频，甚至打开 Chrome 选项卡作为输入。该公司还将其人工智能概述和人工智能模式功能合并到一个单一的无缝搜索流程中，消除了以前迫使用户在传统结果页面和人工智能前向体验之间进行选择的摩擦。",
-      "coverImage": "/global-news/data/media/47d2689fada693b6.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -65185,7 +65185,7 @@
       "title": "克里斯托弗·诺兰向迈克尔·凯恩透露了他最大的科幻秘密",
       "originalTitle": "Christopher Nolan Revealed His Biggest Sci-Fi Secret to Michael Caine",
       "summary": "克里斯托弗·诺兰的《盗梦空间》自 2010 年上映以来，影迷们一直在争论电影的结局。谁能责怪他们呢？当电影穿越多层梦境时，诺兰希望观众质疑现实的本质。尽管我们在很多场景中看到扭曲的梦境，但有时很难分辨什么是“真实”、什么不是——即使对于电影中的角色也是如此。这就是为什么莱昂纳多·迪卡普里奥扮演的多姆·科布有一个金属陀螺作为他的“图腾”。当他在清醒的世界中时，它会旋转直到突然停止。当他做梦时，它就会继续旋转。",
-      "coverImage": "/global-news/data/media/86ab5a20c799559b.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -65798,7 +65798,7 @@
         }
       ],
       "summary": "NASA 的 DART（双小行星重定向测试）很简单。它并不是为了研究它的目标 Dimorphos。它的目的是撞上它，看看会发生什么。",
-      "coverImage": "/global-news/data/media/5ff09914e72a689d.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -65928,7 +65928,7 @@
       "title": "5 部关于圣诞节的最佳花生漫画",
       "originalTitle": "5 Best Peanuts Comics About Christmas",
       "summary": "半个多世纪以来，花生帮一直是圣诞节的代名词。这很大程度上是因为 1965 年电视特别节目《查理·布朗的圣诞节》经久不衰，但该特别节目并不是查尔斯·舒尔茨对这个节日的唯一贡献。",
-      "coverImage": "/global-news/data/media/a0a5849913a58bbf.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -66077,7 +66077,7 @@
       "title": "哪个是更好的冒险手表：Garmin Fenix 9 Pro vs. Coros Vertix 4",
       "originalTitle": "Which Is the Better Adventure Watch: The Garmin Fenix 9 Pro vs. the Coros Vertix 4",
       "summary": "Garmin Fenix 9 Pro 和 Coros Vertix 4 都是优质的坚固耐用的户外探险运动手表，并且都在今年早些时候上市，因此对它们进行比较似乎是合乎逻辑的。如果您要在冒险手表世界的两个顶级品牌的手表之间做出选择，这里是简短的版本：Vertix 4 在电池寿命和价格上获胜，而 Fenix 9 和 Fenix 9 Pro 在地图、训练洞察、连接性和其他功能方面提供更多功能，使设备成为真正的健身智能手表。但这是表面的答案；我还进行了更深入的探讨，以便您可以决定哪个选项适合您的下一次户外探险。",
-      "coverImage": "/global-news/data/media/050f7814276c95cb.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -67452,7 +67452,7 @@
       "title": "《沙丘：第三部分》第一反应：丹尼斯·维伦纽夫以“令人敬畏的奇观”和两极分化的时间跳跃结束了他的三部曲",
       "originalTitle": "‘Dune: Part Three’ First Reactions: Denis Villeneuve Ends His Trilogy with ‘Awe-Inducing Spectacle’ and a Polarizing Time Jump",
       "summary": "到了今年的这个时候，影评人和业内人士通常已经看完了今年所有的主要上映影片。但偶尔会有一款大型游戏跳过节日巡回演出，并在假日发行时仍然是个谜。 《沙丘：第三部》就是这样，迄今为止，它一直是每个人早期奥斯卡投票上的一个问号。",
-      "coverImage": "/global-news/data/media/b1fbdb7b74c9a4b3.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "h2",
@@ -67538,7 +67538,7 @@
       "title": "十六世纪的《奇迹之书》中充满了预兆和超凡脱俗的现象",
       "originalTitle": "Omens and Otherworldly Phenomena Fill the 16th-Century ‘Book of Miracles’",
       "summary": "从飞龙到多重太阳，再到不祥的彗星，一本 16 世纪的杰出书籍记载了壮观和不可思议的事情。该书的正式名称为《奥格斯堡奇迹书》或《奥格斯堡奇迹之书》，也简称为《奇迹之书》。该书于 2007 年在慕尼黑发现，其历史可以追溯到 1550 年代。",
-      "coverImage": "/global-news/data/media/b2e3a333d85384fc.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -68230,7 +68230,7 @@
           "provider": "YouTube",
           "url": "https://www.youtube.com/watch?v=eAbS1zCbqMA",
           "embedUrl": "https://www.youtube-nocookie.com/embed/eAbS1zCbqMA?autoplay=1",
-          "thumb": "/global-news/data/media/467251e0b3d62021.webp",
+          "thumb": "",
           "text": "",
           "origThumb": "https://i.ytimg.com/vi/eAbS1zCbqMA/hqdefault.jpg"
         },
@@ -68353,7 +68353,7 @@
           "provider": "YouTube",
           "url": "https://www.youtube.com/watch?v=eAbS1zCbqMA",
           "embedUrl": "https://www.youtube-nocookie.com/embed/eAbS1zCbqMA?autoplay=1",
-          "thumb": "/global-news/data/media/467251e0b3d62021.webp",
+          "thumb": "",
           "text": "",
           "origThumb": "https://i.ytimg.com/vi/eAbS1zCbqMA/hqdefault.jpg"
         },
@@ -68440,7 +68440,7 @@
       "title": "iOS 27.3 即将推出这 15 项新功能",
       "originalTitle": "These 15 New Features Are Coming to iOS 27.3",
       "summary": "虽然我们大多数 iPhone 用户都在运行 iOS 27.2.1，但还有另一个更新正在进行中：Apple 自 11 月 3 日以来一直在对 iOS 27.3 进行 Beta 测试。虽然此更新不如 iOS 27 本身那么大，但对于 0.3 更新来说，它的功能却令人惊讶。这只是一个测试版，因此在苹果正式发布更新之前，任何事情都可能（并且很可能）发生变化。但就目前情况而言，iOS 27.3 测试了 10 项新功能，其中包括该公司在上一个测试版中试用的一项功能。",
-      "coverImage": "/global-news/data/media/c02378621c09c9ad.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -69645,7 +69645,7 @@
           "provider": "YouTube",
           "url": "https://www.youtube.com/watch?v=0yHz9pnYRmw",
           "embedUrl": "https://www.youtube-nocookie.com/embed/0yHz9pnYRmw?autoplay=1",
-          "thumb": "/global-news/data/media/9a030d6c972363aa.webp",
+          "thumb": "",
           "text": "",
           "origThumb": "https://i.ytimg.com/vi/0yHz9pnYRmw/hqdefault.jpg"
         },
@@ -69666,7 +69666,7 @@
           "provider": "YouTube",
           "url": "https://www.youtube.com/watch?v=ZjwLFZNCjDA",
           "embedUrl": "https://www.youtube-nocookie.com/embed/ZjwLFZNCjDA?autoplay=1",
-          "thumb": "/global-news/data/media/5480e24b5756df8b.webp",
+          "thumb": "",
           "text": "",
           "origThumb": "https://i.ytimg.com/vi/ZjwLFZNCjDA/hqdefault.jpg"
         },
@@ -69776,7 +69776,7 @@
           "provider": "YouTube",
           "url": "https://www.youtube.com/watch?v=0yHz9pnYRmw",
           "embedUrl": "https://www.youtube-nocookie.com/embed/0yHz9pnYRmw?autoplay=1",
-          "thumb": "/global-news/data/media/9a030d6c972363aa.webp",
+          "thumb": "",
           "text": "",
           "origThumb": "https://i.ytimg.com/vi/0yHz9pnYRmw/hqdefault.jpg"
         },
@@ -69797,7 +69797,7 @@
           "provider": "YouTube",
           "url": "https://www.youtube.com/watch?v=ZjwLFZNCjDA",
           "embedUrl": "https://www.youtube-nocookie.com/embed/ZjwLFZNCjDA?autoplay=1",
-          "thumb": "/global-news/data/media/5480e24b5756df8b.webp",
+          "thumb": "",
           "text": "",
           "origThumb": "https://i.ytimg.com/vi/ZjwLFZNCjDA/hqdefault.jpg"
         },
@@ -70451,7 +70451,7 @@
       "title": "英国 NHS 患者将接受人工智能测试，可提前十年预测心脏病发作",
       "originalTitle": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
       "summary": "世界首创的检测冠状动脉炎症隐藏迹象的技术可以帮助防止数千人死亡",
-      "coverImage": "/global-news/data/media/28f3bd5d52811294.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -70722,7 +70722,7 @@
       "title": "我寻找马赛完美的马赛鱼汤",
       "originalTitle": "My search for Marseille’s perfect bouillabaisse",
       "summary": "普罗旺斯炖鱼在其家乡非常受人尊敬，以至于餐厅都有一份章程规定了配料。但他们中哪一个的服务最好呢？",
-      "coverImage": "/global-news/data/media/287d4cd443a67892.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -71025,7 +71025,7 @@
       "title": "人类已经存在了三十万年。那么为什么文明在一万二千年前才出现呢？",
       "originalTitle": "Humans Have Existed for 300,000 Years. So Why Did Civilization Emerge Only 12,000 Years Ago?",
       "summary": "考古学、生物学、历史学| 2026 年 12 月 1 日 3 条评论",
-      "coverImage": "/global-news/data/media/186e7aa8cdc91b48.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -71991,7 +71991,7 @@
       "title": "Ceramiche Refin 的 Myra 将“粘土的温暖”重新诠释为现代表面",
       "originalTitle": "Ceramiche Refin's Myra reinterprets “warmth of clay” as modern surface",
       "summary": "意大利表面品牌 Ceramiche Refin 对其 Myra 系列进行了广泛的研究，该系列的瓷砖旨在模仿泥土材料的外观，同时保持现代性能。",
-      "coverImage": "/global-news/data/media/473117fb9723c023.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "h2",
@@ -76171,7 +76171,7 @@
         }
       ],
       "summary": "生命之树是一个强有力的象征，根植于世界各地的文化和信仰体系中，从古埃及和北欧神话到基督教圣经和东方哲学。它经常被视为生育、繁荣、健康、知识等的神圣隐喻。在中美洲——历史上的前哥伦布时代地区，包括今天的墨西哥南部和中美洲北部——生命之树不仅仅是一种受人尊敬的生物体，而是四种。",
-      "coverImage": "/global-news/data/media/1ab5cf0ad49eb748.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -76509,7 +76509,7 @@
         }
       ],
       "summary": "与 Astro's Playroom 及其令人愉快的续作 Astro Bot 一样，GTA 6 将 PS5 控制器的硬件功能发挥到了极致。这包括从内置扬声器播放 GPS 方向或警察扫描仪音频、充分利用触觉反馈，以及使用自适应触发器来增加对扣动扳机等常见动作的阻力。我真的很喜欢所有这些功能，但正如我在《GTA 6 黑客》文章中指出的那样，它会对控制器的电池寿命产生负面影响。",
-      "coverImage": "/global-news/data/media/55abf5d8d108b88f.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -78403,7 +78403,7 @@
       "title": "福特能否实现免提驾驶的民主化？",
       "originalTitle": "Can Ford democratize hands-free driving?",
       "summary": "福特的下一代 BlueCruise 系统由其 Latitude AI 子公司打造，放弃了激光雷达和昂贵的云服务器，在 2027 Fathom 上首次亮相——即使真正的点对点驾驶稍后将需要额外的摄像头。",
-      "coverImage": "/global-news/data/media/f94ead262d7fd0ba.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -78624,7 +78624,7 @@
       "title": "Railway 融资 1 亿美元，利用 AI 原生云基础设施挑战 AWS",
       "originalTitle": "Railway secures $100 million to challenge AWS with AI-native cloud infrastructure",
       "summary": "Railway 是一家总部位于旧金山的云平台，在没有花费一美元营销费用的情况下悄悄聚集了 200 万开发人员。周四，该平台宣布在 B 轮融资中筹集了 1 亿美元，因为对人工智能应用程序的需求激增暴露了传统云基础设施的局限性。",
-      "coverImage": "/global-news/data/media/c377bc5a16650d7f.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -80055,7 +80055,7 @@
         }
       ],
       "summary": "由盖比·克拉克 (Gaby Clark) 编辑，罗伯特·伊根 (Robert Egan) 审阅",
-      "coverImage": "/global-news/data/media/90b731cbcbc59065.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -80495,7 +80495,7 @@
         }
       ],
       "summary": "毕格罗海洋科学实验室",
-      "coverImage": "/global-news/data/media/b429f7c37df16a1e.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -81248,7 +81248,7 @@
       "title": "第一个 4D 电子显微镜视频显示纳米粒子在液体中改变形状",
       "originalTitle": "First 4D electron microscopy videos show nanoparticles changing shape in liquid",
       "summary": "作者：Lois Yoksoulian，伊利诺伊大学厄巴纳-香槟分校",
-      "coverImage": "/global-news/data/media/d2dc6c0017f59c02.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -83732,7 +83732,7 @@
         }
       ],
       "summary": "IEEE 是世界上最大的技术专业组织，但这种区别低估了该社区所取得成就的广度。",
-      "coverImage": "/global-news/data/media/3c1451df176118dd.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
