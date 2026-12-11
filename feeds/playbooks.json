@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T17:41:54.430096+00:00",
+  "updatedAt": "2026-12-11T04:15:02.397690+00:00",
   "section": "practice",
   "items": [
     {
@@ -35,40 +35,6 @@
       "action": "先在隔离环境完成最小复现，保留命令、结果和遇到的问题。",
       "publishedAt": "2026-12-07T05:33:18+00:00",
       "readerFile": "./data/readers/9c2a900d50a2f11e.json"
-    },
-    {
-      "title": "花 7 美元修复六台 Google WiFi 圆盘路由器：靠“橡皮鸭调试”让 Claude 越过重重障碍",
-      "summary": "Unbricking six Google WiFi pucks for 7, by rubberducking Claude past every wall",
-      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-      "source": "Buzzing · 海外热议中文导读",
-      "label": "ENGINEERING LAB",
-      "focus": "测试、诊断与工程验证",
-      "verdict": "Unbricking six Google WiFi pucks for 7, by rubberducking Claude past every wall",
-      "points": [
-        "确认环境、依赖与前置条件。",
-        "把关键步骤和可观察结果对应起来。",
-        "记录失败路径、清理方式与可复用结论。"
-      ],
-      "action": "先在隔离环境完成最小复现，保留命令、结果和遇到的问题。",
-      "publishedAt": "2026-12-10T14:47:43.777000+00:00",
-      "readerFile": "./data/readers/d39c37fe7664e52c.json"
-    },
-    {
-      "title": "The Verge’s 2026 holiday gift guide for travelers",
-      "summary": "Everyone has that traveler in their life. That person who feels more at home on a 14-hour train ride than a quiet Sunday on the couch. They speak multiple languages, have a gut like a goat, and make friends wherever they go. Whether they're your kindred spirit or the person you live vicariously through, one […]",
-      "url": "https://www.theverge.com/gadgets/1021917/best-gifts-for-travelers-2026",
-      "source": "The Verge · 海外前沿产品与 AIGC",
-      "label": "PRACTICE",
-      "focus": "可动手验证的技术路径",
-      "verdict": "Everyone has that traveler in their life. That person who feels more at home on a 14-hour train ride than a quiet Sunday on the couch. They speak multiple languages, have a gut lik",
-      "points": [
-        "确认环境、依赖与前置条件。",
-        "把关键步骤和可观察结果对应起来。",
-        "记录失败路径、清理方式与可复用结论。"
-      ],
-      "action": "先在隔离环境完成最小复现，保留命令、结果和遇到的问题。",
-      "publishedAt": "2026-12-10T16:24:55+00:00",
-      "readerFile": "./data/readers/ad65e2ff09e2b1e2.json"
     },
     {
       "title": "来开物基地做三天增长实战｜Mini 增长加速营",
