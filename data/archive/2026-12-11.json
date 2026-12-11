@@ -1,0 +1,105 @@
+{
+  "updatedAt": "2026-12-11T13:27:33.197329Z",
+  "items": [
+    {
+      "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+      "summary": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516244.html",
+      "publishedAt": "2026-12-10T11:56:41Z",
+      "score": 24.72,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/c9e1fcbb1039bf75.json"
+    },
+    {
+      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+      "summary": "“部分前沿研究能力超出预期”",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516558.html",
+      "publishedAt": "2026-12-11T18:59:39Z",
+      "score": 24.0,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/19bf654a4d1d0367.json"
+    },
+    {
+      "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
+      "summary": "接入1.5万插件",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516515.html",
+      "publishedAt": "2026-12-11T10:50:22Z",
+      "score": 23.87,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/67f42c734a7c3a0b.json"
+    },
+    {
+      "title": "开源社区骂开了！****“开源模型下载要实名登记”",
+      "summary": "“抓紧时间囤模型”",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516434.html",
+      "publishedAt": "2026-12-11T08:26:16Z",
+      "score": 23.75,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/584f50b51a8f55f2.json"
+    },
+    {
+      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+      "summary": "触觉训练数据暴涨近10倍",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516393.html",
+      "publishedAt": "2026-12-10T16:54:39Z",
+      "score": 22.97,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/756199f9b6431095.json"
+    },
+    {
+      "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+      "summary": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516318.html",
+      "publishedAt": "2026-12-10T14:13:21Z",
+      "score": 22.84,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/a20f76b865e13ff4.json"
+    },
+    {
+      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+      "summary": "攻坚整机推理、端云协同与内生安全三道关",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516549.html",
+      "publishedAt": "2026-12-11T16:31:46Z",
+      "score": 22.0,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/aea5c43edad2b03c.json"
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "publishedAt": "2026-12-09T09:00:00Z",
+      "score": 26.38,
+      "language": "en",
+      "track": "regular",
+      "readerFile": "./data/readers/d07834eb3d561c92.json"
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "publishedAt": "2026-12-09T16:00:00Z",
+      "score": 24.73,
+      "language": "en",
+      "track": "regular",
+      "readerFile": "./data/readers/8e6b1c07d0ac437b.json"
+    }
+  ],
+  "background": "./assets/backgrounds/scientific-archive.png"
+}

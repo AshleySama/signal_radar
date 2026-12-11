@@ -1,0 +1,25 @@
+{
+  "title": "How much water and electricity does AI use?",
+  "source": "OpenAI",
+  "publishedAt": "2026-12-09T09:00:00Z",
+  "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+  "paragraphs": [
+    "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+    "Since we launched ChatGPT four years ago, people have wondered how much water and power it takes for AI to answer a question.",
+    "Early on, some estimates suggested that generating a single 100-word email used the equivalent of a bottle of water ⁠ (opens in a new window) , or that creating a five-second AI video used as much electricity as running a microwave ⁠ (opens in a new window) for more than an hour. More recently, AI companies have published much smaller numbers, like five drops of water ⁠ (opens in a new window) for a typical prompt.",
+    "The short answer is that different studies measure different things. Some only look at direct use—the water and electricity it takes to run and cool a data center—while others also include indirect use—like the water power plants consume to generate the electricity. And every study uses different assumptions, different locations, and different energy sources.",
+    "That’s why we wanted to put together our best estimate of how much water and electricity it actually took to answer a query in ChatGPT and Codex in July 2026, based on real requests and records from the data centers that handled them. 1 We believe this is the first industry study to report both the water consumed at data centers and the water consumed to generate the electricity used to answer AI queries.",
+    "You can read the full technical report ⁠ (opens in a new window) here, and we’re sharing the highlights below:",
+    "It may sound obvious, but the amount of water and power it takes to answer a ChatGPT or Codex query depends on the query. If you’re overhauling code, you’re going to use far more resources than if you’re asking ChatGPT for recipe advice.",
+    "That’s why we’re reporting three numbers for each measure: the median, or typical query (half used less, half used more); the average; and the 90th percentile, which includes some of the biggest queries.",
+    "A query counts as one request and everything it takes to answer it (i.e., multiple steps, web searches, images, audio) plus the cooling and spare equipment needed to serve it. And because each median is separate rather than different pieces of the same query, they shouldn't be added together.",
+    "Median: 0.33 watt-hours, about as much as a TV uses in 15 seconds.",
+    "Average: 2.9 watt-hours, a little over two minutes of TV.",
+    "90th percentile: 2.7 watt-hours, about two minutes of TV.",
+    "Median: 0.002 milliliters, a drop about the size of a sesame seed.",
+    "Average: 0.97 milliliters, about a fifth of a teaspoon.",
+    "90th percentile: 1.0 milliliter, also about a fifth of a teaspoon.",
+    "Water consumed to generate electricity (U.S. sites only): 2"
+  ],
+  "isExcerpt": true
+}
