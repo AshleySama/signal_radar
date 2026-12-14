@@ -1,0 +1,25 @@
+{
+  "title": "Introducing GPT‑6.3 Astra",
+  "source": "OpenAI",
+  "publishedAt": "2026-12-11T19:00:00Z",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "paragraphs": [
+    "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator.",
+    "GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.",
+    "Harvey Legal Agent Benchmark-AA v1.1 Multi-step legal tasks",
+    "At medium effort, a setting people more commonly use for day-to-day work, GPT‑6.3 Astra achieves the highest scores and the lowest cost per task across key benchmarks.",
+    "We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date.",
+    "GPT-6.3 Astra is also a better collaborator—it communicates clearly, uses your context effectively, and better gets what you mean. Early testers especially appreciated how approachable it felt, even when working through complex ideas.",
+    "And for the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss.",
+    "Internal designers and early testers found GPT-6.3 Astra’s frontend designs to be more stylistically creative and responsive. Across 855 website prompts, reviewers preferred the sites built by GPT‑6.3 Astra over those built by GPT‑6.2 Astra in nearly four out of five comparisons.",
+    "GPT‑6.3 Astra is better at learning from how a team has built and tested similar features and following the project’s conventions. It’s also better at judging when to involve a developer. If a test won’t run, Astra is more likely to investigate and resolve the issue on its own.",
+    "GPT‑6.3 Astra sets a new high of 89.6% on the Vals AI Code Migration<!-- -->⁠ (opens in a new window) benchmark, which measures how well models can rewrite programs in another language without changing how they work. With a single prompt, an early tester used Astra to build a tool for bringing games to Apple devices. It translates shaders—the code behind visual effects like reflections on water—from DirectX and Vulkan to Metal, Apple’s graphics API.",
+    "We put GPT-6.3 Astra in the hands of AMD engineers and asked them to use it on the challenging engineering workflows they use day in and day out. GPT-6.3 Astra handled demanding hardware tasks quickly and asked useful questions when it needed more context. This will certainly be a model we reach for in our daily engineering work.",
+    "We’ve been seeing GPT-6.3 Astra be meaningfully more efficient than comparable frontier models, using almost half the tokens and less time to get to the same or even better results. In day-to-day work, it just feels like we’re getting more intelligence, faster and cheaper. It gets to the point directly and doesn’t mince words.",
+    "GPT-6.3 Astra sets a new standard for professional engineering capabilities across mechanical engineering, electrical engineering, and simulation. Astra can take on more complex engineering tasks and is better at seeing them through. Improvements in 3D visual understanding and engineering knowledge help Astra take on time-intensive tasks like converting 3D models into 2D technical drawings, laying out complex circuit boards, and working with dense assemblies. It’s also better at working across multiple stages of an engineering project, including running simulations and using the results to refine a design for greater efficiency and performance, as we recently highlighted in our work with Mazda<!-- -->⁠ .",
+    "Until now, our models have relied on tools to analyze recordings, for example by transcribing speech or extracting individual frames from a video. GPT‑6.3 Astra can process sound directly as tokens, much as it does text and images, allowing it to pick up on changes in a speaker’s tone and background sounds a transcript might miss. In video, Astra can pick up on movements too subtle to notice in still frames and understand how sounds line up with the action on screen.",
+    "GPT‑6.3 Astra can also encode video frames together, a form of compression that uses fewer tokens than processing each frame individually. This makes video analysis faster and less expensive. To catch details it might otherwise miss, Astra can also decide when to revisit a few seconds of an hour-long video at a higher frame rate or listen again to a short exchange."
+  ],
+  "isExcerpt": true
+}
