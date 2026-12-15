@@ -1,24 +1,7 @@
 {
-  "updatedAt": "2026-12-12T04:00:12.219522+00:00",
+  "updatedAt": "2026-12-15T16:22:59.676515+00:00",
   "section": "practice",
   "items": [
-    {
-      "title": "Encore - 让你的智能体在你自己的云环境中部署到生产环境",
-      "summary": "Let your agent ship to production in your own cloud",
-      "url": "https://www.producthunt.com/r/3UUKJWTJ2WHWDM",
-      "source": "Product Hunt · 全球新产品中文热榜",
-      "label": "FIELD NOTE",
-      "focus": "部署、运维与可复现步骤",
-      "verdict": "Let your agent ship to production in your own cloud",
-      "points": [
-        "确认环境、依赖与前置条件。",
-        "把关键步骤和可观察结果对应起来。",
-        "记录失败路径、清理方式与可复用结论。"
-      ],
-      "action": "先在隔离环境完成最小复现，保留命令、结果和遇到的问题。",
-      "publishedAt": "2026-12-11T06:47:36.869000+00:00",
-      "readerFile": "./data/readers/ec0b7536121f6899.json"
-    },
     {
       "title": "LLM UI Smells & How to Avoid Them",
       "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments : ",
@@ -35,6 +18,40 @@
       "action": "先在隔离环境完成最小复现，保留命令、结果和遇到的问题。",
       "publishedAt": "2026-12-07T05:33:18+00:00",
       "readerFile": "./data/readers/9c2a900d50a2f11e.json"
+    },
+    {
+      "title": "The Nissan Sentra review: Someone remembered how to make a good car",
+      "summary": "The sub-$30,000 sedan still exists, and this one is actually rather decent.",
+      "url": "https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise/",
+      "source": "Ars Technica · 深度硬科技与工程",
+      "label": "PRACTICE",
+      "focus": "可动手验证的技术路径",
+      "verdict": "The sub-$30,000 sedan still exists, and this one is actually rather decent.",
+      "points": [
+        "确认环境、依赖与前置条件。",
+        "把关键步骤和可观察结果对应起来。",
+        "记录失败路径、清理方式与可复用结论。"
+      ],
+      "action": "先在隔离环境完成最小复现，保留命令、结果和遇到的问题。",
+      "publishedAt": "2026-12-14T17:20:58+00:00",
+      "readerFile": "./data/readers/ef3bb4821cbc4e7b.json"
+    },
+    {
+      "title": "从性能优化到内核调试：我的 PostgreSQL 19 六项开源贡献",
+      "summary": "在 PostgreSQL 19 的开发周期中，瀚高共有 49 位贡献者获得官方致谢，占全球获致谢贡献者总数的约 7.5%。其中，瀚高研发工程师厉超在官方 Release Notes 的 6 条功能改进中署名，涉及数据库性能优化、优化器统计信息、字符编码、内核调试及客户端工具等多个技术方向。",
+      "url": "https://my.oschina.net/u/5729420/blog/19835617",
+      "source": "开源中国 · 开源工具动态",
+      "label": "ENGINEERING LAB",
+      "focus": "测试、诊断与工程验证",
+      "verdict": "在 PostgreSQL 19 的开发周期中，瀚高共有 49 位贡献者获得官方致谢，占全球获致谢贡献者总数的约 7.5%。其中，瀚高研发工程师厉超在官方 Release Notes 的 6 条功能改进中署名，涉及数据库性能优化、优化器统计信息、字符编码、内核调试及客户端工具等多个技术方向。",
+      "points": [
+        "确认环境、依赖与前置条件。",
+        "把关键步骤和可观察结果对应起来。",
+        "记录失败路径、清理方式与可复用结论。"
+      ],
+      "action": "先在隔离环境完成最小复现，保留命令、结果和遇到的问题。",
+      "publishedAt": "2026-12-14T08:55:48+00:00",
+      "readerFile": "./data/readers/3f3a419b8e172f6d.json"
     },
     {
       "title": "How to Future-Proof Careers in the Age of AI",
@@ -54,21 +71,21 @@
       "readerFile": "./data/readers/ae2b6dd52cc2e9ac.json"
     },
     {
-      "title": "The Verge’s 2026 holiday gift guide",
-      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]",
-      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "source": "The Verge · 海外前沿产品与 AIGC",
+      "title": "How to get P-384 certificates from Let's Encrypt",
+      "summary": "全球极客社区热度 230 赞 · 88 条深度讨论。",
+      "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+      "source": "Hacker News · 全球极客热榜",
       "label": "PRACTICE",
       "focus": "可动手验证的技术路径",
-      "verdict": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn",
+      "verdict": "全球极客社区热度 230 赞 · 88 条深度讨论。",
       "points": [
         "确认环境、依赖与前置条件。",
         "把关键步骤和可观察结果对应起来。",
         "记录失败路径、清理方式与可复用结论。"
       ],
       "action": "先在隔离环境完成最小复现，保留命令、结果和遇到的问题。",
-      "publishedAt": "2026-12-11T20:07:14+00:00",
-      "readerFile": "./data/readers/b8bb9b15845ecf13.json"
+      "publishedAt": "2026-12-11T15:14:40+00:00",
+      "readerFile": "./data/readers/632efebc602c654d.json"
     },
     {
       "title": "来开物基地做三天增长实战｜Mini 增长加速营",
