@@ -1,104 +1,104 @@
 {
-  "updatedAt": "2026-12-14T12:12:28.419128Z",
+  "updatedAt": "2026-12-16T10:54:06.569690Z",
   "items": [
     {
-      "title": "2万+大学生涌入CANN开源社区搞开发",
-      "summary": "调库侠的尽头是手搓算子",
+      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+      "summary": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517230.html",
-      "publishedAt": "2026-12-14T16:29:25Z",
-      "score": 24.0,
+      "url": "https://www.qbitai.com/2026/12/517377.html",
+      "publishedAt": "2026-12-15T17:41:45Z",
+      "score": 23.14,
       "language": "zh",
       "track": "regular",
-      "readerFile": "./data/readers/18947798a7570fbe.json"
+      "readerFile": "./data/readers/44445202833890cf.json"
     },
     {
-      "title": "赛力斯发布物理AI品牌AIROB：让智能以更多形态与人同行",
-      "summary": "从数字屏幕到物理世界，人工智能正在掀起一场新的进化革命。",
+      "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
+      "summary": "Param3DBench：面向编程智能体的参数化三维资产评测体系",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517019.html",
-      "publishedAt": "2026-12-14T12:28:21Z",
+      "url": "https://www.qbitai.com/2026/12/517293.html",
+      "publishedAt": "2026-12-15T12:17:01Z",
+      "score": 22.87,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/fcf3e63993eb9c99.json"
+    },
+    {
+      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+      "summary": "多场景交互AI硬件解决方案发布",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517527.html",
+      "publishedAt": "2026-12-16T15:17:20Z",
       "score": 22.0,
       "language": "zh",
       "track": "regular",
-      "readerFile": "./data/readers/c740bbf9fab1d884.json"
+      "readerFile": "./data/readers/2af6d9bc912c7257.json"
     },
     {
-      "title": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027",
-      "summary": "让Agent主动适应人的习惯",
+      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+      "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517036.html",
-      "publishedAt": "2026-12-14T12:51:49Z",
+      "url": "https://www.qbitai.com/2026/12/517531.html",
+      "publishedAt": "2026-12-16T15:33:27Z",
       "score": 22.0,
       "language": "zh",
       "track": "regular",
-      "readerFile": "./data/readers/c807f897bb6ebdb8.json"
+      "readerFile": "./data/readers/53713dc45b5b94ac.json"
     },
     {
-      "title": "刚刚，TRAE上线Agent Team：打工人的三省六部",
-      "summary": "告别Session牢笼",
+      "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+      "summary": "“每瓦吞吐量就是收入。”",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517110.html",
-      "publishedAt": "2026-12-14T14:40:07Z",
-      "score": 22.0,
+      "url": "https://www.qbitai.com/2026/12/517511.html",
+      "publishedAt": "2026-12-16T09:18:27Z",
+      "score": 21.92,
       "language": "zh",
       "track": "regular",
-      "readerFile": "./data/readers/1c429eabdac3b5de.json"
+      "readerFile": "./data/readers/d2da9223193965fc.json"
     },
     {
-      "title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
-      "summary": "Infra要从GPU Maxxing转向Token Maxxing",
+      "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+      "summary": "重塑算力分配",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517135.html",
-      "publishedAt": "2026-12-14T15:10:12Z",
-      "score": 22.0,
+      "url": "https://www.qbitai.com/2026/12/517503.html",
+      "publishedAt": "2026-12-16T08:30:35Z",
+      "score": 21.88,
       "language": "zh",
       "track": "regular",
-      "readerFile": "./data/readers/3f3997856a76ca9f.json"
+      "readerFile": "./data/readers/c7656f70e51f32ae.json"
     },
     {
-      "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
-      "summary": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。",
+      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+      "summary": "商汤SenseNova 6.9 Flash",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517161.html",
-      "publishedAt": "2026-12-14T15:20:58Z",
-      "score": 22.0,
+      "url": "https://www.qbitai.com/2026/12/517454.html",
+      "publishedAt": "2026-12-15T21:06:02Z",
+      "score": 21.31,
       "language": "zh",
       "track": "regular",
-      "readerFile": "./data/readers/662ef4042c17a829.json"
+      "readerFile": "./data/readers/3c95f633be4c82c2.json"
     },
     {
-      "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
-      "summary": "“智效比”是模型落地的关键",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517194.html",
-      "publishedAt": "2026-12-14T15:28:29Z",
-      "score": 22.0,
-      "language": "zh",
-      "track": "regular",
-      "readerFile": "./data/readers/d42826bf21307ef4.json"
-    },
-    {
-      "title": "Introducing GPT‑6.3 Astra",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
       "source": "OpenAI",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "publishedAt": "2026-12-11T19:00:00Z",
-      "score": 21.74,
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "score": 28.45,
       "language": "en",
       "track": "regular",
-      "readerFile": "./data/readers/c530ccf1893932c2.json"
+      "readerFile": "./data/readers/b9e09e746230010f.json"
     },
     {
-      "title": "Easing power grid congestion",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "publishedAt": "2026-12-11T14:59:34Z",
-      "score": 19.54,
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "score": 28.05,
       "language": "en",
       "track": "regular",
-      "readerFile": "./data/readers/34c9d7b5e73b0d86.json"
+      "readerFile": "./data/readers/cf43bdf1328935a6.json"
     }
   ],
   "background": "./assets/backgrounds/paper-signal.png"

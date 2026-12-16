@@ -1,0 +1,25 @@
+{
+  "title": "How Deutsche Telekom turns conversation into connection",
+  "source": "OpenAI",
+  "publishedAt": "2026-12-16T00:00:00Z",
+  "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+  "paragraphs": [
+    "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+    "Deutsche Telekom uses OpenAI models and Codex to build Magenta AI Assistant, helping people be understood through live translation and more.",
+    "For decades, Deutsche Telekom ⁠ (opens in a new window) has helped people connect. As one of the world's leading integrated telecommunications companies, it has built the networks and services that allow millions of people to communicate across cities, countries and continents. But connection alone does not always mean people can understand one another.",
+    "The problem becomes most apparent when the conversation matters. People often reach for the phone when something is complex, personal or urgent. Yet those are precisely the moments when a language barrier can be hardest to navigate.",
+    "“Imagine you urgently need to call your doctor, but don’t feel comfortable talking to them in their language,” says Julia Blankenheim, a Product Director in Deutsche Telekom’s Consumer AI team. “How can we solve this directly in the phone call, and let customers use their natural choice of communication?”",
+    "The answer the team is working on is live translation directly integrated into a mobile phone call. This works via the integration of the AI directly into the network. So no additional app or special phone is needed. Powered by OpenAI models through the API and developed in part with Codex, it is designed for example, to translate speech in real time. The service went live in December 2026 .",
+    "Kartik Sheth, Chief AI Officer for Deutsche Telekom in Europe, was already familiar with specialist translation apps and devices. But a new idea began to take shape after he heard an OpenAI voice demo.",
+    "For Deutsche Telekom, OpenAI brought more than the underlying model. The pace at which the technology was advancing — and the opportunity for the two teams to develop the experience together — meant the product could evolve alongside the models rather than wait for the technology to mature.",
+    "Developing a telecommunications product has traditionally involved long planning and implementation cycles. Teams would select mature technology, establish requirements, secure funding and build against a relatively fixed specification. “It easily took a year or more to build a product,” says Mitic.",
+    "This time, things were different. While Deutsche Telekom worked on bringing the experience into its network, OpenAI continued improving the underlying model in parallel. The teams worked closely together, sharing engineering expertise, testing jointly and refining parameters to move the work forward quickly.",
+    "“The evolution has been phenomenal: falling latency, improving translation quality, full-duplex conversations, the ability to talk and listen at the same time,” says Sheth. “That journey has been magical.”",
+    "The human potential became tangible for Sheth during a stay in Prague. He encountered a traveller from Saudi Arabia who spoke neither English nor Czech. The traveller hadn’t received the key to his Airbnb because he couldn’t understand the instructions for uploading his documents. Using the translation prototype, Sheth helped him connect with the Czech-speaking host and complete the conversation.",
+    "“That’s the kind of thing it unlocks,” says Sheth. It was a small interaction, but it showed how embedded translation could remove a very real barrier from everyday life.",
+    "A successful prototype isn’t the same as a dependable telecommunications product. Speech is messy: people have different accents, hesitate, interrupt one another, abandon sentences and use expressions that don’t translate literally.",
+    "All this needs to be solved. “The AI has to understand what’s going on underneath, and do it very fast,” says Jakub Hermanek, Product Manager for the Magenta AI Assistant. “Keeping it natural and seamless is the hardest part.”",
+    "For example, he says, time behaves differently in a phone call. A delay of several seconds is acceptable when you message someone. In a conversation, it feels like silence. Repeated across a call, those pauses interrupt its rhythm and leave people wondering whether something has gone wrong. Julia Blankenheim puts her finger on the challenge to solve for:"
+  ],
+  "isExcerpt": true
+}
