@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-16T17:49:57.209254+00:00",
-  "totalCount": 25,
+  "generatedAt": "2026-12-16T20:13:46.381660+00:00",
+  "totalCount": 24,
   "kindCounts": {
     "pitfall": 3,
     "template": 5,
-    "principle": 9,
+    "principle": 8,
     "recipe": 8
   },
   "items": [
@@ -191,25 +191,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "gn-eng-7044a228cc",
+      "id": "eng-80c77577bd",
       "kind": "principle",
-      "stack": "高并发微服务 / 流量隔离",
-      "title": "Uber 以模块化架构和流量隔离重构广告交易平台",
-      "verdict": "Uber 以模块化三层架构重构广告交易平台，将供给、编排和需求分离，并引入 AdSpec 配置广告格式，以及为 Eats、Rider 和站外广告设置独立流量集群。",
+      "stack": "LLM / Agent 实战",
+      "title": "黑客论 20 个独立游戏开发开源仓库：从 MCP-Agent 到自动化 CI 全链路工具清单",
+      "verdict": "作者梳理了包含引擎、AI-Agent、3D 生成、音频合成、联机框架等 20 个高评价开源仓库，指出真正的开发路径是按技术栈挑选工具组合，而非强行整合全链路。",
       "whyItMatters": [
-        "Uber 重构了广告交易平台，以支持 Eats、Rider 和站外广告中的多种广告格式、供给来源及购买模式。新架构将供给、交易市场编排和需求方拆分为不同层，使产品团队能够添加工作流，而无需在核心系统中嵌入特定产品逻辑。核心组件 AdSpec 用于描述广告格式、符合条件的提供方、定价和竞价配置，同时将交易市场决策与广告投放细节分离。平台通过请求扩展传递特定产品的上下文，并为 Eats、Rider 和站外广告设置相互隔离的流量集群；各集群拥有独立的部署、发布流程、告警和仪表盘。与 IAB Tech Lab 的 OpenRTB 规范不同，这种设计旨在协调内部供给入口与需求方，并允许组件之间传递更丰富的上下文信息。",
-        "这种分层让产品团队可以添加工作流，而无需在核心交易市场中嵌入特定产品逻辑，从而降低部署复杂度，并明确 Eats、Rider 和站外广告入口之间的职责边界。"
+        "本推文精选了 20 个独立游戏开发者常用的开源 GitHub 仓库，覆盖自研引擎（Lumix、Armory、Spartan）、AI Agent 直连 Unity/Unreal/Blender（Unity MCP、Unreal Engine MCP、AICommand、BlenderGPT）、2D/3D 资产与程序化生成（Laigter、Cube 3D、LLaMA-Mesh、 Infinigen、Godot Voxel、Infinite WFC City）、音频合成与音乐生成（Bark、Bespoke Synth、Helio、Riffusion）以及 Unity/Godot 的联机方案和 CI 自动构建（Mirror、FishNet、godot-ci）。作者强调多数仓库是经过社区实战检验的「真神器」，但六大技术栈彼此独立，强行缝合只会造成「跑不起来的噩梦」——正确做法是选择「按主引擎精准抓药」的组合方案。"
       ],
-      "codeTitle": "核心交易链路与影子/长尾流量舱壁隔离（Bulkhead）配额示例",
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "traffic_isolation_lanes:\n  critical_checkout_lane:\n    worker_pool_share: 0.70\n    upstream_timeout_ms: 180\n    circuit_breaker_error_rate: 0.05\n  batch_and_experiment_lane:\n    worker_pool_share: 0.30\n    upstream_timeout_ms: 600\n    shed_load_on_cpu_pct: 75  # 非核心实验流量优先降级，严禁拖垮主干池",
+      "code": "# 实战主题：黑客论 20 个独立游戏开发开源仓库：从 MCP-Agent 到自动化 CI 全链路工具清单\n# 参考出处：https://www.bestblogs.dev/status/2133185393126510920?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者梳理了包含引擎、AI-Agent、3D 生成、音频合成、联机框架等 20 个高评价开源仓库，指出真正的开发路径是按技术栈挑选工具组合，而非强\"\n  verification_checks:\n  - \"仓库覆盖广泛且均经过社区实战打磨，是开发者挑选工具的可靠源泉 从底层引擎到音频到自动构建，每一类关键技术都有经过验证的项目支持，降低了自\"\n  - \"技术栈间相互独立，不能强行整合为「一体工作室」方案 Lumix、Armory、Spartan 与 Unity、Unreal、Godot \"\n  - \"正确的工具选型方法是“按自家主引擎精准抓药”组合 针对 Unity 开发者只需选 Unity MCP + FishNet + Laigt\"",
       "checklist": [
-        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
-        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
+        "仓库覆盖广泛且均经过社区实战打磨，是开发者挑选工具的可靠源泉 从底层引擎到音频到自动构建，每一类关键技术都有经过验证的项目支持，降低了自行研发的准入门槛。",
+        "技术栈间相互独立，不能强行整合为「一体工作室」方案 Lumix、Armory、Spartan 与 Unity、Unreal、Godot 的架构差异大，混合使用会导致兼容性问题，需按主引擎挑选匹配工具。",
+        "正确的工具选型方法是“按自家主引擎精准抓药”组合 针对 Unity 开发者只需选 Unity MCP + FishNet + Laigter/Bark；Godot 开发者选 godot_voxel + godot-ci + Laigter 等，实现小而稳的局部优化。",
+        "看清清单后，就能回答那个实在问题：靠这批开源仓库配 MCP Agent，真能搭出全自动游戏工坊，还是在实战管线里根本缝不起来？"
       ],
-      "source": "Uber Engineering · 实战提炼",
-      "url": "https://www.bestblogs.dev/article/5db18ac392",
-      "updatedAt": "2026-12-02T15:40:39.021633+00:00",
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/status/2133185393126510920?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-16T20:13:47.294742+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -278,7 +279,7 @@
       ],
       "source": "一线工程架构实录",
       "url": "https://www.bestblogs.dev/article/476ffae45e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-16T17:49:57.561499+00:00",
+      "updatedAt": "2026-12-16T20:13:47.296372+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -324,7 +325,7 @@
       ],
       "source": "一线工程架构实录",
       "url": "https://www.bestblogs.dev/article/4c5170e995?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-16T17:49:57.562984+00:00",
+      "updatedAt": "2026-12-16T20:13:47.297908+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -351,26 +352,26 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "eng-433690d5ef",
+      "id": "eng-58291f0861",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "华中科技大学研制基于判决反馈均衡的高灵敏度高速单片集成硅基光接收机",
-      "verdict": "华中科技大学毕晓君团队开发一种基于判决反馈均衡的高灵敏度单片集成硅基光接收机，在 60Gb/s PAM-4 模式下实现-10.6 dBm 的接收灵敏度和 1.7 pJ/bit 的能效。",
+      "title": "Go 开发基础普及：AI 编码助手辅助 Go 电商项目开发的基础应用认知",
+      "verdict": "本文面向 Go 初学者，详解 AI 编码助手在电商项目中的正确用法，强调 AI 负责快，人负责对，聚焦强类型优势、提示词工程及六大红线（库存、支付、状态机等）及避坑实践。",
       "whyItMatters": [
-        "华中科技大学集成电路学院毕晓君教授团队在《IEEE 固态电路杂志》上发表了题为《A Monolithic Sensitivity-Enhanced PAM-4 Optical Receiver Employing Folded-Complementary Noise-Canceling TIA With 2-tap DFE in 45-nm SOI CMOS》的论文，首次实现了硅基高灵敏度高速光接收机。该芯片将光电探测器与 CMOS 接收电路集成在 45 纳米 SOI 衬底上，在 60Gb/s PAM-4 模式下达到-10.6 dBm 的接收灵敏度，能效为 1.7 pJ/bit。团队通过折叠互补噪声抵消跨阻放大器和两抽头判决反馈均衡器，克服了传统方案中高速与高灵敏的矛盾。伪复位采样器实现了直接反馈在 30GBaud 下的可靠运行，省去了推测式架构的高开销。"
+        "本文从 Go 语言特性（强类型、编译快、语法简洁、标准库强大）出发，阐述 AI 编码助手在 Go 电商项目中的正确用法。文章指出，AI 助手不是替代工程师，而是替代重复劳动和查文档时间。它擅长生成 DTO、校验、单元测试、解释陌生代码、排查编译错误等；但不能替代人类对业务红线的把控。文章详细介绍了 AI 助手的六大应用场景：生成样板代码、写单元测试、解释陌生代码、排查编译错误、生成 SQL 与索引建议、重构与命名。随后讲解了有效使用的关键方法：先给上下文再提需求、用项目规则文件约束 AI、小步生成逐段验证、让 AI 解释为什么而非只怎么写。最后强调电商场景的六大红线：库存扣减防超卖、支付回调幂等、订单状态机、多租户隔离、并发 goroutine 泄漏、依赖引入风险。通过一个具体的库存扣减示例，文章展示了如何用 AI 辅助完成任务，并提出了七个避坑清单。核心观点是：AI 负责\"快\"，人负责\"对\"，将 AI 当结对程序员和讲解老师使用，而非自动交付机器。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：华中科技大学研制基于判决反馈均衡的高灵敏度高速单片集成硅基光接收机\n# 参考出处：https://www.bestblogs.dev/article/527ea6f19a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"华中科技大学毕晓君团队开发一种基于判决反馈均衡的高灵敏度单片集成硅基光接收机，在 60Gb/s PAM-4 模式下实现-10.6 dBm 的接收\"\n  verification_checks:\n  - \"实现高灵敏度高速光接收机集成 芯片将光电探测器与 CMOS 接收电路在 45nm SOI 衬底上单片集成，在 60Gb/s PAM-4 \"\n  - \"折叠互补噪声抵消跨阻放大器技术 在 TIA 前端结构中，主放大路径与辅助路径的噪声在输出端反相叠加、彼此抵消，既保持了高跨阻增益（最高 \"\n  - \"两抽头判决反馈均衡与伪复位采样器 在采样电路内部嵌入两抽头判决反馈均衡器，通过伪复位采样器调整时序，将反馈延迟压到足够小，使直接反馈在 \"",
+      "code": "# 实战主题：Go 开发基础普及：AI 编码助手辅助 Go 电商项目开发的基础应用认知\n# 参考出处：https://www.bestblogs.dev/article/8d17fb562e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文面向 Go 初学者，详解 AI 编码助手在电商项目中的正确用法，强调 AI 负责快，人负责对，聚焦强类型优势、提示词工程及六大红线（库存、支\"\n  verification_checks:\n  - \"AI 编码助手的正确定位是替代重复劳动和查文档时间，而非替代工程师 AI 可以生成 DTO、校验、单元测试等样板代码，但不能替代人类对业\"\n  - \"Go 语言的强类型特性天然形成 AI 生成代码的过滤器 Go 的静态强类型和快速编译特性使 AI 生成的代码在 go build 和 g\"\n  - \"有效使用 AI 助手需要掌握提示词工程和上下文工程 必须先给 AI 项目技术栈、参考文件和业务约束，再提出需求；使用 AGENTS.md\"",
       "checklist": [
-        "实现高灵敏度高速光接收机集成 芯片将光电探测器与 CMOS 接收电路在 45nm SOI 衬底上单片集成，在 60Gb/s PAM-4 模式下实现-10.6 dBm 的接收灵敏度和 1.7 pJ/bit 的能效，克服了传统方案中探测器与跨阻放大器之间寄生容量导致的带宽限制。",
-        "折叠互补噪声抵消跨阻放大器技术 在 TIA 前端结构中，主放大路径与辅助路径的噪声在输出端反相叠加、彼此抵消，既保持了高跨阻增益（最高 68.9 dBΩ），又将输入设备噪声压制到极低水平（输入等效噪声电流密度低至 6.3 pA/√Hz）。",
-        "两抽头判决反馈均衡与伪复位采样器 在采样电路内部嵌入两抽头判决反馈均衡器，通过伪复位采样器调整时序，将反馈延迟压到足够小，使直接反馈在 30GBaud 下可靠运行，无需引入传统推测式架构的高面积与高功耗开销。",
-        "在 60 Gb/s PAM-4 模式下实现 −10.6 dBm 的接收灵敏度"
+        "AI 编码助手的正确定位是替代重复劳动和查文档时间，而非替代工程师 AI 可以生成 DTO、校验、单元测试等样板代码，但不能替代人类对业务红线（库存、支付、状态机等）的把控，最终仍需人工审核和兜底",
+        "Go 语言的强类型特性天然形成 AI 生成代码的过滤器 Go 的静态强类型和快速编译特性使 AI 生成的代码在 go build 和 go vet 后即可暴露类型错误，比动态语言更可靠，同时语法简洁和统一的社区风格降低了 AI 生成代码的不确定性",
+        "有效使用 AI 助手需要掌握提示词工程和上下文工程 必须先给 AI 项目技术栈、参考文件和业务约束，再提出需求；使用 AGENTS.md 规则文件约束 AI 行为；采用小步生成、逐段验证的节奏；追问 AI 解释\"为什么\"而非只关注\"怎么写\"",
+        "电商项目的六大红线必须人工审核，AI 不能直接上线 包括库存扣减防超卖（需 Redis 原子扣减+DB 条件更新）、支付回调幂等、订单状态机统一入口、多租户隔离（所有查询带 tenant_id）、并发 goroutine 泄漏防控、依赖引入风险确认"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/527ea6f19a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-16T17:49:57.564148+00:00",
+      "url": "https://www.bestblogs.dev/article/8d17fb562e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-16T20:13:47.299120+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -397,26 +398,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-1155ce0c06",
+      "id": "eng-9dc551f1a9",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "山西大学承办\"高精度量子操控与探测\"重大研究计划 2026 年度学术交流会‌",
-      "verdict": "山西大学承办的国家自然科学基金重大研究计划“高精度量子操控与探测”2026 年度学术交流会汇报了量子干涉、暗物质探测、量子纠错等前沿进展及其在防震、导航、医学等场景的应用潜力。",
+      "stack": "LLM / Agent 实战",
+      "title": "写了 9 年 Java，我为什么决定从零手写一个 Tiny Coding Agent",
+      "verdict": "一位九年后端经验的工程师通过手写 81 行代码实现天气查询 Agent，系统性地将支付系统工程直觉迁移到 Agent 设计中，阐述程序员核心价值从写代码转向定义问题、判断质量、驾驭智能体的范式升维。",
       "whyItMatters": [
-        "2026 年 12 月 9 日至 10 日，山西大学举办了国家自然科学基金重大研究计划“高精度量子操控与探测”年度学术交流会，汇报了该计划自 2023 年立项以来的研究进展。会议聚焦纠缠增强的量子精密测量、波函数精密测量、量子纠错实时系统、新型光钟技术等重点方向，以及量子精密重力测量在防震减灾、量子惯性导航在自主定位、量子磁力仪在医学诊断中的应用。代表团队展示了基于冷原子的 20 公里级远距离量子干涉、核自旋量子传感器网络探测轴子暗物质、超冷分子制备与光晶格钟等突破性成果，明确了下一阶段集成布局的方向。"
+        "本文作者是一位资深后端工程师，过去九年主要从事支付系统开发。随着 AI Agent 的兴起，他决定从零手写一个 Tiny Coding Agent 来理解这一新范式。文章详细记录了他的实战过程：从将支付系统中的幂等、状态机、风控等设计原则迁移到 Agent 工程中的重试、状态恢复、权限控制等问题；强调程序员的核心价值正在从\"写代码\"转向\"定义问题、判断质量、驾驭智能体\"。作者选择手写而非使用框架，是为了真正理解 Agent 的工作原理。他成功跑通了第一个天气查询 Agent（仅 81 行代码），通过这个闭环验证了自己的判断力，这对于学习 Agent 开发至关重要。文章最后说明后续计划将探讨企业场景和跨境支付应用。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：山西大学承办\"高精度量子操控与探测\"重大研究计划 2026 年度学术交流会‌\n# 参考出处：https://www.bestblogs.dev/article/1bef2c5a4d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"山西大学承办的国家自然科学基金重大研究计划“高精度量子操控与探测”2026 年度学术交流会汇报了量子干涉、暗物质探测、量子纠错等前沿进展及其在防\"\n  verification_checks:\n  - \"量子干涉技术实现 20 公里远距离大尺度干涉 潘建伟等团队通过冷原子量子存储与量子中继技术，将基线长度提升至 20 公里，演示了量子存储\"\n  - \"核自旋量子传感器网络探测暗物质轴子 中国科大彭新华团队将瞬态信号存入核自旋相干态，量子放大技术提升灵敏度四个量级，部署 320 公里城际\"\n  - \"量子纠错实时系统设计与新型光钟技术突破 芮俊团队实现钠铷分子高效合成，锶原子光晶格钟计量精度超越传统时钟，为导航授时与量子传感提供时间基\"",
+      "code": "# 实战主题：写了 9 年 Java，我为什么决定从零手写一个 Tiny Coding Agent\n# 参考出处：https://www.bestblogs.dev/article/4d8242072c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"一位九年后端经验的工程师通过手写 81 行代码实现天气查询 Agent，系统性地将支付系统工程直觉迁移到 Agent 设计中，阐述程序员核心价值\"\n  verification_checks:\n  - \"AI 正在重塑程序员的核心价值，从写代码转向判断力和问题定义 AI 降低了代码编写的生产门槛，但提升了价值判断的难度。程序员需要发展业务\"\n  - \"支付系统的工程直觉在 Agent 开发中高度复用 九年支付系统经验中的幂等、重试、状态机、审计日志、风控等设计原则，在 Agent 工程\"\n  - \"手写 Agent 是学习的正确路径 框架虽便于快速上手，但无法帮助开发者理解原理。只有通过亲手实现，才能真正掌握 Agent 如何工作以\"",
       "checklist": [
-        "量子干涉技术实现 20 公里远距离大尺度干涉 潘建伟等团队通过冷原子量子存储与量子中继技术，将基线长度提升至 20 公里，演示了量子存储对几何延迟的补偿能力，成果发表于《物理评论快报》。",
-        "核自旋量子传感器网络探测暗物质轴子 中国科大彭新华团队将瞬态信号存入核自旋相干态，量子放大技术提升灵敏度四个量级，部署 320 公里城际网络，给出轴子-中子耦合实验室限制，比 SN1987A 天文限制高出 40 倍。",
-        "量子纠错实时系统设计与新型光钟技术突破 芮俊团队实现钠铷分子高效合成，锶原子光晶格钟计量精度超越传统时钟，为导航授时与量子传感提供时间基准。",
-        "非经典聚焦态实现超越标准量子极限的位移探测 清华孙麓岩团队将经典共焦逻辑移植至光子数空间，制备平均光子数 500 的非经典聚焦态，测量精度超越标准量子极限 19.20±0.20 分贝。"
+        "AI 正在重塑程序员的核心价值，从写代码转向判断力和问题定义 AI 降低了代码编写的生产门槛，但提升了价值判断的难度。程序员需要发展业务理解力、思考判断力和 AI 融合能力三项核心竞争力。",
+        "支付系统的工程直觉在 Agent 开发中高度复用 九年支付系统经验中的幂等、重试、状态机、审计日志、风控等设计原则，在 Agent 工程中对应着工具调用重试、状态恢复、决策可追溯、权限控制等问题，证明了底层工程原则的普适性。",
+        "手写 Agent 是学习的正确路径 框架虽便于快速上手，但无法帮助开发者理解原理。只有通过亲手实现，才能真正掌握 Agent 如何工作以及可能出现的坑点。",
+        "判断力是 Agent 开发的核心闭环 作为后端开发者，作者能够直接评估 Agent 输出的代码质量、运行结果和测试通过情况，这种判断力是学习和验证 Agent 能力的关键前提。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/1bef2c5a4d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-16T17:49:57.565314+00:00",
+      "url": "https://www.bestblogs.dev/article/4d8242072c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-16T20:13:47.300033+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -441,29 +442,6 @@
       "url": "https://www.sqlite.org/wal.html",
       "updatedAt": "2026-12-03T03:10:00Z",
       "kindLabel": "工程规则模板"
-    },
-    {
-      "id": "eng-347cfd60ee",
-      "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "几十万行 Excel 的 LLM 批处理：用 Codex 搭一条可恢复、可观测的本地流水线",
-      "verdict": "文章复盘用 Codex 将模糊业务意图翻译为可恢复、可观测的本地 Python 流水线，处理几十万行 Excel 的 LLM 批处理，强调分片、checkpoint、字段契约与跨分片去重等工程机制。",
-      "whyItMatters": [
-        "本文复盘一次真实的本地批处理实践：面对几十万行 Excel 需要追加 AI 审核字段，作者不将其理解为“让 AI 审数据”，而是让 Codex 生成一套可执行、可恢复、可观测的 Python 流水线。文章对比了直接 AI 判断与程序化流水线的差异，提出小样本用 AI 探索规则、全量用程序执行规则的范式。核心设计包括分片控制失败半径、按记录+阶段保存 checkpoint、字段契约校验模型输出、跨分片全局合并处理重复，以及阻断式规则保证结果可解释。文中还给出了并发、重试、有效吞吐等调参指标，以及本地化安全边界和运行治理建议，适合内容审核、质检等大规模离线文本处理场景。"
-      ],
-      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
-      "codeLang": "yaml",
-      "code": "# 实战主题：几十万行 Excel 的 LLM 批处理：用 Codex 搭一条可恢复、可观测的本地流水线\n# 参考出处：https://www.bestblogs.dev/article/61444f967a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章复盘用 Codex 将模糊业务意图翻译为可恢复、可观测的本地 Python 流水线，处理几十万行 Excel 的 LLM 批处理，强调分片、\"\n  verification_checks:\n  - \"小样本用 AI 探索规则，全量阶段用程序执行规则 直接 AI 判断快但不稳定，适合边界样本观察和 prompt 打磨；程序化流水线能稳定\"\n  - \"Codex 的价值是把业务意图翻译成工程资产 将模糊的人类判断口径落地为字段契约、阶段函数、命令入口、异常处理和运行报告，人负责定义业务\"\n  - \"分片、checkpoint 与字段契约是可恢复流水线的核心机制 分片控制失败半径并让进度可感知；按记录+阶段保存 checkpoint \"",
-      "checklist": [
-        "小样本用 AI 探索规则，全量阶段用程序执行规则 直接 AI 判断快但不稳定，适合边界样本观察和 prompt 打磨；程序化流水线能稳定执行同一套门禁，避免不同位置用不同口径处理同类样本。",
-        "Codex 的价值是把业务意图翻译成工程资产 将模糊的人类判断口径落地为字段契约、阶段函数、命令入口、异常处理和运行报告，人负责定义业务底线，Codex 负责“每次都这样判”。",
-        "分片、checkpoint 与字段契约是可恢复流水线的核心机制 分片控制失败半径并让进度可感知；按记录+阶段保存 checkpoint 支持断点续跑和阶段重算；字段契约把“模型说完”与“系统可接受”分开，提前暴露脏数据。",
-        "跨分片去重与阻断式规则保证全局一致性和可解释性 单分片只处理单条可判断字段，全量合并阶段用 SimHash+LSH 做候选召回再精算相似度；阻断式规则让每条“不通过”都可追溯到具体条件，便于业务复核。"
-      ],
-      "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/61444f967a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-16T17:49:57.566376+00:00",
-      "kindLabel": "核心原理"
     },
     {
       "id": "structured-json-evidence-verification",
