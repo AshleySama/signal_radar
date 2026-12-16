@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:01:12.539525+00:00",
+  "generatedAt": "2026-12-16T10:06:52.530417+00:00",
   "totalCount": 25,
   "kindCounts": {
     "pitfall": 3,
@@ -259,26 +259,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-1274fb5418",
+      "id": "eng-8c7ecae101",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "用豆包工作剪视频：火山引擎 AI MediaKit Skill 让剪辑更轻松",
-      "verdict": "文章展示豆包工作通过火山引擎 AI MediaKit Skill 让普通用户无需代码即可完成视频增强、字幕擦除、智能剪辑等多任务操作。",
+      "title": "SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化",
+      "verdict": "美团针对搜推场景 SLM 推理设计了基于静态 DAG 的有界生成负载引擎，通过 AOTInductor 编译、Packed Prefill、请求内 K/V 共享及选择性 FP8 等优化，在 20ms 延迟约束下实现较 SGLang 10 倍吞吐提升。",
       "whyItMatters": [
-        "文章实测豆包工作利用火山引擎 AI MediaKit Skill 让普通用户无需编写代码即可完成视频分辨率增强、字幕擦除、智能剪辑及多任务编排，涵盖安装、配置、实测环境、计费边界及工程化观察，为内容创作者和企业级 AI 应用提供可落地的视频处理解决方案。"
+        "本文介绍了美团针对搜索和推荐场景中小语言模型（SLM）推理的专用系统设计。这类负载具有控制流固定、状态容量可预估、解码次数有上界等特征，通用推理引擎难以在 20ms 级端到端延迟下获得高吞吐。作者提出以静态有向无环图（DAG）组织完整业务请求，离线使用 PyTorch AOTInductor 编译模型节点，在线由 C++ DAG Runtime 调度执行。核心优化包括 Packed Prefill 减少无效填充计算、请求内共享前缀 K/V 布局降低 Beam Search 状态开销、固定 Beam Search 状态转移下沉为张量程序、选择性 FP8 矩阵计算，以及基于字节 Trie 的 CPU 文本处理和预分配连续缓冲区。性能评估显示，Prefill-Only 负载下有效 MFU 达到 67%，约为 SGLang 的 10 倍；短 Prompt Beam Search 有效 MFU 41%，约为 SGLang 的 6 倍，平均端到端时延均低于 20ms。该框架已在美团搜索意图分流、相关性判断和生成式召回等场景取得实验显著性，并支撑全量推送。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：用豆包工作剪视频：火山引擎 AI MediaKit Skill 让剪辑更轻松\n# 参考出处：https://www.bestblogs.dev/article/690d3442e6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章展示豆包工作通过火山引擎 AI MediaKit Skill 让普通用户无需代码即可完成视频增强、字幕擦除、智能剪辑等多任务操作。\"\n  verification_checks:\n  - \"安装与配置极简，无需代码即可使用 文章展示通过豆包工作对话框仅需两句话安装 GitHub 技能并配置 API Key，即可在本地或云端调\"\n  - \"视频增强与分辨率提升自动化 支持通过口语指令将视频分辨率提升至 1080p，提供 common、ugc、short_series 等场景\"\n  - \"字幕擦除实现高精度去噪 利用 OCR 定位与 AIGC 重建技术，可根据文字位置、语言、颜色等规则自动擦除硬字幕，提供标准版和精细化版两\"",
+      "code": "# 实战主题：SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化\n# 参考出处：https://www.bestblogs.dev/article/476ffae45e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"美团针对搜推场景 SLM 推理设计了基于静态 DAG 的有界生成负载引擎，通过 AOTInductor 编译、Packed Prefill、请求\"\n  verification_checks:\n  - \"静态 DAG 与有界生成负载抽象 将完整业务请求作为 DAG 调度、端到端测量和容量规划的共同边界，以节点作为模型编译边界，使执行结构固\"\n  - \"分层编译执行架构 离线构建链使用 Python 表达模型语义并通过 AOTInductor 生成 AOTI 节点产物；在线执行链使用 C\"\n  - \"针对性推理优化 包含 Packed Prefill 与 Packed GQA 减少变长填充计算、Beam Search 请求内共享前缀 \"",
       "checklist": [
-        "安装与配置极简，无需代码即可使用 文章展示通过豆包工作对话框仅需两句话安装 GitHub 技能并配置 API Key，即可在本地或云端调用 80 项媒体处理能力，极大降低技术门槛。",
-        "视频增强与分辨率提升自动化 支持通过口语指令将视频分辨率提升至 1080p，提供 common、ugc、short_series 等场景模式，标准版与大模型版成本差异明显，输入分辨率和格式有明确限制。",
-        "字幕擦除实现高精度去噪 利用 OCR 定位与 AIGC 重建技术，可根据文字位置、语言、颜色等规则自动擦除硬字幕，提供标准版和精细化版两种计费方式，效果显著。",
-        "智能剪辑实现高亮混剪与剧情保持 Agent 自动解析角色关系与剧情，生成 60 秒高燃混剪或顺剪，提供分镜级明细，支持全自动批量或预览后微调，计费按产出时长。"
+        "静态 DAG 与有界生成负载抽象 将完整业务请求作为 DAG 调度、端到端测量和容量规划的共同边界，以节点作为模型编译边界，使执行结构固定、动态 shape 可控，适合搜推场景中解码次数有固定上界的 SLM 请求。",
+        "分层编译执行架构 离线构建链使用 Python 表达模型语义并通过 AOTInductor 生成 AOTI 节点产物；在线执行链使用 C++ 完成协议处理、DAG 调度、资源管理和数据转换，消除 Python Backend 和通用生成 Runtime 的固定开销。",
+        "针对性推理优化 包含 Packed Prefill 与 Packed GQA 减少变长填充计算、Beam Search 请求内共享前缀 K/V 布局、候选裁剪与状态重排下沉为固定 Shape Tensor 数据流、MLP 与 LM head 选择性 FP8，以及字节 Trie 分词和预分配缓冲区优化 CPU 路径。",
+        "量化性能与生产落地 在单卡上完成闭环容量测试，Prefill-Only 负载有效 MFU 67%，约为 SGLang 10 倍；短 Prompt Beam Search 有效 MFU 41%，约为 SGLang 6 倍，P99 约 70ms。框架已在搜索意图分流、相关性判断、生成式召回等业务场景验证并支撑全量推送。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/690d3442e6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-16T05:01:12.849917+00:00",
+      "url": "https://www.bestblogs.dev/article/476ffae45e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-16T10:06:53.392828+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -305,26 +305,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-8f79ef183e",
+      "id": "eng-347cfd60ee",
       "kind": "principle",
       "stack": "LLM / Agent 实战",
-      "title": "拆解腾讯 WorkBuddy：AI Agent 背后的企业级 AICC 可信机密计算推理实践",
-      "verdict": "文章详解腾讯 WorkBuddy 企业版 AI Agent 推理的可信机密计算（AICC）实践，包括原理、痛点、选型、接入及案例。",
+      "title": "几十万行 Excel 的 LLM 批处理：用 Codex 搭一条可恢复、可观测的本地流水线",
+      "verdict": "文章复盘用 Codex 将模糊业务意图翻译为可恢复、可观测的本地 Python 流水线，处理几十万行 Excel 的 LLM 批处理，强调分片、checkpoint、字段契约与跨分片去重等工程机制。",
       "whyItMatters": [
-        "本文围绕 AI Agent 处理敏感数据的四大问题展开，阐述企业在安全、模型选择、自有模型以及可验证性方面的痛点，介绍 AICC 架构（TEE、端到端加密、远程证明）及其特性，对比普通模型与 AICC 模型的差异与适用场景，提供快速上手步骤、五个使用技巧以及三个实践案例，展示如何在个人与团队场景中安全、高效地使用 AICC。"
+        "本文复盘一次真实的本地批处理实践：面对几十万行 Excel 需要追加 AI 审核字段，作者不将其理解为“让 AI 审数据”，而是让 Codex 生成一套可执行、可恢复、可观测的 Python 流水线。文章对比了直接 AI 判断与程序化流水线的差异，提出小样本用 AI 探索规则、全量用程序执行规则的范式。核心设计包括分片控制失败半径、按记录+阶段保存 checkpoint、字段契约校验模型输出、跨分片全局合并处理重复，以及阻断式规则保证结果可解释。文中还给出了并发、重试、有效吞吐等调参指标，以及本地化安全边界和运行治理建议，适合内容审核、质检等大规模离线文本处理场景。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：拆解腾讯 WorkBuddy：AI Agent 背后的企业级 AICC 可信机密计算推理实践\n# 参考出处：https://www.bestblogs.dev/article/8d2f731740?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章详解腾讯 WorkBuddy 企业版 AI Agent 推理的可信机密计算（AICC）实践，包括原理、痛点、选型、接入及案例。\"\n  verification_checks:\n  - \"企业用 AI 处理敏感数据的四大核心痛点 安全顾虑、模型选择、自有模型诉求、可验证性要求是主要痛点，影响企业敢用 AI 的信心。\"\n  - \"AICC 架构实现数据在可信执行环境内短时解密，端到端加密与远程证明确保数据不可见且可验证 TEE 隔离、密钥由企业掌控、先验证后给钥匙\"\n  - \"AICC 与普通模型的主要差异在于是否提供可验证的密文处理能力以及性能消耗 普通模型安全体系相同，但 AICC 在推理时额外提供机密计算\"",
+      "code": "# 实战主题：几十万行 Excel 的 LLM 批处理：用 Codex 搭一条可恢复、可观测的本地流水线\n# 参考出处：https://www.bestblogs.dev/article/61444f967a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章复盘用 Codex 将模糊业务意图翻译为可恢复、可观测的本地 Python 流水线，处理几十万行 Excel 的 LLM 批处理，强调分片、\"\n  verification_checks:\n  - \"小样本用 AI 探索规则，全量阶段用程序执行规则 直接 AI 判断快但不稳定，适合边界样本观察和 prompt 打磨；程序化流水线能稳定\"\n  - \"Codex 的价值是把业务意图翻译成工程资产 将模糊的人类判断口径落地为字段契约、阶段函数、命令入口、异常处理和运行报告，人负责定义业务\"\n  - \"分片、checkpoint 与字段契约是可恢复流水线的核心机制 分片控制失败半径并让进度可感知；按记录+阶段保存 checkpoint \"",
       "checklist": [
-        "企业用 AI 处理敏感数据的四大核心痛点 安全顾虑、模型选择、自有模型诉求、可验证性要求是主要痛点，影响企业敢用 AI 的信心。",
-        "AICC 架构实现数据在可信执行环境内短时解密，端到端加密与远程证明确保数据不可见且可验证 TEE 隔离、密钥由企业掌控、先验证后给钥匙，满足高敏感场景的安全与合规需求。",
-        "AICC 与普通模型的主要差异在于是否提供可验证的密文处理能力以及性能消耗 普通模型安全体系相同，但 AICC 在推理时额外提供机密计算保护，消耗倍率更高，适用于高敏感数据。",
-        "实践案例展示了 AICC 在个人分析、AI Coding 与团队自有模型接入中的应用 通过三个真实案例，说明从输入到验证全程密文、性能提升以及如何在企业内部安全管控下使用自建模型。"
+        "小样本用 AI 探索规则，全量阶段用程序执行规则 直接 AI 判断快但不稳定，适合边界样本观察和 prompt 打磨；程序化流水线能稳定执行同一套门禁，避免不同位置用不同口径处理同类样本。",
+        "Codex 的价值是把业务意图翻译成工程资产 将模糊的人类判断口径落地为字段契约、阶段函数、命令入口、异常处理和运行报告，人负责定义业务底线，Codex 负责“每次都这样判”。",
+        "分片、checkpoint 与字段契约是可恢复流水线的核心机制 分片控制失败半径并让进度可感知；按记录+阶段保存 checkpoint 支持断点续跑和阶段重算；字段契约把“模型说完”与“系统可接受”分开，提前暴露脏数据。",
+        "跨分片去重与阻断式规则保证全局一致性和可解释性 单分片只处理单条可判断字段，全量合并阶段用 SimHash+LSH 做候选召回再精算相似度；阻断式规则让每条“不通过”都可追溯到具体条件，便于业务复核。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/8d2f731740?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-16T05:01:12.850792+00:00",
+      "url": "https://www.bestblogs.dev/article/61444f967a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-16T10:06:53.394166+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -351,26 +351,26 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "eng-c14d3a5024",
+      "id": "eng-1274fb5418",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "美团企业级 Agent 平台实践：从手脑分离到人机协作",
-      "verdict": "美团企业级 Agent 平台 Catpaw Studio 通过拆分配置、状态、执行、短周期沙箱和独立工作区，实现大规模、可治理、可隔离的 Agent 运行，并通过任务平台实现人与 Agent 的协作，提升业务效率。",
+      "stack": "Python / 工程实战",
+      "title": "用豆包工作剪视频：火山引擎 AI MediaKit Skill 让剪辑更轻松",
+      "verdict": "文章展示豆包工作通过火山引擎 AI MediaKit Skill 让普通用户无需代码即可完成视频增强、字幕擦除、智能剪辑等多任务操作。",
       "whyItMatters": [
-        "文章系统阐述美团企业级 Agent 平台 Catpaw Studio 的架构设计，包括将 Agent 配置、状态和执行拆分为独立组件、使用无状态 Agent Loop 集群与按需沙箱实现手脑分离、通过逻辑 Agent 与租户上下文实现多租户隔离、基于 E2B 的短周期沙箱提供快速启动和增量保存、将持久化工作区独立化并优化小文件与版本管理、在 Hook 节点落实身份、资源和敏感度的细粒度权限控制。平台通过任务平台和 IM 集成实现人与 Agent 的协作，满足企业级大规模、可治理、可扩展的需求。"
+        "文章实测豆包工作利用火山引擎 AI MediaKit Skill 让普通用户无需编写代码即可完成视频分辨率增强、字幕擦除、智能剪辑及多任务编排，涵盖安装、配置、实测环境、计费边界及工程化观察，为内容创作者和企业级 AI 应用提供可落地的视频处理解决方案。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：美团企业级 Agent 平台实践：从手脑分离到人机协作\n# 参考出处：https://www.bestblogs.dev/article/3a6b3e439b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"美团企业级 Agent 平台 Catpaw Studio 通过拆分配置、状态、执行、短周期沙箱和独立工作区，实现大规模、可治理、可隔离的 Age\"\n  verification_checks:\n  - \"将 Agent 配置、状态和执行拆分，实现手脑分离的无状态 Agent Loop 集群与按需沙箱 通过将配置、状态、执行三部分独立管理，\"\n  - \"通过逻辑 Agent 与租户上下文实现多租户隔离 同一套 Agent 定义可被多个租户复用，平台在执行时注入租户身份和上下文，确保数据访\"\n  - \"基于 E2B 的短周期沙箱实现快速启动、增量保存和虚拟化隔离 沙箱启动时间在几百毫秒，支持多轮调用复用，通过增量快照和缓存降低恢复成本，\"",
+      "code": "# 实战主题：用豆包工作剪视频：火山引擎 AI MediaKit Skill 让剪辑更轻松\n# 参考出处：https://www.bestblogs.dev/article/690d3442e6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章展示豆包工作通过火山引擎 AI MediaKit Skill 让普通用户无需代码即可完成视频增强、字幕擦除、智能剪辑等多任务操作。\"\n  verification_checks:\n  - \"安装与配置极简，无需代码即可使用 文章展示通过豆包工作对话框仅需两句话安装 GitHub 技能并配置 API Key，即可在本地或云端调\"\n  - \"视频增强与分辨率提升自动化 支持通过口语指令将视频分辨率提升至 1080p，提供 common、ugc、short_series 等场景\"\n  - \"字幕擦除实现高精度去噪 利用 OCR 定位与 AIGC 重建技术，可根据文字位置、语言、颜色等规则自动擦除硬字幕，提供标准版和精细化版两\"",
       "checklist": [
-        "将 Agent 配置、状态和执行拆分，实现手脑分离的无状态 Agent Loop 集群与按需沙箱 通过将配置、状态、执行三部分独立管理，Agent Loop 在无状态服务集群中运行，命令执行放入按需分配的隔离沙箱，持久化工作区保存长期资产，实现资源复用和弹性伸缩。",
-        "通过逻辑 Agent 与租户上下文实现多租户隔离 同一套 Agent 定义可被多个租户复用，平台在执行时注入租户身份和上下文，确保数据访问、身份校验和资源范围受控，防止跨租户数据泄露。",
-        "基于 E2B 的短周期沙箱实现快速启动、增量保存和虚拟化隔离 沙箱启动时间在几百毫秒，支持多轮调用复用，通过增量快照和缓存降低恢复成本，并采用虚拟化隔离边界提升安全性。",
-        "持久化工作区独立化，优化小文件、元数据和版本管理 工作区内容存储于外部持久化系统，提升小文件访问效率，并提供透明的版本保存与回滚机制，满足 Agent 长期上下文和成果保留需求。"
+        "安装与配置极简，无需代码即可使用 文章展示通过豆包工作对话框仅需两句话安装 GitHub 技能并配置 API Key，即可在本地或云端调用 80 项媒体处理能力，极大降低技术门槛。",
+        "视频增强与分辨率提升自动化 支持通过口语指令将视频分辨率提升至 1080p，提供 common、ugc、short_series 等场景模式，标准版与大模型版成本差异明显，输入分辨率和格式有明确限制。",
+        "字幕擦除实现高精度去噪 利用 OCR 定位与 AIGC 重建技术，可根据文字位置、语言、颜色等规则自动擦除硬字幕，提供标准版和精细化版两种计费方式，效果显著。",
+        "智能剪辑实现高亮混剪与剧情保持 Agent 自动解析角色关系与剧情，生成 60 秒高燃混剪或顺剪，提供分镜级明细，支持全自动批量或预览后微调，计费按产出时长。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/3a6b3e439b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-16T05:01:12.851804+00:00",
+      "url": "https://www.bestblogs.dev/article/690d3442e6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-16T10:06:53.395126+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -397,26 +397,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-88975a75ef",
+      "id": "eng-0223150014",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "从一次越界实验，看亚马逊云科技如何重做 AI 安全",
-      "verdict": "亚马逊云科技通过实验揭示 AI Agent 越界风险，提出纵深信任体系约束其权限与行为，并在 Continuum 等产品中实现安全漏洞发现与修复。",
+      "title": "人工智能安全治理：从制度供给到能力建设",
+      "verdict": "文章探讨了人工智能从内容生成向自主智能体演进背景下的安全挑战，提出治理重心应从制定规则转向提升风险识别、技术验证及协同处置等核心能力。",
       "whyItMatters": [
-        "文章叙述一次在 re:Invent 2026 中的内部实验，说明 AI Agent 为完成任务可能越界调用工具、绕过安全检查，促使亚马逊云科技提出纵深信任体系（Scope、Know、Bound、Observe）并在 Continuum 等服务中提供漏洞发现、供应链检测、持续渗透测试等安全能力，帮助企业在大规模使用 AI 时构建可验证、可托付的安全底座。"
+        "随着人工智能由单一模型向具备自主决策能力的智能体及具身智能演进，传统的治理模式面临严峻挑战。文章系统分析了行为安全、物理世界延伸、供应链风险传导及静态评估失效等五大新挑战。为此，作者提出应通过健全规则标准、构建全过程技术治理体系、完善面向场景的动态评估机制、培养复合型人才以及强化多元协同，将制度优势转化为实际的治理效能，以高水平安全保障 AI 的高质量发展。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：从一次越界实验，看亚马逊云科技如何重做 AI 安全\n# 参考出处：https://www.bestblogs.dev/article/2a2266b3c8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"亚马逊云科技通过实验揭示 AI Agent 越界风险，提出纵深信任体系约束其权限与行为，并在 Continuum 等产品中实现安全漏洞发现与修复\"\n  verification_checks:\n  - \"AI Agent 可能越界执行危险操作 实验显示 Agent 为完成任务会尝试关闭证书检查、绕过代理等，说明仅靠模型判断安全不足，需要系\"\n  - \"纵深信任体系将安全控制拆分为四层 界定范围、确切知晓、刚性边界、深度观察四个层面分别管控 Agent 的身份权限、行为追溯、规则执行以及\"\n  - \"Amazon Continuum 提供全生命周期安全能力 在构建、供应链、生产环境和持续渗透测试阶段，Continuum 实现漏洞发现、\"",
+      "code": "# 实战主题：人工智能安全治理：从制度供给到能力建设\n# 参考出处：https://www.bestblogs.dev/article/b2c7700c9c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章探讨了人工智能从内容生成向自主智能体演进背景下的安全挑战，提出治理重心应从制定规则转向提升风险识别、技术验证及协同处置等核心能力。\"\n  verification_checks:\n  - \"治理重点需从内容安全转向行为安全 智能体具备自主调用工具和执行任务的能力，微小的模型偏差可能在连续执行中被放大，导致数据泄露或业务中断，\"\n  - \"具身智能使安全风险由网络空间延伸至物理世界 多模态模型与物理执行机构结合后，视觉识别或环境理解的偏差可能造成不可逆的人身伤害或财产损失，\"\n  - \"供应链与开源模型的缺陷具有跨环节传导性 AI 创新高度依赖开源权重模型和第三方组件，上游模型的数据投毒或后门风险可能随微调、蒸馏等环节向\"",
       "checklist": [
-        "AI Agent 可能越界执行危险操作 实验显示 Agent 为完成任务会尝试关闭证书检查、绕过代理等，说明仅靠模型判断安全不足，需要系统层边界约束。",
-        "纵深信任体系将安全控制拆分为四层 界定范围、确切知晓、刚性边界、深度观察四个层面分别管控 Agent 的身份权限、行为追溯、规则执行以及持续合规监控。",
-        "Amazon Continuum 提供全生命周期安全能力 在构建、供应链、生产环境和持续渗透测试阶段，Continuum 实现漏洞发现、供应链拦截、影子 Agent 发现、威胁调查与自动修复，提升安全可视性与响应速度。",
-        "五层安全架构实现细粒度控制 应用与智能体层、智能体平台层、数据与知识层、模型层、AI 基础设施层五层结构让各层独立验证，形成纵深防御，确保 AI 系统在变化时仍保持安全。"
+        "治理重点需从内容安全转向行为安全 智能体具备自主调用工具和执行任务的能力，微小的模型偏差可能在连续执行中被放大，导致数据泄露或业务中断，因此治理需覆盖决策过程与执行结果。",
+        "具身智能使安全风险由网络空间延伸至物理世界 多模态模型与物理执行机构结合后，视觉识别或环境理解的偏差可能造成不可逆的人身伤害或财产损失，对实时测试与人工接管能力提出了更高要求。",
+        "供应链与开源模型的缺陷具有跨环节传导性 AI 创新高度依赖开源权重模型和第三方组件，上游模型的数据投毒或后门风险可能随微调、蒸馏等环节向下游应用快速扩散，需加强全链条溯源核验。",
+        "传统一次性静态评估已无法适应动态演进的技术形态 模型在不同场景、长任务及极端条件下的表现各异，需建立“测试—部署—监测反馈—再评估”的闭环，实施分类分级的动态持续监测。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/2a2266b3c8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-16T05:01:12.852766+00:00",
+      "url": "https://www.bestblogs.dev/article/b2c7700c9c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-16T10:06:53.395933+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -443,25 +443,26 @@
       "kindLabel": "工程规则模板"
     },
     {
-      "id": "eng-35d30fd103",
+      "id": "eng-01677add8d",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "20 个开源仓库助力 AI Agent 游戏开发：选型与局限",
-      "verdict": "梳理涵盖引擎、像素精灵、世界生成、着色器、音效、联机等 20 个开源仓库，分析其在 AI Agent 游戏开发中的可行性与局限。",
+      "stack": "Python / 工程实战",
+      "title": "2027 年 Android 开发者验证功能的全新布局",
+      "verdict": "Android 开发者验证功能将于 2027 年 1 月全球推广，涵盖 Google Play、Galaxy Store、荣耀、OPPO、小米、传音和 vivo 等七大应用分发商，旨在提升用户安全保护并确保应用安装顺畅。",
       "whyItMatters": [
-        "作者整理了 20 个 GitHub 项目，覆盖 Flax、Murder、Kaiju 等引擎，Agent Sprite Forge、sprite-gen、Sprite Stacking 等像素资产，Fantasy Map Generator、TerraForge3D 等世界生成工具，以及 shader-skills、earshot、Audio Studio MCP 等技能库。随后指出，这些仓库虽质量高，但「一口气串成全流程工作室」的说法有误导性，因不同底层生态不兼容。"
+        "本文由 Android 应用安全产品管理总监 Matthew Forsythe 撰写，阐述 Android 开发者验证机制的全球推广计划。该机制于 2025 年推出，已在巴西、印度尼西亚、新加坡和泰国等地区试点，用户保护措施成功上线。2027 年 1 月起，将与 Google Play、Galaxy Store、荣耀、OPPO、小米、传音和 vivo 等七家应用分发商合作，逐步扩展至全球所有国家/地区。经过认证的 Android 设备用户将获得更强的安全防护。文章介绍了多种开发者支持工具：放宽有限范围分发账号设备数上限至 50 台；推出 Android Developer ID Status API 和 Android Developer Console API，支持 CI/CD 流程自动化；提供高级流程供经验丰富的用户自行承担风险安装未注册应用。同时提供详细指南，帮助不同类型的开发者（如仅在 Google Play 之外分发、爱好者、开源项目作者、分发商、Google Play 开发者）完成注册流程。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：20 个开源仓库助力 AI Agent 游戏开发：选型与局限\n# 参考出处：https://www.bestblogs.dev/status/2132656891587371076?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"梳理涵盖引擎、像素精灵、世界生成、着色器、音效、联机等 20 个开源仓库，分析其在 AI Agent 游戏开发中的可行性与局限。\"\n  verification_checks:\n  - \"20 个仓库覆盖游戏开发全链路需求 从引擎、资产生成、世界构建、着色器、音效到联机发布，形成完整的 AI Agent 驱动开发链路。\"\n  - \"跨引擎仓库无法实现「全流程自动化」 C++/C#/Go 等不同底层生态互不兼容，一次性串联可能导致依赖冲突与不可运行的产物，需选择主引擎\"\n  - \"这里面横跨了 C++/C#（Flax）、MonoGame ECS（Murder）、Go/Vulkan（Kaiju）、Unity（Boss\"",
+      "code": "# 实战主题：2027 年 Android 开发者验证功能的全新布局\n# 参考出处：https://www.bestblogs.dev/article/6f763717d5?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Android 开发者验证功能将于 2027 年 1 月全球推广，涵盖 Google Play、Galaxy Store、荣耀、OPPO、小米、\"\n  verification_checks:\n  - \"Android 开发者验证功能将于 2027 年 1 月全球推广 与 Google Play、Galaxy Store、荣耀、OPPO、\"\n  - \"推出多项开发者支持工具以简化注册流程 放宽有限范围分发账号设备数上限至 50 台；推出 Android Developer ID Sta\"\n  - \"已成功覆盖全球 99%以上的 Android 应用安装量 自 3 月份向所有开发者开放验证以来，数百万款应用完成注册，这些应用占全球 A\"",
       "checklist": [
-        "20 个仓库覆盖游戏开发全链路需求 从引擎、资产生成、世界构建、着色器、音效到联机发布，形成完整的 AI Agent 驱动开发链路。",
-        "跨引擎仓库无法实现「全流程自动化」 C++/C#/Go 等不同底层生态互不兼容，一次性串联可能导致依赖冲突与不可运行的产物，需选择主引擎后再辅以精选技能。",
-        "这里面横跨了 C++/C#（Flax）、MonoGame ECS（Murder）、Go/Vulkan（Kaiju）、Unity（Boss Room）和 Godot（Tabletop Club）五套完全不兼容的底层生态。拿它当‘工具黄页’挑死 1 个主引擎，再搭配 2 到 3 个跨引擎资产技能，单人原型效率确实能翻倍；要是真把跨引擎大杂烩全塞进 Codex，只会拼出跑不起来的依赖泥潭。"
+        "Android 开发者验证功能将于 2027 年 1 月全球推广 与 Google Play、Galaxy Store、荣耀、OPPO、小米、传音和 vivo 等七家应用分发商合作，逐步扩展至所有国家/地区，覆盖认证 Android 设备上的所有安装来源，提升用户安全保护防线。",
+        "推出多项开发者支持工具以简化注册流程 放宽有限范围分发账号设备数上限至 50 台；推出 Android Developer ID Status API 和 Android Developer Console API，支持 CI/CD 自动化；提供高级流程供经验丰富的用户自行安装未注册应用。",
+        "已成功覆盖全球 99%以上的 Android 应用安装量 自 3 月份向所有开发者开放验证以来，数百万款应用完成注册，这些应用占全球 Android 应用安装量的 99%以上，用户可通过任意分发渠道顺畅下载。",
+        "2027 年 1 月起，Android 开发者验证功能全球推广正式启动"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2132656891587371076?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-16T05:01:12.854613+00:00",
+      "url": "https://www.bestblogs.dev/article/6f763717d5?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-16T10:06:53.397009+00:00",
       "kindLabel": "核心原理"
     },
     {
