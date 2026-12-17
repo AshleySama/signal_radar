@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T09:15:48.264171+00:00",
+  "generatedAt": "2026-12-17T14:02:05.261655+00:00",
   "totalCount": 22,
   "kindCounts": {
     "pitfall": 3,
@@ -73,7 +73,7 @@
       ],
       "source": "一线工程架构实录",
       "url": "https://www.bestblogs.dev/video/727423e13?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-17T09:15:48.731925+00:00",
+      "updatedAt": "2026-12-17T14:02:05.844920+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -142,7 +142,7 @@
       ],
       "source": "一线工程架构实录",
       "url": "https://www.bestblogs.dev/status/2133185393126510920?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-17T09:15:48.732578+00:00",
+      "updatedAt": "2026-12-17T14:02:05.845570+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -192,26 +192,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-5656e386f9",
+      "id": "eng-121fdd1b5b",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "OpenAI 刚发布 Skydive，GitHub 上就有人逆向开源了！",
-      "verdict": "OpenAI 推出语音操控电脑功能 Skydive 后，开发者 Walid 快速开发并开源了平替项目 Freefall，凭借后台模式和模型自主管理，迅速积聚 13500+ GitHub Star，提供免费且不抢鼠标的语音屏幕控制方案。",
+      "stack": "Python / 工程实战",
+      "title": "算法、数据与 Infra 的年终思考：可规模化的 Verifier 是 RSI 的核心",
+      "verdict": "本文从 RSI（递归自我改进）视角，系统阐述了构建可规模化 Verifier 以支撑 AI 研发系统自我迭代的核心方法，涵盖多 Session 治理、形式化状态机设计、评测纪律及 RLCD 训练等关键实践。",
       "whyItMatters": [
-        "OpenAI 近期在 ChatGPT 中推出语音操控电脑的 Skydive 功能，此功能目前仅限部分地区开放且需高价 Pro 订阅。开发者 Walid 在 30 分钟内完成平替方案 Freefall 的开发并开源，项目迅速走红 GitHub，-star 数破万。Freefall 是一个运行在 macOS 上的语音加屏幕控制 Agent，支持 Astra 6.3 和 Fable 5.2 模型，并可灵活切换模型。其核心优势在于后台模式运行，利用 macOS 系统无障碍接口，不会抢夺用户鼠标，允许用户在前台继续操作。项目提供三种交互模式：Dry-run（仅标注不操作）、Drive（接管操作）和 Guide（仅指引），并支持安全确认机制。技术上，Freefall 使用 ScreenCaptureKit 捕捉屏幕变化，按行输出指令执行，实现流畅交互。常见操作本地匹配，复杂判断交由模型决策。用户可自定义配置模型供应商，支持本地模型接入。项目注重隐私，提供 Private 模式仅捕获选中窗口，用户可选择本地语音识别和模型以完全数据留存本地。"
+        "本文聚焦 AI 时代下构建可规模化 Verifier 以支撑递归自我改进（RSI）研发系统的核心方法。作者通过阿福医疗健康的个性化记忆主体归属业务案例，系统阐述了六大关键实践：（1）多 Session 编队治理——基于最小权限原则划分 target、critic、limitation、eval、gate、ledger 六个职责角色，并设立主从分离、修改与评测分家两道物理隔离墙；（2）形式化状态机设计——将业务规则转化为可执行的纯函数状态机，解决自然语言规则无法覆盖 18.8 万种语义状态的问题；（3）分级评测与统计纪律——区分改模型与修尺子，建立受控重放、零调用验证漏斗及赢家诅咒防范机制；（4）RLCD 训练校验——通过物理隔离的数据合成管线、逐字校验加跨模型盲标、开训前筛选等措施防止捷径学习；（5）多卡 PPU Infra 优化——实现严格零差分的分布式训练，提升效率 15 倍；（6）路由裁判与训练真值源——将形式状态机作为标尺和标签生成器，构建可扩展的 critic 模型。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：OpenAI 刚发布 Skydive，GitHub 上就有人逆向开源了！\n# 参考出处：https://www.bestblogs.dev/article/dc532cefe2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"OpenAI 推出语音操控电脑功能 Skydive 后，开发者 Walid 快速开发并开源了平替项目 Freefall，凭借后台模式和模型自主管\"\n  verification_checks:\n  - \"Freefall 作为 Skydive 的平替方案，凭借快速开源和免费模式迅速获得广泛关注 OpenAI Skydive 功能受限于地区\"\n  - \"后台模式设计避免抢夺用户操作权，提升实用性 Freefall 默认运行在后台，使用 macOS 系统无障碍接口，语音指令期间鼠标光标保持\"\n  - \"灵活的模型配置与本地化选项保障隐私与成本控制 支持 OpenAI、Claude 等云端模型及本地模型（Ollama、LM Studio）\"",
+      "code": "# 实战主题：算法、数据与 Infra 的年终思考：可规模化的 Verifier 是 RSI 的核心\n# 参考出处：https://www.bestblogs.dev/article/404fcb07f0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文从 RSI（递归自我改进）视角，系统阐述了构建可规模化 Verifier 以支撑 AI 研发系统自我迭代的核心方法，涵盖多 Session \"\n  verification_checks:\n  - \"构建六维职责模型实现多 Session 治理 将 RSI 循环拆解为 target、critic、limitation、eval、gat\"\n  - \"设计纯函数形式化状态机解决规则表征瓶颈 将记忆主体归属的业务规则转化为可执行的状态机，枚举 18.8 万种语义状态组合，通过最小充分统计\"\n  - \"建立分级评测与统计纪律防范评测偏差 通过受控重放、零调用验证漏斗、赢家诅咒防范等机制区分改模型与修尺子，建立配对 Bootstrap 抽\"",
       "checklist": [
-        "Freefall 作为 Skydive 的平替方案，凭借快速开源和免费模式迅速获得广泛关注 OpenAI Skydive 功能受限于地区和高额 Pro 订阅费用，开发者 Walid 通过 30 分钟快速开发平替，开源后两天即破万 star，凸显了社区对免费、可访问 AI 控制方案的强烈需求。",
-        "后台模式设计避免抢夺用户操作权，提升实用性 Freefall 默认运行在后台，使用 macOS 系统无障碍接口，语音指令期间鼠标光标保持不动且不切走前台应用，用户可边继续前台工作，大幅提升交互体验。",
-        "灵活的模型配置与本地化选项保障隐私与成本控制 支持 OpenAI、Claude 等云端模型及本地模型（Ollama、LM Studio），用户可根据需求自由切换。Private 模式仅捕获选中窗口，本地语音识别和模型可实现数据完全留存本地，有效缓解隐私顾虑。",
-        "模块化的交互模式与安全机制提升可控性 Dry-run、Drive、Guide 三种模式满足不同使用场景，敏感操作（发信、付款等）默认弹出倒计时确认框，连续双 Esc 可随时中止，有效降低误操作风险。"
+        "构建六维职责模型实现多 Session 治理 将 RSI 循环拆解为 target、critic、limitation、eval、gate、ledger 六个正交职责角色，分别负责改动方案、诊断异常、控制算力、运行评测、裁定合入、记录经验，避免权限混合导致的并发失控。",
+        "设计纯函数形式化状态机解决规则表征瓶颈 将记忆主体归属的业务规则转化为可执行的状态机，枚举 18.8 万种语义状态组合，通过最小充分统计量原则将当轮输出 y_t 与系统状态 s_t 分离，确保在复杂冲突场景下能高精度识别、保留、消解冲突。",
+        "建立分级评测与统计纪律防范评测偏差 通过受控重放、零调用验证漏斗、赢家诅咒防范等机制区分改模型与修尺子，建立配对 Bootstrap 抽样和非对称风险红线，确保性能提升真实反映模型改进而非测量差异。",
+        "实施物理隔离的数据合成与 RLCD 训练管线 将数据生成、标签打标、文本编写、验证、组装五步物理隔离，采用可接受集合 A 粗化监督、跨模型盲标、开训前筛选等措施，防止合成数据导致捷径学习，提升训练样本质量。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/dc532cefe2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-17T09:15:48.733274+00:00",
+      "url": "https://www.bestblogs.dev/article/404fcb07f0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-17T14:02:05.846658+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -261,26 +261,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-cbc0db07d0",
+      "id": "eng-23cd86615f",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "谷歌给量子技术出了七道生命科学难题",
-      "verdict": "谷歌启动 REPLIQA 计划，资助七项量子生命科学交叉研究，涵盖生物成像、纳米核磁共振、脑磁图、抗药细菌、伤口愈合、氙同位素麻醉及无脑植物信息处理等前沿命题。",
+      "title": "BluePixel：面向原生 4K 的智能图像编辑系统",
+      "verdict": "BluePixel 是 vivo 联合上海交大、南京大学研发的原生 4K 智能图像编辑系统，通过渐进式 VAE 适配、持续学习、强化学习和 SATP 蒸馏，实现单卡 8.7 秒完成 4K 编辑，在 VINS-4KEval++上综合排名第二，具备高效训练、专业编辑能力和 Agent 闭环验证。",
       "whyItMatters": [
-        "2026 年 12 月 15 日，谷歌量子 AI 创始人哈特穆特·内文宣布生命科学与量子人工智能交叉研究计划（REPLIQA）首批七项研究确定。项目涉及麻省理工学院、哈佛大学、亚利桑那大学、加州大学圣迭戈分校和加州大学圣塔芭芭拉分校等五所高校。Google.org 已提供 1000 万美元资助，随后追加 100 万美元支持奖助项目。研究方向包括：利用量子计算增强生物成像与传感、将核磁共振成像推进至纳米尺度、研发更精细的脑磁图传感器、用量子模拟寻找对抗耐药细菌的线索、探索细胞迁移与组织再生中的量子效应、利用氙同位素探测脑类器官中的量子效应、以及从分子到生命系统的适应性信息处理。谷歌计划于 2028 年在麻省理工学院部署首台量子计算机，标志着对高校量子科研的深度投入。"
+        "BluePixel 是一套面向原生 4K 图像编辑的智能 Agent 系统，旨在解决训练成本高、编辑精度难保证、复杂需求难以通过单一模型完成的挑战。该系统通过渐进式 VAE 适配将 1K 预训练模型升级至原生 4K，显著降低训练成本；采用持续学习融合多领域专业编辑能力，利用强化学习优化视觉美感与编辑保真度；通过 SATP 蒸馏方法将 50 步去噪压缩至 4 步，单张昆仑芯 P800 XPU 仅需 8.7 秒完成原生 4K 编辑。系统构建了统一的质量评价体系，包括基于 Qwen3-VL 的图像质量筛选和 BluePixReward 多维度编辑质量评价模型。实验在 ImgEdit-Bench、VINS-4KEval、VINS-4KEval++和 CIE-Bench 等基准上开展，BluePixel 在 VINS-4KEval++上综合评分 8.62、编辑成功率 63.2%，位列七个模型第二，仅次于 GPT Image 2。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：谷歌给量子技术出了七道生命科学难题\n# 参考出处：https://www.bestblogs.dev/article/d8e03926d2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"谷歌启动 REPLIQA 计划，资助七项量子生命科学交叉研究，涵盖生物成像、纳米核磁共振、脑磁图、抗药细菌、伤口愈合、氙同位素麻醉及无脑植物信息\"\n  verification_checks:\n  - \"REPLIQA 计划首批确定七项前沿交叉研究 涵盖生物成像、纳米核磁共振、脑磁图、抗药细菌机制、伤口愈合量子效应、氙同位素麻醉及无脑植物\"\n  - \"项目资助规模显著，覆盖设备、科研与人才培养 Google.org 首次提供 1000 万美元资助，随后追加 100 万美元用于奖助项目，\"\n  - \"与顶尖高校深度合作，涉及四大学科资源 MIT、Harvard、Arizona、UCSD、UCSB 等五所学府参与，其中麻省理工学院参与四\"",
+      "code": "# 实战主题：BluePixel：面向原生 4K 的智能图像编辑系统\n# 参考出处：https://www.bestblogs.dev/article/2d93a4e254?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"BluePixel 是 vivo 联合上海交大、南京大学研发的原生 4K 智能图像编辑系统，通过渐进式 VAE 适配、持续学习、强化学习和 SA\"\n  verification_checks:\n  - \"渐进式 VAE 适配降低 4K 训练成本 通过将 VAE 下采样倍率从 8 提升至 64，配合 8→32→64 的渐进式适配策略，使 4\"\n  - \"ACE-MOPD 持续学习提升专业编辑能力 采用梯度正交的 ACE-LoRA 与多教师在线策略蒸馏（MOPD），将专业技能组织为多个任务\"\n  - \"SATP 蒸馏实现少步数高效推理 提出源图像锚定的目标投影（SATP）蒸馏方法，将 50 步去噪压缩至 4 步，通过比较教师模型预测结果\"",
       "checklist": [
-        "REPLIQA 计划首批确定七项前沿交叉研究 涵盖生物成像、纳米核磁共振、脑磁图、抗药细菌机制、伤口愈合量子效应、氙同位素麻醉及无脑植物信息处理等命题，体现谷歌在量子技术与生命科学深度融合的布局。",
-        "项目资助规模显著，覆盖设备、科研与人才培养 Google.org 首次提供 1000 万美元资助，随后追加 100 万美元用于奖助项目，显示谷歌对该领域长期基础研究的重视。",
-        "与顶尖高校深度合作，涉及四大学科资源 MIT、Harvard、Arizona、UCSD、UCSB 等五所学府参与，其中麻省理工学院参与四项研究，哈佛大学参与三项，体现学术资源的集中。",
-        "探索量子效应在生命过程中的潜在作用 从细胞迁移、神经活动到生物感知，研究团队试图验证量子效应是否参与组织修复、麻醉及地外生命识别等关键生理过程。"
+        "渐进式 VAE 适配降低 4K 训练成本 通过将 VAE 下采样倍率从 8 提升至 64，配合 8→32→64 的渐进式适配策略，使 4096×4096 图像的 Token 数量减少至 1/16，仅需约 20 万训练样本和 32 张昆仑芯 P800 XPU 约 4 天即可完成从 1K 预训练模型到原生 4K 编辑模型的初始化。",
+        "ACE-MOPD 持续学习提升专业编辑能力 采用梯度正交的 ACE-LoRA 与多教师在线策略蒸馏（MOPD），将专业技能组织为多个任务组进行学习，实现 14 类专业编辑任务的持续积累，平均提升 2.63 分，涵盖人像美化、物理感知、实体操作和认知推理等方向。",
+        "SATP 蒸馏实现少步数高效推理 提出源图像锚定的目标投影（SATP）蒸馏方法，将 50 步去噪压缩至 4 步，通过比较教师模型预测结果与原始图像潜在表示，构建编辑掩码，在编辑区域保留教师预测，在非编辑区域保持原图，显著提升推理效率。",
+        "BluePixel Agent 实现闭环质量验证 构建智能编辑系统，通过意图理解、任务分解、专业工具调用和奖励模型评估，实现复杂编辑任务的自主执行。每次编辑后调用 BluePixReward 进行多维度质量评价（指令遵循、非编辑区域一致性、视觉质量），根据反馈自动重试优化，形成编辑-评估-修正的闭环机制。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/d8e03926d2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-17T09:15:48.733872+00:00",
+      "url": "https://www.bestblogs.dev/article/2d93a4e254?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-17T14:02:05.847546+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -307,26 +307,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-d7be2adaf9",
+      "id": "eng-403ab79e65",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "专题·原创 | 生成合成内容安全治理的制度演进与完善路径",
-      "verdict": "文章系统梳理了生成式人工智能内容安全治理的制度演进脉络，分析了治理闭环中的六大结构性薄弱环节，并提出构建\"事前---事中---事后\"闭环的治理路径。",
+      "title": "uni-app 2.x 接入微信 AI 能力尝鲜",
+      "verdict": "本文基于 uni-app 2.x + Vue 2 技术栈，详细梳理了微信小程序 AI Agent 的接入流程，重点解决了独立分包配置、Webpack 编译注入及 Handoff 参数接收等技术难点。",
       "whyItMatters": [
-        "生成式人工智能与深度合成技术的快速发展带来新的内容安全风险，中国相关制度经持续演进，从《网络音视频信息服务管理规定》到《人工智能生成合成内容标识办法》及配套标准 GB 45438---2025，已形成从规则制定到技术落地的治理框架。文章指出治理落地的核心难点在于规则如何转化为可执行流程，分析了生成侧检测对抗困境、分发环节标识核验断点、传播链路溯源割裂、标识鲁棒性问题、跨境协同难题以及多主体协同成本等六大薄弱环节。针对这些问题，作者提出以统一标识元数据为技术锚点、以全链条责任贯通为制度骨架，构建三阶段闭环治理路径：事前嵌入合规要求、事中实施风险识别与分类处置、事后依托标识开展溯源追责，并强调制度、技术、标准的协同演进。"
+        "本文由 vivo 互联网前端团队分享，针对 uni-app 2.x 框架下接入微信 AI Agent 能力进行了深度实践总结。文章详细介绍了从环境配置、Skill 独立分包开发、mcp.json 接口定义到 Handoff 参数接收的全链路方案。针对 uni-app 编译机制与微信 AI 要求的冲突，作者提出了通过自定义 Webpack 插件在编译后注入独立分包配置的解决方案，并重点探讨了页面复用场景下 Handoff 参数的可靠接收策略（通过 globalData 暂存），为开发者提供了可落地的代码参考与踩坑指南。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：专题·原创 | 生成合成内容安全治理的制度演进与完善路径\n# 参考出处：https://www.bestblogs.dev/article/67d60ba88f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章系统梳理了生成式人工智能内容安全治理的制度演进脉络，分析了治理闭环中的六大结构性薄弱环节，并提出构建事前---事中---事后闭环的治理路径。\"\n  verification_checks:\n  - \"制度演进从内容识别转向来源追溯 从 2019 年的《网络音视频信息服务管理规定》到 2025 年的 GB 45438---2025 标准\"\n  - \"治理闭环面临六大结构性薄弱环节 包括生成侧检测对抗困境、分发环节标识核验断点、传播链路溯源割裂、标识鲁棒性问题、跨境协同难题以及多主体协\"\n  - \"构建事前---事中---事后闭环治理路径 以统一标识元数据为技术锚点、以全链条责任贯通为制度骨架，分别在生成环节嵌入合规要求、分发传播环\"",
+      "code": "# 实战主题：uni-app 2.x 接入微信 AI 能力尝鲜\n# 参考出处：https://www.bestblogs.dev/article/f9e1b8fa98?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文基于 uni-app 2.x + Vue 2 技术栈，详细梳理了微信小程序 AI Agent 的接入流程，重点解决了独立分包配置、Webpa\"\n  verification_checks:\n  - \"解决 uni-app 独立分包配置冲突 uni-app 默认编译逻辑会过滤空 pages 的分包配置。作者通过自定义 Webpack 插\"\n  - \"构建 AI 接口与页面接力链路 通过 mcp.json 定义 API 接口，利用 handoff 函数实现 AI 意图识别后的页面跳转，\"\n  - \"应对页面复用与生命周期时序问题 针对 TabBar 页复用导致 onLoad 不触发、以及 Handoff 回调与页面生命周期时序不确定\"",
       "checklist": [
-        "制度演进从内容识别转向来源追溯 从 2019 年的《网络音视频信息服务管理规定》到 2025 年的 GB 45438---2025 标准，中国逐步构建从规则制定到技术标识落地的完整治理体系，治理要求从单一违禁内容识别转向内容识别与来源追溯并重。",
-        "治理闭环面临六大结构性薄弱环节 包括生成侧检测对抗困境、分发环节标识核验断点、传播链路溯源割裂、标识鲁棒性问题、跨境协同难题以及多主体协同成本，这些环节直接影响治理效果的形成与执行。",
-        "构建事前---事中---事后闭环治理路径 以统一标识元数据为技术锚点、以全链条责任贯通为制度骨架，分别在生成环节嵌入合规要求、分发传播环节实施风险识别与分类处置、依托标识开展溯源追责，实现治理关口的前移与闭环衔接。",
-        "强调制度、技术、标准的协同演进 闭环治理需要在制度层面完善分类分级规则、在技术层面提升检测与防护能力、在标准层面衔接训练数据安全与服务安全标准，形成持续迭代的治理机制。"
+        "解决 uni-app 独立分包配置冲突 uni-app 默认编译逻辑会过滤空 pages 的分包配置。作者通过自定义 Webpack 插件，在编译产物生成后手动注入独立分包配置，确保了 Skill 模块的独立运行。",
+        "构建 AI 接口与页面接力链路 通过 mcp.json 定义 API 接口，利用 handoff 函数实现 AI 意图识别后的页面跳转，并采用 payload 作为主通道传递结构化参数，query 作为冗余备份。",
+        "应对页面复用与生命周期时序问题 针对 TabBar 页复用导致 onLoad 不触发、以及 Handoff 回调与页面生命周期时序不确定的问题，采用 globalData 暂存参数的方案，确保数据在页面渲染后能被正确读取。",
+        "优化 AI 召回率与交互体验 通过在 mcp.json 中枚举真实触发场景、明确接口边界（不返回列表数据），以及利用原子组件与半屏小程序等能力，提升了 AI 对话的交互质量。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/67d60ba88f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-17T09:15:48.734436+00:00",
+      "url": "https://www.bestblogs.dev/article/f9e1b8fa98?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-17T14:02:05.848177+00:00",
       "kindLabel": "核心原理"
     },
     {
