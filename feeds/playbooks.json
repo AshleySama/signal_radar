@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:02:05.261655+00:00",
+  "generatedAt": "2026-12-17T17:10:20.226052+00:00",
   "totalCount": 22,
   "kindCounts": {
     "pitfall": 3,
@@ -55,25 +55,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-e9b7be3da7",
+      "id": "eng-3f2d28d165",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "算力消耗太太太大，国产化可能才是下个版本答案",
-      "verdict": "视频沿算子、计算图、编译和运行时解释昇腾 CANN 如何让大模型跑上芯片，并进一步处理多卡通信。",
+      "stack": "LLM / Agent 实战",
+      "title": "Seed for Seed 背后的 Agent 底座：",
+      "verdict": "文章阐述了 Seed for Seed 项目背后的 Agent 底座重构方案，通过仿真环境、事件唤醒机制和统一命令行工具，解决了企业级 Agent 在信息碎片化、训练成本和试错风险方面的核心挑战。",
       "whyItMatters": [
-        "视频先解释为什么 PyTorch 里的计算图不能直接交给芯片。CANN 通过算子库、计算图优化和毕昇编译器把模型变成硬件指令，运行时负责显存分配、复用和执行调度。片中以融合注意力环节的多个步骤为例说明性能收益，并引述昇腾在 950 芯片上对 16 种配置的结果。接着用混合专家模型解释专家在卡间分配不均和小数据包频繁传输的开销，介绍 HCCL 集合通信、机间 UB 互联以及 vLLM Ascend、PyPTO 和 Ascend C 的不同使用入口。所引性能数据属于片中给出的配置和案例。"
+        "本文通过描述字节跳动 Seed Mojo 团队在凌晨值班期间遇到的故障抢修场景，揭示了通用办公 Agent 在实际研发场景中的三大瓶颈：工作信息分散在代码仓和群聊中导致检索盲区、训练耗时导致无法实时监控、试错成本高导致结论缺乏依据。为此，团队从底座层面进行了系统性重构：①构建事件驱动的主动感知机制，让 Agent 在正常时静默挂起，异常或评估回调时才醒来，处理时长仅几秒；②对工具进行统一包装，将数百个接口整合为领域技能的命令行形式，过滤、并发、聚合等操作在沙箱本地完成，模型仅接收高信噪比的结论；③开发离线仿真环境，将线上真实故障冻结为镜像，每天自动筛选难题、打包环境并进行独立盲解验收，合格题目反哺训练，不合格题目则聚类排序，逼迫平台补齐监控缺口。该套底座支撑了 Seed for Seed 项目，实现了以模型推动模型迭代的反馈闭环，构成了公司可重置、可验证的核心竞争力。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：算力消耗太太太大，国产化可能才是下个版本答案\n# 参考出处：https://www.bestblogs.dev/video/727423e13?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"视频沿算子、计算图、编译和运行时解释昇腾 CANN 如何让大模型跑上芯片，并进一步处理多卡通信。\"\n  verification_checks:\n  - \"软件栈把计算图变成芯片指令 框架先把算子调用交给 CANN。图引擎优化整图，毕昇编译器生成指令，运行时负责内存和执行。\"\n  - \"现成算子与自定义开发分工不同 融合算子合并原先串行执行的步骤。库里没有的新算子可选择 PyPTO、Ascend C、模板库或 CANN \"\n  - \"MoE 的卡间通信影响芯片利用率 如果热专家集中在少数卡上，就会出现有的卡忙、有的卡空闲。片中用专家分配、HCCL 和机间互联解释这种开\"",
+      "code": "# 实战主题：Seed for Seed 背后的 Agent 底座：\n# 参考出处：https://www.bestblogs.dev/article/82ad3006c3?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章阐述了 Seed for Seed 项目背后的 Agent 底座重构方案，通过仿真环境、事件唤醒机制和统一命令行工具，解决了企业级 Agen\"\n  verification_checks:\n  - \"事件唤醒机制降低 Agent 运行成本 平台主动感知动作，按异常或评估事件唤醒 Agent，正常时静默挂起，处理时长仅几秒，解决了人肉搜\"\n  - \"统一命令行工具提升工具可靠性 将数百个接口收敛为领域技能的统一命令行，过滤、并发、聚合在沙箱本地运行，模型仅接收高信噪比结论，防止工具过\"\n  - \"离线仿真环境构建可验证的反馈闭环 将线上真实故障冻结为离线镜像，每天自动筛选难题、打包环境独立盲解验收，合格题目反哺训练，不合格题目聚类\"",
       "checklist": [
-        "软件栈把计算图变成芯片指令 框架先把算子调用交给 CANN。图引擎优化整图，毕昇编译器生成指令，运行时负责内存和执行。",
-        "现成算子与自定义开发分工不同 融合算子合并原先串行执行的步骤。库里没有的新算子可选择 PyPTO、Ascend C、模板库或 CANN Bot。",
-        "MoE 的卡间通信影响芯片利用率 如果热专家集中在少数卡上，就会出现有的卡忙、有的卡空闲。片中用专家分配、HCCL 和机间互联解释这种开销如何处理。"
+        "事件唤醒机制降低 Agent 运行成本 平台主动感知动作，按异常或评估事件唤醒 Agent，正常时静默挂起，处理时长仅几秒，解决了人肉搜索和持续监控的效率问题。",
+        "统一命令行工具提升工具可靠性 将数百个接口收敛为领域技能的统一命令行，过滤、并发、聚合在沙箱本地运行，模型仅接收高信噪比结论，防止工具过时或操作越界。",
+        "离线仿真环境构建可验证的反馈闭环 将线上真实故障冻结为离线镜像，每天自动筛选难题、打包环境独立盲解验收，合格题目反哺训练，不合格题目聚类排序，逼迫平台补齐监控缺口。",
+        "凌晨两点，告警机器人一响，研发同学摸出电脑开始救火。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/video/727423e13?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-17T14:02:05.844920+00:00",
+      "url": "https://www.bestblogs.dev/article/82ad3006c3?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-17T17:10:20.997633+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -123,26 +124,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-80c77577bd",
+      "id": "eng-b70ff45838",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "黑客论 20 个独立游戏开发开源仓库：从 MCP-Agent 到自动化 CI 全链路工具清单",
-      "verdict": "作者梳理了包含引擎、AI-Agent、3D 生成、音频合成、联机框架等 20 个高评价开源仓库，指出真正的开发路径是按技术栈挑选工具组合，而非强行整合全链路。",
+      "stack": "Python / 工程实战",
+      "title": "技术总结：从 12 秒到 6 秒，用 CRIU 再次压缩一半模型启动时间",
+      "verdict": "文章介绍了如何通过 CRIU 和 CUDA Checkpoint 技术实现模型快照恢复，将 7B 模型的冷启动时间从 12 秒压缩到 5.5 秒，解决了无请求时释放 GPU 资源又能快速恢复的矛盾。",
       "whyItMatters": [
-        "本推文精选了 20 个独立游戏开发者常用的开源 GitHub 仓库，覆盖自研引擎（Lumix、Armory、Spartan）、AI Agent 直连 Unity/Unreal/Blender（Unity MCP、Unreal Engine MCP、AICommand、BlenderGPT）、2D/3D 资产与程序化生成（Laigter、Cube 3D、LLaMA-Mesh、 Infinigen、Godot Voxel、Infinite WFC City）、音频合成与音乐生成（Bark、Bespoke Synth、Helio、Riffusion）以及 Unity/Godot 的联机方案和 CI 自动构建（Mirror、FishNet、godot-ci）。作者强调多数仓库是经过社区实战检验的「真神器」，但六大技术栈彼此独立，强行缝合只会造成「跑不起来的噩梦」——正确做法是选择「按主引擎精准抓药」的组合方案。"
+        "本文聚焦模型快照恢复技术，系统阐述了如何将 vLLM 的冷启动时间从 12 秒降至 5.5 秒。作者从「每次都从头启动」的前提出发，转向「能不能不重复初始化」的思路。文章详细介绍了 CRIU（Checkpoint/Restore In Userspace）用于保存 Linux 进程状态，以及 NVIDIA 的 CUDA Checkpoint 用于处理 GPU 状态，两者结合实现 CPU 与 GPU 的协同恢复。针对显存过大问题，作者采用 vLLM Sleep Mode，将运行基线（3.92GB）与模型权重文件（15.23GB）分离存储。同时解决了快照恢复后的网络地址、容器资源组、GPU 设备映射等问题。最终通过平台化流程实现模型缩零后快速恢复，显著降低了低频模型的资源占用和响应延迟。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：黑客论 20 个独立游戏开发开源仓库：从 MCP-Agent 到自动化 CI 全链路工具清单\n# 参考出处：https://www.bestblogs.dev/status/2133185393126510920?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者梳理了包含引擎、AI-Agent、3D 生成、音频合成、联机框架等 20 个高评价开源仓库，指出真正的开发路径是按技术栈挑选工具组合，而非强\"\n  verification_checks:\n  - \"仓库覆盖广泛且均经过社区实战打磨，是开发者挑选工具的可靠源泉 从底层引擎到音频到自动构建，每一类关键技术都有经过验证的项目支持，降低了自\"\n  - \"技术栈间相互独立，不能强行整合为「一体工作室」方案 Lumix、Armory、Spartan 与 Unity、Unreal、Godot \"\n  - \"正确的工具选型方法是“按自家主引擎精准抓药”组合 针对 Unity 开发者只需选 Unity MCP + FishNet + Laigt\"",
+      "code": "# 实战主题：技术总结：从 12 秒到 6 秒，用 CRIU 再次压缩一半模型启动时间\n# 参考出处：https://www.bestblogs.dev/article/61c227b90d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章介绍了如何通过 CRIU 和 CUDA Checkpoint 技术实现模型快照恢复，将 7B 模型的冷启动时间从 12 秒压缩到 5.5 秒\"\n  verification_checks:\n  - \"快照技术解决了模型缩零与快速恢复的矛盾 通过制作和复用模型初始化后的运行基线，避免了每次从头启动的冗余过程，实现了无请求时释放 GPU \"\n  - \"CRIU 与 CUDA Checkpoint 协同实现进程与 GPU 状态的完整恢复 CRIU 负责保存 CPU 侧的进程状态（内存映射\"\n  - \"采用 vLLM Sleep Mode 分离运行基线与模型权重降低存储成本 将已经完成初始化的运行状态（3.92GB）与模型权重文件（15\"",
       "checklist": [
-        "仓库覆盖广泛且均经过社区实战打磨，是开发者挑选工具的可靠源泉 从底层引擎到音频到自动构建，每一类关键技术都有经过验证的项目支持，降低了自行研发的准入门槛。",
-        "技术栈间相互独立，不能强行整合为「一体工作室」方案 Lumix、Armory、Spartan 与 Unity、Unreal、Godot 的架构差异大，混合使用会导致兼容性问题，需按主引擎挑选匹配工具。",
-        "正确的工具选型方法是“按自家主引擎精准抓药”组合 针对 Unity 开发者只需选 Unity MCP + FishNet + Laigter/Bark；Godot 开发者选 godot_voxel + godot-ci + Laigter 等，实现小而稳的局部优化。",
-        "看清清单后，就能回答那个实在问题：靠这批开源仓库配 MCP Agent，真能搭出全自动游戏工坊，还是在实战管线里根本缝不起来？"
+        "快照技术解决了模型缩零与快速恢复的矛盾 通过制作和复用模型初始化后的运行基线，避免了每次从头启动的冗余过程，实现了无请求时释放 GPU 资源，有请求时快速恢复的目标。",
+        "CRIU 与 CUDA Checkpoint 协同实现进程与 GPU 状态的完整恢复 CRIU 负责保存 CPU 侧的进程状态（内存映射、线程、文件描述符等），CUDA Checkpoint 处理 GPU 侧的显存和 CUDA 上下文，两者结合实现了从容器到容器的完整状态迁移。",
+        "采用 vLLM Sleep Mode 分离运行基线与模型权重降低存储成本 将已经完成初始化的运行状态（3.92GB）与模型权重文件（15.23GB）分开存储，恢复时只需加载权重即可复用初始化成果，显著降低了快照的体积和恢复时间。",
+        "针对容器化环境解决了网络地址、资源限制和 GPU 设备映射等问题 通过 CRIU 插件改写 socket 地址、将线程归入当前容器的 cgroup、映射 GPU UUID 等技术，确保恢复后的模型在新容器中能够正常运行。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2133185393126510920?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-17T14:02:05.845570+00:00",
+      "url": "https://www.bestblogs.dev/article/61c227b90d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-17T17:10:20.998250+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -192,26 +193,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-121fdd1b5b",
+      "id": "eng-5fed60d6c7",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "算法、数据与 Infra 的年终思考：可规模化的 Verifier 是 RSI 的核心",
-      "verdict": "本文从 RSI（递归自我改进）视角，系统阐述了构建可规模化 Verifier 以支撑 AI 研发系统自我迭代的核心方法，涵盖多 Session 治理、形式化状态机设计、评测纪律及 RLCD 训练等关键实践。",
+      "stack": "LLM / Agent 实战",
+      "title": "Seed for Seed 背后的 Agent 底座：字节跳动机器学习平台的 Agentic 重构实践",
+      "verdict": "文章详解了字节跳动机器学习平台通过 Agentic Transformation 将平台底座重构为 Agent Native 形态，实现研发流程的智能化自动化，涵盖事件驱动架构、AI-Friendly 平台改造、无人值守数据飞轮及团队协同交互等关键实践。",
       "whyItMatters": [
-        "本文聚焦 AI 时代下构建可规模化 Verifier 以支撑递归自我改进（RSI）研发系统的核心方法。作者通过阿福医疗健康的个性化记忆主体归属业务案例，系统阐述了六大关键实践：（1）多 Session 编队治理——基于最小权限原则划分 target、critic、limitation、eval、gate、ledger 六个职责角色，并设立主从分离、修改与评测分家两道物理隔离墙；（2）形式化状态机设计——将业务规则转化为可执行的纯函数状态机，解决自然语言规则无法覆盖 18.8 万种语义状态的问题；（3）分级评测与统计纪律——区分改模型与修尺子，建立受控重放、零调用验证漏斗及赢家诅咒防范机制；（4）RLCD 训练校验——通过物理隔离的数据合成管线、逐字校验加跨模型盲标、开训前筛选等措施防止捷径学习；（5）多卡 PPU Infra 优化——实现严格零差分的分布式训练，提升效率 15 倍；（6）路由裁判与训练真值源——将形式状态机作为标尺和标签生成器，构建可扩展的 critic 模型。"
+        "本文从机器学习平台的 Agentic Transformation 出发，阐述了字节跳动为研发团队构建「Mojo」Agent 系统的完整实践。文章首先分析了通用 Agent 在大模型研发场景中的三大局限——强领域上下文、长周期异步执行和高可信门槛——并提出从底层重构平台底座的方向。随后详细介绍了四大核心实践：（1）范式重构——平台从 Human-Centric 转向 Agent-Native，改变了核心使用者、上下文形态和运行机制；（2）事件驱动——构建资源操作感知链路和事件驱动 Agent 架构，实现长程任务的主动感知与异步闭环；（3）AI-Friendly 平台改造——采用统一 CLI + 领域 Skills 模式，搭建源仓驱动的自动同步闭环，解决工具腐化问题；（4）无人值守飞轮——构建「线上真实挖掘→离线快照冻结→自动造题→评测与训练双轮反哺」的完整数据飞轮，为 Agent 提供可复现、可验证的仿真环境。最后，文章重塑了交互界面，引入 Dynamic UI 与 Mojo App，实现从个人对话到团队协同的演进，并展示了 Mojo 在实际研发链路中的生产成效。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：算法、数据与 Infra 的年终思考：可规模化的 Verifier 是 RSI 的核心\n# 参考出处：https://www.bestblogs.dev/article/404fcb07f0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文从 RSI（递归自我改进）视角，系统阐述了构建可规模化 Verifier 以支撑 AI 研发系统自我迭代的核心方法，涵盖多 Session \"\n  verification_checks:\n  - \"构建六维职责模型实现多 Session 治理 将 RSI 循环拆解为 target、critic、limitation、eval、gat\"\n  - \"设计纯函数形式化状态机解决规则表征瓶颈 将记忆主体归属的业务规则转化为可执行的状态机，枚举 18.8 万种语义状态组合，通过最小充分统计\"\n  - \"建立分级评测与统计纪律防范评测偏差 通过受控重放、零调用验证漏斗、赢家诅咒防范等机制区分改模型与修尺子，建立配对 Bootstrap 抽\"",
+      "code": "# 实战主题：Seed for Seed 背后的 Agent 底座：字节跳动机器学习平台的 Agentic 重构实践\n# 参考出处：https://www.bestblogs.dev/article/a97d52c592?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章详解了字节跳动机器学习平台通过 Agentic Transformation 将平台底座重构为 Agent Native 形态，实现研发流程\"\n  verification_checks:\n  - \"Agentic Transformation 重构平台底座 文章阐明了机器学习平台从'人主导'向'Agent 主导'的范式转变，核心在于\"\n  - \"事件驱动的长程 Agent Loop 架构 通过构建资源操作感知链路和事件触发器机制，Agent 能主动感知平台状态变化，实现对十余小时\"\n  - \"统一 CLI + 领域 Skills 解决工具腐化 采用 Unix 风格的 CLI 接口收敛数百个平台能力，结合覆盖训练、评测、数据等核\"",
       "checklist": [
-        "构建六维职责模型实现多 Session 治理 将 RSI 循环拆解为 target、critic、limitation、eval、gate、ledger 六个正交职责角色，分别负责改动方案、诊断异常、控制算力、运行评测、裁定合入、记录经验，避免权限混合导致的并发失控。",
-        "设计纯函数形式化状态机解决规则表征瓶颈 将记忆主体归属的业务规则转化为可执行的状态机，枚举 18.8 万种语义状态组合，通过最小充分统计量原则将当轮输出 y_t 与系统状态 s_t 分离，确保在复杂冲突场景下能高精度识别、保留、消解冲突。",
-        "建立分级评测与统计纪律防范评测偏差 通过受控重放、零调用验证漏斗、赢家诅咒防范等机制区分改模型与修尺子，建立配对 Bootstrap 抽样和非对称风险红线，确保性能提升真实反映模型改进而非测量差异。",
-        "实施物理隔离的数据合成与 RLCD 训练管线 将数据生成、标签打标、文本编写、验证、组装五步物理隔离，采用可接受集合 A 粗化监督、跨模型盲标、开训前筛选等措施，防止合成数据导致捷径学习，提升训练样本质量。"
+        "Agentic Transformation 重构平台底座 文章阐明了机器学习平台从'人主导'向'Agent 主导'的范式转变，核心在于将平台所有交互、日志与接口重新设计为 Agent Native 形态，让智能体深度融入研发闭环。",
+        "事件驱动的长程 Agent Loop 架构 通过构建资源操作感知链路和事件触发器机制，Agent 能主动感知平台状态变化，实现对十余小时分布式训练任务的持续监听与异步跟进，避免传统轮询模式的上下文膨胀和提前退出问题。",
+        "统一 CLI + 领域 Skills 解决工具腐化 采用 Unix 风格的 CLI 接口收敛数百个平台能力，结合覆盖训练、评测、数据等核心业务域的 Skills.md 文档，实现工具与技能的自动化同步更新，防止旧内容残留导致 Agent 失效。",
+        "无人值守数据飞轮构建可复现仿真环境 构建从线上真实会话挖掘、离线快照冻结、自动构题到评测与训练双轮反哺的完整闭环，为 Agent 提供可重置、可验证的机器学习平台仿真环境，支撑递归自我改进（RSI）研究。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/404fcb07f0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-17T14:02:05.846658+00:00",
+      "url": "https://www.bestblogs.dev/article/a97d52c592?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-17T17:10:20.998989+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -261,26 +262,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-23cd86615f",
+      "id": "eng-1d304ffe02",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "BluePixel：面向原生 4K 的智能图像编辑系统",
-      "verdict": "BluePixel 是 vivo 联合上海交大、南京大学研发的原生 4K 智能图像编辑系统，通过渐进式 VAE 适配、持续学习、强化学习和 SATP 蒸馏，实现单卡 8.7 秒完成 4K 编辑，在 VINS-4KEval++上综合排名第二，具备高效训练、专业编辑能力和 Agent 闭环验证。",
+      "stack": "LLM / Agent 实战",
+      "title": "对于 personal agent 的一些思考... 我是 Shirley，一名来自 WorkBuddy 的产品经理，我从上海搬到深圳的第一天，我的 AI 个人助理...",
+      "verdict": "文章从作者实际使用 AI personal agent 的经历出发，探讨了其主体性、上下文记忆、主动性、情感化表达和分寸感等关键特性，以及实现这些特性的具体场景和方法。",
       "whyItMatters": [
-        "BluePixel 是一套面向原生 4K 图像编辑的智能 Agent 系统，旨在解决训练成本高、编辑精度难保证、复杂需求难以通过单一模型完成的挑战。该系统通过渐进式 VAE 适配将 1K 预训练模型升级至原生 4K，显著降低训练成本；采用持续学习融合多领域专业编辑能力，利用强化学习优化视觉美感与编辑保真度；通过 SATP 蒸馏方法将 50 步去噪压缩至 4 步，单张昆仑芯 P800 XPU 仅需 8.7 秒完成原生 4K 编辑。系统构建了统一的质量评价体系，包括基于 Qwen3-VL 的图像质量筛选和 BluePixReward 多维度编辑质量评价模型。实验在 ImgEdit-Bench、VINS-4KEval、VINS-4KEval++和 CIE-Bench 等基准上开展，BluePixel 在 VINS-4KEval++上综合评分 8.62、编辑成功率 63.2%，位列七个模型第二，仅次于 GPT Image 2。"
+        "本文作者 Shirley 来自 WorkBuddy 团队，通过搬家到深圳首日 AI 助理成功申请青年人才住房补贴、主动提醒练倒立安全等实际场景，分享了 AI personal agent 的核心价值——「Extra Mile」主动多做一步。文章归纳了合格 PA 的三个要素：主体性（固定性格语气）、上下文（完整记忆系统）、云电脑（7×24 小时桌面虚拟机）。真正拉开差距的三点是：主动性（先于用户意识发现需求）、情感化（理解高于能力，前 30%把握核心）、分寸感（读懂言外之意，保护隐私）。实现主动性的四个场景包括定时任务、日程触发、事件触发、任务触发。还提出「渐进式披露」概念和「点子」功能，认为 PA 的护城河在于 context，未来方向是从被动问答转向主动服务，帮助用户摆脱信息过载。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：BluePixel：面向原生 4K 的智能图像编辑系统\n# 参考出处：https://www.bestblogs.dev/article/2d93a4e254?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"BluePixel 是 vivo 联合上海交大、南京大学研发的原生 4K 智能图像编辑系统，通过渐进式 VAE 适配、持续学习、强化学习和 SA\"\n  verification_checks:\n  - \"渐进式 VAE 适配降低 4K 训练成本 通过将 VAE 下采样倍率从 8 提升至 64，配合 8→32→64 的渐进式适配策略，使 4\"\n  - \"ACE-MOPD 持续学习提升专业编辑能力 采用梯度正交的 ACE-LoRA 与多教师在线策略蒸馏（MOPD），将专业技能组织为多个任务\"\n  - \"SATP 蒸馏实现少步数高效推理 提出源图像锚定的目标投影（SATP）蒸馏方法，将 50 步去噪压缩至 4 步，通过比较教师模型预测结果\"",
+      "code": "# 实战主题：对于 personal agent 的一些思考... 我是 Shirley，一名来自 WorkBuddy 的产品经理，我从上海搬到深圳的第一天，我的 AI 个人助理...\n# 参考出处：https://www.bestblogs.dev/article/3c729a32f6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章从作者实际使用 AI personal agent 的经历出发，探讨了其主体性、上下文记忆、主动性、情感化表达和分寸感等关键特性，以及实现这\"\n  verification_checks:\n  - \"AI personal agent 的核心价值是「Extra Mile」——主动多做一步 作者通过实际案例展示了 AI 助理在搬家补贴申\"\n  - \"合格 PA 需要具备主体性、上下文记忆和云电脑三个要素 主体性指 agent 有固定性格语气；上下文指完整记忆系统如聪明秘书；云电脑指 \"\n  - \"实现 PA 的关键在于主动性、情感化表达和分寸感 主动性指先于用户意识发现需求；情感化指优先考虑可理解性而非纯能力；分寸感指在达成目标时\"",
       "checklist": [
-        "渐进式 VAE 适配降低 4K 训练成本 通过将 VAE 下采样倍率从 8 提升至 64，配合 8→32→64 的渐进式适配策略，使 4096×4096 图像的 Token 数量减少至 1/16，仅需约 20 万训练样本和 32 张昆仑芯 P800 XPU 约 4 天即可完成从 1K 预训练模型到原生 4K 编辑模型的初始化。",
-        "ACE-MOPD 持续学习提升专业编辑能力 采用梯度正交的 ACE-LoRA 与多教师在线策略蒸馏（MOPD），将专业技能组织为多个任务组进行学习，实现 14 类专业编辑任务的持续积累，平均提升 2.63 分，涵盖人像美化、物理感知、实体操作和认知推理等方向。",
-        "SATP 蒸馏实现少步数高效推理 提出源图像锚定的目标投影（SATP）蒸馏方法，将 50 步去噪压缩至 4 步，通过比较教师模型预测结果与原始图像潜在表示，构建编辑掩码，在编辑区域保留教师预测，在非编辑区域保持原图，显著提升推理效率。",
-        "BluePixel Agent 实现闭环质量验证 构建智能编辑系统，通过意图理解、任务分解、专业工具调用和奖励模型评估，实现复杂编辑任务的自主执行。每次编辑后调用 BluePixReward 进行多维度质量评价（指令遵循、非编辑区域一致性、视觉质量），根据反馈自动重试优化，形成编辑-评估-修正的闭环机制。"
+        "AI personal agent 的核心价值是「Extra Mile」——主动多做一步 作者通过实际案例展示了 AI 助理在搬家补贴申请、健身安全提醒等场景中超出用户预期的服务，体现了主动发现并满足隐性需求的能力。",
+        "合格 PA 需要具备主体性、上下文记忆和云电脑三个要素 主体性指 agent 有固定性格语气；上下文指完整记忆系统如聪明秘书；云电脑指 7×24 小时桌面虚拟机，便于介入敏感操作。",
+        "实现 PA 的关键在于主动性、情感化表达和分寸感 主动性指先于用户意识发现需求；情感化指优先考虑可理解性而非纯能力；分寸感指在达成目标时保护用户隐私。",
+        "通过四种触发场景实现主动性：定时任务、日程触发、事件触发、任务触发 这些场景让 agent 能够在合适时机主动提供信息或服务，提升用户体验和效率。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/2d93a4e254?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-17T14:02:05.847546+00:00",
+      "url": "https://www.bestblogs.dev/article/3c729a32f6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-17T17:10:20.999514+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -307,26 +308,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-403ab79e65",
+      "id": "eng-2f99c4cf96",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "uni-app 2.x 接入微信 AI 能力尝鲜",
-      "verdict": "本文基于 uni-app 2.x + Vue 2 技术栈，详细梳理了微信小程序 AI Agent 的接入流程，重点解决了独立分包配置、Webpack 编译注入及 Handoff 参数接收等技术难点。",
+      "stack": "Web 前端 / 浏览器工程",
+      "title": "Vercel 为 Agent 重做 UI 基础设施：React、Vue、Svelte 共用一套行为",
+      "verdict": "Vercel 发布开源 UI SDK，构建跨框架可复用行为库，支持 React、Vue、Svelte 等框架，同时为智能体提供原生交互能力，实现 Agent 与 UI 组件的直接协作。",
       "whyItMatters": [
-        "本文由 vivo 互联网前端团队分享，针对 uni-app 2.x 框架下接入微信 AI Agent 能力进行了深度实践总结。文章详细介绍了从环境配置、Skill 独立分包开发、mcp.json 接口定义到 Handoff 参数接收的全链路方案。针对 uni-app 编译机制与微信 AI 要求的冲突，作者提出了通过自定义 Webpack 插件在编译后注入独立分包配置的解决方案，并重点探讨了页面复用场景下 Handoff 参数的可靠接收策略（通过 globalData 暂存），为开发者提供了可落地的代码参考与踩坑指南。"
+        "文章介绍 Vercel 推出的 UI SDK，这是一个开源 TypeScript 库，将键盘导航、焦点管理、弹出界面、拖放等交互行为抽象为可复用的 Primitive。开发者可通过 definePrimitive 组合这些行为，框架适配器再通过 createParts 在 React、Vue、Svelte、Solid 或 Web Components 中渲染。UI SDK 提供超过 50 种行为和 50+ 无样式组件，支持 createAgent 暴露 snapshot、act、query 工具，使智能体无需截图即可读取组件状态并通过 API 调用操作。该方案定位更底层，专注跨框架共享行为，并原生支持 Agent 交互。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：uni-app 2.x 接入微信 AI 能力尝鲜\n# 参考出处：https://www.bestblogs.dev/article/f9e1b8fa98?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文基于 uni-app 2.x + Vue 2 技术栈，详细梳理了微信小程序 AI Agent 的接入流程，重点解决了独立分包配置、Webpa\"\n  verification_checks:\n  - \"解决 uni-app 独立分包配置冲突 uni-app 默认编译逻辑会过滤空 pages 的分包配置。作者通过自定义 Webpack 插\"\n  - \"构建 AI 接口与页面接力链路 通过 mcp.json 定义 API 接口，利用 handoff 函数实现 AI 意图识别后的页面跳转，\"\n  - \"应对页面复用与生命周期时序问题 针对 TabBar 页复用导致 onLoad 不触发、以及 Handoff 回调与页面生命周期时序不确定\"",
+      "code": "# 实战主题：Vercel 为 Agent 重做 UI 基础设施：React、Vue、Svelte 共用一套行为\n# 参考出处：https://www.bestblogs.dev/article/07d1420600?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Vercel 发布开源 UI SDK，构建跨框架可复用行为库，支持 React、Vue、Svelte 等框架，同时为智能体提供原生交互能力，实现\"\n  verification_checks:\n  - \"UI SDK 将交互行为抽象为可复用的 Primitive，支持跨框架共享 通过 @ui-sdk/core 提供 50 多种行为（如 c\"\n  - \"为智能体提供原生桥接能力，实现无截图的 UI 交互 通过 createAgent 暴露 snapshot、act 和 query 工具，\"\n  - \"提供超过 50 个无样式组件的初始组件库，行为与框架解耦 组件库包括 Color Picker、Token Input、Command、\"",
       "checklist": [
-        "解决 uni-app 独立分包配置冲突 uni-app 默认编译逻辑会过滤空 pages 的分包配置。作者通过自定义 Webpack 插件，在编译产物生成后手动注入独立分包配置，确保了 Skill 模块的独立运行。",
-        "构建 AI 接口与页面接力链路 通过 mcp.json 定义 API 接口，利用 handoff 函数实现 AI 意图识别后的页面跳转，并采用 payload 作为主通道传递结构化参数，query 作为冗余备份。",
-        "应对页面复用与生命周期时序问题 针对 TabBar 页复用导致 onLoad 不触发、以及 Handoff 回调与页面生命周期时序不确定的问题，采用 globalData 暂存参数的方案，确保数据在页面渲染后能被正确读取。",
-        "优化 AI 召回率与交互体验 通过在 mcp.json 中枚举真实触发场景、明确接口边界（不返回列表数据），以及利用原子组件与半屏小程序等能力，提升了 AI 对话的交互质量。"
+        "UI SDK 将交互行为抽象为可复用的 Primitive，支持跨框架共享 通过 @ui-sdk/core 提供 50 多种行为（如 createPopup、createSelection、createTypeahead 等），开发者可在 definePrimitive 中组合状态、API 和 Slot，框架适配器通过 createParts 实现统一渲染，支持 React、Vue、Svelte、Solid 和 Web Components。",
+        "为智能体提供原生桥接能力，实现无截图的 UI 交互 通过 createAgent 暴露 snapshot、act 和 query 工具，智能体可直接读取组件状态并调用 API 操作，变更回调可识别 details.source === 'agent'，应用可通过 cancel 拒绝修改，提升 Agent 与 UI 的协作安全性。",
+        "提供超过 50 个无样式组件的初始组件库，行为与框架解耦 组件库包括 Color Picker、Token Input、Command、Calendar、Tree 等，所有组件使用相同的 Part 名称，在五种适配器中保持一致，解耦行为与视觉样式，便于跨框架复用和定制。",
+        "通过 npm skills add 安装方式引导智能体读取文档 安装 ui-sdk Skill 后，智能体可读取软件包内附带的 Markdown 文档，实现自动化理解和使用 UI SDK 功能，降低 Agent 集成成本。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/f9e1b8fa98?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-17T14:02:05.848177+00:00",
+      "url": "https://www.bestblogs.dev/article/07d1420600?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-17T17:10:21.000208+00:00",
       "kindLabel": "核心原理"
     },
     {
