@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T20:13:46.381660+00:00",
-  "totalCount": 24,
+  "generatedAt": "2026-12-17T02:59:33.326056+00:00",
+  "totalCount": 22,
   "kindCounts": {
     "pitfall": 3,
-    "template": 5,
+    "template": 4,
     "principle": 8,
-    "recipe": 8
+    "recipe": 7
   },
   "items": [
     {
@@ -55,26 +55,27 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "gn-eng-12208592ab",
-      "kind": "recipe",
-      "stack": "TinyGo / 嵌入式固件",
-      "title": "TinyGo v0.45.0：用 Go 语言开发单片机固件，省去 C/C++ 的繁琐内存管理与底层文档",
-      "verdict": "TinyGo 0.45.0 大幅提升嵌入式 Go 开发体验，新增完整 reflect、逃逸分析优化、ESP32-P4 等硬件支持，让开发者能用标准 Go 的并发能力写固件。",
+      "id": "eng-80c77577bd",
+      "kind": "principle",
+      "stack": "LLM / Agent 实战",
+      "title": "黑客论 20 个独立游戏开发开源仓库：从 MCP-Agent 到自动化 CI 全链路工具清单",
+      "verdict": "作者梳理了包含引擎、AI-Agent、3D 生成、音频合成、联机框架等 20 个高评价开源仓库，指出真正的开发路径是按技术栈挑选工具组合，而非强行整合全链路。",
       "whyItMatters": [
-        "TinyGo 0.45.0 一次性合并 560+ 提交，显著提升了嵌入式 Go 开发体验。编译器完成 reflect 反射全链路补齐，支持运行时动态构建类型和函数；逃逸分析收紧，更多变量走栈分配；运行时新增 Pinner 与二叉最小堆定时器，原生堆从 1MB 按需智能扩容；Linux 用 posix_spawn 优化进程启动；LLVM 工具链升至 20-23 版。硬件层面首次支持 ESP32-P4，满频 360MHz，完整外设打通；原生 ESP32、S3、RP2350 多核调度与外部 PSRAM；新增 watchdog 与触摸驱动，修复多项 I2C Bug。",
-        "终于支持 StructOf、FuncOf、MapOf 动态构建类型，配合 MakeFunc 与 channel 操作，使许多之前只能用 C 语言的 Go 库得以在嵌入式环境中运行。"
+        "本推文精选了 20 个独立游戏开发者常用的开源 GitHub 仓库，覆盖自研引擎（Lumix、Armory、Spartan）、AI Agent 直连 Unity/Unreal/Blender（Unity MCP、Unreal Engine MCP、AICommand、BlenderGPT）、2D/3D 资产与程序化生成（Laigter、Cube 3D、LLaMA-Mesh、 Infinigen、Godot Voxel、Infinite WFC City）、音频合成与音乐生成（Bark、Bespoke Synth、Helio、Riffusion）以及 Unity/Godot 的联机方案和 CI 自动构建（Mirror、FishNet、godot-ci）。作者强调多数仓库是经过社区实战检验的「真神器」，但六大技术栈彼此独立，强行缝合只会造成「跑不起来的噩梦」——正确做法是选择「按主引擎精准抓药」的组合方案。"
       ],
-      "codeTitle": "TinyGo 单片机非阻塞 GPIO 闪烁与串口输出最小固件",
-      "codeLang": "go",
-      "code": "package main\n\nimport (\n    \"machine\"\n    \"time\"\n)\n\nfunc main() {\n    led := machine.LED\n    led.Configure(machine.PinConfig{Mode: machine.PinOutput})\n    for {\n        led.High()\n        time.Sleep(250 * time.Millisecond)\n        led.Low()\n        time.Sleep(250 * time.Millisecond)\n    }\n}\n// 编译并烧录至开发板：tinygo flash -target=pico main.go",
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：黑客论 20 个独立游戏开发开源仓库：从 MCP-Agent 到自动化 CI 全链路工具清单\n# 参考出处：https://www.bestblogs.dev/status/2133185393126510920?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者梳理了包含引擎、AI-Agent、3D 生成、音频合成、联机框架等 20 个高评价开源仓库，指出真正的开发路径是按技术栈挑选工具组合，而非强\"\n  verification_checks:\n  - \"仓库覆盖广泛且均经过社区实战打磨，是开发者挑选工具的可靠源泉 从底层引擎到音频到自动构建，每一类关键技术都有经过验证的项目支持，降低了自\"\n  - \"技术栈间相互独立，不能强行整合为「一体工作室」方案 Lumix、Armory、Spartan 与 Unity、Unreal、Godot \"\n  - \"正确的工具选型方法是“按自家主引擎精准抓药”组合 针对 Unity 开发者只需选 Unity MCP + FishNet + Laigt\"",
       "checklist": [
-        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
-        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
+        "仓库覆盖广泛且均经过社区实战打磨，是开发者挑选工具的可靠源泉 从底层引擎到音频到自动构建，每一类关键技术都有经过验证的项目支持，降低了自行研发的准入门槛。",
+        "技术栈间相互独立，不能强行整合为「一体工作室」方案 Lumix、Armory、Spartan 与 Unity、Unreal、Godot 的架构差异大，混合使用会导致兼容性问题，需按主引擎挑选匹配工具。",
+        "正确的工具选型方法是“按自家主引擎精准抓药”组合 针对 Unity 开发者只需选 Unity MCP + FishNet + Laigter/Bark；Godot 开发者选 godot_voxel + godot-ci + Laigter 等，实现小而稳的局部优化。",
+        "看清清单后，就能回答那个实在问题：靠这批开源仓库配 MCP Agent，真能搭出全自动游戏工坊，还是在实战管线里根本缝不起来？"
       ],
-      "source": "TinyGo (@TinyGolang) · 实战提炼",
-      "url": "https://www.bestblogs.dev/status/2128087532340466042",
-      "updatedAt": "2026-12-02T15:40:44.911640+00:00",
-      "kindLabel": "实战配方"
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/status/2133185393126510920?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-17T02:59:34.035627+00:00",
+      "kindLabel": "核心原理"
     },
     {
       "id": "mcp-stdio-stdout-pollution-pitfall",
@@ -123,26 +124,27 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "gn-eng-f7cfdfd7bc",
-      "kind": "template",
-      "stack": "AI Code Review / CI 门禁",
-      "title": "alibaba/open-code-review：阿里大规模实战验证的混合架构代码审查工具",
-      "verdict": "Go 语言开发，本周飙升 +1,761 Stars。采用“确定性静态分析管线 + LLM 智能体”混合架构，支持行级精准批注，内置空指针、线程安全、XSS 与 SQL 注入等多语言规则集，兼容 OpenAI 与 Anthropic 接口。",
+      "id": "eng-24d0bb9072",
+      "kind": "principle",
+      "stack": "LLM / Agent 实战",
+      "title": "AI Agent 上下文越聊越长？我给 Agent 腾出了 4 万 Token｜得物技术",
+      "verdict": "本文介绍了 Live Compact，一种基于 Node.js 的本地代理层压缩引擎，通过四段式机制（分段护头、指纹账本、零幻觉摘要、备份回召）实现 AI Agent 上下文压缩，实测在 6 轮大文件审计中将输入 Token 减少 30.7%，末轮窗口压降 43.8%，且保持跨轮记忆准确率 100%。",
       "whyItMatters": [
-        "英语 | 简体中文 | 日本语 | 한국어 | Русский | 俄罗斯土耳其 |法语 |越南",
-        "Open Code Review 是一款基于 AI 的代码审查 CLI 工具。它最初是阿里巴巴集团内部官方的人工智能代码审查助手，两年来已服务了数万名开发者，发现了数百万条代码缺陷。经过大规模彻底验证后，我们将其孵化为社区的开源项目。只需配置模型端点即可开始。"
+        "在 AI 写代码场景中，传统 /compact 方式会导致前缀缓存清零、摘要幻觉和客户端兼容性差等问题。Live Compact 通过本地代理层在请求发出前进行「边做边压」，将线性对话分三段：冻结前缀、压缩中间、热区保留。采用内容指纹账本实现跨轮逐字节重放，零额外模型调用生成摘录卡，确保零幻觉；同时保留原文备份并提供 MCP 工具实现「反悔」召回。A/B 实测显示，在 6 轮约 3.5 万 Token 的代码审计任务中，压缩后输入 Token 降至 1，536，KV 前缀缓存命中率达 99.3%，响应提速近 30%。"
       ],
-      "codeTitle": "PR 自动化代码审查过滤规则配置（聚焦高危缺陷，屏蔽格式噪音）",
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "code_review_policy:\n  ignore_paths:\n    - \"**/*.lock\"\n    - \"**/dist/**\"\n    - \"**/*.min.js\"\n  severity_gate: \"high\"\n  focus_dimensions:\n    - \"SQL 注入、命令拼接与越权访问漏洞\"\n    - \"未设超时的外部网络调用与并发竞态\"\n    - \"循环内 N+1 查询与大对象内存驻留\"\n  suppress_style_nitpicks: true  # 缩进与命名交给 Linter，禁止 AI 刷屏低价值评论",
+      "code": "# 实战主题：AI Agent 上下文越聊越长？我给 Agent 腾出了 4 万 Token｜得物技术\n# 参考出处：https://www.bestblogs.dev/article/12c1cfed1c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文介绍了 Live Compact，一种基于 Node.js 的本地代理层压缩引擎，通过四段式机制（分段护头、指纹账本、零幻觉摘要、备份回召）\"\n  verification_checks:\n  - \"Live Compact 通过本地代理层实现「边做边压」的上下文压缩机制 在请求发出前对旧工具输出进行压缩，冻结前缀保留核心需求，热区保\"\n  - \"内容指纹账本确保跨轮逐字节重放，维持 KV 前缀缓存命中 记录被压缩段落的哈希指纹，下一轮核对后原样重放，若客户端回滚或分叉则自动失效重\"\n  - \"零额外模型调用的确定性摘要消除摘要幻觉风险 卡片仅保留用户需求、工具调用时间线、成功输出关键行和助手回复中的文件路径/核心符号/强约束句\"",
       "checklist": [
-        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
-        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
+        "Live Compact 通过本地代理层实现「边做边压」的上下文压缩机制 在请求发出前对旧工具输出进行压缩，冻结前缀保留核心需求，热区保留最近 3 轮输出，仅压缩中间「凉下来」的旧内容，避免前缀缓存清零。",
+        "内容指纹账本确保跨轮逐字节重放，维持 KV 前缀缓存命中 记录被压缩段落的哈希指纹，下一轮核对后原样重放，若客户端回滚或分叉则自动失效重建，防止旧卡片错贴到新分支。",
+        "零额外模型调用的确定性摘要消除摘要幻觉风险 卡片仅保留用户需求、工具调用时间线、成功输出关键行和助手回复中的文件路径/核心符号/强约束句，对报错信息必须完整保留，若堆栈过长则放弃压缩。",
+        "实测数据验证压缩效果与记忆保持 6 轮大文件审计中将 35，163 Token 压缩至 1，536（比率 22.9:1），第 5、6 轮缓存命中率分别达 90.3% 与 99.3%，6 道跨轮回忆题全对，响应提速近 30%。"
       ],
-      "source": "GitHub · Alibaba · 实战提炼",
-      "url": "https://github.com/alibaba/open-code-review",
-      "updatedAt": "2026-12-02T12:40:30.713230+00:00",
-      "kindLabel": "工程规则模板"
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/article/12c1cfed1c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-17T02:59:34.036752+00:00",
+      "kindLabel": "核心原理"
     },
     {
       "id": "llm-prompt-caching-prefix-order",
@@ -191,26 +193,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-80c77577bd",
+      "id": "eng-8e2f894473",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "黑客论 20 个独立游戏开发开源仓库：从 MCP-Agent 到自动化 CI 全链路工具清单",
-      "verdict": "作者梳理了包含引擎、AI-Agent、3D 生成、音频合成、联机框架等 20 个高评价开源仓库，指出真正的开发路径是按技术栈挑选工具组合，而非强行整合全链路。",
+      "stack": "Python / 工程实战",
+      "title": "System One 决策模型拆解——从“能选对”到“概率敢用”",
+      "verdict": "本文拆解了 System One 决策模型的核心设计，包括多智能体 RSI 自进化实践、Kev、JevAny、JEV-27B-VL 三个代表项目的技术细节，以及将多模态内容判定任务迁移到 System One 的实践案例。",
       "whyItMatters": [
-        "本推文精选了 20 个独立游戏开发者常用的开源 GitHub 仓库，覆盖自研引擎（Lumix、Armory、Spartan）、AI Agent 直连 Unity/Unreal/Blender（Unity MCP、Unreal Engine MCP、AICommand、BlenderGPT）、2D/3D 资产与程序化生成（Laigter、Cube 3D、LLaMA-Mesh、 Infinigen、Godot Voxel、Infinite WFC City）、音频合成与音乐生成（Bark、Bespoke Synth、Helio、Riffusion）以及 Unity/Godot 的联机方案和 CI 自动构建（Mirror、FishNet、godot-ci）。作者强调多数仓库是经过社区实战检验的「真神器」，但六大技术栈彼此独立，强行缝合只会造成「跑不起来的噩梦」——正确做法是选择「按主引擎精准抓药」的组合方案。"
+        "本文系统性地拆解了 System One 决策模型的设计范式，核心在于通过一次前向推理直接输出候选项的概率分布，解决了生成式大模型置信度不可靠的问题。文章首先分析了问题背景：许多决策步骤只需从明确候选中选择一个，传统生成式方法代价高且置信度失真。随后通过对 Kev 1.0、JevAny v0.3.0、JEV-27B-VL 三个代表项目的源码、配置和结果进行对比，提炼出决定成本、部署和校准的三个关键旋钮：① 多题隔离、② 读出头、③ 监督分布。文章进一步探讨了训练细节、数据增强、损失函数、温度标定等关键技术，指出软标签训练和分布蒸馏是获得可靠概率的关键。最后，通过将线上多模态内容判定任务迁移到 System One 的实践案例，验证了 System One 在提升决策效率和准确率方面的有效性。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：黑客论 20 个独立游戏开发开源仓库：从 MCP-Agent 到自动化 CI 全链路工具清单\n# 参考出处：https://www.bestblogs.dev/status/2133185393126510920?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者梳理了包含引擎、AI-Agent、3D 生成、音频合成、联机框架等 20 个高评价开源仓库，指出真正的开发路径是按技术栈挑选工具组合，而非强\"\n  verification_checks:\n  - \"仓库覆盖广泛且均经过社区实战打磨，是开发者挑选工具的可靠源泉 从底层引擎到音频到自动构建，每一类关键技术都有经过验证的项目支持，降低了自\"\n  - \"技术栈间相互独立，不能强行整合为「一体工作室」方案 Lumix、Armory、Spartan 与 Unity、Unreal、Godot \"\n  - \"正确的工具选型方法是“按自家主引擎精准抓药”组合 针对 Unity 开发者只需选 Unity MCP + FishNet + Laigt\"",
+      "code": "# 实战主题：System One 决策模型拆解——从“能选对”到“概率敢用”\n# 参考出处：https://www.bestblogs.dev/article/6ba1cbfea2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文拆解了 System One 决策模型的核心设计，包括多智能体 RSI 自进化实践、Kev、JevAny、JEV-27B-VL 三个代表项目\"\n  verification_checks:\n  - \"System One 通过一次前向推理直接输出候选项概率，解决了生成式模型置信度不可靠的问题 传统生成式大模型每一步都要生成 token\"\n  - \"通过对比 Kev、JevAny、JEV-27B-VL 三个项目，提炼出决定成本、部署和校准的三个关键旋钮 旋钮① 多题隔离决定成本：Qw\"\n  - \"软标签训练和分布蒸馏是获得可靠概率的关键，事后调温度无法根本解决置信度问题 Kev 小模型用硬标签训练需将温度调到 2.2-2.4 才能\"",
       "checklist": [
-        "仓库覆盖广泛且均经过社区实战打磨，是开发者挑选工具的可靠源泉 从底层引擎到音频到自动构建，每一类关键技术都有经过验证的项目支持，降低了自行研发的准入门槛。",
-        "技术栈间相互独立，不能强行整合为「一体工作室」方案 Lumix、Armory、Spartan 与 Unity、Unreal、Godot 的架构差异大，混合使用会导致兼容性问题，需按主引擎挑选匹配工具。",
-        "正确的工具选型方法是“按自家主引擎精准抓药”组合 针对 Unity 开发者只需选 Unity MCP + FishNet + Laigter/Bark；Godot 开发者选 godot_voxel + godot-ci + Laigter 等，实现小而稳的局部优化。",
-        "看清清单后，就能回答那个实在问题：靠这批开源仓库配 MCP Agent，真能搭出全自动游戏工坊，还是在实战管线里根本缝不起来？"
+        "System One 通过一次前向推理直接输出候选项概率，解决了生成式模型置信度不可靠的问题 传统生成式大模型每一步都要生成 token，且自报的置信度与实际正确率不匹配。System One 采用只做一次 prefill，直接读出候选上的概率分布，用该概率决定自动执行、交给更强模型或转人工，显著提升了决策效率和可靠性。",
+        "通过对比 Kev、JevAny、JEV-27B-VL 三个项目，提炼出决定成本、部署和校准的三个关键旋钮 旋钮① 多题隔离决定成本：Qwen3.5/3.8 的 DeltaNet 层无法打包多题，只能逐题计算。旋钮② 读出头决定部署：pointer head 和 verbalizer 两种做法精度相当，但部署形态不同。旋钮③ 监督分布决定校准：硬标签训练需要调高温度，软标签蒸馏则温度接近 1.0，直接设阈值更可靠。",
+        "软标签训练和分布蒸馏是获得可靠概率的关键，事后调温度无法根本解决置信度问题 Kev 小模型用硬标签训练需将温度调到 2.2-2.4 才能避免过度自信；JEV 蒸馏 teacher 的分布，温度在 1.00-1.02 之间，校准效果显著。结论是：要可用的概率，必须从训练目标下手（软标签、分布蒸馏），事后调温度无法实现。",
+        "纯文本训练的决策能力可以零样本迁移到图像，前提是骨干经过原生多模态预训练 JEV-27B-VL 的决策 LoRA 是在纯文本的 Qwen3.5ForCausalLM 上训练的，装到原生多模态 Qwen3.8-27B-VL 权重上，图像决策零样本有效。在社区榜单中排名第一，13，695 条样本准确率 77.8%，ECE 0.019。这表明决策头学到的'读表征、在候选里排序'与模态无关。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2133185393126510920?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-16T20:13:47.294742+00:00",
+      "url": "https://www.bestblogs.dev/article/6ba1cbfea2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-17T02:59:34.038400+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -260,26 +262,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-8c7ecae101",
+      "id": "eng-3a9986ec51",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化",
-      "verdict": "美团针对搜推场景 SLM 推理设计了基于静态 DAG 的有界生成负载引擎，通过 AOTInductor 编译、Packed Prefill、请求内 K/V 共享及选择性 FP8 等优化，在 20ms 延迟约束下实现较 SGLang 10 倍吞吐提升。",
+      "title": "小红书 dots 后训练团队 5 篇论文入选 NeurIPS 2026",
+      "verdict": "小红书 dots 后训练团队与合作伙伴的五篇论文入选 NeurIPS 2026，聚焦可规模化监督信号构建与大模型后训练的稳定、高效方法，涵盖推理强化学习、监督保真度、离策略优化、视觉自蒸馏和离线深度搜索训练等关键技术。",
       "whyItMatters": [
-        "本文介绍了美团针对搜索和推荐场景中小语言模型（SLM）推理的专用系统设计。这类负载具有控制流固定、状态容量可预估、解码次数有上界等特征，通用推理引擎难以在 20ms 级端到端延迟下获得高吞吐。作者提出以静态有向无环图（DAG）组织完整业务请求，离线使用 PyTorch AOTInductor 编译模型节点，在线由 C++ DAG Runtime 调度执行。核心优化包括 Packed Prefill 减少无效填充计算、请求内共享前缀 K/V 布局降低 Beam Search 状态开销、固定 Beam Search 状态转移下沉为张量程序、选择性 FP8 矩阵计算，以及基于字节 Trie 的 CPU 文本处理和预分配连续缓冲区。性能评估显示，Prefill-Only 负载下有效 MFU 达到 67%，约为 SGLang 的 10 倍；短 Prompt Beam Search 有效 MFU 41%，约为 SGLang 的 6 倍，平均端到端时延均低于 20ms。该框架已在美团搜索意图分流、相关性判断和生成式召回等场景取得实验显著性，并支撑全量推送。"
+        "本文介绍了小红书 dots 后训练团队与合作伙伴共同发表的五篇 NeurIPS 2026 入选论文，围绕大模型后训练中的核心挑战展开研究。论文聚焦如何构建可规模化的监督信号，并通过稳定、高效的训练方法提升模型解决复杂问题的能力。主要内容包括：AntiSD 通过反转自蒸馏信号改进推理强化学习，在 4B-30B 模型上将数学准确率提升 2.1-11.5 个百分点；LGR 通过前瞻机制缓解监督保真度衰减，在六项基准上将 mean@8 从 45.78% 提升至 48.35%；VESPO 提出序列级策略优化方法，在 Qwen3-30B-A3B-Base 上将 AIME25 等数学基准准确率提升至 70.0%；Vision-OPD 实现从局部到全图的视觉自蒸馏，将 Qwen3.5-9B 在六项视觉评测中准确率从 72.65% 提升至 79.09%；OpenSearcher 构建离线深度搜索训练流程，在六项在线搜索评测中将 BrowseComp 等指标显著提升。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化\n# 参考出处：https://www.bestblogs.dev/article/476ffae45e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"美团针对搜推场景 SLM 推理设计了基于静态 DAG 的有界生成负载引擎，通过 AOTInductor 编译、Packed Prefill、请求\"\n  verification_checks:\n  - \"静态 DAG 与有界生成负载抽象 将完整业务请求作为 DAG 调度、端到端测量和容量规划的共同边界，以节点作为模型编译边界，使执行结构固\"\n  - \"分层编译执行架构 离线构建链使用 Python 表达模型语义并通过 AOTInductor 生成 AOTI 节点产物；在线执行链使用 C\"\n  - \"针对性推理优化 包含 Packed Prefill 与 Packed GQA 减少变长填充计算、Beam Search 请求内共享前缀 \"",
+      "code": "# 实战主题：小红书 dots 后训练团队 5 篇论文入选 NeurIPS 2026\n# 参考出处：https://www.bestblogs.dev/article/320b7268ce?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"小红书 dots 后训练团队与合作伙伴的五篇论文入选 NeurIPS 2026，聚焦可规模化监督信号构建与大模型后训练的稳定、高效方法，涵盖推理\"\n  verification_checks:\n  - \"AntiSD 通过反转自蒸馏信号提升推理强化学习效果 该方法不再将教师作为模仿对象，而是利用其识别已知答案带来的捷径，从而在 4B-30\"\n  - \"LGR 通过前瞻机制缓解监督保真度衰减 当学生推理前缀变长时，教师的监督质量下降，LGR 在此基础上加入前瞻奖励机制，在六项数学与代码基\"\n  - \"VESPO 提出序列级策略优化解决离策略训练不稳定问题 将重要性权重变换表述为带方差约束的变分优化问题，直接作用于完整序列权重，使极端权\"",
       "checklist": [
-        "静态 DAG 与有界生成负载抽象 将完整业务请求作为 DAG 调度、端到端测量和容量规划的共同边界，以节点作为模型编译边界，使执行结构固定、动态 shape 可控，适合搜推场景中解码次数有固定上界的 SLM 请求。",
-        "分层编译执行架构 离线构建链使用 Python 表达模型语义并通过 AOTInductor 生成 AOTI 节点产物；在线执行链使用 C++ 完成协议处理、DAG 调度、资源管理和数据转换，消除 Python Backend 和通用生成 Runtime 的固定开销。",
-        "针对性推理优化 包含 Packed Prefill 与 Packed GQA 减少变长填充计算、Beam Search 请求内共享前缀 K/V 布局、候选裁剪与状态重排下沉为固定 Shape Tensor 数据流、MLP 与 LM head 选择性 FP8，以及字节 Trie 分词和预分配缓冲区优化 CPU 路径。",
-        "量化性能与生产落地 在单卡上完成闭环容量测试，Prefill-Only 负载有效 MFU 67%，约为 SGLang 10 倍；短 Prompt Beam Search 有效 MFU 41%，约为 SGLang 6 倍，P99 约 70ms。框架已在搜索意图分流、相关性判断、生成式召回等业务场景验证并支撑全量推送。"
+        "AntiSD 通过反转自蒸馏信号提升推理强化学习效果 该方法不再将教师作为模仿对象，而是利用其识别已知答案带来的捷径，从而在 4B-30B 的五个模型上将数学准确率提升 2.1-11.5 个百分点，训练步数降至 1/2-1/10。",
+        "LGR 通过前瞻机制缓解监督保真度衰减 当学生推理前缀变长时，教师的监督质量下降，LGR 在此基础上加入前瞻奖励机制，在六项数学与代码基准上将 mean@8 从 45.78% 提升至 48.35%，长推理设置下收益显著。",
+        "VESPO 提出序列级策略优化解决离策略训练不稳定问题 将重要性权重变换表述为带方差约束的变分优化问题，直接作用于完整序列权重，使极端权重平滑衰减。在 Qwen3-30B-A3B-Base 上将 AIME25 等基准准确率提升至 70.0%，且在 N=64 的高更新次数下仍保持 61.8% 的稳定训练。",
+        "Vision-OPD 实现从局部到全图的视觉自蒸馏 利用局部图像条件下的模型分布监督全图理解，训练后模型直接处理全图无需额外工具。在 6.2K 合成样本上，Qwen3.5-9B 在六项视觉评测中准确率从 72.65% 提升至 79.09%，其中 V* Bench 从 82.72% 提升至 94.76%。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/476ffae45e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-16T20:13:47.296372+00:00",
+      "url": "https://www.bestblogs.dev/article/320b7268ce?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-17T02:59:34.039697+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -306,26 +308,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-e7514ef20d",
+      "id": "eng-b9e31bee4f",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "2026-12-16 Hacker News Top Stories #",
-      "verdict": "本文汇总了 Hacker News 2026 年 12 月 16 日的十大热门话题，涵盖 OpenAI 语音控制 Mac 的 Skydive 工具、Arm 保留指令集参考站、GPT-6.3 Astra 动画引擎、Google Gemini Agent 多任务功能、AI 编程技能衰退讨论、美国 TRACE 法案身份核验争议、设计师对隐私弹窗的困扰、AI 循环修改的停手原则、Oxide 技术评审方法以及 MacBook 运动传感器按键推断实验。",
+      "title": "代码贡献量暴涨 2 倍，成功率却腰斩！Go 团队宣布收紧 AI 贡献规则",
+      "verdict": "Go 团队因 AI 生成代码激增导致贡献成功率下降，发布新规要求贡献者必须自行审查并理解所有提交内容，强调人类责任不可转移。",
       "whyItMatters": [
-        "本文聚合了 Hacker News 当日十条高热度讨论，涵盖 AI 语音控制、开源指令集、AI 动画生成、智能体多任务、编程技能、AI 监管政策、隐私担忧、技术评审、循环工程原则以及硬件隐私风险等多个技术议题。"
+        "Go 语言团队因生成式 AI 降低代码提交门槛，导致项目收到的代码变更请求数量激增（非经常性贡献增长 3 倍），但成功合入比例从原来的约 60% 降至仅 30%。为此，Go 团队发布《LLM 时代，如何为 Go 项目贡献代码》，明确要求贡献者在提交前自行审查、理解并能解释每行修改，AI 不能作为共同作者署名，Bug 报告需说明实际影响，变更说明要简洁。团队强调人类必须承担贡献责任，AI 只能作为辅助工具，同时探索技术手段辅助遵守规则，如添加 AGENTS.md 文件。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：2026-12-16 Hacker News Top Stories #\n# 参考出处：https://www.bestblogs.dev/article/4c5170e995?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文汇总了 Hacker News 2026 年 12 月 16 日的十大热门话题，涵盖 OpenAI 语音控制 Mac 的 Skydive 工\"\n  verification_checks:\n  - \"OpenAI 推出 Skydive，支持语音实时指挥 Mac 系统操作 Skydive 允许用户通过语音或输入指令控制桌面应用，操作速度\"\n  - \"Arm 同意保留社区维护的指令集参考站 Jon Palmisc 与 Arm 协商后获准继续运营 ARMv8-A 和 ARMv9-A 指令\"\n  - \"GPT-6.3 Astra 擅长制作动画和三维模型 Simon Willison 发现 Astra 为制作动画编写了 1，635 行 C\"",
+      "code": "# 实战主题：代码贡献量暴涨 2 倍，成功率却腰斩！Go 团队宣布收紧 AI 贡献规则\n# 参考出处：https://www.bestblogs.dev/article/828d29e39d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Go 团队因 AI 生成代码激增导致贡献成功率下降，发布新规要求贡献者必须自行审查并理解所有提交内容，强调人类责任不可转移。\"\n  verification_checks:\n  - \"AI 生成代码导致 Go 项目贡献量激增但成功率下降 过去三个月 Go 项目收到的 PR 数量相比去年增长一倍以上，其中非经常性贡献增长\"\n  - \"Go 团队发布新贡献规则要求人类审查与责任承担 新规要求提交前必须自行审查、能解释每行修改、符合项目规范，AI 不能署名，Bug 报告需\"\n  - \"强调人类责任不可转移，AI 只能是辅助工具 Go 团队认为简洁、易读、可维护是 Go 代码库的核心原则，AI 虽能生成代码但无法承担工程\"",
       "checklist": [
-        "OpenAI 推出 Skydive，支持语音实时指挥 Mac 系统操作 Skydive 允许用户通过语音或输入指令控制桌面应用，操作速度提升约 5 倍，首批向 Business Premium 用户和欧洲经济区以外的用户开放。",
-        "Arm 同意保留社区维护的指令集参考站 Jon Palmisc 与 Arm 协商后获准继续运营 ARMv8-A 和 ARMv9-A 指令集参考站，站点提供快速查询指令和寄存器的功能。",
-        "GPT-6.3 Astra 擅长制作动画和三维模型 Simon Willison 发现 Astra 为制作动画编写了 1，635 行 C++ 动画引擎，单独模拟了眼泪，展示了大模型在数字内容生成中的潜力。",
-        "Google Gemini Agent 支持多任务连续对话 用户可在通话中安排后台任务，系统能从 Gmail 提取日程写入日历、起草回复，美国用户还可使用 Google Pay 结账。"
+        "AI 生成代码导致 Go 项目贡献量激增但成功率下降 过去三个月 Go 项目收到的 PR 数量相比去年增长一倍以上，其中非经常性贡献增长 3 倍，成功合入比例从约 60% 降至仅 30%，主要因 AI 降低了参与贡献的门槛，许多提交者未能真正理解项目架构。",
+        "Go 团队发布新贡献规则要求人类审查与责任承担 新规要求提交前必须自行审查、能解释每行修改、符合项目规范，AI 不能署名，Bug 报告需说明实际影响，变更说明要简洁，违反者可直接关闭 PR，屡次违规者可能被禁贡献。",
+        "强调人类责任不可转移，AI 只能是辅助工具 Go 团队认为简洁、易读、可维护是 Go 代码库的核心原则，AI 虽能生成代码但无法承担工程判断，开发者通过写审查代码积累经验，AI 生成的代码仍需人类理解并负责维护。",
+        "探索技术手段辅助遵守规则 团队计划为项目添加 AGENTS.md 文件，向 AI 编程工具说明贡献要求，或在提交 CL 时要求确认已遵守政策，参考 Flutter、LLVM、Bytecode Alliance 等项目的类似措施。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/4c5170e995?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-16T20:13:47.297908+00:00",
+      "url": "https://www.bestblogs.dev/article/828d29e39d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-17T02:59:34.040703+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -352,29 +354,6 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "eng-58291f0861",
-      "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "Go 开发基础普及：AI 编码助手辅助 Go 电商项目开发的基础应用认知",
-      "verdict": "本文面向 Go 初学者，详解 AI 编码助手在电商项目中的正确用法，强调 AI 负责快，人负责对，聚焦强类型优势、提示词工程及六大红线（库存、支付、状态机等）及避坑实践。",
-      "whyItMatters": [
-        "本文从 Go 语言特性（强类型、编译快、语法简洁、标准库强大）出发，阐述 AI 编码助手在 Go 电商项目中的正确用法。文章指出，AI 助手不是替代工程师，而是替代重复劳动和查文档时间。它擅长生成 DTO、校验、单元测试、解释陌生代码、排查编译错误等；但不能替代人类对业务红线的把控。文章详细介绍了 AI 助手的六大应用场景：生成样板代码、写单元测试、解释陌生代码、排查编译错误、生成 SQL 与索引建议、重构与命名。随后讲解了有效使用的关键方法：先给上下文再提需求、用项目规则文件约束 AI、小步生成逐段验证、让 AI 解释为什么而非只怎么写。最后强调电商场景的六大红线：库存扣减防超卖、支付回调幂等、订单状态机、多租户隔离、并发 goroutine 泄漏、依赖引入风险。通过一个具体的库存扣减示例，文章展示了如何用 AI 辅助完成任务，并提出了七个避坑清单。核心观点是：AI 负责\"快\"，人负责\"对\"，将 AI 当结对程序员和讲解老师使用，而非自动交付机器。"
-      ],
-      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
-      "codeLang": "yaml",
-      "code": "# 实战主题：Go 开发基础普及：AI 编码助手辅助 Go 电商项目开发的基础应用认知\n# 参考出处：https://www.bestblogs.dev/article/8d17fb562e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文面向 Go 初学者，详解 AI 编码助手在电商项目中的正确用法，强调 AI 负责快，人负责对，聚焦强类型优势、提示词工程及六大红线（库存、支\"\n  verification_checks:\n  - \"AI 编码助手的正确定位是替代重复劳动和查文档时间，而非替代工程师 AI 可以生成 DTO、校验、单元测试等样板代码，但不能替代人类对业\"\n  - \"Go 语言的强类型特性天然形成 AI 生成代码的过滤器 Go 的静态强类型和快速编译特性使 AI 生成的代码在 go build 和 g\"\n  - \"有效使用 AI 助手需要掌握提示词工程和上下文工程 必须先给 AI 项目技术栈、参考文件和业务约束，再提出需求；使用 AGENTS.md\"",
-      "checklist": [
-        "AI 编码助手的正确定位是替代重复劳动和查文档时间，而非替代工程师 AI 可以生成 DTO、校验、单元测试等样板代码，但不能替代人类对业务红线（库存、支付、状态机等）的把控，最终仍需人工审核和兜底",
-        "Go 语言的强类型特性天然形成 AI 生成代码的过滤器 Go 的静态强类型和快速编译特性使 AI 生成的代码在 go build 和 go vet 后即可暴露类型错误，比动态语言更可靠，同时语法简洁和统一的社区风格降低了 AI 生成代码的不确定性",
-        "有效使用 AI 助手需要掌握提示词工程和上下文工程 必须先给 AI 项目技术栈、参考文件和业务约束，再提出需求；使用 AGENTS.md 规则文件约束 AI 行为；采用小步生成、逐段验证的节奏；追问 AI 解释\"为什么\"而非只关注\"怎么写\"",
-        "电商项目的六大红线必须人工审核，AI 不能直接上线 包括库存扣减防超卖（需 Redis 原子扣减+DB 条件更新）、支付回调幂等、订单状态机统一入口、多租户隔离（所有查询带 tenant_id）、并发 goroutine 泄漏防控、依赖引入风险确认"
-      ],
-      "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/8d17fb562e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-16T20:13:47.299120+00:00",
-      "kindLabel": "核心原理"
-    },
-    {
       "id": "agent-tool-loop-breaker-idempotency",
       "kind": "pitfall",
       "stack": "AI Agent / 工具调用工程",
@@ -396,29 +375,6 @@
       "url": "https://www.anthropic.com/research/building-effective-agents",
       "updatedAt": "2026-12-03T03:50:00Z",
       "kindLabel": "避坑速查"
-    },
-    {
-      "id": "eng-9dc551f1a9",
-      "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "写了 9 年 Java，我为什么决定从零手写一个 Tiny Coding Agent",
-      "verdict": "一位九年后端经验的工程师通过手写 81 行代码实现天气查询 Agent，系统性地将支付系统工程直觉迁移到 Agent 设计中，阐述程序员核心价值从写代码转向定义问题、判断质量、驾驭智能体的范式升维。",
-      "whyItMatters": [
-        "本文作者是一位资深后端工程师，过去九年主要从事支付系统开发。随着 AI Agent 的兴起，他决定从零手写一个 Tiny Coding Agent 来理解这一新范式。文章详细记录了他的实战过程：从将支付系统中的幂等、状态机、风控等设计原则迁移到 Agent 工程中的重试、状态恢复、权限控制等问题；强调程序员的核心价值正在从\"写代码\"转向\"定义问题、判断质量、驾驭智能体\"。作者选择手写而非使用框架，是为了真正理解 Agent 的工作原理。他成功跑通了第一个天气查询 Agent（仅 81 行代码），通过这个闭环验证了自己的判断力，这对于学习 Agent 开发至关重要。文章最后说明后续计划将探讨企业场景和跨境支付应用。"
-      ],
-      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
-      "codeLang": "yaml",
-      "code": "# 实战主题：写了 9 年 Java，我为什么决定从零手写一个 Tiny Coding Agent\n# 参考出处：https://www.bestblogs.dev/article/4d8242072c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"一位九年后端经验的工程师通过手写 81 行代码实现天气查询 Agent，系统性地将支付系统工程直觉迁移到 Agent 设计中，阐述程序员核心价值\"\n  verification_checks:\n  - \"AI 正在重塑程序员的核心价值，从写代码转向判断力和问题定义 AI 降低了代码编写的生产门槛，但提升了价值判断的难度。程序员需要发展业务\"\n  - \"支付系统的工程直觉在 Agent 开发中高度复用 九年支付系统经验中的幂等、重试、状态机、审计日志、风控等设计原则，在 Agent 工程\"\n  - \"手写 Agent 是学习的正确路径 框架虽便于快速上手，但无法帮助开发者理解原理。只有通过亲手实现，才能真正掌握 Agent 如何工作以\"",
-      "checklist": [
-        "AI 正在重塑程序员的核心价值，从写代码转向判断力和问题定义 AI 降低了代码编写的生产门槛，但提升了价值判断的难度。程序员需要发展业务理解力、思考判断力和 AI 融合能力三项核心竞争力。",
-        "支付系统的工程直觉在 Agent 开发中高度复用 九年支付系统经验中的幂等、重试、状态机、审计日志、风控等设计原则，在 Agent 工程中对应着工具调用重试、状态恢复、决策可追溯、权限控制等问题，证明了底层工程原则的普适性。",
-        "手写 Agent 是学习的正确路径 框架虽便于快速上手，但无法帮助开发者理解原理。只有通过亲手实现，才能真正掌握 Agent 如何工作以及可能出现的坑点。",
-        "判断力是 Agent 开发的核心闭环 作为后端开发者，作者能够直接评估 Agent 输出的代码质量、运行结果和测试通过情况，这种判断力是学习和验证 Agent 能力的关键前提。"
-      ],
-      "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/4d8242072c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-16T20:13:47.300033+00:00",
-      "kindLabel": "核心原理"
     },
     {
       "id": "sqlite-wal-busy-timeout-production",
