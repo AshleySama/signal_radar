@@ -1,0 +1,19 @@
+{
+  "title": "Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
+  "source": "AI 前线 / InfoQ 中文",
+  "publishedAt": "2026-12-18T00:00:00Z",
+  "url": "https://www.infoq.cn/article/ofixbeYa8lkBqSaSxvZB",
+  "paragraphs": [
+    "Hugging Face 推出了“容器仓库（Container Repos）”。这是 Hub 上的一种新型仓库类型，用于存储 Docker 及其他 OCI 镜像。",
+    "Hugging Face 在 Hub 上推出容器仓库，支持 OCI 镜像托管，集成 Xet 存储与 CDN 加速，实现增量推送与高效拉取。",
+    "支持镜像与模型/数据集统一权限管理；基于 Xet 的块级增量上传显著减少网络传输；实测拉取速度较 Docker Hub 提升约 45%。",
+    "Hugging Face 推出了“ 容器仓库（Container Repos） ”。这是 Hub 上的一种新型仓库类型，用于存储 Docker 及其他 OCI 镜像。这些镜像由 cr.hf.co 注册表提供，并存储在该公司的 Xet 后端。该功能必须在个人或组织账户设置中开启。此后，镜像将与模型、数据集和 Spaces 并列存放，共享相同的成员、角色、可见性设置和用户访问令牌，而其占用的空间将计入组织的 Hub 存储配额。",
+    "推荐的客户端 hf containers 可以通过命令 hf extensions install hf-containers 进行安装。它将未压缩的镜像层存储在 Xet 上，因此，推送操作仅上传发生变化的块，而拉取操作则通过 Hugging Face CDN 利用多个连接获取这些块。 Hugging Face 的文档 以一个 2 GB 的镜像层为例，说明了在一个 100 MB 大小的依赖项更新后的情况：docker push 会重新上传整个层，因为其摘要已经发生变化；而如果 Xet 能复用其余的 1.9 GB 空间，那么 hf containers 的 push 操作仅需传输约 100 MB。在存储空间方面，这个未压缩镜像层仍然计为 2 GB。Hugging Face 工程师 Célina Hanouti 报告称，使用 hf containers 拉取 SGLang 镜像仅需 66.5 秒，而通过 Docker Hub 则需 121.2 秒。",
+    "其取舍在于，这些未压缩的层所生成的摘要与 docker push 操作不同，而且会占用更多的存储空间。如果团队希望通过摘要锁定部署或对镜像进行签名，可以使用 --preserve-digests 选项；Hugging Face 表示，此时更改后的层将被完整上传，而拉取时必须对其进行解压。客户端需要在 Linux 或 macOS 系统上安装带 containerd 镜像存储的 Docker。任何 OCI 客户端（包括 Docker、Podman、containerd、Kubernetes、Helm、cosign 和 ORAS）仍然可以进行推送和拉取操作，并支持多架构镜像以及签名和 SBOM 等引用信息。GitHub Actions 可以通过可信发布者和 OIDC 进行身份验证，而不需要使用长期有效的令牌。",
+    "模型与容器并列托管才是核心价值所在，而不是注册表的用户界面。此外，块级去重技术仅在基础层真正重复出现时才有效——有多少团队会为每个镜像重新构建 CUDA 和 Torch？最后，这是一个托管注册表，还是指客户端将镜像推送到你原本就在付费使用的现有注册表中？",
+    "块级去重才是真正能节省空间的关键：大多数大型推理镜像的重建仅会更改一小部分字节，但基于层级的注册表却会重新推送整个层。这种去重功能是否也适用于同一组织内的不同仓库，也就是说，两个基于相同 CUDA 基础层的 Spaces 能否共享存储空间？",
+    "容器仓库与 Docker Hub 、 GitHub Container Registry 和 Amazon ECR 等注册表并存。这些注册表将层以内容寻址的 Blob 形式存储。当层中的任何一个字节发生变化时，其摘要也会随之改变，而典型的推送操作会将整个层上传。Amazon ECR 可以通过 blob 挂载 在同一注册表下的不同仓库之间共享完全相同的层，但这仍然属于层级共享，而非在发生变更的层内进行块级去重。",
+    "原文链接： https://www.infoq.com/news/2026/12/huggingface-container-repos/"
+  ],
+  "isExcerpt": true
+}
