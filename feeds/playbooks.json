@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:09:34.824850+00:00",
+  "generatedAt": "2026-12-18T13:42:10.645753+00:00",
   "totalCount": 22,
   "kindCounts": {
     "pitfall": 3,
@@ -55,26 +55,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-850c5de8d0",
+      "id": "eng-25299771f4",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "Hacker News 2026 年 12 月 18 日十条热门讨论",
-      "verdict": "汇总 Hacker News 当日十条讨论，包括 Anna’s Archive 团队称失去服务器访问权且原因未获证实、加拿大 C-22 隐私争议、Claude 长文核查负担和 OpenCode 桌面端更新。",
+      "title": "梁汝波：坚定投入 AI，把模型能力转化为客户的创造力",
+      "verdict": "字节跳动 CEO 梁汝波在火山引擎 Force 大会上分享了 AI 如何通过模型能力转化为客户创造力的实践案例，涵盖企业办公、视频生成、科学研究等多个领域。",
       "whyItMatters": [
-        "汇总 Hacker News 当日十条热门讨论，覆盖 Anna’s Archive 团队报告服务器失联但未确认原因、加拿大 C-22 及 VPN 迁移计划、AI 长文核查与手机解锁倡议、旧互联网信任、OpenCode 桌面端变化、Gemini 安全评估和一则本地推理求助讨论。"
+        "梁汝波围绕「智能激发创造」展开分享，阐述字节跳动将 AI 投入核心，通过「计算换智能，智能换创造力和体验」实现使命。他介绍了豆包工作与飞书企业客户 ARR 超 65 亿元的成效，探讨了 AI 同事功能如何实现主动协作；分享了视频生成仅占推理 Token 的 1.4%，并以 Seedance 模型为例，展示其在石油化工、工程机械等实体产业的实战应用；提到 Seed STEM 计划邀请 100 位学者利用大模型攻关前沿科学问题；强调安全与信任是 AI 价值的基础，字节跳动成立 Safety&Alignment 团队并推出智能体安全产品。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：Hacker News 2026 年 12 月 18 日十条热门讨论\n# 参考出处：https://www.bestblogs.dev/article/d5702c0362?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"汇总 Hacker News 当日十条讨论，包括 Anna’s Archive 团队称失去服务器访问权且原因未获证实、加拿大 C-22 隐私争议\"\n  verification_checks:\n  - \"Anna's Archive 因执法行动失去服务器访问权，服务可能无法恢复 网站团队称志愿者手中仍有大部分资料，但无法登录服务器，无法恢\"\n  - \"加拿大 C-22 隐私法案通过引发 VPN 服务商和用户担忧 法案允许政府要求服务商收集用户数据，Windscribe 等公司计划迁出总\"\n  - \"AI 长文输出核查困境引发职场讨论 HN 用户抱怨同事把 Claude 长文转给自己核对，发帖人认为接收者需先弄懂内容再参与讨论，凸显 \"",
+      "code": "# 实战主题：梁汝波：坚定投入 AI，把模型能力转化为客户的创造力\n# 参考出处：https://www.bestblogs.dev/article/9b46e4654c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"字节跳动 CEO 梁汝波在火山引擎 Force 大会上分享了 AI 如何通过模型能力转化为客户创造力的实践案例，涵盖企业办公、视频生成、科学研究\"\n  verification_checks:\n  - \"AI 通过模型能力转化为客户的创造力是字节跳动 AI 战略核心 字节将企业服务业务整合为「创造力服务平台」，强调把模型能力转化为客户创造\"\n  - \"AI 对企业生产力的提升是分阶段、长期的过程 从 AI 擅长的代码、设计生成提升效率，到 Agent 能力提升后 AI 能完成更长周期、\"\n  - \"AI 同事功能实现 AI 的主动协作，形成新的工作方式 不同于单点提效的 AI，AI 同事能在充分上下文后串联信息、推动事情完成，支持语\"",
       "checklist": [
-        "Anna's Archive 因执法行动失去服务器访问权，服务可能无法恢复 网站团队称志愿者手中仍有大部分资料，但无法登录服务器，无法恢复检索和下载服务，剩余积蓄将用于长期保存数据。",
-        "加拿大 C-22 隐私法案通过引发 VPN 服务商和用户担忧 法案允许政府要求服务商收集用户数据，Windscribe 等公司计划迁出总部，用户担心监控能力被建构。",
-        "AI 长文输出核查困境引发职场讨论 HN 用户抱怨同事把 Claude 长文转给自己核对，发帖人认为接收者需先弄懂内容再参与讨论，凸显 AI 输出的可验证性问题。",
-        "Own Your Phone 倡议手机解锁后仍能使用银行和政务应用 项目希望用户能改装操作系统，同时通过开放标准取代封闭验证，让独立维护的系统也能证明自身状态。"
+        "AI 通过模型能力转化为客户的创造力是字节跳动 AI 战略核心 字节将企业服务业务整合为「创造力服务平台」，强调把模型能力转化为客户创造力是实现 AI 价值、激发组织创造力的关键路径。",
+        "AI 对企业生产力的提升是分阶段、长期的过程 从 AI 擅长的代码、设计生成提升效率，到 Agent 能力提升后 AI 能完成更长周期、更复杂的任务，最终形成新的工作协同方式。",
+        "AI 同事功能实现 AI 的主动协作，形成新的工作方式 不同于单点提效的 AI，AI 同事能在充分上下文后串联信息、推动事情完成，支持语音全双工交互，提升组织效率和创造力。",
+        "视频生成算力高效且广泛应用于实体产业 Seedance 模型成本低（单芯片 30 美元），不占用训练大模型资源，已被海科集团用于高风险场景培训，徐工集团用于设备操作视频制作，显著缩短制作周期。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/d5702c0362?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-18T09:09:35.660645+00:00",
+      "url": "https://www.bestblogs.dev/article/9b46e4654c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-18T13:42:11.373956+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -124,26 +124,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-c2d5ec0159",
+      "id": "eng-ae883452f3",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "一个神级 Skill，想用 AI 做游戏的有福了！",
-      "verdict": "本文介绍了 OpenGame 项目，这是一个面向 AI 编程助手的开源游戏开发框架，支持通过自然语言描述创建、修改游戏，并提供丰富的模板和自动化工具。",
+      "title": "Vue AI 编程社区项目 vue-best-practices 发布 v19",
+      "verdict": "Vue 核心成员 SerKo 发布社区项目 vue-best-practices v19；本文以组件职责、Composable 与跨层通信说明其 Vue 3 编码规则，并称尤雨溪转发了发布消息。",
       "whyItMatters": [
-        "本文聚焦 GitHub 上的开源项目 OpenGame，介绍其为 AI 编程助手（如 Codex、Claude Code、DeepSeek）设计的游戏开发 Skill 和工具链。作者通过具体案例说明如何利用 OpenGame 创建游戏：从挑选现成模板（如《草原军团》《破潮者》《灯塔手记》等）进行 Remix 修改，到让 AI 完成角色更换、关卡设计、音乐配乐和场景渲染。文章重点阐述了通过自然语言指令生成游戏、自动化试玩与预告片制作、以及部署到微信小游戏或抖音小游戏的流程。项目已获得 7000 多星，支持云端工作台免安装，本地运行需 Node.js、Git、Chrome 等环境。"
+        "本文介绍了 vuejs-ai/skills 项目，这是一套专为 Vue 3 AI 编程设计的 Skills 集合。由 Vue 核心成员 SerKo 发布 v19 版本，尤雨溪亲自转发。该项目针对 AI 编写 Vue 代码时常见的组件臃肿、过度封装、组件通信混乱等问题，提供了 8 个 Skills 覆盖组件设计、路由、状态管理、测试、JSX、Options API、调试和可复用 Composable 等场景。v19 重点优化了 Props/Emits 过度、Composable 过度导出、Props Drilling 和 Emit Hell 问题，强调合理划分组件职责、只暴露必要状态、合理使用 provide/inject。安装方式为 npx skills add vuejs-ai/skills，支持 Codex、Claude Code 等 AI 编程工具。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：一个神级 Skill，想用 AI 做游戏的有福了！\n# 参考出处：https://www.bestblogs.dev/article/0e0b85abb2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文介绍了 OpenGame 项目，这是一个面向 AI 编程助手的开源游戏开发框架，支持通过自然语言描述创建、修改游戏，并提供丰富的模板和自动化\"\n  verification_checks:\n  - \"OpenGame 为 AI 编程助手提供专属 Skill，实现「自然语言 + 代码」的游戏开发闭环 作者通过具体案例说明如何让 AI 根\"\n  - \"项目提供 25 款官方模板，覆盖横版、竖版、3D、剧情等多种游戏类型 从《草原军团》到《破潮者》《灯塔手记》等，读者可快速 Remix \"\n  - \"AI 可自动化试玩、发现兼容性问题并生成宣传素材 系统模拟多种玩家操作（静止、乱点、拖拽），帮助发现界面溢出、触控错误；同时自动截图、录\"",
+      "code": "# 实战主题：Vue AI 编程社区项目 vue-best-practices 发布 v19\n# 参考出处：https://www.bestblogs.dev/article/7b0da0763f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Vue 核心成员 SerKo 发布社区项目 vue-best-practices v19；本文以组件职责、Composable 与跨层通信说明其\"\n  verification_checks:\n  - \"Vue 核心成员 SerKo 发布社区项目 vue-best-practices v19。 文中称尤雨溪转发发布消息；仓库仍是社区实验项\"\n  - \"v19 强调组件职责与最小接口。 正文示意辨别 Props/Emits 与 Composable 导出过多的情形，并讨论何时用 prov\"\n  - \"vue-best-practices v19 正式发布！\"",
       "checklist": [
-        "OpenGame 为 AI 编程助手提供专属 Skill，实现「自然语言 + 代码」的游戏开发闭环 作者通过具体案例说明如何让 AI 根据文字描述生成游戏玩法、角色美术、音乐配乐，甚至自动生成预告片，显著降低了游戏创作门槛。",
-        "项目提供 25 款官方模板，覆盖横版、竖版、3D、剧情等多种游戏类型 从《草原军团》到《破潮者》《灯塔手记》等，读者可快速 Remix 复用，或让 AI 从零创作，支持手机单手玩和深度策略玩法。",
-        "AI 可自动化试玩、发现兼容性问题并生成宣传素材 系统模拟多种玩家操作（静止、乱点、拖拽），帮助发现界面溢出、触控错误；同时自动截图、录制 5 秒实机片段，合成 19 秒 MP4 预告片。",
-        "支持部署至微信小游戏和抖音小游戏，提供扫码预览和上传指引 文章说明了 OpenGame 与平台审核流程的衔接，用户可通过导出 HTML 或使用开发者工具完成发布。"
+        "Vue 核心成员 SerKo 发布社区项目 vue-best-practices v19。 文中称尤雨溪转发发布消息；仓库仍是社区实验项目。",
+        "v19 强调组件职责与最小接口。 正文示意辨别 Props/Emits 与 Composable 导出过多的情形，并讨论何时用 provide/inject。",
+        "vue-best-practices v19 正式发布！",
+        "目前仓库仍属于社区实验性项目，还没有正式归入 Vue 官方组织。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/0e0b85abb2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-18T09:09:35.661316+00:00",
+      "url": "https://www.bestblogs.dev/article/7b0da0763f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-18T13:42:11.374558+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -193,26 +193,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-0f0ad4f4b5",
+      "id": "eng-850c5de8d0",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "中国科学技术大学用条件扩散模型从光谱数据重建多模态谱学驱动的分子三维结构‌",
-      "verdict": "中国科学技术大学团队提出 SpecDiffMol 方法，利用条件扩散模型从红外、拉曼、核磁共振等多模态光谱数据输入，先推断原子连接关系再生成分子三维构象，实现从二维结构到空间坐标的自动化重建。",
+      "title": "Hacker News 2026 年 12 月 18 日十条热门讨论",
+      "verdict": "汇总 Hacker News 当日十条讨论，包括 Anna’s Archive 团队称失去服务器访问权且原因未获证实、加拿大 C-22 隐私争议、Claude 长文核查负担和 OpenCode 桌面端更新。",
       "whyItMatters": [
-        "中国科学技术大学软件学院汪炀教授等团队提出 SpecDiffMol 方法，首次实现多模态光谱驱动的分子三维结构自动重建。该方法以分子式和红外、拉曼、核磁共振等光谱数据为输入，采用两阶段框架：第一阶段通过 Transformer 序列转换模型推断原子连接关系生成分子拓扑图；第二阶段利用信息瓶颈压缩谱数据特征，引导条件扩散模型从随机初始状态逐步调整原子坐标，输出符合谱学证据与拓扑约束的三维构象。实验在 QMe14S 数据集上实现 67.73%的 Top-1 分子识别准确率、85.85%的 Top-5 准确率，生成构象与参考结构间平均原子坐标均方根偏差为 0.672 埃。进一步验证表明，方法对桥连偶氮苯衍生物关键二面角预测 Pearson 相关系数达 0.941，顺反构型判别准确率 90%。"
+        "汇总 Hacker News 当日十条热门讨论，覆盖 Anna’s Archive 团队报告服务器失联但未确认原因、加拿大 C-22 及 VPN 迁移计划、AI 长文核查与手机解锁倡议、旧互联网信任、OpenCode 桌面端变化、Gemini 安全评估和一则本地推理求助讨论。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：中国科学技术大学用条件扩散模型从光谱数据重建多模态谱学驱动的分子三维结构‌\n# 参考出处：https://www.bestblogs.dev/article/a5014046d8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"中国科学技术大学团队提出 SpecDiffMol 方法，利用条件扩散模型从红外、拉曼、核磁共振等多模态光谱数据输入，先推断原子连接关系再生成分子\"\n  verification_checks:\n  - \"提出 SpecDiffMol 双阶段框架实现光谱驱动的三维构象重建 方法首次将谱学人工智能的解析目标从官能团识别与二维连接关系拓展至三维\"\n  - \"条件扩散模型具空间等变性，输出可直接用于后续计算 扩散过程在坐标空间进行，生成的原子坐标可与参考结构直接对照，无需额外后处理，克服了传统\"\n  - \"实验验证表明方法在桥连偶氮苯衍生物上具有较高预测可靠性 基于 20 组实验谱学数据，模型预测的关键二面角与理论值呈现 Pearson 相\"",
+      "code": "# 实战主题：Hacker News 2026 年 12 月 18 日十条热门讨论\n# 参考出处：https://www.bestblogs.dev/article/d5702c0362?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"汇总 Hacker News 当日十条讨论，包括 Anna’s Archive 团队称失去服务器访问权且原因未获证实、加拿大 C-22 隐私争议\"\n  verification_checks:\n  - \"Anna's Archive 因执法行动失去服务器访问权，服务可能无法恢复 网站团队称志愿者手中仍有大部分资料，但无法登录服务器，无法恢\"\n  - \"加拿大 C-22 隐私法案通过引发 VPN 服务商和用户担忧 法案允许政府要求服务商收集用户数据，Windscribe 等公司计划迁出总\"\n  - \"AI 长文输出核查困境引发职场讨论 HN 用户抱怨同事把 Claude 长文转给自己核对，发帖人认为接收者需先弄懂内容再参与讨论，凸显 \"",
       "checklist": [
-        "提出 SpecDiffMol 双阶段框架实现光谱驱动的三维构象重建 方法首次将谱学人工智能的解析目标从官能团识别与二维连接关系拓展至三维坐标生成，采用 Transformer 推断原子拓扑结构，再通过条件扩散模型生成空间构象，实现从光谱峰位到分子坐标的端到端映射。",
-        "条件扩散模型具空间等变性，输出可直接用于后续计算 扩散过程在坐标空间进行，生成的原子坐标可与参考结构直接对照，无需额外后处理，克服了传统方法依赖人工经验和多实验交叉验证的局限，提升了结构解析的自动化水平。",
-        "实验验证表明方法在桥连偶氮苯衍生物上具有较高预测可靠性 基于 20 组实验谱学数据，模型预测的关键二面角与理论值呈现 Pearson 相关系数 0.941，顺反构型判别准确率达 90%，验证了方法在真实实验场景下的有效性。",
-        "以分子式和红外、拉曼、核磁共振等多种光谱数据为输入，先推断原子的连接关系，再生成分子的三维构象"
+        "Anna's Archive 因执法行动失去服务器访问权，服务可能无法恢复 网站团队称志愿者手中仍有大部分资料，但无法登录服务器，无法恢复检索和下载服务，剩余积蓄将用于长期保存数据。",
+        "加拿大 C-22 隐私法案通过引发 VPN 服务商和用户担忧 法案允许政府要求服务商收集用户数据，Windscribe 等公司计划迁出总部，用户担心监控能力被建构。",
+        "AI 长文输出核查困境引发职场讨论 HN 用户抱怨同事把 Claude 长文转给自己核对，发帖人认为接收者需先弄懂内容再参与讨论，凸显 AI 输出的可验证性问题。",
+        "Own Your Phone 倡议手机解锁后仍能使用银行和政务应用 项目希望用户能改装操作系统，同时通过开放标准取代封闭验证，让独立维护的系统也能证明自身状态。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/a5014046d8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-18T09:09:35.661974+00:00",
+      "url": "https://www.bestblogs.dev/article/d5702c0362?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-18T13:42:11.375290+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -262,26 +262,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-3f2d28d165",
+      "id": "eng-c2d5ec0159",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "Seed for Seed 背后的 Agent 底座：",
-      "verdict": "文章阐述了 Seed for Seed 项目背后的 Agent 底座重构方案，通过仿真环境、事件唤醒机制和统一命令行工具，解决了企业级 Agent 在信息碎片化、训练成本和试错风险方面的核心挑战。",
+      "stack": "Python / 工程实战",
+      "title": "一个神级 Skill，想用 AI 做游戏的有福了！",
+      "verdict": "本文介绍了 OpenGame 项目，这是一个面向 AI 编程助手的开源游戏开发框架，支持通过自然语言描述创建、修改游戏，并提供丰富的模板和自动化工具。",
       "whyItMatters": [
-        "Seed Mojo 团队分享了支持 Seed for Seed 的研发 Agent 底座。平台在异常或评估回调时唤醒 Agent，作者称可在几十秒内处理后恢复挂起。团队以统一命令行和领域技能封装研发工具，并将线上真实故障制成离线镜像，通过独立盲解验收筛选训练题，也以未通过验收的题定位监控缺口。文章未披露时长分布或对照评测。"
+        "本文聚焦 GitHub 上的开源项目 OpenGame，介绍其为 AI 编程助手（如 Codex、Claude Code、DeepSeek）设计的游戏开发 Skill 和工具链。作者通过具体案例说明如何利用 OpenGame 创建游戏：从挑选现成模板（如《草原军团》《破潮者》《灯塔手记》等）进行 Remix 修改，到让 AI 完成角色更换、关卡设计、音乐配乐和场景渲染。文章重点阐述了通过自然语言指令生成游戏、自动化试玩与预告片制作、以及部署到微信小游戏或抖音小游戏的流程。项目已获得 7000 多星，支持云端工作台免安装，本地运行需 Node.js、Git、Chrome 等环境。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：Seed for Seed 背后的 Agent 底座：\n# 参考出处：https://www.bestblogs.dev/article/82ad3006c3?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章阐述了 Seed for Seed 项目背后的 Agent 底座重构方案，通过仿真环境、事件唤醒机制和统一命令行工具，解决了企业级 Agen\"\n  verification_checks:\n  - \"事件唤醒与挂起 平台在异常或评估回调时唤醒 Agent。作者称可在几十秒内处理后恢复挂起，未披露时长分布或对照。\"\n  - \"统一命令行工具提升工具可靠性 将数百个接口收敛为领域技能的统一命令行，过滤、并发、聚合在沙箱本地运行，模型仅接收高信噪比结论，防止工具过\"\n  - \"离线仿真环境构建可验证的反馈闭环 将线上真实故障冻结为离线镜像，每天自动筛选难题、打包环境独立盲解验收，合格题目反哺训练，不合格题目聚类\"",
+      "code": "# 实战主题：一个神级 Skill，想用 AI 做游戏的有福了！\n# 参考出处：https://www.bestblogs.dev/article/0e0b85abb2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文介绍了 OpenGame 项目，这是一个面向 AI 编程助手的开源游戏开发框架，支持通过自然语言描述创建、修改游戏，并提供丰富的模板和自动化\"\n  verification_checks:\n  - \"OpenGame 为 AI 编程助手提供专属 Skill，实现「自然语言 + 代码」的游戏开发闭环 作者通过具体案例说明如何让 AI 根\"\n  - \"项目提供 25 款官方模板，覆盖横版、竖版、3D、剧情等多种游戏类型 从《草原军团》到《破潮者》《灯塔手记》等，读者可快速 Remix \"\n  - \"AI 可自动化试玩、发现兼容性问题并生成宣传素材 系统模拟多种玩家操作（静止、乱点、拖拽），帮助发现界面溢出、触控错误；同时自动截图、录\"",
       "checklist": [
-        "事件唤醒与挂起 平台在异常或评估回调时唤醒 Agent。作者称可在几十秒内处理后恢复挂起，未披露时长分布或对照。",
-        "统一命令行工具提升工具可靠性 将数百个接口收敛为领域技能的统一命令行，过滤、并发、聚合在沙箱本地运行，模型仅接收高信噪比结论，防止工具过时或操作越界。",
-        "离线仿真环境构建可验证的反馈闭环 将线上真实故障冻结为离线镜像，每天自动筛选难题、打包环境独立盲解验收，合格题目反哺训练，不合格题目聚类排序，逼迫平台补齐监控缺口。",
-        "凌晨两点，告警机器人一响，研发同学摸出电脑开始救火。"
+        "OpenGame 为 AI 编程助手提供专属 Skill，实现「自然语言 + 代码」的游戏开发闭环 作者通过具体案例说明如何让 AI 根据文字描述生成游戏玩法、角色美术、音乐配乐，甚至自动生成预告片，显著降低了游戏创作门槛。",
+        "项目提供 25 款官方模板，覆盖横版、竖版、3D、剧情等多种游戏类型 从《草原军团》到《破潮者》《灯塔手记》等，读者可快速 Remix 复用，或让 AI 从零创作，支持手机单手玩和深度策略玩法。",
+        "AI 可自动化试玩、发现兼容性问题并生成宣传素材 系统模拟多种玩家操作（静止、乱点、拖拽），帮助发现界面溢出、触控错误；同时自动截图、录制 5 秒实机片段，合成 19 秒 MP4 预告片。",
+        "支持部署至微信小游戏和抖音小游戏，提供扫码预览和上传指引 文章说明了 OpenGame 与平台审核流程的衔接，用户可通过导出 HTML 或使用开发者工具完成发布。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/82ad3006c3?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-18T09:09:35.662376+00:00",
+      "url": "https://www.bestblogs.dev/article/0e0b85abb2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-18T13:42:11.375974+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -308,26 +308,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-22ae31325b",
+      "id": "eng-0f0ad4f4b5",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "稳定性建设之路：金融客服工作台 1v100 背后的性能攻坚与架构升级",
-      "verdict": "文章复盘京东金融客服工作台的架构升级与性能治理实践，实现从 53 分钟到 7 小时+的稳定运行，卡顿崩溃数从日均 100+降至个位数，支撑 1v100 高并发场景。",
+      "title": "中国科学技术大学用条件扩散模型从光谱数据重建多模态谱学驱动的分子三维结构‌",
+      "verdict": "中国科学技术大学团队提出 SpecDiffMol 方法，利用条件扩散模型从红外、拉曼、核磁共振等多模态光谱数据输入，先推断原子连接关系再生成分子三维构象，实现从二维结构到空间坐标的自动化重建。",
       "whyItMatters": [
-        "本文聚焦京东科技金融客服工作台的性能攻坚与架构升级实践。该 Web 前端项目基于 React/TypeScript 构建，覆盖在线、语音、企微三条业务线，累计代码超 20 万行。面对双十一大促 1v100 场景，文章从服务化改造、性能治理和灰度验证三个维度展开。服务化改造通过分层解耦，将公共能力沉淀为基础能力层、领域服务和业务编排层，降低架构耦合度，提升复用效率。性能治理聚焦消息通道稳定性、内存控制和状态更新优化，最终将运行时长从 53 分钟提升至 7 小时以上，内存维持在 1.5-3G 浮动，卡顿崩溃数显著降低。灰度验证通过白名单试点和百分比灰度控制，确保变更安全落地。"
+        "中国科学技术大学软件学院汪炀教授等团队提出 SpecDiffMol 方法，首次实现多模态光谱驱动的分子三维结构自动重建。该方法以分子式和红外、拉曼、核磁共振等光谱数据为输入，采用两阶段框架：第一阶段通过 Transformer 序列转换模型推断原子连接关系生成分子拓扑图；第二阶段利用信息瓶颈压缩谱数据特征，引导条件扩散模型从随机初始状态逐步调整原子坐标，输出符合谱学证据与拓扑约束的三维构象。实验在 QMe14S 数据集上实现 67.73%的 Top-1 分子识别准确率、85.85%的 Top-5 准确率，生成构象与参考结构间平均原子坐标均方根偏差为 0.672 埃。进一步验证表明，方法对桥连偶氮苯衍生物关键二面角预测 Pearson 相关系数达 0.941，顺反构型判别准确率 90%。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：稳定性建设之路：金融客服工作台 1v100 背后的性能攻坚与架构升级\n# 参考出处：https://www.bestblogs.dev/article/21a3e591e7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章复盘京东金融客服工作台的架构升级与性能治理实践，实现从 53 分钟到 7 小时+的稳定运行，卡顿崩溃数从日均 100+降至个位数，支撑 1v\"\n  verification_checks:\n  - \"服务化改造通过分层解耦提升复用效率 将公共能力沉淀为基础能力层、通用领域服务和业务编排层，实现公共逻辑与业务分支分离，新增业务按需组合，\"\n  - \"依赖注入实现业务差异化解耦 通过依赖注入将具体实现选择从调用方移交容器，业务逻辑内聚，扩展性更强，新增业务只需实现接口定义即可完成接入。\"\n  - \"性能治理解决 1v100 高并发稳定性挑战 聚焦消息通道负载、内存累积和状态更新三大瓶颈，最终将运行时长从 53 分钟提升至 7 小时以\"",
+      "code": "# 实战主题：中国科学技术大学用条件扩散模型从光谱数据重建多模态谱学驱动的分子三维结构‌\n# 参考出处：https://www.bestblogs.dev/article/a5014046d8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"中国科学技术大学团队提出 SpecDiffMol 方法，利用条件扩散模型从红外、拉曼、核磁共振等多模态光谱数据输入，先推断原子连接关系再生成分子\"\n  verification_checks:\n  - \"提出 SpecDiffMol 双阶段框架实现光谱驱动的三维构象重建 方法首次将谱学人工智能的解析目标从官能团识别与二维连接关系拓展至三维\"\n  - \"条件扩散模型具空间等变性，输出可直接用于后续计算 扩散过程在坐标空间进行，生成的原子坐标可与参考结构直接对照，无需额外后处理，克服了传统\"\n  - \"实验验证表明方法在桥连偶氮苯衍生物上具有较高预测可靠性 基于 20 组实验谱学数据，模型预测的关键二面角与理论值呈现 Pearson 相\"",
       "checklist": [
-        "服务化改造通过分层解耦提升复用效率 将公共能力沉淀为基础能力层、通用领域服务和业务编排层，实现公共逻辑与业务分支分离，新增业务按需组合，提升效率 30%。",
-        "依赖注入实现业务差异化解耦 通过依赖注入将具体实现选择从调用方移交容器，业务逻辑内聚，扩展性更强，新增业务只需实现接口定义即可完成接入。",
-        "性能治理解决 1v100 高并发稳定性挑战 聚焦消息通道负载、内存累积和状态更新三大瓶颈，最终将运行时长从 53 分钟提升至 7 小时以上，内存稳定在 1.5-3G，卡顿崩溃数从日均 100+降至个位数。",
-        "灰度验证确保变更安全落地 通过白名单试点覆盖完整业务场景，再按百分比灰度逐步放量，提前发现 3+问题，有效保障系统稳定性。"
+        "提出 SpecDiffMol 双阶段框架实现光谱驱动的三维构象重建 方法首次将谱学人工智能的解析目标从官能团识别与二维连接关系拓展至三维坐标生成，采用 Transformer 推断原子拓扑结构，再通过条件扩散模型生成空间构象，实现从光谱峰位到分子坐标的端到端映射。",
+        "条件扩散模型具空间等变性，输出可直接用于后续计算 扩散过程在坐标空间进行，生成的原子坐标可与参考结构直接对照，无需额外后处理，克服了传统方法依赖人工经验和多实验交叉验证的局限，提升了结构解析的自动化水平。",
+        "实验验证表明方法在桥连偶氮苯衍生物上具有较高预测可靠性 基于 20 组实验谱学数据，模型预测的关键二面角与理论值呈现 Pearson 相关系数 0.941，顺反构型判别准确率达 90%，验证了方法在真实实验场景下的有效性。",
+        "以分子式和红外、拉曼、核磁共振等多种光谱数据为输入，先推断原子的连接关系，再生成分子的三维构象"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/21a3e591e7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-18T09:09:35.662889+00:00",
+      "url": "https://www.bestblogs.dev/article/a5014046d8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-18T13:42:11.376618+00:00",
       "kindLabel": "核心原理"
     },
     {
