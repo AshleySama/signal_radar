@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:56:31.348502+00:00",
+  "generatedAt": "2026-12-18T09:09:34.824850+00:00",
   "totalCount": 22,
   "kindCounts": {
     "pitfall": 3,
@@ -55,26 +55,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-3f2d28d165",
+      "id": "eng-850c5de8d0",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "Seed for Seed 背后的 Agent 底座：",
-      "verdict": "文章阐述了 Seed for Seed 项目背后的 Agent 底座重构方案，通过仿真环境、事件唤醒机制和统一命令行工具，解决了企业级 Agent 在信息碎片化、训练成本和试错风险方面的核心挑战。",
+      "stack": "Python / 工程实战",
+      "title": "Hacker News 2026 年 12 月 18 日十条热门讨论",
+      "verdict": "汇总 Hacker News 当日十条讨论，包括 Anna’s Archive 团队称失去服务器访问权且原因未获证实、加拿大 C-22 隐私争议、Claude 长文核查负担和 OpenCode 桌面端更新。",
       "whyItMatters": [
-        "Seed Mojo 团队分享了支持 Seed for Seed 的研发 Agent 底座。平台在异常或评估回调时唤醒 Agent，作者称可在几十秒内处理后恢复挂起。团队以统一命令行和领域技能封装研发工具，并将线上真实故障制成离线镜像，通过独立盲解验收筛选训练题，也以未通过验收的题定位监控缺口。文章未披露时长分布或对照评测。"
+        "汇总 Hacker News 当日十条热门讨论，覆盖 Anna’s Archive 团队报告服务器失联但未确认原因、加拿大 C-22 及 VPN 迁移计划、AI 长文核查与手机解锁倡议、旧互联网信任、OpenCode 桌面端变化、Gemini 安全评估和一则本地推理求助讨论。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：Seed for Seed 背后的 Agent 底座：\n# 参考出处：https://www.bestblogs.dev/article/82ad3006c3?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章阐述了 Seed for Seed 项目背后的 Agent 底座重构方案，通过仿真环境、事件唤醒机制和统一命令行工具，解决了企业级 Agen\"\n  verification_checks:\n  - \"事件唤醒与挂起 平台在异常或评估回调时唤醒 Agent。作者称可在几十秒内处理后恢复挂起，未披露时长分布或对照。\"\n  - \"统一命令行工具提升工具可靠性 将数百个接口收敛为领域技能的统一命令行，过滤、并发、聚合在沙箱本地运行，模型仅接收高信噪比结论，防止工具过\"\n  - \"离线仿真环境构建可验证的反馈闭环 将线上真实故障冻结为离线镜像，每天自动筛选难题、打包环境独立盲解验收，合格题目反哺训练，不合格题目聚类\"",
+      "code": "# 实战主题：Hacker News 2026 年 12 月 18 日十条热门讨论\n# 参考出处：https://www.bestblogs.dev/article/d5702c0362?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"汇总 Hacker News 当日十条讨论，包括 Anna’s Archive 团队称失去服务器访问权且原因未获证实、加拿大 C-22 隐私争议\"\n  verification_checks:\n  - \"Anna's Archive 因执法行动失去服务器访问权，服务可能无法恢复 网站团队称志愿者手中仍有大部分资料，但无法登录服务器，无法恢\"\n  - \"加拿大 C-22 隐私法案通过引发 VPN 服务商和用户担忧 法案允许政府要求服务商收集用户数据，Windscribe 等公司计划迁出总\"\n  - \"AI 长文输出核查困境引发职场讨论 HN 用户抱怨同事把 Claude 长文转给自己核对，发帖人认为接收者需先弄懂内容再参与讨论，凸显 \"",
       "checklist": [
-        "事件唤醒与挂起 平台在异常或评估回调时唤醒 Agent。作者称可在几十秒内处理后恢复挂起，未披露时长分布或对照。",
-        "统一命令行工具提升工具可靠性 将数百个接口收敛为领域技能的统一命令行，过滤、并发、聚合在沙箱本地运行，模型仅接收高信噪比结论，防止工具过时或操作越界。",
-        "离线仿真环境构建可验证的反馈闭环 将线上真实故障冻结为离线镜像，每天自动筛选难题、打包环境独立盲解验收，合格题目反哺训练，不合格题目聚类排序，逼迫平台补齐监控缺口。",
-        "凌晨两点，告警机器人一响，研发同学摸出电脑开始救火。"
+        "Anna's Archive 因执法行动失去服务器访问权，服务可能无法恢复 网站团队称志愿者手中仍有大部分资料，但无法登录服务器，无法恢复检索和下载服务，剩余积蓄将用于长期保存数据。",
+        "加拿大 C-22 隐私法案通过引发 VPN 服务商和用户担忧 法案允许政府要求服务商收集用户数据，Windscribe 等公司计划迁出总部，用户担心监控能力被建构。",
+        "AI 长文输出核查困境引发职场讨论 HN 用户抱怨同事把 Claude 长文转给自己核对，发帖人认为接收者需先弄懂内容再参与讨论，凸显 AI 输出的可验证性问题。",
+        "Own Your Phone 倡议手机解锁后仍能使用银行和政务应用 项目希望用户能改装操作系统，同时通过开放标准取代封闭验证，让独立维护的系统也能证明自身状态。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/82ad3006c3?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-18T01:56:31.966722+00:00",
+      "url": "https://www.bestblogs.dev/article/d5702c0362?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-18T09:09:35.660645+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -124,26 +124,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-22ae31325b",
+      "id": "eng-c2d5ec0159",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "稳定性建设之路：金融客服工作台 1v100 背后的性能攻坚与架构升级",
-      "verdict": "文章复盘京东金融客服工作台的架构升级与性能治理实践，实现从 53 分钟到 7 小时+的稳定运行，卡顿崩溃数从日均 100+降至个位数，支撑 1v100 高并发场景。",
+      "title": "一个神级 Skill，想用 AI 做游戏的有福了！",
+      "verdict": "本文介绍了 OpenGame 项目，这是一个面向 AI 编程助手的开源游戏开发框架，支持通过自然语言描述创建、修改游戏，并提供丰富的模板和自动化工具。",
       "whyItMatters": [
-        "本文聚焦京东科技金融客服工作台的性能攻坚与架构升级实践。该 Web 前端项目基于 React/TypeScript 构建，覆盖在线、语音、企微三条业务线，累计代码超 20 万行。面对双十一大促 1v100 场景，文章从服务化改造、性能治理和灰度验证三个维度展开。服务化改造通过分层解耦，将公共能力沉淀为基础能力层、领域服务和业务编排层，降低架构耦合度，提升复用效率。性能治理聚焦消息通道稳定性、内存控制和状态更新优化，最终将运行时长从 53 分钟提升至 7 小时以上，内存维持在 1.5-3G 浮动，卡顿崩溃数显著降低。灰度验证通过白名单试点和百分比灰度控制，确保变更安全落地。"
+        "本文聚焦 GitHub 上的开源项目 OpenGame，介绍其为 AI 编程助手（如 Codex、Claude Code、DeepSeek）设计的游戏开发 Skill 和工具链。作者通过具体案例说明如何利用 OpenGame 创建游戏：从挑选现成模板（如《草原军团》《破潮者》《灯塔手记》等）进行 Remix 修改，到让 AI 完成角色更换、关卡设计、音乐配乐和场景渲染。文章重点阐述了通过自然语言指令生成游戏、自动化试玩与预告片制作、以及部署到微信小游戏或抖音小游戏的流程。项目已获得 7000 多星，支持云端工作台免安装，本地运行需 Node.js、Git、Chrome 等环境。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：稳定性建设之路：金融客服工作台 1v100 背后的性能攻坚与架构升级\n# 参考出处：https://www.bestblogs.dev/article/21a3e591e7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章复盘京东金融客服工作台的架构升级与性能治理实践，实现从 53 分钟到 7 小时+的稳定运行，卡顿崩溃数从日均 100+降至个位数，支撑 1v\"\n  verification_checks:\n  - \"服务化改造通过分层解耦提升复用效率 将公共能力沉淀为基础能力层、通用领域服务和业务编排层，实现公共逻辑与业务分支分离，新增业务按需组合，\"\n  - \"依赖注入实现业务差异化解耦 通过依赖注入将具体实现选择从调用方移交容器，业务逻辑内聚，扩展性更强，新增业务只需实现接口定义即可完成接入。\"\n  - \"性能治理解决 1v100 高并发稳定性挑战 聚焦消息通道负载、内存累积和状态更新三大瓶颈，最终将运行时长从 53 分钟提升至 7 小时以\"",
+      "code": "# 实战主题：一个神级 Skill，想用 AI 做游戏的有福了！\n# 参考出处：https://www.bestblogs.dev/article/0e0b85abb2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文介绍了 OpenGame 项目，这是一个面向 AI 编程助手的开源游戏开发框架，支持通过自然语言描述创建、修改游戏，并提供丰富的模板和自动化\"\n  verification_checks:\n  - \"OpenGame 为 AI 编程助手提供专属 Skill，实现「自然语言 + 代码」的游戏开发闭环 作者通过具体案例说明如何让 AI 根\"\n  - \"项目提供 25 款官方模板，覆盖横版、竖版、3D、剧情等多种游戏类型 从《草原军团》到《破潮者》《灯塔手记》等，读者可快速 Remix \"\n  - \"AI 可自动化试玩、发现兼容性问题并生成宣传素材 系统模拟多种玩家操作（静止、乱点、拖拽），帮助发现界面溢出、触控错误；同时自动截图、录\"",
       "checklist": [
-        "服务化改造通过分层解耦提升复用效率 将公共能力沉淀为基础能力层、通用领域服务和业务编排层，实现公共逻辑与业务分支分离，新增业务按需组合，提升效率 30%。",
-        "依赖注入实现业务差异化解耦 通过依赖注入将具体实现选择从调用方移交容器，业务逻辑内聚，扩展性更强，新增业务只需实现接口定义即可完成接入。",
-        "性能治理解决 1v100 高并发稳定性挑战 聚焦消息通道负载、内存累积和状态更新三大瓶颈，最终将运行时长从 53 分钟提升至 7 小时以上，内存稳定在 1.5-3G，卡顿崩溃数从日均 100+降至个位数。",
-        "灰度验证确保变更安全落地 通过白名单试点覆盖完整业务场景，再按百分比灰度逐步放量，提前发现 3+问题，有效保障系统稳定性。"
+        "OpenGame 为 AI 编程助手提供专属 Skill，实现「自然语言 + 代码」的游戏开发闭环 作者通过具体案例说明如何让 AI 根据文字描述生成游戏玩法、角色美术、音乐配乐，甚至自动生成预告片，显著降低了游戏创作门槛。",
+        "项目提供 25 款官方模板，覆盖横版、竖版、3D、剧情等多种游戏类型 从《草原军团》到《破潮者》《灯塔手记》等，读者可快速 Remix 复用，或让 AI 从零创作，支持手机单手玩和深度策略玩法。",
+        "AI 可自动化试玩、发现兼容性问题并生成宣传素材 系统模拟多种玩家操作（静止、乱点、拖拽），帮助发现界面溢出、触控错误；同时自动截图、录制 5 秒实机片段，合成 19 秒 MP4 预告片。",
+        "支持部署至微信小游戏和抖音小游戏，提供扫码预览和上传指引 文章说明了 OpenGame 与平台审核流程的衔接，用户可通过导出 HTML 或使用开发者工具完成发布。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/21a3e591e7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-18T01:56:31.967496+00:00",
+      "url": "https://www.bestblogs.dev/article/0e0b85abb2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-18T09:09:35.661316+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -193,26 +193,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-b70ff45838",
+      "id": "eng-0f0ad4f4b5",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "技术总结：从 12 秒到 6 秒，用 CRIU 再次压缩一半模型启动时间",
-      "verdict": "文章介绍了如何通过 CRIU 和 CUDA Checkpoint 技术实现模型快照恢复，将 7B 模型的冷启动时间从 12 秒压缩到 5.5 秒，解决了无请求时释放 GPU 资源又能快速恢复的矛盾。",
+      "title": "中国科学技术大学用条件扩散模型从光谱数据重建多模态谱学驱动的分子三维结构‌",
+      "verdict": "中国科学技术大学团队提出 SpecDiffMol 方法，利用条件扩散模型从红外、拉曼、核磁共振等多模态光谱数据输入，先推断原子连接关系再生成分子三维构象，实现从二维结构到空间坐标的自动化重建。",
       "whyItMatters": [
-        "本文聚焦模型快照恢复技术，系统阐述了如何将 vLLM 的冷启动时间从 12 秒降至 5.5 秒。作者从「每次都从头启动」的前提出发，转向「能不能不重复初始化」的思路。文章详细介绍了 CRIU（Checkpoint/Restore In Userspace）用于保存 Linux 进程状态，以及 NVIDIA 的 CUDA Checkpoint 用于处理 GPU 状态，两者结合实现 CPU 与 GPU 的协同恢复。针对显存过大问题，作者采用 vLLM Sleep Mode，将运行基线（3.92GB）与模型权重文件（15.23GB）分离存储。同时解决了快照恢复后的网络地址、容器资源组、GPU 设备映射等问题。最终通过平台化流程实现模型缩零后快速恢复，显著降低了低频模型的资源占用和响应延迟。"
+        "中国科学技术大学软件学院汪炀教授等团队提出 SpecDiffMol 方法，首次实现多模态光谱驱动的分子三维结构自动重建。该方法以分子式和红外、拉曼、核磁共振等光谱数据为输入，采用两阶段框架：第一阶段通过 Transformer 序列转换模型推断原子连接关系生成分子拓扑图；第二阶段利用信息瓶颈压缩谱数据特征，引导条件扩散模型从随机初始状态逐步调整原子坐标，输出符合谱学证据与拓扑约束的三维构象。实验在 QMe14S 数据集上实现 67.73%的 Top-1 分子识别准确率、85.85%的 Top-5 准确率，生成构象与参考结构间平均原子坐标均方根偏差为 0.672 埃。进一步验证表明，方法对桥连偶氮苯衍生物关键二面角预测 Pearson 相关系数达 0.941，顺反构型判别准确率 90%。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：技术总结：从 12 秒到 6 秒，用 CRIU 再次压缩一半模型启动时间\n# 参考出处：https://www.bestblogs.dev/article/61c227b90d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章介绍了如何通过 CRIU 和 CUDA Checkpoint 技术实现模型快照恢复，将 7B 模型的冷启动时间从 12 秒压缩到 5.5 秒\"\n  verification_checks:\n  - \"快照技术解决了模型缩零与快速恢复的矛盾 通过制作和复用模型初始化后的运行基线，避免了每次从头启动的冗余过程，实现了无请求时释放 GPU \"\n  - \"CRIU 与 CUDA Checkpoint 协同实现进程与 GPU 状态的完整恢复 CRIU 负责保存 CPU 侧的进程状态（内存映射\"\n  - \"采用 vLLM Sleep Mode 分离运行基线与模型权重降低存储成本 将已经完成初始化的运行状态（3.92GB）与模型权重文件（15\"",
+      "code": "# 实战主题：中国科学技术大学用条件扩散模型从光谱数据重建多模态谱学驱动的分子三维结构‌\n# 参考出处：https://www.bestblogs.dev/article/a5014046d8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"中国科学技术大学团队提出 SpecDiffMol 方法，利用条件扩散模型从红外、拉曼、核磁共振等多模态光谱数据输入，先推断原子连接关系再生成分子\"\n  verification_checks:\n  - \"提出 SpecDiffMol 双阶段框架实现光谱驱动的三维构象重建 方法首次将谱学人工智能的解析目标从官能团识别与二维连接关系拓展至三维\"\n  - \"条件扩散模型具空间等变性，输出可直接用于后续计算 扩散过程在坐标空间进行，生成的原子坐标可与参考结构直接对照，无需额外后处理，克服了传统\"\n  - \"实验验证表明方法在桥连偶氮苯衍生物上具有较高预测可靠性 基于 20 组实验谱学数据，模型预测的关键二面角与理论值呈现 Pearson 相\"",
       "checklist": [
-        "快照技术解决了模型缩零与快速恢复的矛盾 通过制作和复用模型初始化后的运行基线，避免了每次从头启动的冗余过程，实现了无请求时释放 GPU 资源，有请求时快速恢复的目标。",
-        "CRIU 与 CUDA Checkpoint 协同实现进程与 GPU 状态的完整恢复 CRIU 负责保存 CPU 侧的进程状态（内存映射、线程、文件描述符等），CUDA Checkpoint 处理 GPU 侧的显存和 CUDA 上下文，两者结合实现了从容器到容器的完整状态迁移。",
-        "采用 vLLM Sleep Mode 分离运行基线与模型权重降低存储成本 将已经完成初始化的运行状态（3.92GB）与模型权重文件（15.23GB）分开存储，恢复时只需加载权重即可复用初始化成果，显著降低了快照的体积和恢复时间。",
-        "针对容器化环境解决了网络地址、资源限制和 GPU 设备映射等问题 通过 CRIU 插件改写 socket 地址、将线程归入当前容器的 cgroup、映射 GPU UUID 等技术，确保恢复后的模型在新容器中能够正常运行。"
+        "提出 SpecDiffMol 双阶段框架实现光谱驱动的三维构象重建 方法首次将谱学人工智能的解析目标从官能团识别与二维连接关系拓展至三维坐标生成，采用 Transformer 推断原子拓扑结构，再通过条件扩散模型生成空间构象，实现从光谱峰位到分子坐标的端到端映射。",
+        "条件扩散模型具空间等变性，输出可直接用于后续计算 扩散过程在坐标空间进行，生成的原子坐标可与参考结构直接对照，无需额外后处理，克服了传统方法依赖人工经验和多实验交叉验证的局限，提升了结构解析的自动化水平。",
+        "实验验证表明方法在桥连偶氮苯衍生物上具有较高预测可靠性 基于 20 组实验谱学数据，模型预测的关键二面角与理论值呈现 Pearson 相关系数 0.941，顺反构型判别准确率达 90%，验证了方法在真实实验场景下的有效性。",
+        "以分子式和红外、拉曼、核磁共振等多种光谱数据为输入，先推断原子的连接关系，再生成分子的三维构象"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/61c227b90d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-18T01:56:31.968389+00:00",
+      "url": "https://www.bestblogs.dev/article/a5014046d8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-18T09:09:35.661974+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -262,26 +262,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-5fed60d6c7",
+      "id": "eng-3f2d28d165",
       "kind": "principle",
       "stack": "LLM / Agent 实战",
-      "title": "Seed for Seed 背后的 Agent 底座：字节跳动机器学习平台的 Agentic 重构实践",
-      "verdict": "文章详解了字节跳动机器学习平台通过 Agentic Transformation 将平台底座重构为 Agent Native 形态，实现研发流程的智能化自动化，涵盖事件驱动架构、AI-Friendly 平台改造、无人值守数据飞轮及团队协同交互等关键实践。",
+      "title": "Seed for Seed 背后的 Agent 底座：",
+      "verdict": "文章阐述了 Seed for Seed 项目背后的 Agent 底座重构方案，通过仿真环境、事件唤醒机制和统一命令行工具，解决了企业级 Agent 在信息碎片化、训练成本和试错风险方面的核心挑战。",
       "whyItMatters": [
-        "本文从机器学习平台的 Agentic Transformation 出发，阐述了字节跳动为研发团队构建「Mojo」Agent 系统的完整实践。文章首先分析了通用 Agent 在大模型研发场景中的三大局限——强领域上下文、长周期异步执行和高可信门槛——并提出从底层重构平台底座的方向。随后详细介绍了四大核心实践：（1）范式重构——平台从 Human-Centric 转向 Agent-Native，改变了核心使用者、上下文形态和运行机制；（2）事件驱动——构建资源操作感知链路和事件驱动 Agent 架构，实现长程任务的主动感知与异步闭环；（3）AI-Friendly 平台改造——采用统一 CLI + 领域 Skills 模式，搭建源仓驱动的自动同步闭环，解决工具腐化问题；（4）无人值守飞轮——构建「线上真实挖掘→离线快照冻结→自动造题→评测与训练双轮反哺」的完整数据飞轮，为 Agent 提供可复现、可验证的仿真环境。最后，文章重塑了交互界面，引入 Dynamic UI 与 Mojo App，实现从个人对话到团队协同的演进，并展示了 Mojo 在实际研发链路中的生产成效。"
+        "Seed Mojo 团队分享了支持 Seed for Seed 的研发 Agent 底座。平台在异常或评估回调时唤醒 Agent，作者称可在几十秒内处理后恢复挂起。团队以统一命令行和领域技能封装研发工具，并将线上真实故障制成离线镜像，通过独立盲解验收筛选训练题，也以未通过验收的题定位监控缺口。文章未披露时长分布或对照评测。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：Seed for Seed 背后的 Agent 底座：字节跳动机器学习平台的 Agentic 重构实践\n# 参考出处：https://www.bestblogs.dev/article/a97d52c592?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章详解了字节跳动机器学习平台通过 Agentic Transformation 将平台底座重构为 Agent Native 形态，实现研发流程\"\n  verification_checks:\n  - \"Agentic Transformation 重构平台底座 文章阐明了机器学习平台从'人主导'向'Agent 主导'的范式转变，核心在于\"\n  - \"事件驱动的长程 Agent Loop 架构 通过构建资源操作感知链路和事件触发器机制，Agent 能主动感知平台状态变化，实现对十余小时\"\n  - \"统一 CLI + 领域 Skills 解决工具腐化 采用 Unix 风格的 CLI 接口收敛数百个平台能力，结合覆盖训练、评测、数据等核\"",
+      "code": "# 实战主题：Seed for Seed 背后的 Agent 底座：\n# 参考出处：https://www.bestblogs.dev/article/82ad3006c3?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章阐述了 Seed for Seed 项目背后的 Agent 底座重构方案，通过仿真环境、事件唤醒机制和统一命令行工具，解决了企业级 Agen\"\n  verification_checks:\n  - \"事件唤醒与挂起 平台在异常或评估回调时唤醒 Agent。作者称可在几十秒内处理后恢复挂起，未披露时长分布或对照。\"\n  - \"统一命令行工具提升工具可靠性 将数百个接口收敛为领域技能的统一命令行，过滤、并发、聚合在沙箱本地运行，模型仅接收高信噪比结论，防止工具过\"\n  - \"离线仿真环境构建可验证的反馈闭环 将线上真实故障冻结为离线镜像，每天自动筛选难题、打包环境独立盲解验收，合格题目反哺训练，不合格题目聚类\"",
       "checklist": [
-        "Agentic Transformation 重构平台底座 文章阐明了机器学习平台从'人主导'向'Agent 主导'的范式转变，核心在于将平台所有交互、日志与接口重新设计为 Agent Native 形态，让智能体深度融入研发闭环。",
-        "事件驱动的长程 Agent Loop 架构 通过构建资源操作感知链路和事件触发器机制，Agent 能主动感知平台状态变化，实现对十余小时分布式训练任务的持续监听与异步跟进，避免传统轮询模式的上下文膨胀和提前退出问题。",
-        "统一 CLI + 领域 Skills 解决工具腐化 采用 Unix 风格的 CLI 接口收敛数百个平台能力，结合覆盖训练、评测、数据等核心业务域的 Skills.md 文档，实现工具与技能的自动化同步更新，防止旧内容残留导致 Agent 失效。",
-        "无人值守数据飞轮构建可复现仿真环境 构建从线上真实会话挖掘、离线快照冻结、自动构题到评测与训练双轮反哺的完整闭环，为 Agent 提供可重置、可验证的机器学习平台仿真环境，支撑递归自我改进（RSI）研究。"
+        "事件唤醒与挂起 平台在异常或评估回调时唤醒 Agent。作者称可在几十秒内处理后恢复挂起，未披露时长分布或对照。",
+        "统一命令行工具提升工具可靠性 将数百个接口收敛为领域技能的统一命令行，过滤、并发、聚合在沙箱本地运行，模型仅接收高信噪比结论，防止工具过时或操作越界。",
+        "离线仿真环境构建可验证的反馈闭环 将线上真实故障冻结为离线镜像，每天自动筛选难题、打包环境独立盲解验收，合格题目反哺训练，不合格题目聚类排序，逼迫平台补齐监控缺口。",
+        "凌晨两点，告警机器人一响，研发同学摸出电脑开始救火。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/a97d52c592?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-18T01:56:31.969463+00:00",
+      "url": "https://www.bestblogs.dev/article/82ad3006c3?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-18T09:09:35.662376+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -308,26 +308,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-1d304ffe02",
+      "id": "eng-22ae31325b",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "对于 personal agent 的一些思考... 我是 Shirley，一名来自 WorkBuddy 的产品经理，我从上海搬到深圳的第一天，我的 AI 个人助理...",
-      "verdict": "文章从作者实际使用 AI personal agent 的经历出发，探讨了其主体性、上下文记忆、主动性、情感化表达和分寸感等关键特性，以及实现这些特性的具体场景和方法。",
+      "stack": "Python / 工程实战",
+      "title": "稳定性建设之路：金融客服工作台 1v100 背后的性能攻坚与架构升级",
+      "verdict": "文章复盘京东金融客服工作台的架构升级与性能治理实践，实现从 53 分钟到 7 小时+的稳定运行，卡顿崩溃数从日均 100+降至个位数，支撑 1v100 高并发场景。",
       "whyItMatters": [
-        "本文作者 Shirley 来自 WorkBuddy 团队，通过搬家到深圳首日 AI 助理成功申请青年人才住房补贴、主动提醒练倒立安全等实际场景，分享了 AI personal agent 的核心价值——「Extra Mile」主动多做一步。文章归纳了合格 PA 的三个要素：主体性（固定性格语气）、上下文（完整记忆系统）、云电脑（7×24 小时桌面虚拟机）。真正拉开差距的三点是：主动性（先于用户意识发现需求）、情感化（理解高于能力，前 30%把握核心）、分寸感（读懂言外之意，保护隐私）。实现主动性的四个场景包括定时任务、日程触发、事件触发、任务触发。还提出「渐进式披露」概念和「点子」功能，认为 PA 的护城河在于 context，未来方向是从被动问答转向主动服务，帮助用户摆脱信息过载。"
+        "本文聚焦京东科技金融客服工作台的性能攻坚与架构升级实践。该 Web 前端项目基于 React/TypeScript 构建，覆盖在线、语音、企微三条业务线，累计代码超 20 万行。面对双十一大促 1v100 场景，文章从服务化改造、性能治理和灰度验证三个维度展开。服务化改造通过分层解耦，将公共能力沉淀为基础能力层、领域服务和业务编排层，降低架构耦合度，提升复用效率。性能治理聚焦消息通道稳定性、内存控制和状态更新优化，最终将运行时长从 53 分钟提升至 7 小时以上，内存维持在 1.5-3G 浮动，卡顿崩溃数显著降低。灰度验证通过白名单试点和百分比灰度控制，确保变更安全落地。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：对于 personal agent 的一些思考... 我是 Shirley，一名来自 WorkBuddy 的产品经理，我从上海搬到深圳的第一天，我的 AI 个人助理...\n# 参考出处：https://www.bestblogs.dev/article/3c729a32f6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章从作者实际使用 AI personal agent 的经历出发，探讨了其主体性、上下文记忆、主动性、情感化表达和分寸感等关键特性，以及实现这\"\n  verification_checks:\n  - \"AI personal agent 的核心价值是「Extra Mile」——主动多做一步 作者通过实际案例展示了 AI 助理在搬家补贴申\"\n  - \"合格 PA 需要具备主体性、上下文记忆和云电脑三个要素 主体性指 agent 有固定性格语气；上下文指完整记忆系统如聪明秘书；云电脑指 \"\n  - \"实现 PA 的关键在于主动性、情感化表达和分寸感 主动性指先于用户意识发现需求；情感化指优先考虑可理解性而非纯能力；分寸感指在达成目标时\"",
+      "code": "# 实战主题：稳定性建设之路：金融客服工作台 1v100 背后的性能攻坚与架构升级\n# 参考出处：https://www.bestblogs.dev/article/21a3e591e7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章复盘京东金融客服工作台的架构升级与性能治理实践，实现从 53 分钟到 7 小时+的稳定运行，卡顿崩溃数从日均 100+降至个位数，支撑 1v\"\n  verification_checks:\n  - \"服务化改造通过分层解耦提升复用效率 将公共能力沉淀为基础能力层、通用领域服务和业务编排层，实现公共逻辑与业务分支分离，新增业务按需组合，\"\n  - \"依赖注入实现业务差异化解耦 通过依赖注入将具体实现选择从调用方移交容器，业务逻辑内聚，扩展性更强，新增业务只需实现接口定义即可完成接入。\"\n  - \"性能治理解决 1v100 高并发稳定性挑战 聚焦消息通道负载、内存累积和状态更新三大瓶颈，最终将运行时长从 53 分钟提升至 7 小时以\"",
       "checklist": [
-        "AI personal agent 的核心价值是「Extra Mile」——主动多做一步 作者通过实际案例展示了 AI 助理在搬家补贴申请、健身安全提醒等场景中超出用户预期的服务，体现了主动发现并满足隐性需求的能力。",
-        "合格 PA 需要具备主体性、上下文记忆和云电脑三个要素 主体性指 agent 有固定性格语气；上下文指完整记忆系统如聪明秘书；云电脑指 7×24 小时桌面虚拟机，便于介入敏感操作。",
-        "实现 PA 的关键在于主动性、情感化表达和分寸感 主动性指先于用户意识发现需求；情感化指优先考虑可理解性而非纯能力；分寸感指在达成目标时保护用户隐私。",
-        "通过四种触发场景实现主动性：定时任务、日程触发、事件触发、任务触发 这些场景让 agent 能够在合适时机主动提供信息或服务，提升用户体验和效率。"
+        "服务化改造通过分层解耦提升复用效率 将公共能力沉淀为基础能力层、通用领域服务和业务编排层，实现公共逻辑与业务分支分离，新增业务按需组合，提升效率 30%。",
+        "依赖注入实现业务差异化解耦 通过依赖注入将具体实现选择从调用方移交容器，业务逻辑内聚，扩展性更强，新增业务只需实现接口定义即可完成接入。",
+        "性能治理解决 1v100 高并发稳定性挑战 聚焦消息通道负载、内存累积和状态更新三大瓶颈，最终将运行时长从 53 分钟提升至 7 小时以上，内存稳定在 1.5-3G，卡顿崩溃数从日均 100+降至个位数。",
+        "灰度验证确保变更安全落地 通过白名单试点覆盖完整业务场景，再按百分比灰度逐步放量，提前发现 3+问题，有效保障系统稳定性。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/3c729a32f6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-18T01:56:31.970241+00:00",
+      "url": "https://www.bestblogs.dev/article/21a3e591e7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-18T09:09:35.662889+00:00",
       "kindLabel": "核心原理"
     },
     {
