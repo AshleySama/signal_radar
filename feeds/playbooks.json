@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:59:23.682798+00:00",
+  "generatedAt": "2026-12-19T15:45:44.638695+00:00",
   "totalCount": 23,
   "kindCounts": {
     "pitfall": 3,
@@ -73,7 +73,7 @@
       ],
       "source": "HaruhI凉宫 · 实战提炼",
       "url": "https://www.bestblogs.dev/status/2133967827258540038",
-      "updatedAt": "2026-12-19T12:58:32.183070+00:00",
+      "updatedAt": "2026-12-19T15:44:47.335670+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -123,26 +123,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-9dc83222b1",
+      "id": "eng-6469d7dbf6",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "Immich v4 发布，开源、高性能自托管相册，GitHub 收获 122k 星",
-      "verdict": "Immich 4.0 发布，图库扫描速度提升 14 倍，新增缓存、断点续传、Passkey 登录等功能，GitHub 星数突破 122k。",
+      "stack": "LLM / Agent 实战",
+      "title": "Gemini Helium 发布",
+      "verdict": "Google 推出 Gemini Helium，为大规模工作负载和复杂任务提供更低延迟、更高效的智能，性能与成本均优于 Gemini Hydrogen。",
       "whyItMatters": [
-        "Immich 4.0 发布，基于 Rust 重写图库扫描模块，实现最高 14 倍速度提升，显著降低大图库的扫描时间与内存占用。新增缓存目录、断点续传、Passkey 登录及与 FUTO Backups 云备份的集成，提升数据安全与上传可靠性。同时提供可选的 PostgreSQL 19 升级镜像，实现平滑迁移。整体提升自托管相册的性能、功能与用户体验。"
+        "Gemini Helium 是 Google DeepMind 于 2026 年 12 月推出的新一代大规模语言模型，旨在为高负载工作、并行子智能体及复杂日常任务提供更低延迟和更高效率。相较于 Gemini Hydrogen，Helium 在 token 输出减少超过 40% 的同时保持同等智能得分，成本在中等思考层级下降低 20%至 30%，在超高思考层级下编程完成速度提升至两倍。它支持 100 万 token 上下文窗口，定价为每百万输入 1.5 美元、输出 7.5 美元，并已在 Gemini API、Google AI Studio、Google Antigravity、Gemini 企业版和搜索 AI Mode 中上线，面向开发者、企业用户及普通用户提供全面可用性。多位行业专家的评价指出，Helium 在编程质量、多步骤任务执行、长文档准确度及安全防护等方面均显著优于前代模型，具备广泛的实际应用价值。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：Immich v4 发布，开源、高性能自托管相册，GitHub 收获 122k 星\n# 参考出处：https://www.bestblogs.dev/article/5c97ed1ebf?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Immich 4.0 发布，图库扫描速度提升 14 倍，新增缓存、断点续传、Passkey 登录等功能，GitHub 星数突破 122k。\"\n  verification_checks:\n  - \"图库扫描速度提升 14 倍 基于 Rust 重写扫描模块，100 万文件提速 12.9 倍，500 万文件提速 14.1 倍，1000 \"\n  - \"新增缓存目录、断点续传、Passkey 登录等功能 缓存目录建议放 SSD，提升上传可靠性；断点续传支持大文件恢复；Passkey 登录\"\n  - \"可选 PostgreSQL 19 升级镜像 提供专用升级镜像，兼容 PostgreSQL 14‑18 直接迁移至 19，保留数据并自动完\"",
+      "code": "# 实战主题：Gemini Helium 发布\n# 参考出处：https://www.bestblogs.dev/article/70c777a474?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Google 推出 Gemini Helium，为大规模工作负载和复杂任务提供更低延迟、更高效的智能，性能与成本均优于 Gemini Hydro\"\n  verification_checks:\n  - \"Gemini Helium 在降低延迟和成本的同时保持或提升智能得分， token 输出减少超过 40% 且支持 100 万 token\"\n  - \"在多项基准测试中，Helium 显著超越 Gemini Hydrogen，如在 Zapier AutomationBench v1.5 \"\n  - \"Helium 的定价为每百万输入 1.5 美元、输出 7.5 美元，且已在 Gemini API、Google AI Studio、Go\"",
       "checklist": [
-        "图库扫描速度提升 14 倍 基于 Rust 重写扫描模块，100 万文件提速 12.9 倍，500 万文件提速 14.1 倍，1000 万文件可完成，显著降低大图库的扫描时间与内存占用。",
-        "新增缓存目录、断点续传、Passkey 登录等功能 缓存目录建议放 SSD，提升上传可靠性；断点续传支持大文件恢复；Passkey 登录提供通行密钥登录方式，提升安全性与便利性。",
-        "可选 PostgreSQL 19 升级镜像 提供专用升级镜像，兼容 PostgreSQL 14‑18 直接迁移至 19，保留数据并自动完成迁移，提升数据库性能与兼容性。",
-        "与 FUTO Backups 云备份集成 提供端到端加密的云备份服务，免费内测，可与 Backblaze B2 竞争，增强数据安全与备份便利性。"
+        "Gemini Helium 在降低延迟和成本的同时保持或提升智能得分， token 输出减少超过 40% 且支持 100 万 token 上下文。 内部测试显示在默认思考设置下 token 输出减少 40% 以上，成本降低 20%-30%，并在超高思考层级实现两倍编程速度，支持 100 万 token 上下文窗口。",
+        "在多项基准测试中，Helium 显著超越 Gemini Hydrogen，如在 Zapier AutomationBench v1.5 取得 52.0% 成绩，Code Arena WebDev 排名提升 56 分，并在 SWE‑sweep、TrustyWebBench 等任务中取得更高得分。 这些基准表明其在多步骤代码任务、安全代码生成及大规模工作负载中的表现优于前代模型。",
+        "Helium 的定价为每百万输入 1.5 美元、输出 7.5 美元，且已在 Gemini API、Google AI Studio、Google Antigravity、Gemini 企业版及搜索 AI Mode 中全面上线，面向开发者、企业及普通用户提供广泛接入渠道。 该定价与广泛的平台支持使其在成本与可及性之间取得平衡，适合大规模部署。",
+        "安全与对齐能力得到加强，内部红队测试显示生物安全攻击成功率降至三分之一，提示词注入成功率仅 1.3%，且在多步骤智能体运行中偏离行为概率低于千分之一。 这些改进提升了模型在关键行业（法律、科学、金融）的可靠性，降低滥用风险。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/5c97ed1ebf?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-19T12:59:25.593676+00:00",
+      "url": "https://www.bestblogs.dev/article/70c777a474?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-19T15:45:46.479870+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -192,26 +192,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-2cc95bd0ab",
+      "id": "eng-9dc83222b1",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "Poo：用 Rust 开发的 AI 编程专用磁盘清理工具",
-      "verdict": "作者用 Rust 开发 Poo 工具，专为解决 Claude Code 和 Codex 并行开发导致的 50GB 废弃工作树和重复构建问题，支持扫描、备份、自动清理及安全等级控制。",
+      "title": "Immich v4 发布，开源、高性能自托管相册，GitHub 收获 122k 星",
+      "verdict": "Immich 4.0 发布，图库扫描速度提升 14 倍，新增缓存、断点续传、Passkey 登录等功能，GitHub 星数突破 122k。",
       "whyItMatters": [
-        "本推文介绍了由作者用 Rust 开发的开源工具 Poo，旨在解决因 Claude Code、Codex 等 AI 编程工具并行使用导致的磁盘空间浪费问题。Poo 能扫描多工作树下的重复构建目录、旧模拟器、工具链和 Docker 缓存，内置约 650 条规则并分 7 个安全等级标清重建代价。清理前自动备份未提交改动、游离提交和环境变量文件，支持误删还原。默认保护运行中目录、密钥文件夹和未确认项。支持定时清理或硬盘低于 5GB 时自动压缩至 20GB。集成 MCP 服务，允许编码 Agent 在设定安全等级下自主清理空间，提供 macOS 15+ 原生菜单栏应用及跨平台 CLI 工具。"
+        "Immich 4.0 发布，基于 Rust 重写图库扫描模块，实现最高 14 倍速度提升，显著降低大图库的扫描时间与内存占用。新增缓存目录、断点续传、Passkey 登录及与 FUTO Backups 云备份的集成，提升数据安全与上传可靠性。同时提供可选的 PostgreSQL 19 升级镜像，实现平滑迁移。整体提升自托管相册的性能、功能与用户体验。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：Poo：用 Rust 开发的 AI 编程专用磁盘清理工具\n# 参考出处：https://www.bestblogs.dev/status/2133917725475184674?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者用 Rust 开发 Poo 工具，专为解决 Claude Code 和 Codex 并行开发导致的 50GB 废弃工作树和重复构建问题，支持\"\n  verification_checks:\n  - \"专为 AI 编程环境解决磁盘空间浪费 针对 Claude Code、Codex 等工具堆积的大量废弃工作树和重复构建，提出有针对性的清理\"\n  - \"安全备份与误删还原机制 清理前自动备份未提交改动、游离提交和环境变量文件，用户可一键还原，降低误删风险，提升可靠性。\"\n  - \"灵活的自动化清理方式 支持每晚定时清理或硬盘低于 5GB 时自动压缩至 20GB，且默认保护运行目录、密钥文件夹和未确认项，防范配置丢失\"",
+      "code": "# 实战主题：Immich v4 发布，开源、高性能自托管相册，GitHub 收获 122k 星\n# 参考出处：https://www.bestblogs.dev/article/5c97ed1ebf?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Immich 4.0 发布，图库扫描速度提升 14 倍，新增缓存、断点续传、Passkey 登录等功能，GitHub 星数突破 122k。\"\n  verification_checks:\n  - \"图库扫描速度提升 14 倍 基于 Rust 重写扫描模块，100 万文件提速 12.9 倍，500 万文件提速 14.1 倍，1000 \"\n  - \"新增缓存目录、断点续传、Passkey 登录等功能 缓存目录建议放 SSD，提升上传可靠性；断点续传支持大文件恢复；Passkey 登录\"\n  - \"可选 PostgreSQL 19 升级镜像 提供专用升级镜像，兼容 PostgreSQL 14‑18 直接迁移至 19，保留数据并自动完\"",
       "checklist": [
-        "专为 AI 编程环境解决磁盘空间浪费 针对 Claude Code、Codex 等工具堆积的大量废弃工作树和重复构建，提出有针对性的清理方案，内置 650 条透明规则，帮助用户精准识别可清理内容。",
-        "安全备份与误删还原机制 清理前自动备份未提交改动、游离提交和环境变量文件，用户可一键还原，降低误删风险，提升可靠性。",
-        "灵活的自动化清理方式 支持每晚定时清理或硬盘低于 5GB 时自动压缩至 20GB，且默认保护运行目录、密钥文件夹和未确认项，防范配置丢失。",
-        "集成 MCP 服务支持 Agent 自主清理 提供 MCP 服务接口，允许编码 Agent 在设定的 7 个安全等级内自主管理磁盘空间，提升 AI 工作流的自主性与效率。"
+        "图库扫描速度提升 14 倍 基于 Rust 重写扫描模块，100 万文件提速 12.9 倍，500 万文件提速 14.1 倍，1000 万文件可完成，显著降低大图库的扫描时间与内存占用。",
+        "新增缓存目录、断点续传、Passkey 登录等功能 缓存目录建议放 SSD，提升上传可靠性；断点续传支持大文件恢复；Passkey 登录提供通行密钥登录方式，提升安全性与便利性。",
+        "可选 PostgreSQL 19 升级镜像 提供专用升级镜像，兼容 PostgreSQL 14‑18 直接迁移至 19，保留数据并自动完成迁移，提升数据库性能与兼容性。",
+        "与 FUTO Backups 云备份集成 提供端到端加密的云备份服务，免费内测，可与 Backblaze B2 竞争，增强数据安全与备份便利性。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2133917725475184674?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-19T12:59:25.594263+00:00",
+      "url": "https://www.bestblogs.dev/article/5c97ed1ebf?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-19T15:45:46.480740+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -261,26 +261,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-ce9d26d840",
+      "id": "eng-2cc95bd0ab",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "KDD 2026｜DEGR：双重探索驱动的生成式重排，自适应衔接跨请求上下文",
-      "verdict": "文章提出双重探索驱动的生成式重排（DEGR）方法，提升京东推荐系统的 UCTR 1.22% 与 PV 0.20%。",
+      "title": "Poo：用 Rust 开发的 AI 编程专用磁盘清理工具",
+      "verdict": "作者用 Rust 开发 Poo 工具，专为解决 Claude Code 和 Codex 并行开发导致的 50GB 废弃工作树和重复构建问题，支持扫描、备份、自动清理及安全等级控制。",
       "whyItMatters": [
-        "文章系统阐述了双重探索驱动的生成式重排（DEGR）方法，通过混合监督学习、探索约束和自适应奖励加权 ORPO，实现即时价值与跨请求探索价值的平衡。该方法在京东推荐系统中提升 UCTR 1.22% 与 PV 0.20%，并在 Taobao、JD 数据集上通过消融实验验证各关键模块的贡献，展示了在上游质量低的场景下提升推荐效果的可行性。"
+        "本推文介绍了由作者用 Rust 开发的开源工具 Poo，旨在解决因 Claude Code、Codex 等 AI 编程工具并行使用导致的磁盘空间浪费问题。Poo 能扫描多工作树下的重复构建目录、旧模拟器、工具链和 Docker 缓存，内置约 650 条规则并分 7 个安全等级标清重建代价。清理前自动备份未提交改动、游离提交和环境变量文件，支持误删还原。默认保护运行中目录、密钥文件夹和未确认项。支持定时清理或硬盘低于 5GB 时自动压缩至 20GB。集成 MCP 服务，允许编码 Agent 在设定安全等级下自主清理空间，提供 macOS 15+ 原生菜单栏应用及跨平台 CLI 工具。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：KDD 2026｜DEGR：双重探索驱动的生成式重排，自适应衔接跨请求上下文\n# 参考出处：https://www.bestblogs.dev/article/7950ccc0a7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章提出双重探索驱动的生成式重排（DEGR）方法，提升京东推荐系统的 UCTR 1.22% 与 PV 0.20%。\"\n  verification_checks:\n  - \"双重探索驱动的生成式重排 DEGR 通过混合监督学习、探索约束和自适应奖励加权 ORPO，平衡即时价值与跨请求探索价值，提升推荐效果。\"\n  - \"探索奖励模型与即时价值联合优化 奖励模型预测序列级探索价值（NCR、NER）并与商品级即时价值结合，引导生成器在供给质量低时加大探索力度\"\n  - \"多头并行解码与多样性约束 通过多 decoding-head cohorts 并行生成多个候选位置，并用 Cosine Similari\"",
+      "code": "# 实战主题：Poo：用 Rust 开发的 AI 编程专用磁盘清理工具\n# 参考出处：https://www.bestblogs.dev/status/2133917725475184674?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者用 Rust 开发 Poo 工具，专为解决 Claude Code 和 Codex 并行开发导致的 50GB 废弃工作树和重复构建问题，支持\"\n  verification_checks:\n  - \"专为 AI 编程环境解决磁盘空间浪费 针对 Claude Code、Codex 等工具堆积的大量废弃工作树和重复构建，提出有针对性的清理\"\n  - \"安全备份与误删还原机制 清理前自动备份未提交改动、游离提交和环境变量文件，用户可一键还原，降低误删风险，提升可靠性。\"\n  - \"灵活的自动化清理方式 支持每晚定时清理或硬盘低于 5GB 时自动压缩至 20GB，且默认保护运行目录、密钥文件夹和未确认项，防范配置丢失\"",
       "checklist": [
-        "双重探索驱动的生成式重排 DEGR 通过混合监督学习、探索约束和自适应奖励加权 ORPO，平衡即时价值与跨请求探索价值，提升推荐效果。",
-        "探索奖励模型与即时价值联合优化 奖励模型预测序列级探索价值（NCR、NER）并与商品级即时价值结合，引导生成器在供给质量低时加大探索力度。",
-        "多头并行解码与多样性约束 通过多 decoding-head cohorts 并行生成多个候选位置，并用 Cosine Similarity 平方惩罚相似向量，保持生成多样性并提升吞吐。",
-        "实验验证提升 UCTR 与 PV 在京东、Taobao、JD 数据集上实验表明 DEGR 将 UCTR 提升 1.22% 且 PV 提升 0.20%，验证了方法的有效性。"
+        "专为 AI 编程环境解决磁盘空间浪费 针对 Claude Code、Codex 等工具堆积的大量废弃工作树和重复构建，提出有针对性的清理方案，内置 650 条透明规则，帮助用户精准识别可清理内容。",
+        "安全备份与误删还原机制 清理前自动备份未提交改动、游离提交和环境变量文件，用户可一键还原，降低误删风险，提升可靠性。",
+        "灵活的自动化清理方式 支持每晚定时清理或硬盘低于 5GB 时自动压缩至 20GB，且默认保护运行目录、密钥文件夹和未确认项，防范配置丢失。",
+        "集成 MCP 服务支持 Agent 自主清理 提供 MCP 服务接口，允许编码 Agent 在设定的 7 个安全等级内自主管理磁盘空间，提升 AI 工作流的自主性与效率。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/7950ccc0a7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-19T12:59:25.594842+00:00",
+      "url": "https://www.bestblogs.dev/status/2133917725475184674?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-19T15:45:46.481705+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -307,26 +307,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-fdf6644d4d",
+      "id": "eng-ce9d26d840",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "AI 网关：企业人工智能安全治理的关键枢纽",
-      "verdict": "文章系统阐述了 AI 网关作为企业 AI 安全治理核心枢纽的定位，提出五维能力框架与三项关键机制，并给出分阶段落地路径，回应多模型并存与智能体规模化带来的信任、权限与合规挑战。",
+      "title": "KDD 2026｜DEGR：双重探索驱动的生成式重排，自适应衔接跨请求上下文",
+      "verdict": "文章提出双重探索驱动的生成式重排（DEGR）方法，提升京东推荐系统的 UCTR 1.22% 与 PV 0.20%。",
       "whyItMatters": [
-        "随着大模型加速融入企业核心业务，模型供给多元化、智能体自主调用成为常态，带来成本失控、数据泄露、行为越界三重安全压力。AI 网关位于应用与模型之间，承担统一接入、内容安全、数据防泄漏、权限管控、审计溯源五大职能。文章梳理了产业、开源、学术三方进展，指出网关可信自证、自身加固、统一标准、安全效率协同、监管技术化落地五大挑战。基于此，构建“接入、内容、数据、行为、证据”五维能力框架，提出可信自证、智能体权限治理、合规落地映射三项机制，并规划受管接入、策略管控、可信增强三阶段落地路径，强调以覆盖率、检测准确率、延迟增量、恢复时间为验收指标。"
+        "文章系统阐述了双重探索驱动的生成式重排（DEGR）方法，通过混合监督学习、探索约束和自适应奖励加权 ORPO，实现即时价值与跨请求探索价值的平衡。该方法在京东推荐系统中提升 UCTR 1.22% 与 PV 0.20%，并在 Taobao、JD 数据集上通过消融实验验证各关键模块的贡献，展示了在上游质量低的场景下提升推荐效果的可行性。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：AI 网关：企业人工智能安全治理的关键枢纽\n# 参考出处：https://www.bestblogs.dev/article/30eada06b0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章系统阐述了 AI 网关作为企业 AI 安全治理核心枢纽的定位，提出五维能力框架与三项关键机制，并给出分阶段落地路径，回应多模型并存与智能体规\"\n  verification_checks:\n  - \"AI 网关是企业 AI 安全治理体系的运行期关键执行点 面对多模型并存、智能体自主决策、影子 AI 泛滥等新形势，单点安全产品无法覆盖模\"\n  - \"五维能力框架覆盖通道管理、内容治理、数据流动、主体约束、责任追溯 接入维解决多模型收敛、密钥托管、智能路由与故障转移；内容维拦截提示注入\"\n  - \"可信自证、权限治理、合规映射三项机制是能力落地的前置条件 可信自证通过失效关闭、行为指纹基线、远程证明等手段回应模型替换与路由稀释信任危\"",
+      "code": "# 实战主题：KDD 2026｜DEGR：双重探索驱动的生成式重排，自适应衔接跨请求上下文\n# 参考出处：https://www.bestblogs.dev/article/7950ccc0a7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章提出双重探索驱动的生成式重排（DEGR）方法，提升京东推荐系统的 UCTR 1.22% 与 PV 0.20%。\"\n  verification_checks:\n  - \"双重探索驱动的生成式重排 DEGR 通过混合监督学习、探索约束和自适应奖励加权 ORPO，平衡即时价值与跨请求探索价值，提升推荐效果。\"\n  - \"探索奖励模型与即时价值联合优化 奖励模型预测序列级探索价值（NCR、NER）并与商品级即时价值结合，引导生成器在供给质量低时加大探索力度\"\n  - \"多头并行解码与多样性约束 通过多 decoding-head cohorts 并行生成多个候选位置，并用 Cosine Similari\"",
       "checklist": [
-        "AI 网关是企业 AI 安全治理体系的运行期关键执行点 面对多模型并存、智能体自主决策、影子 AI 泛滥等新形势，单点安全产品无法覆盖模型调用全链路。AI 网关通过统一策略管理（而非物理集中执行），将监管要求转化为可执行技术规则，成为合规举证与业务可控的技术承载点。",
-        "五维能力框架覆盖通道管理、内容治理、数据流动、主体约束、责任追溯 接入维解决多模型收敛、密钥托管、智能路由与故障转移；内容维拦截提示注入、越狱及输出端违规泄露；数据维识别脱敏敏感数据并管控跨境调用；行为维落实一体一身份、最小权限、动态授权与人工审批；证据维产出全链路审计日志与合规报表。",
-        "可信自证、权限治理、合规映射三项机制是能力落地的前置条件 可信自证通过失效关闭、行为指纹基线、远程证明等手段回应模型替换与路由稀释信任危机；权限治理依据《智能体规范应用实施意见》建立身份注册、分级授权、审计禁用全生命周期管控；合规映射将生成式 AI 服务管理、数据出境评估、供应链管控逐条转化为网关策略与实时证据。",
-        "分三阶段推进建设，以量化指标验收并预置回退机制 第一阶段实现流量成本可见与基础控制；第二阶段启用内容安全、数据防泄漏、权限管控策略联动；第三阶段引入可信自证与智能体身份权限治理。建设中需按风险分步接入、灰度发布策略、同步防护网关自身，验收指标含调用覆盖率、检测准确率、P95 延迟增量、故障恢复时间。"
+        "双重探索驱动的生成式重排 DEGR 通过混合监督学习、探索约束和自适应奖励加权 ORPO，平衡即时价值与跨请求探索价值，提升推荐效果。",
+        "探索奖励模型与即时价值联合优化 奖励模型预测序列级探索价值（NCR、NER）并与商品级即时价值结合，引导生成器在供给质量低时加大探索力度。",
+        "多头并行解码与多样性约束 通过多 decoding-head cohorts 并行生成多个候选位置，并用 Cosine Similarity 平方惩罚相似向量，保持生成多样性并提升吞吐。",
+        "实验验证提升 UCTR 与 PV 在京东、Taobao、JD 数据集上实验表明 DEGR 将 UCTR 提升 1.22% 且 PV 提升 0.20%，验证了方法的有效性。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/30eada06b0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-19T12:59:25.595517+00:00",
+      "url": "https://www.bestblogs.dev/article/7950ccc0a7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-19T15:45:46.482716+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -353,26 +353,26 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "eng-416d94731c",
+      "id": "eng-075806aaed",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "从辅助编码到 Agent 主导交付：“懂淘宝技术”的 AI 原生研发系统实战",
-      "verdict": "本文复盘了阿里在淘宝核心业务中构建 AI 原生研发系统的实战经验，聚焦从人工主导到 Agent 主导的范式重构，涵盖平台架构、Agent 矩阵设计及知识工程等关键实践。",
+      "stack": "Python / 工程实战",
+      "title": "从模型后训练到推理上线：PyTorch Day China 2026 回顾",
+      "verdict": "PyTorch Day China 2026 回顾了大模型与 Agent 的工程实践，聚焦多芯片适配、推理系统优化及生产部署经验。",
       "whyItMatters": [
-        "本文系统复盘了阿里在淘宝核心业务场景中构建 AI 原生研发系统的实战经验。文章首先分析了企业级软件工程的三级复杂度阶梯及 AI 落地的四大挑战，随后阐述了研发范式从「人」转向「Agent」的核心本质，并构建了支撑「人与 Agent、Agent 与 Agent」协同的平台底座。文章进一步介绍了两阶段演进的研发平台构建路径、纵向三层分级的 Agent 矩阵架构及其核心度量指标体系，最后探讨了基于知识工程提升 Agent 能力的技术路线。通过直播互动场景和营销场景的验证，文章展示了端到端交付效率的显著提升，并为复杂存量系统的 AI 研发提供了可复制的解决方案。"
+        "文章回顾 PyTorch Day China 2026 会议，汇聚阿里云、平头哥、AMD 及生态伙伴，系统阐述了大模型与 Agent 的工程实践，包括统一 Torch API 下的多芯片适配、KV 缓存复用提升推理吞吐、FP8 量化训练实验以及跨 GPU 缓存共享方案，为工程师提供从模型训练到生产部署的全链路技术指导。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：从辅助编码到 Agent 主导交付：“懂淘宝技术”的 AI 原生研发系统实战\n# 参考出处：https://www.bestblogs.dev/article/73c6501cab?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文复盘了阿里在淘宝核心业务中构建 AI 原生研发系统的实战经验，聚焦从人工主导到 Agent 主导的范式重构，涵盖平台架构、Agent 矩阵设\"\n  verification_checks:\n  - \"企业级软件工程呈现三级复杂度阶梯，AI 在不同阶段的落地效果差异显著 从 0 到 1 的新建工程 AI 提效可达 50%-80%+，标准\"\n  - \"AI 原生研发模式的核心本质是将研发执行主体从'人'转向'Agent' Agent 进入执行内环自主推进需求拆解、方案草拟、编码与测试验\"\n  - \"构建纵向三层分级、横向有界闭环的 Agent 矩阵架构 顶层 TL Agent 统筹调度，中层六类专职 Agent 按职能隔离上下文，底\"",
+      "code": "# 实战主题：从模型后训练到推理上线：PyTorch Day China 2026 回顾\n# 参考出处：https://www.bestblogs.dev/article/21f273ae18?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"PyTorch Day China 2026 回顾了大模型与 Agent 的工程实践，聚焦多芯片适配、推理系统优化及生产部署经验。\"\n  verification_checks:\n  - \"PyTorch Day China 2026 回顾了大模型与 Agent 的工程实践，聚焦多芯片适配与推理优化 会议汇聚阿里云、平头哥、\"\n  - \"阿里云与平头哥提出「一云多芯」方案，通过编译期自动适配真武 PPU 等异构芯片，显著降低适配成本 其 T-Head SAIL 软件栈与 \"\n  - \"AMD 展示了在 ROCm 生态下的大规模物理 AI 训练，单卡吞吐达 43，894 步，4 卡完成全参数微调，8 卡完成 GRPO 训\"",
       "checklist": [
-        "企业级软件工程呈现三级复杂度阶梯，AI 在不同阶段的落地效果差异显著 从 0 到 1 的新建工程 AI 提效可达 50%-80%+，标准存量工程局部有效但全局联动受限，超大规模复杂存量工程则面临深水区攻坚瓶颈，端到端提效跌落至 0%-10%。",
-        "AI 原生研发模式的核心本质是将研发执行主体从'人'转向'Agent' Agent 进入执行内环自主推进需求拆解、方案草拟、编码与测试验证闭环，人类工程师转向外环管控，专意图定义、产物审查与关键风险裁决。",
-        "构建纵向三层分级、横向有界闭环的 Agent 矩阵架构 顶层 TL Agent 统筹调度，中层六类专职 Agent 按职能隔离上下文，底层瞬态 SubAgent 按需派生，形成「需求输入-前端研发-后端研发-用例生成-测试执行-问题诊断」的受控协同闭环。",
-        "知识工程是提升 Agent 交付上限的关键变量 通过算法主导的研发知识自动化提取与构建，探索「动态注入通用 SOTA 模型」与「内化至领域专家模型」两条技术路线，支撑淘宝核心业务端到端研发交付周期显著缩短。"
+        "PyTorch Day China 2026 回顾了大模型与 Agent 的工程实践，聚焦多芯片适配与推理优化 会议汇聚阿里云、平头哥、AMD 及生态伙伴，分享了从模型训练到生产部署的全链路经验，包括统一 Torch API、异构硬件适配、KV 缓存复用等技术。",
+        "阿里云与平头哥提出「一云多芯」方案，通过编译期自动适配真武 PPU 等异构芯片，显著降低适配成本 其 T-Head SAIL 软件栈与 SAILIFY 方案实现几乎无需改码的性能一致，并将适配经验反馈至上游社区，提升生态兼容性。",
+        "AMD 展示了在 ROCm 生态下的大规模物理 AI 训练，单卡吞吐达 43，894 步，4 卡完成全参数微调，8 卡完成 GRPO 训练 通过 LeRobot 数据集和 VLA 模型，验证了多芯片协同训练的高效性，为具身智能提供了可复用的性能基准。",
+        "vLLM 论述推理系统从单请求走向完整工作流，强调 KV 缓存复用、会话感知调度及跨 GPU 缓存共享 其 Omni、Semantic Router 等特性支持多模态、多轮交互及分类路由，显著提升并发吞吐并降低延迟，为生产级推理服务提供关键技术。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/73c6501cab?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-19T12:59:25.596041+00:00",
+      "url": "https://www.bestblogs.dev/article/21f273ae18?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-19T15:45:46.483732+00:00",
       "kindLabel": "核心原理"
     },
     {
