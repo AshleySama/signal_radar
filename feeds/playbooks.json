@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-18T16:41:12.731699+00:00",
-  "totalCount": 22,
+  "generatedAt": "2026-12-19T01:52:46.698036+00:00",
+  "totalCount": 23,
   "kindCounts": {
     "pitfall": 3,
     "template": 4,
-    "principle": 8,
+    "principle": 9,
     "recipe": 7
   },
   "items": [
@@ -55,26 +55,25 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-25299771f4",
+      "id": "gn-eng-77d32ddc30",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "梁汝波：坚定投入 AI，把模型能力转化为客户的创造力",
-      "verdict": "字节跳动 CEO 梁汝波在火山引擎 Force 大会上分享了 AI 如何通过模型能力转化为客户创造力的实践案例，涵盖企业办公、视频生成、科学研究等多个领域。",
+      "stack": "Agent 评估 / 路由与质量解耦",
+      "title": "AI Agent Skill 实现科研论文可编辑矢量绘图",
+      "verdict": "开源项目为科研论文绘图开发 Agent Skill，支持生成可编辑的 draw.io 矢量源文件，内置 581 个 SVG 图标并符合学术排版规范，解决 AI 生成图片不可修改的痛点。",
       "whyItMatters": [
-        "梁汝波围绕「智能激发创造」展开分享，阐述字节跳动将 AI 投入核心，通过「计算换智能，智能换创造力和体验」实现使命。他介绍了豆包工作与飞书企业客户 ARR 超 65 亿元的成效，探讨了 AI 同事功能如何实现主动协作；分享了视频生成仅占推理 Token 的 1.4%，并以 Seedance 模型为例，展示其在石油化工、工程机械等实体产业的实战应用；提到 Seed STEM 计划邀请 100 位学者利用大模型攻关前沿科学问题；强调安全与信任是 AI 价值的基础，字节跳动成立 Safety&Alignment 团队并推出智能体安全产品。"
+        "该推文介绍一个开源项目，专门为科研论文绘图开发了 Agent Skill，可供 Codex 等 AI 代理使用。该工具生成可编辑的 draw.io 矢量源文件而非静态图片，支持技术路线图、神经网络架构图、实验流程图、算法原理图、多子图排版、从 arXiv 提取插图及风格分析、统一配色字体线宽等功能。内置 581 个 SVG 图标，遵循学术规范（单栏 85mm、双栏 178mm、字号 8–9pt、线宽 0.8–1.4pt），可导出 draw.io、SVG、PDF 和 300 DPI PNG。生成后可直接修改源文件，无需 AI 重绘。项目目前 GitHub 56 Star，MIT 开源。",
+        "首个面向科研论文绘图的 Agent Skill，生成可编辑矢量源文件"
       ],
-      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
-      "codeLang": "yaml",
-      "code": "# 实战主题：梁汝波：坚定投入 AI，把模型能力转化为客户的创造力\n# 参考出处：https://www.bestblogs.dev/article/9b46e4654c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"字节跳动 CEO 梁汝波在火山引擎 Force 大会上分享了 AI 如何通过模型能力转化为客户创造力的实践案例，涵盖企业办公、视频生成、科学研究\"\n  verification_checks:\n  - \"AI 通过模型能力转化为客户的创造力是字节跳动 AI 战略核心 字节将企业服务业务整合为「创造力服务平台」，强调把模型能力转化为客户创造\"\n  - \"AI 对企业生产力的提升是分阶段、长期的过程 从 AI 擅长的代码、设计生成提升效率，到 Agent 能力提升后 AI 能完成更长周期、\"\n  - \"AI 同事功能实现 AI 的主动协作，形成新的工作方式 不同于单点提效的 AI，AI 同事能在充分上下文后串联信息、推动事情完成，支持语\"",
+      "codeTitle": "Agent Skill 路由召回率与执行质量双指标评估器",
+      "codeLang": "python",
+      "code": "def eval_agent_skills(cases: list[dict]) -> dict:\n    # 将「是否选对 Skill（Routing）」与「选对后输出是否达标（Execution）」拆开统计，精准定位短板\n    route_hits = [c for c in cases if c[\"predicted_skill\"] == c[\"expected_skill\"]]\n    exec_hits  = [c for c in route_hits if c[\"output_passed\"]]\n    return {\n        \"routing_recall\": round(len(route_hits) / max(1, len(cases)), 3),\n        \"conditional_exec_pass\": round(len(exec_hits) / max(1, len(route_hits)), 3),\n        \"end_to_end_pass\": round(len(exec_hits) / max(1, len(cases)), 3),\n    }",
       "checklist": [
-        "AI 通过模型能力转化为客户的创造力是字节跳动 AI 战略核心 字节将企业服务业务整合为「创造力服务平台」，强调把模型能力转化为客户创造力是实现 AI 价值、激发组织创造力的关键路径。",
-        "AI 对企业生产力的提升是分阶段、长期的过程 从 AI 擅长的代码、设计生成提升效率，到 Agent 能力提升后 AI 能完成更长周期、更复杂的任务，最终形成新的工作协同方式。",
-        "AI 同事功能实现 AI 的主动协作，形成新的工作方式 不同于单点提效的 AI，AI 同事能在充分上下文后串联信息、推动事情完成，支持语音全双工交互，提升组织效率和创造力。",
-        "视频生成算力高效且广泛应用于实体产业 Seedance 模型成本低（单芯片 30 美元），不占用训练大模型资源，已被海科集团用于高风险场景培训，徐工集团用于设备操作视频制作，显著缩短制作周期。"
+        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
+        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
       ],
-      "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/9b46e4654c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-18T16:41:13.388835+00:00",
+      "source": "HaruhI凉宫 · 实战提炼",
+      "url": "https://www.bestblogs.dev/status/2133967827258540038",
+      "updatedAt": "2026-12-19T01:51:40.143845+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -124,26 +123,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-ae883452f3",
+      "id": "eng-2cc95bd0ab",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "Vue AI 编程社区项目 vue-best-practices 发布 v19",
-      "verdict": "Vue 核心成员 SerKo 发布社区项目 vue-best-practices v19；本文以组件职责、Composable 与跨层通信说明其 Vue 3 编码规则，并称尤雨溪转发了发布消息。",
+      "title": "Poo：用 Rust 开发的 AI 编程专用磁盘清理工具",
+      "verdict": "作者用 Rust 开发 Poo 工具，专为解决 Claude Code 和 Codex 并行开发导致的 50GB 废弃工作树和重复构建问题，支持扫描、备份、自动清理及安全等级控制。",
       "whyItMatters": [
-        "本文介绍了 vuejs-ai/skills 项目，这是一套专为 Vue 3 AI 编程设计的 Skills 集合。由 Vue 核心成员 SerKo 发布 v19 版本，尤雨溪亲自转发。该项目针对 AI 编写 Vue 代码时常见的组件臃肿、过度封装、组件通信混乱等问题，提供了 8 个 Skills 覆盖组件设计、路由、状态管理、测试、JSX、Options API、调试和可复用 Composable 等场景。v19 重点优化了 Props/Emits 过度、Composable 过度导出、Props Drilling 和 Emit Hell 问题，强调合理划分组件职责、只暴露必要状态、合理使用 provide/inject。安装方式为 npx skills add vuejs-ai/skills，支持 Codex、Claude Code 等 AI 编程工具。"
+        "本推文介绍了由作者用 Rust 开发的开源工具 Poo，旨在解决因 Claude Code、Codex 等 AI 编程工具并行使用导致的磁盘空间浪费问题。Poo 能扫描多工作树下的重复构建目录、旧模拟器、工具链和 Docker 缓存，内置约 650 条规则并分 7 个安全等级标清重建代价。清理前自动备份未提交改动、游离提交和环境变量文件，支持误删还原。默认保护运行中目录、密钥文件夹和未确认项。支持定时清理或硬盘低于 5GB 时自动压缩至 20GB。集成 MCP 服务，允许编码 Agent 在设定安全等级下自主清理空间，提供 macOS 15+ 原生菜单栏应用及跨平台 CLI 工具。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：Vue AI 编程社区项目 vue-best-practices 发布 v19\n# 参考出处：https://www.bestblogs.dev/article/7b0da0763f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Vue 核心成员 SerKo 发布社区项目 vue-best-practices v19；本文以组件职责、Composable 与跨层通信说明其\"\n  verification_checks:\n  - \"Vue 核心成员 SerKo 发布社区项目 vue-best-practices v19。 文中称尤雨溪转发发布消息；仓库仍是社区实验项\"\n  - \"v19 强调组件职责与最小接口。 正文示意辨别 Props/Emits 与 Composable 导出过多的情形，并讨论何时用 prov\"\n  - \"vue-best-practices v19 正式发布！\"",
+      "code": "# 实战主题：Poo：用 Rust 开发的 AI 编程专用磁盘清理工具\n# 参考出处：https://www.bestblogs.dev/status/2133917725475184674?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者用 Rust 开发 Poo 工具，专为解决 Claude Code 和 Codex 并行开发导致的 50GB 废弃工作树和重复构建问题，支持\"\n  verification_checks:\n  - \"专为 AI 编程环境解决磁盘空间浪费 针对 Claude Code、Codex 等工具堆积的大量废弃工作树和重复构建，提出有针对性的清理\"\n  - \"安全备份与误删还原机制 清理前自动备份未提交改动、游离提交和环境变量文件，用户可一键还原，降低误删风险，提升可靠性。\"\n  - \"灵活的自动化清理方式 支持每晚定时清理或硬盘低于 5GB 时自动压缩至 20GB，且默认保护运行目录、密钥文件夹和未确认项，防范配置丢失\"",
       "checklist": [
-        "Vue 核心成员 SerKo 发布社区项目 vue-best-practices v19。 文中称尤雨溪转发发布消息；仓库仍是社区实验项目。",
-        "v19 强调组件职责与最小接口。 正文示意辨别 Props/Emits 与 Composable 导出过多的情形，并讨论何时用 provide/inject。",
-        "vue-best-practices v19 正式发布！",
-        "目前仓库仍属于社区实验性项目，还没有正式归入 Vue 官方组织。"
+        "专为 AI 编程环境解决磁盘空间浪费 针对 Claude Code、Codex 等工具堆积的大量废弃工作树和重复构建，提出有针对性的清理方案，内置 650 条透明规则，帮助用户精准识别可清理内容。",
+        "安全备份与误删还原机制 清理前自动备份未提交改动、游离提交和环境变量文件，用户可一键还原，降低误删风险，提升可靠性。",
+        "灵活的自动化清理方式 支持每晚定时清理或硬盘低于 5GB 时自动压缩至 20GB，且默认保护运行目录、密钥文件夹和未确认项，防范配置丢失。",
+        "集成 MCP 服务支持 Agent 自主清理 提供 MCP 服务接口，允许编码 Agent 在设定的 7 个安全等级内自主管理磁盘空间，提升 AI 工作流的自主性与效率。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/7b0da0763f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-18T16:41:13.389744+00:00",
+      "url": "https://www.bestblogs.dev/status/2133917725475184674?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-19T01:52:47.853103+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -193,26 +192,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-850c5de8d0",
+      "id": "eng-fdf6644d4d",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "Hacker News 2026 年 12 月 18 日十条热门讨论",
-      "verdict": "汇总 Hacker News 当日十条讨论，包括 Anna’s Archive 团队称失去服务器访问权且原因未获证实、加拿大 C-22 隐私争议、Claude 长文核查负担和 OpenCode 桌面端更新。",
+      "title": "AI 网关：企业人工智能安全治理的关键枢纽",
+      "verdict": "文章系统阐述了 AI 网关作为企业 AI 安全治理核心枢纽的定位，提出五维能力框架与三项关键机制，并给出分阶段落地路径，回应多模型并存与智能体规模化带来的信任、权限与合规挑战。",
       "whyItMatters": [
-        "汇总 Hacker News 当日十条热门讨论，覆盖 Anna’s Archive 团队报告服务器失联但未确认原因、加拿大 C-22 及 VPN 迁移计划、AI 长文核查与手机解锁倡议、旧互联网信任、OpenCode 桌面端变化、Gemini 安全评估和一则本地推理求助讨论。"
+        "随着大模型加速融入企业核心业务，模型供给多元化、智能体自主调用成为常态，带来成本失控、数据泄露、行为越界三重安全压力。AI 网关位于应用与模型之间，承担统一接入、内容安全、数据防泄漏、权限管控、审计溯源五大职能。文章梳理了产业、开源、学术三方进展，指出网关可信自证、自身加固、统一标准、安全效率协同、监管技术化落地五大挑战。基于此，构建“接入、内容、数据、行为、证据”五维能力框架，提出可信自证、智能体权限治理、合规落地映射三项机制，并规划受管接入、策略管控、可信增强三阶段落地路径，强调以覆盖率、检测准确率、延迟增量、恢复时间为验收指标。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：Hacker News 2026 年 12 月 18 日十条热门讨论\n# 参考出处：https://www.bestblogs.dev/article/d5702c0362?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"汇总 Hacker News 当日十条讨论，包括 Anna’s Archive 团队称失去服务器访问权且原因未获证实、加拿大 C-22 隐私争议\"\n  verification_checks:\n  - \"Anna's Archive 因执法行动失去服务器访问权，服务可能无法恢复 网站团队称志愿者手中仍有大部分资料，但无法登录服务器，无法恢\"\n  - \"加拿大 C-22 隐私法案通过引发 VPN 服务商和用户担忧 法案允许政府要求服务商收集用户数据，Windscribe 等公司计划迁出总\"\n  - \"AI 长文输出核查困境引发职场讨论 HN 用户抱怨同事把 Claude 长文转给自己核对，发帖人认为接收者需先弄懂内容再参与讨论，凸显 \"",
+      "code": "# 实战主题：AI 网关：企业人工智能安全治理的关键枢纽\n# 参考出处：https://www.bestblogs.dev/article/30eada06b0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章系统阐述了 AI 网关作为企业 AI 安全治理核心枢纽的定位，提出五维能力框架与三项关键机制，并给出分阶段落地路径，回应多模型并存与智能体规\"\n  verification_checks:\n  - \"AI 网关是企业 AI 安全治理体系的运行期关键执行点 面对多模型并存、智能体自主决策、影子 AI 泛滥等新形势，单点安全产品无法覆盖模\"\n  - \"五维能力框架覆盖通道管理、内容治理、数据流动、主体约束、责任追溯 接入维解决多模型收敛、密钥托管、智能路由与故障转移；内容维拦截提示注入\"\n  - \"可信自证、权限治理、合规映射三项机制是能力落地的前置条件 可信自证通过失效关闭、行为指纹基线、远程证明等手段回应模型替换与路由稀释信任危\"",
       "checklist": [
-        "Anna's Archive 因执法行动失去服务器访问权，服务可能无法恢复 网站团队称志愿者手中仍有大部分资料，但无法登录服务器，无法恢复检索和下载服务，剩余积蓄将用于长期保存数据。",
-        "加拿大 C-22 隐私法案通过引发 VPN 服务商和用户担忧 法案允许政府要求服务商收集用户数据，Windscribe 等公司计划迁出总部，用户担心监控能力被建构。",
-        "AI 长文输出核查困境引发职场讨论 HN 用户抱怨同事把 Claude 长文转给自己核对，发帖人认为接收者需先弄懂内容再参与讨论，凸显 AI 输出的可验证性问题。",
-        "Own Your Phone 倡议手机解锁后仍能使用银行和政务应用 项目希望用户能改装操作系统，同时通过开放标准取代封闭验证，让独立维护的系统也能证明自身状态。"
+        "AI 网关是企业 AI 安全治理体系的运行期关键执行点 面对多模型并存、智能体自主决策、影子 AI 泛滥等新形势，单点安全产品无法覆盖模型调用全链路。AI 网关通过统一策略管理（而非物理集中执行），将监管要求转化为可执行技术规则，成为合规举证与业务可控的技术承载点。",
+        "五维能力框架覆盖通道管理、内容治理、数据流动、主体约束、责任追溯 接入维解决多模型收敛、密钥托管、智能路由与故障转移；内容维拦截提示注入、越狱及输出端违规泄露；数据维识别脱敏敏感数据并管控跨境调用；行为维落实一体一身份、最小权限、动态授权与人工审批；证据维产出全链路审计日志与合规报表。",
+        "可信自证、权限治理、合规映射三项机制是能力落地的前置条件 可信自证通过失效关闭、行为指纹基线、远程证明等手段回应模型替换与路由稀释信任危机；权限治理依据《智能体规范应用实施意见》建立身份注册、分级授权、审计禁用全生命周期管控；合规映射将生成式 AI 服务管理、数据出境评估、供应链管控逐条转化为网关策略与实时证据。",
+        "分三阶段推进建设，以量化指标验收并预置回退机制 第一阶段实现流量成本可见与基础控制；第二阶段启用内容安全、数据防泄漏、权限管控策略联动；第三阶段引入可信自证与智能体身份权限治理。建设中需按风险分步接入、灰度发布策略、同步防护网关自身，验收指标含调用覆盖率、检测准确率、P95 延迟增量、故障恢复时间。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/d5702c0362?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-18T16:41:13.390887+00:00",
+      "url": "https://www.bestblogs.dev/article/30eada06b0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-19T01:52:47.854101+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -262,26 +261,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-c2d5ec0159",
+      "id": "eng-416d94731c",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "一个神级 Skill，想用 AI 做游戏的有福了！",
-      "verdict": "本文介绍了 OpenGame 项目，这是一个面向 AI 编程助手的开源游戏开发框架，支持通过自然语言描述创建、修改游戏，并提供丰富的模板和自动化工具。",
+      "stack": "LLM / Agent 实战",
+      "title": "从辅助编码到 Agent 主导交付：“懂淘宝技术”的 AI 原生研发系统实战",
+      "verdict": "本文复盘了阿里在淘宝核心业务中构建 AI 原生研发系统的实战经验，聚焦从人工主导到 Agent 主导的范式重构，涵盖平台架构、Agent 矩阵设计及知识工程等关键实践。",
       "whyItMatters": [
-        "本文聚焦 GitHub 上的开源项目 OpenGame，介绍其为 AI 编程助手（如 Codex、Claude Code、DeepSeek）设计的游戏开发 Skill 和工具链。作者通过具体案例说明如何利用 OpenGame 创建游戏：从挑选现成模板（如《草原军团》《破潮者》《灯塔手记》等）进行 Remix 修改，到让 AI 完成角色更换、关卡设计、音乐配乐和场景渲染。文章重点阐述了通过自然语言指令生成游戏、自动化试玩与预告片制作、以及部署到微信小游戏或抖音小游戏的流程。项目已获得 7000 多星，支持云端工作台免安装，本地运行需 Node.js、Git、Chrome 等环境。"
+        "本文系统复盘了阿里在淘宝核心业务场景中构建 AI 原生研发系统的实战经验。文章首先分析了企业级软件工程的三级复杂度阶梯及 AI 落地的四大挑战，随后阐述了研发范式从「人」转向「Agent」的核心本质，并构建了支撑「人与 Agent、Agent 与 Agent」协同的平台底座。文章进一步介绍了两阶段演进的研发平台构建路径、纵向三层分级的 Agent 矩阵架构及其核心度量指标体系，最后探讨了基于知识工程提升 Agent 能力的技术路线。通过直播互动场景和营销场景的验证，文章展示了端到端交付效率的显著提升，并为复杂存量系统的 AI 研发提供了可复制的解决方案。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：一个神级 Skill，想用 AI 做游戏的有福了！\n# 参考出处：https://www.bestblogs.dev/article/0e0b85abb2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文介绍了 OpenGame 项目，这是一个面向 AI 编程助手的开源游戏开发框架，支持通过自然语言描述创建、修改游戏，并提供丰富的模板和自动化\"\n  verification_checks:\n  - \"OpenGame 为 AI 编程助手提供专属 Skill，实现「自然语言 + 代码」的游戏开发闭环 作者通过具体案例说明如何让 AI 根\"\n  - \"项目提供 25 款官方模板，覆盖横版、竖版、3D、剧情等多种游戏类型 从《草原军团》到《破潮者》《灯塔手记》等，读者可快速 Remix \"\n  - \"AI 可自动化试玩、发现兼容性问题并生成宣传素材 系统模拟多种玩家操作（静止、乱点、拖拽），帮助发现界面溢出、触控错误；同时自动截图、录\"",
+      "code": "# 实战主题：从辅助编码到 Agent 主导交付：“懂淘宝技术”的 AI 原生研发系统实战\n# 参考出处：https://www.bestblogs.dev/article/73c6501cab?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文复盘了阿里在淘宝核心业务中构建 AI 原生研发系统的实战经验，聚焦从人工主导到 Agent 主导的范式重构，涵盖平台架构、Agent 矩阵设\"\n  verification_checks:\n  - \"企业级软件工程呈现三级复杂度阶梯，AI 在不同阶段的落地效果差异显著 从 0 到 1 的新建工程 AI 提效可达 50%-80%+，标准\"\n  - \"AI 原生研发模式的核心本质是将研发执行主体从'人'转向'Agent' Agent 进入执行内环自主推进需求拆解、方案草拟、编码与测试验\"\n  - \"构建纵向三层分级、横向有界闭环的 Agent 矩阵架构 顶层 TL Agent 统筹调度，中层六类专职 Agent 按职能隔离上下文，底\"",
       "checklist": [
-        "OpenGame 为 AI 编程助手提供专属 Skill，实现「自然语言 + 代码」的游戏开发闭环 作者通过具体案例说明如何让 AI 根据文字描述生成游戏玩法、角色美术、音乐配乐，甚至自动生成预告片，显著降低了游戏创作门槛。",
-        "项目提供 25 款官方模板，覆盖横版、竖版、3D、剧情等多种游戏类型 从《草原军团》到《破潮者》《灯塔手记》等，读者可快速 Remix 复用，或让 AI 从零创作，支持手机单手玩和深度策略玩法。",
-        "AI 可自动化试玩、发现兼容性问题并生成宣传素材 系统模拟多种玩家操作（静止、乱点、拖拽），帮助发现界面溢出、触控错误；同时自动截图、录制 5 秒实机片段，合成 19 秒 MP4 预告片。",
-        "支持部署至微信小游戏和抖音小游戏，提供扫码预览和上传指引 文章说明了 OpenGame 与平台审核流程的衔接，用户可通过导出 HTML 或使用开发者工具完成发布。"
+        "企业级软件工程呈现三级复杂度阶梯，AI 在不同阶段的落地效果差异显著 从 0 到 1 的新建工程 AI 提效可达 50%-80%+，标准存量工程局部有效但全局联动受限，超大规模复杂存量工程则面临深水区攻坚瓶颈，端到端提效跌落至 0%-10%。",
+        "AI 原生研发模式的核心本质是将研发执行主体从'人'转向'Agent' Agent 进入执行内环自主推进需求拆解、方案草拟、编码与测试验证闭环，人类工程师转向外环管控，专意图定义、产物审查与关键风险裁决。",
+        "构建纵向三层分级、横向有界闭环的 Agent 矩阵架构 顶层 TL Agent 统筹调度，中层六类专职 Agent 按职能隔离上下文，底层瞬态 SubAgent 按需派生，形成「需求输入-前端研发-后端研发-用例生成-测试执行-问题诊断」的受控协同闭环。",
+        "知识工程是提升 Agent 交付上限的关键变量 通过算法主导的研发知识自动化提取与构建，探索「动态注入通用 SOTA 模型」与「内化至领域专家模型」两条技术路线，支撑淘宝核心业务端到端研发交付周期显著缩短。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/0e0b85abb2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-18T16:41:13.392075+00:00",
+      "url": "https://www.bestblogs.dev/article/73c6501cab?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-19T01:52:47.854853+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -308,26 +307,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-0f0ad4f4b5",
+      "id": "eng-0942ca385b",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "中国科学技术大学用条件扩散模型从光谱数据重建多模态谱学驱动的分子三维结构‌",
-      "verdict": "中国科学技术大学团队提出 SpecDiffMol 方法，利用条件扩散模型从红外、拉曼、核磁共振等多模态光谱数据输入，先推断原子连接关系再生成分子三维构象，实现从二维结构到空间坐标的自动化重建。",
+      "stack": "LLM / Agent 实战",
+      "title": "从辅助编码到 Agent 主导交付：“懂淘宝技术”的 AI 原生研发系统实战",
+      "verdict": "本文复盘大淘宝技术团队在淘系存量系统落地研发智能体的工程实践，涉及分阶段沙盒、人工管控、交付评测与领域知识构建。",
       "whyItMatters": [
-        "中国科学技术大学软件学院汪炀教授等团队提出 SpecDiffMol 方法，首次实现多模态光谱驱动的分子三维结构自动重建。该方法以分子式和红外、拉曼、核磁共振等光谱数据为输入，采用两阶段框架：第一阶段通过 Transformer 序列转换模型推断原子连接关系生成分子拓扑图；第二阶段利用信息瓶颈压缩谱数据特征，引导条件扩散模型从随机初始状态逐步调整原子坐标，输出符合谱学证据与拓扑约束的三维构象。实验在 QMe14S 数据集上实现 67.73%的 Top-1 分子识别准确率、85.85%的 Top-5 准确率，生成构象与参考结构间平均原子坐标均方根偏差为 0.672 埃。进一步验证表明，方法对桥连偶氮苯衍生物关键二面角预测 Pearson 相关系数达 0.941，顺反构型判别准确率 90%。"
+        "本文复盘了 Meta 技术团队在淘宝核心业务研发场景中构建 AI 原生研发系统的实战经验。文章首先分析了企业级软件复杂度带来的四大挑战：需求输入、研发编码、测试验证和全域认知。随后提出范式重构方案，将研发主体从人转向 Agent，构建支撑人与 Agent、Agent 与 Agent 协同的平台底座。文章详细阐述了系统总体架构，包括在线执行与离线构建的协同闭环；介绍了平台构建的两阶段演进路径和技术架构；设计了研发 Agent 矩阵的划分原则和评测体系；最后通过消融实验验证了企业研发知识、基础模型和运行时的关键作用。全文系统地展示了如何突破传统研发模式，实现端到端交付效率的显著提升。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：中国科学技术大学用条件扩散模型从光谱数据重建多模态谱学驱动的分子三维结构‌\n# 参考出处：https://www.bestblogs.dev/article/a5014046d8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"中国科学技术大学团队提出 SpecDiffMol 方法，利用条件扩散模型从红外、拉曼、核磁共振等多模态光谱数据输入，先推断原子连接关系再生成分子\"\n  verification_checks:\n  - \"提出 SpecDiffMol 双阶段框架实现光谱驱动的三维构象重建 方法首次将谱学人工智能的解析目标从官能团识别与二维连接关系拓展至三维\"\n  - \"条件扩散模型具空间等变性，输出可直接用于后续计算 扩散过程在坐标空间进行，生成的原子坐标可与参考结构直接对照，无需额外后处理，克服了传统\"\n  - \"实验验证表明方法在桥连偶氮苯衍生物上具有较高预测可靠性 基于 20 组实验谱学数据，模型预测的关键二面角与理论值呈现 Pearson 相\"",
+      "code": "# 实战主题：从辅助编码到 Agent 主导交付：“懂淘宝技术”的 AI 原生研发系统实战\n# 参考出处：https://www.bestblogs.dev/article/76f6e5cd9d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文复盘大淘宝技术团队在淘系存量系统落地研发智能体的工程实践，涉及分阶段沙盒、人工管控、交付评测与领域知识构建。\"\n  verification_checks:\n  - \"AI 原生研发范式重构 将研发执行主体从'人'根本性地转向'Agent'，构建支撑'人与 Agent、Agent 与 Agent'高效协\"\n  - \"四大核心挑战的系统性解决方案 针对需求输入、研发编码、测试验证和全域认知四大挑战，分别从输入端契约化、作业对象友好化、验证端沙盒化和私域\"\n  - \"在线离线协同闭环架构 构建'在线执行+离线构建'的双平面系统，通过离线赋能在线获取领域认知支撑，在线回流离线丰富评测数据，形成持续迭代的\"",
       "checklist": [
-        "提出 SpecDiffMol 双阶段框架实现光谱驱动的三维构象重建 方法首次将谱学人工智能的解析目标从官能团识别与二维连接关系拓展至三维坐标生成，采用 Transformer 推断原子拓扑结构，再通过条件扩散模型生成空间构象，实现从光谱峰位到分子坐标的端到端映射。",
-        "条件扩散模型具空间等变性，输出可直接用于后续计算 扩散过程在坐标空间进行，生成的原子坐标可与参考结构直接对照，无需额外后处理，克服了传统方法依赖人工经验和多实验交叉验证的局限，提升了结构解析的自动化水平。",
-        "实验验证表明方法在桥连偶氮苯衍生物上具有较高预测可靠性 基于 20 组实验谱学数据，模型预测的关键二面角与理论值呈现 Pearson 相关系数 0.941，顺反构型判别准确率达 90%，验证了方法在真实实验场景下的有效性。",
-        "以分子式和红外、拉曼、核磁共振等多种光谱数据为输入，先推断原子的连接关系，再生成分子的三维构象"
+        "AI 原生研发范式重构 将研发执行主体从'人'根本性地转向'Agent'，构建支撑'人与 Agent、Agent 与 Agent'高效协同的平台底座，实现端到端交付效率的倍数级跃升。",
+        "四大核心挑战的系统性解决方案 针对需求输入、研发编码、测试验证和全域认知四大挑战，分别从输入端契约化、作业对象友好化、验证端沙盒化和私域认知显性化四个维度进行解耦治理。",
+        "在线离线协同闭环架构 构建'在线执行+离线构建'的双平面系统，通过离线赋能在线获取领域认知支撑，在线回流离线丰富评测数据，形成持续迭代的工程闭环。",
+        "研发 Agent 矩阵的科学划分 依据阶段上下文高内聚、过程产物契约化可度量、单智能体认知负荷可控三大原则，设计了 TL 总控、L2 专职 Agent 和 L3 瞬态 SubAgent 的纵向分级架构。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/a5014046d8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-18T16:41:13.393682+00:00",
+      "url": "https://www.bestblogs.dev/article/76f6e5cd9d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-19T01:52:47.855581+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -351,6 +350,29 @@
       "source": "Cormack et al. RRF Paper & Pocket Memory 检索实践",
       "url": "https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf",
       "updatedAt": "2026-12-03T04:20:00Z",
+      "kindLabel": "核心原理"
+    },
+    {
+      "id": "eng-6eb1ca71d0",
+      "kind": "principle",
+      "stack": "Python / 工程实战",
+      "title": "SEE Conf 演讲回顾｜AI 时代的端体验与创新",
+      "verdict": "支付宝技术团队在 SEE Conf 2026 分享其构建 AI 时代端体验的实践：通过 Agentic 终端架构、生成式渲染、UI Agent 执行、灵动执行、CloudAlipay 云端运行及 A2A 多智能体互通，实现用户意图的自然表达与可靠执行。",
+      "whyItMatters": [
+        "文章详细记录了支付宝技术部李彦男（竹光）在 SEE Conf 2026 的演讲内容。基座模型能力跃升推动终端交互范式变革：从用户学软件转为用户表达意图、终端规划执行。支付宝重构了 Agentic 终端架构，涵盖四大技术方向：多模态实时交互能力、生成式渲染底座（流式 HTML 与 A2UI 可交互卡片）、AI 执行基建（云端思考+终端执行的 MCP 工具循环、结构化界面元素理解）、多智能体互通（A2A 协议）。核心创新包括：\"灵动执行\"融合 GUI 实时推理与 CUI 预编排脚本，支持在屏、离屏、云端三种执行模式动态接力；CloudAlipay 定制 Android 云端镜像实现无需打开 App 即可调用服务；通过 A2A 与手机厂商、车机等入口 Agent 互联，将支付宝服务扩展至智能眼镜、手表等场景。未来将探索个人助理底座、AUI 执行新范式及端云模型协同。"
+      ],
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：SEE Conf 演讲回顾｜AI 时代的端体验与创新\n# 参考出处：https://www.bestblogs.dev/article/99d70e52ee?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"支付宝技术团队在 SEE Conf 2026 分享其构建 AI 时代端体验的实践：通过 Agentic 终端架构、生成式渲染、UI Agent \"\n  verification_checks:\n  - \"Agentic 终端架构重构：从用户操作界面转向意图理解、任务规划与执行的智能体 支付宝围绕多模态实时交互、生成式渲染、AI 执行基建、\"\n  - \"生成式渲染双轨演进：流式 HTML 解决丰富内容呈现，A2UI 声明式协议解决可交互意图确认 流式 HTML 利用模型代码生成能力实现个\"\n  - \"UI Agent 执行采用云端思考+终端执行的 MCP 工具循环，并从截图坐标进化到结构化元素操作 云端 Agent Loop 决策下一\"",
+      "checklist": [
+        "Agentic 终端架构重构：从用户操作界面转向意图理解、任务规划与执行的智能体 支付宝围绕多模态实时交互、生成式渲染、AI 执行基建、多智能体互通四大方向重构终端运行方式，目标是让用户自然表达需求并可靠完成。",
+        "生成式渲染双轨演进：流式 HTML 解决丰富内容呈现，A2UI 声明式协议解决可交互意图确认 流式 HTML 利用模型代码生成能力实现个性化图文展示，解决生成过程抖动与性能问题；A2UI 卡片让用户在界面直接完成参数选择，避免多轮对话确认，加速意图落地。",
+        "UI Agent 执行采用云端思考+终端执行的 MCP 工具循环，并从截图坐标进化到结构化元素操作 云端 Agent Loop 决策下一步动作，终端作为 MCP 工具执行并反馈结果；打通 GUI 节点树提供结构化元素信息，支持不可见元素操作，显著提升执行准确率。",
+        "\"灵动执行\"动态融合 GUI 与 CUI，支持在屏、离屏、云端三模式按需接力 GUI 灵活应对异常但成本高，CUI 预编排脚本速度快成本低；两者动态切换兼顾成功率与效率。三种执行模式适配不同场景：需看见过程用在屏，无需关注用离屏，无 App 环境用云端。"
+      ],
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/article/99d70e52ee?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-19T01:52:47.856456+00:00",
       "kindLabel": "核心原理"
     },
     {
