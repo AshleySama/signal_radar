@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T01:40:27.176422+00:00",
-  "totalCount": 23,
+  "generatedAt": "2026-12-20T09:00:20.165941+00:00",
+  "totalCount": 22,
   "kindCounts": {
-    "pitfall": 4,
+    "pitfall": 3,
     "template": 4,
     "principle": 8,
     "recipe": 7
@@ -55,25 +55,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "gn-eng-77d32ddc30",
+      "id": "eng-3cb288dd80",
       "kind": "principle",
-      "stack": "Agent 评估 / 路由与质量解耦",
-      "title": "AI Agent Skill 实现科研论文可编辑矢量绘图",
-      "verdict": "开源项目为科研论文绘图开发 Agent Skill，支持生成可编辑的 draw.io 矢量源文件，内置 581 个 SVG 图标并符合学术排版规范，解决 AI 生成图片不可修改的痛点。",
+      "stack": "Python / 工程实战",
+      "title": "3827 万人看的 AI 预测，我一个全栈工程师看完只记住三句",
+      "verdict": "作者作为全栈工程师复盘 AI 能力指数级增长与理解部署鸿沟，提出智能体时代的关键机会在于工作方式变革：把 AI 从问答工具改为派单对象，搭建最小协作结构，将理解鸿沟转化为选题和产品库。",
       "whyItMatters": [
-        "该推文介绍一个开源项目，专门为科研论文绘图开发了 Agent Skill，可供 Codex 等 AI 代理使用。该工具生成可编辑的 draw.io 矢量源文件而非静态图片，支持技术路线图、神经网络架构图、实验流程图、算法原理图、多子图排版、从 arXiv 提取插图及风格分析、统一配色字体线宽等功能。内置 581 个 SVG 图标，遵循学术规范（单栏 85mm、双栏 178mm、字号 8–9pt、线宽 0.8–1.4pt），可导出 draw.io、SVG、PDF 和 300 DPI PNG。生成后可直接修改源文件，无需 AI 重绘。项目目前 GitHub 56 Star，MIT 开源。",
-        "首个面向科研论文绘图的 Agent Skill，生成可编辑矢量源文件"
+        "本文作者引用 Elad Gil 在 X 上发布的《AI 10X acceleration in 2027》预测，结合自身过去一年中将 AI 融入内容创作、视频制作、博客运营等全链路实践，提炼出三句关键观察：第一，智能体时代的起点是 2025 年 11 月 Claude Opus 4.5 编程能力的突破，作者通过实际案例证明从问答到派单验收的工作方式转变；第二，AI 能力指数级增长而理解和部署滞后形成鸿沟，中间的缝隙正是普通用户可把握的机会；第三，99% 与 1% 的分化不在于天赋，而在于是否完成工作方式的根本变革。作者进一步阐述了普通工程师需要改造的三件事：把 AI 当派单对象、搭建最小协作结构、将理解鸿沟转化为选题库。同时指出企业重构和智能体群治理是 AI 深度落地的关键，作者已提前实践并搭建了多智能体协作群组。"
       ],
-      "codeTitle": "Agent Skill 路由召回率与执行质量双指标评估器",
-      "codeLang": "python",
-      "code": "def eval_agent_skills(cases: list[dict]) -> dict:\n    # 将「是否选对 Skill（Routing）」与「选对后输出是否达标（Execution）」拆开统计，精准定位短板\n    route_hits = [c for c in cases if c[\"predicted_skill\"] == c[\"expected_skill\"]]\n    exec_hits  = [c for c in route_hits if c[\"output_passed\"]]\n    return {\n        \"routing_recall\": round(len(route_hits) / max(1, len(cases)), 3),\n        \"conditional_exec_pass\": round(len(exec_hits) / max(1, len(route_hits)), 3),\n        \"end_to_end_pass\": round(len(exec_hits) / max(1, len(cases)), 3),\n    }",
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：3827 万人看的 AI 预测，我一个全栈工程师看完只记住三句\n# 参考出处：https://www.bestblogs.dev/article/329f9707fe?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者作为全栈工程师复盘 AI 能力指数级增长与理解部署鸿沟，提出智能体时代的关键机会在于工作方式变革：把 AI 从问答工具改为派单对象，搭建最小\"\n  verification_checks:\n  - \"智能体时代起点是 2025 年 11 月 Claude Opus 4.5 编程能力突破，使智能体、递归自我改进成为行业热议。作者通过实际\"\n  - \"能力指数增长，理解线性，鸿沟中的机会 AI 能力按指数曲线增长，而信息传播和实际部署滞后形成‘理解鸿沟’和‘部署鸿沟’。普通用户正处于这\"\n  - \"99% 与 1% 的分化是工作方式问题 未来两年社会将分化，但分界不在于天赋，而在于是否完成工作方式变革。作者通过多智能体协作群（苗苗统\"",
       "checklist": [
-        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
-        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
+        "智能体时代起点是 2025 年 11 月 Claude Opus 4.5 编程能力突破，使智能体、递归自我改进成为行业热议。作者通过实际案例验证：将系统交给 AI 先交影响清单，批准后动手，改完跑测试，自己验收，实现从问答到派单验收的工作方式转变。",
+        "能力指数增长，理解线性，鸿沟中的机会 AI 能力按指数曲线增长，而信息传播和实际部署滞后形成‘理解鸿沟’和‘部署鸿沟’。普通用户正处于这两条鸿沟之间，这段缝隙就是可被抢占的机会。作者通过内容创作实践证明，讲透 AI 概念能转化为流量和产品。",
+        "99% 与 1% 的分化是工作方式问题 未来两年社会将分化，但分界不在于天赋，而在于是否完成工作方式变革。作者通过多智能体协作群（苗苗统筹、颖子检索、小豆供稿、Pi 分析、产品出主意）实践，证明只要搭建结构化流程，普通人也能实现 AI 原生化。",
+        "纪要真正要回答的是三个问题：定了什么、谁负责、为什么没选另一条。转写只解决'说了什么'，中间隔着好几步手工活，我缺的正是这几步。"
       ],
-      "source": "HaruhI凉宫 · 实战提炼",
-      "url": "https://www.bestblogs.dev/status/2133967827258540038",
-      "updatedAt": "2026-12-19T15:44:47.335670+00:00",
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/article/329f9707fe?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-20T09:00:22.109106+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -123,26 +124,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-285a04d862",
+      "id": "eng-356cc4f578",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "GPT-6.3 Astra 能破解微信马赛克了，你的朋友圈还安全吗？",
-      "verdict": "作者通过实测验证 GPT-6.3 Astra 在破解微信马赛克、看笔杆猜手写字、静音读唇语和碎纸还原方面的强大能力，揭示了 AI 对传统隐私保护方式的严重挑战。",
+      "title": "AI 改已有代码，最怕改坏权限",
+      "verdict": "作者测试了 AI 接手改已有后台系统时，如何通过影响清单和基线测试确保权限安全，最终实现了审计日志功能且未改坏旧权限。",
       "whyItMatters": [
-        "本文作者小林 coding 针对 GPT-6.3 Astra 模型进行了四项实测：破解微信马赛克、看笔杆猜手写字、静音读唇语和碎纸还原。实测结果显示，该模型在破解马赛克方面几乎不受限制，能在 10-24 分钟内还原完整文本；看笔杆轨迹能较高准确率猜出手写内容；静音读唇语效果有限，但联网后能快速定位原视频并破解；碎纸还原方面能将 100 多块混合碎片准确拼回原貌，并反推出日历年份。作者指出，传统隐私保护依赖的「破解成本太高」已被 AI 大幅降低，呼吁用户及时改变习惯。"
+        "本文记录了作者让 AI 接手改一个已运行的任务管理后台系统，增加审计日志功能的实验过程。作者采用严格的流程控制：首先冻结边界（模型、技术栈等），跑满 228 条基线测试；其次要求 AI 提交影响清单，明确改动范围和权限边界；最后 AI 在 454 行清单指导下完成开发，新增 53 条测试用例，最终 281 条全通过。文章详细分析了翻车点（双进程交错、部署问题等），并进行了安全复核。比较发现，接手改版（58 分钟）比从零写后台（1 小时 40 分钟）更快，改动面收得住，旧权限稳定。作者强调：活可以交给 AI，验收清单不能交给 AI，必须人工把关。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：GPT-6.3 Astra 能破解微信马赛克了，你的朋友圈还安全吗？\n# 参考出处：https://www.bestblogs.dev/article/5133cb9ad0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者通过实测验证 GPT-6.3 Astra 在破解微信马赛克、看笔杆猜手写字、静音读唇语和碎纸还原方面的强大能力，揭示了 AI 对传统隐私保护\"\n  verification_checks:\n  - \"GPT-6.3 Astra 能高效破解微信自带的马赛克，甚至能还原包含链接的完整聊天记录。 作者通过实测四条微信短消息、加难度的长文本和\"\n  - \"模型能够通过看笔杆运动轨迹猜测手写内容，准确率较高。 作者录制自己写字的视频，模型在不到 15 分钟内还原出字迹轨迹图和预测文本，虽有误\"\n  - \"纯离线静音读唪语效果有限，但联网后能快速溯源破解。 对高难度的「意大利面拌 42 号混凝土」视频，纯静音模式下猜错；但关闭「禁止联网」后\"",
+      "code": "# 实战主题：AI 改已有代码，最怕改坏权限\n# 参考出处：https://www.bestblogs.dev/article/1cae57cb14?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者测试了 AI 接手改已有后台系统时，如何通过影响清单和基线测试确保权限安全，最终实现了审计日志功能且未改坏旧权限。\"\n  verification_checks:\n  - \"采用影响清单控制 AI 改动边界 在 AI 接手改代码前，要求其先提交 454 行的影响清单，明确动哪些文件、权限边界在哪、哪些不动，确\"\n  - \"基线测试是改动安全的前提 实验开始前先跑满 228 条现有测试作为基线，改完后对账，新增用例从 228 涨到 281 条，确保旧权限和功\"\n  - \"审计日志功能实现了权限隔离 新增的审计日志区分管理员和普通成员权限：管理员看全，普通成员只能看自己相关操作，筛选他人操作人直接返回 40\"",
       "checklist": [
-        "GPT-6.3 Astra 能高效破解微信自带的马赛克，甚至能还原包含链接的完整聊天记录。 作者通过实测四条微信短消息、加难度的长文本和带链接的聊天记录，均在 10-24 分钟内成功还原，甚至能验证链接内容，证明该模型对微信马赛克几乎没有破解限制。",
-        "模型能够通过看笔杆运动轨迹猜测手写内容，准确率较高。 作者录制自己写字的视频，模型在不到 15 分钟内还原出字迹轨迹图和预测文本，虽有误差（如将「写了」误认作「叫」），但笔画识别准确，展示了模型的视觉推理能力。",
-        "纯离线静音读唪语效果有限，但联网后能快速溯源破解。 对高难度的「意大利面拌 42 号混凝土」视频，纯静音模式下猜错；但关闭「禁止联网」后，模型能以图搜片、定位原视频并精准还原台词，揭示其强大的联网溯源能力。",
-        "模型能将碎纸还原并准确拼合，甚至分辨混合日历的不同日期。 作者将外卖小票和两页混合日历撕碎，模型在 20-34 分钟内还原，连图灵奖得主头像和插图都严丝合缝，还能通过碎片上的日期信息反推出是 2022 年日历，展示了强大的视觉拼接和推理能力。"
+        "采用影响清单控制 AI 改动边界 在 AI 接手改代码前，要求其先提交 454 行的影响清单，明确动哪些文件、权限边界在哪、哪些不动，确保改动面可控，避免 AI 顺手重构或改坏旧功能。",
+        "基线测试是改动安全的前提 实验开始前先跑满 228 条现有测试作为基线，改完后对账，新增用例从 228 涨到 281 条，确保旧权限和功能未受影响。",
+        "审计日志功能实现了权限隔离 新增的审计日志区分管理员和普通成员权限：管理员看全，普通成员只能看自己相关操作，筛选他人操作人直接返回 403，防止越权访问。",
+        "通过变异检查验证测试有效性 故意去掉权限条件后，5 条用例立刻变红，证明这些测试真实检测权限，不是摆设，为后续测试提供可靠依据。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/5133cb9ad0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-20T01:40:28.858643+00:00",
+      "url": "https://www.bestblogs.dev/article/1cae57cb14?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-20T09:00:22.110153+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -192,26 +193,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-6469d7dbf6",
+      "id": "eng-66af1e98df",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "Gemini Helium 发布",
-      "verdict": "Google 推出 Gemini Helium，为大规模工作负载和复杂任务提供更低延迟、更高效的智能，性能与成本均优于 Gemini Hydrogen。",
+      "stack": "Python / 工程实战",
+      "title": "替代 aria2：开源下载工具 Motrix 2.7.1，安全更新、装进群晖/飞牛、安装插件、接入 AI",
+      "verdict": "Motrix 2.7.1 发布，安全更新后支持群晖/飞牛 NAS 部署、插件市场及 AI 集成，提升下载功能与跨设备管理能力。",
       "whyItMatters": [
-        "Gemini Helium 是 Google DeepMind 于 2026 年 12 月推出的新一代大规模语言模型，旨在为高负载工作、并行子智能体及复杂日常任务提供更低延迟和更高效率。相较于 Gemini Hydrogen，Helium 在 token 输出减少超过 40% 的同时保持同等智能得分，成本在中等思考层级下降低 20%至 30%，在超高思考层级下编程完成速度提升至两倍。它支持 100 万 token 上下文窗口，定价为每百万输入 1.5 美元、输出 7.5 美元，并已在 Gemini API、Google AI Studio、Google Antigravity、Gemini 企业版和搜索 AI Mode 中上线，面向开发者、企业用户及普通用户提供全面可用性。多位行业专家的评价指出，Helium 在编程质量、多步骤任务执行、长文档准确度及安全防护等方面均显著优于前代模型，具备广泛的实际应用价值。"
+        "Motrix 2.7.1 连续两次安全更新，主要加强了对外部工具写入目录的限制、文件路径校验及插件沙箱安全。新版本支持在群晖和飞牛 NAS 上部署服务端，提供 Docker 镜像和群晖套件，用户可通过浏览器或 AI Agent 操作下载任务。新增插件市场，支持自动重命名、第三方通知和网页媒体解析；集成 yt-dlp 和 FFmpeg 实现视频下载与合并。同时增强了磁力链接批量处理、文件移动后任务恢复、下载引擎启动速度及多语言界面支持。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：Gemini Helium 发布\n# 参考出处：https://www.bestblogs.dev/article/70c777a474?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Google 推出 Gemini Helium，为大规模工作负载和复杂任务提供更低延迟、更高效的智能，性能与成本均优于 Gemini Hydro\"\n  verification_checks:\n  - \"Gemini Helium 在降低延迟和成本的同时保持或提升智能得分， token 输出减少超过 40% 且支持 100 万 token\"\n  - \"在多项基准测试中，Helium 显著超越 Gemini Hydrogen，如在 Zapier AutomationBench v1.5 \"\n  - \"Helium 的定价为每百万输入 1.5 美元、输出 7.5 美元，且已在 Gemini API、Google AI Studio、Go\"",
+      "code": "# 实战主题：替代 aria2：开源下载工具 Motrix 2.7.1，安全更新、装进群晖/飞牛、安装插件、接入 AI\n# 参考出处：https://www.bestblogs.dev/article/a5ffb3b063?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Motrix 2.7.1 发布，安全更新后支持群晖/飞牛 NAS 部署、插件市场及 AI 集成，提升下载功能与跨设备管理能力。\"\n  verification_checks:\n  - \"安全更新加强文件写入与路径校验 2.7.1 版本限制配对设备写入目录，下载前检查文件名与保存路径，增强 HTTP 头和文件名校验，提升插\"\n  - \"支持群晖和飞牛 NAS 部署 提供群晖套件和飞牛套件，用户可直接在 NAS 上安装部署，实现跨设备任务管理与远程下载。\"\n  - \"新增插件市场与 AI 集成能力 内置插件市场支持自动重命名、第三方通知和网页媒体解析；配合 @motrix/cli 可让 AI Agen\"",
       "checklist": [
-        "Gemini Helium 在降低延迟和成本的同时保持或提升智能得分， token 输出减少超过 40% 且支持 100 万 token 上下文。 内部测试显示在默认思考设置下 token 输出减少 40% 以上，成本降低 20%-30%，并在超高思考层级实现两倍编程速度，支持 100 万 token 上下文窗口。",
-        "在多项基准测试中，Helium 显著超越 Gemini Hydrogen，如在 Zapier AutomationBench v1.5 取得 52.0% 成绩，Code Arena WebDev 排名提升 56 分，并在 SWE‑sweep、TrustyWebBench 等任务中取得更高得分。 这些基准表明其在多步骤代码任务、安全代码生成及大规模工作负载中的表现优于前代模型。",
-        "Helium 的定价为每百万输入 1.5 美元、输出 7.5 美元，且已在 Gemini API、Google AI Studio、Google Antigravity、Gemini 企业版及搜索 AI Mode 中全面上线，面向开发者、企业及普通用户提供广泛接入渠道。 该定价与广泛的平台支持使其在成本与可及性之间取得平衡，适合大规模部署。",
-        "安全与对齐能力得到加强，内部红队测试显示生物安全攻击成功率降至三分之一，提示词注入成功率仅 1.3%，且在多步骤智能体运行中偏离行为概率低于千分之一。 这些改进提升了模型在关键行业（法律、科学、金融）的可靠性，降低滥用风险。"
+        "安全更新加强文件写入与路径校验 2.7.1 版本限制配对设备写入目录，下载前检查文件名与保存路径，增强 HTTP 头和文件名校验，提升插件调用 FFmpeg 的沙箱限制。",
+        "支持群晖和飞牛 NAS 部署 提供群晖套件和飞牛套件，用户可直接在 NAS 上安装部署，实现跨设备任务管理与远程下载。",
+        "新增插件市场与 AI 集成能力 内置插件市场支持自动重命名、第三方通知和网页媒体解析；配合 @motrix/cli 可让 AI Agent 创建下载任务、查看进度，实现 AI 驱动的下载管理。",
+        "增强视频下载与批量处理功能 集成 yt-dlp 和 FFmpeg，支持解析网页视频并选择清晰度、音频、字幕；新增磁力链接批量选择文件、自动编号重命名及文件移动后任务自动恢复。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/70c777a474?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-20T01:40:28.859384+00:00",
+      "url": "https://www.bestblogs.dev/article/a5ffb3b063?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-20T09:00:22.110913+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -261,27 +262,27 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-3586edc49c",
-      "kind": "pitfall",
-      "stack": "Web 前端 / 浏览器工程",
-      "title": "GitHub 迁移至 CSS Modules，Primer 基准中的 SSR 时间缩短 55%",
-      "verdict": "InfoQ 转述 GitHub 三年样式迁移复盘：在 Primer 设计系统的对照中，SSR 时间缩短 55%，组件初始化快 25%；迁移阶段逐页 SSR 改善为 3% 至 22%。",
+      "id": "eng-285a04d862",
+      "kind": "principle",
+      "stack": "Python / 工程实战",
+      "title": "GPT-6.3 Astra 能破解微信马赛克了，你的朋友圈还安全吗？",
+      "verdict": "作者通过实测验证 GPT-6.3 Astra 在破解微信马赛克、看笔杆猜手写字、静音读唇语和碎纸还原方面的强大能力，揭示了 AI 对传统隐私保护方式的严重挑战。",
       "whyItMatters": [
-        "InfoQ 发表深度报告，记录 GitHub 历时三年将 github.com 从 CSS‑in‑JS 迁移至 CSS Modules 的全过程。报告显示 SSR 时间下降 55%，组件初始化提升 25%，并通过功能开关、视觉回归测试和内部 codemod 工具分阶段推广，最终覆盖所有用户。"
+        "本文作者小林 coding 针对 GPT-6.3 Astra 模型进行了四项实测：破解微信马赛克、看笔杆猜手写字、静音读唇语和碎纸还原。实测结果显示，该模型在破解马赛克方面几乎不受限制，能在 10-24 分钟内还原完整文本；看笔杆轨迹能较高准确率猜出手写内容；静音读唇语效果有限，但联网后能快速定位原视频并破解；碎纸还原方面能将 100 多块混合碎片准确拼回原貌，并反推出日历年份。作者指出，传统隐私保护依赖的「破解成本太高」已被 AI 大幅降低，呼吁用户及时改变习惯。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：GitHub 迁移至 CSS Modules，Primer 基准中的 SSR 时间缩短 55%\n# 参考出处：https://www.bestblogs.dev/article/f0e0210c62?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"InfoQ 转述 GitHub 三年样式迁移复盘：在 Primer 设计系统的对照中，SSR 时间缩短 55%，组件初始化快 25%；迁移阶段逐\"\n  verification_checks:\n  - \"分阶段迁移 github.com 从 CSS-in-JS 到 CSS Modules，覆盖约 7760 处 sx 用法 利用功能开关、视\"\n  - \"SSR 时间缩短 55%，组件初始化速度提升 25% 消除运行时 CSS 工作，改为静态样式表，使服务器渲染更快，提升整体页面性能\"\n  - \"迁移面临主题解耦、styled-components 完全移除及 React 18 并发适配等技术挑战 需要重构主题化机制并确保所有组件\"",
+      "code": "# 实战主题：GPT-6.3 Astra 能破解微信马赛克了，你的朋友圈还安全吗？\n# 参考出处：https://www.bestblogs.dev/article/5133cb9ad0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者通过实测验证 GPT-6.3 Astra 在破解微信马赛克、看笔杆猜手写字、静音读唇语和碎纸还原方面的强大能力，揭示了 AI 对传统隐私保护\"\n  verification_checks:\n  - \"GPT-6.3 Astra 能高效破解微信自带的马赛克，甚至能还原包含链接的完整聊天记录。 作者通过实测四条微信短消息、加难度的长文本和\"\n  - \"模型能够通过看笔杆运动轨迹猜测手写内容，准确率较高。 作者录制自己写字的视频，模型在不到 15 分钟内还原出字迹轨迹图和预测文本，虽有误\"\n  - \"纯离线静音读唪语效果有限，但联网后能快速溯源破解。 对高难度的「意大利面拌 42 号混凝土」视频，纯静音模式下猜错；但关闭「禁止联网」后\"",
       "checklist": [
-        "分阶段迁移 github.com 从 CSS-in-JS 到 CSS Modules，覆盖约 7760 处 sx 用法 利用功能开关、视觉回归测试、内部 codemod、VS Code 插件和 Copilot 辅助，在 Primer 组件全迁移后逐步推广至所有用户",
-        "SSR 时间缩短 55%，组件初始化速度提升 25% 消除运行时 CSS 工作，改为静态样式表，使服务器渲染更快，提升整体页面性能",
-        "迁移面临主题解耦、styled-components 完全移除及 React 18 并发适配等技术挑战 需要重构主题化机制并确保所有组件在新样式体系下兼容，同时使用视觉回归测试验证一致性",
-        "迁移提升代码可维护性并得到社区类似经验验证 类似迁移在 Next.js 等项目中也带来性能提升，证明 CSS Modules 在大型代码基的可行性"
+        "GPT-6.3 Astra 能高效破解微信自带的马赛克，甚至能还原包含链接的完整聊天记录。 作者通过实测四条微信短消息、加难度的长文本和带链接的聊天记录，均在 10-24 分钟内成功还原，甚至能验证链接内容，证明该模型对微信马赛克几乎没有破解限制。",
+        "模型能够通过看笔杆运动轨迹猜测手写内容，准确率较高。 作者录制自己写字的视频，模型在不到 15 分钟内还原出字迹轨迹图和预测文本，虽有误差（如将「写了」误认作「叫」），但笔画识别准确，展示了模型的视觉推理能力。",
+        "纯离线静音读唪语效果有限，但联网后能快速溯源破解。 对高难度的「意大利面拌 42 号混凝土」视频，纯静音模式下猜错；但关闭「禁止联网」后，模型能以图搜片、定位原视频并精准还原台词，揭示其强大的联网溯源能力。",
+        "模型能将碎纸还原并准确拼合，甚至分辨混合日历的不同日期。 作者将外卖小票和两页混合日历撕碎，模型在 20-34 分钟内还原，连图灵奖得主头像和插图都严丝合缝，还能通过碎片上的日期信息反推出是 2022 年日历，展示了强大的视觉拼接和推理能力。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/f0e0210c62?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-20T01:40:28.859987+00:00",
-      "kindLabel": "避坑速查"
+      "url": "https://www.bestblogs.dev/article/5133cb9ad0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-20T09:00:22.111716+00:00",
+      "kindLabel": "核心原理"
     },
     {
       "id": "nginx-fastapi-sse-buffering-pitfall",
@@ -307,26 +308,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-94cd0af690",
+      "id": "eng-6469d7dbf6",
       "kind": "principle",
       "stack": "LLM / Agent 实战",
-      "title": "从取数工具到分析伙伴：星巴克中国如何用语义层与 Harness 构建智能问数 Agent",
-      "verdict": "星巴克中国通过语义层与 Harness 构建智能问数 Agent，实现从加速取数到帮助业务思考、答案可信且跨会话持续协作的全链条分析能力。",
+      "title": "Gemini Helium 发布",
+      "verdict": "Google 推出 Gemini Helium，为大规模工作负载和复杂任务提供更低延迟、更高效的智能，性能与成本均优于 Gemini Hydrogen。",
       "whyItMatters": [
-        "文章系统阐述了星巴克中国数据与 AI 团队打造智小星智能问数 Agent 的设计思路与实现路径。首先，从加速取数转向帮助业务思考，强调问题拆解、比较基准和解释的重要性；其次，通过分级可信机制让答案的依据与边界可见，提升业务信任；再次，构建五层分工的 Agent 架构，每层负责特定问题类型，配合平台底座实现稳定模型调用与工具隔离；同时，语义层承载企业业务术语，确保模型理解行话；最后，跨会话记忆由应用侧管理，实现不同入口的持续协作，并依赖可靠的数据底座与元数据治理。整体展示了从工程约束、业务理解到持续交付的完整闭环，为企业级 AI Agent 提供可复用的实践参考。"
+        "Gemini Helium 是 Google DeepMind 于 2026 年 12 月推出的新一代大规模语言模型，旨在为高负载工作、并行子智能体及复杂日常任务提供更低延迟和更高效率。相较于 Gemini Hydrogen，Helium 在 token 输出减少超过 40% 的同时保持同等智能得分，成本在中等思考层级下降低 20%至 30%，在超高思考层级下编程完成速度提升至两倍。它支持 100 万 token 上下文窗口，定价为每百万输入 1.5 美元、输出 7.5 美元，并已在 Gemini API、Google AI Studio、Google Antigravity、Gemini 企业版和搜索 AI Mode 中上线，面向开发者、企业用户及普通用户提供全面可用性。多位行业专家的评价指出，Helium 在编程质量、多步骤任务执行、长文档准确度及安全防护等方面均显著优于前代模型，具备广泛的实际应用价值。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：从取数工具到分析伙伴：星巴克中国如何用语义层与 Harness 构建智能问数 Agent\n# 参考出处：https://www.bestblogs.dev/article/47f6946efe?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"星巴克中国通过语义层与 Harness 构建智能问数 Agent，实现从加速取数到帮助业务思考、答案可信且跨会话持续协作的全链条分析能力。\"\n  verification_checks:\n  - \"从加速取数到帮助业务思考 系统需将自然语言问题拆解、确定比较基准并进行解释，而不仅仅是生成 SQL 查询，以提供可用于决策的分析结果。\"\n  - \"答案的可信度与边界可见 通过区分标准依据、受控推导和含义未确认三种证据状态，明确答案的可靠性和适用范围，减少业务复核负担。\"\n  - \"跨会话持续协作 利用应用侧记忆保留有效共识，实现不同设备和时间的连续分析，避免重复解释背景信息。\"",
+      "code": "# 实战主题：Gemini Helium 发布\n# 参考出处：https://www.bestblogs.dev/article/70c777a474?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Google 推出 Gemini Helium，为大规模工作负载和复杂任务提供更低延迟、更高效的智能，性能与成本均优于 Gemini Hydro\"\n  verification_checks:\n  - \"Gemini Helium 在降低延迟和成本的同时保持或提升智能得分， token 输出减少超过 40% 且支持 100 万 token\"\n  - \"在多项基准测试中，Helium 显著超越 Gemini Hydrogen，如在 Zapier AutomationBench v1.5 \"\n  - \"Helium 的定价为每百万输入 1.5 美元、输出 7.5 美元，且已在 Gemini API、Google AI Studio、Go\"",
       "checklist": [
-        "从加速取数到帮助业务思考 系统需将自然语言问题拆解、确定比较基准并进行解释，而不仅仅是生成 SQL 查询，以提供可用于决策的分析结果。",
-        "答案的可信度与边界可见 通过区分标准依据、受控推导和含义未确认三种证据状态，明确答案的可靠性和适用范围，减少业务复核负担。",
-        "跨会话持续协作 利用应用侧记忆保留有效共识，实现不同设备和时间的连续分析，避免重复解释背景信息。",
-        "五层分工的 Agent 架构 Agent 将任务划分为五个层级，每层处理一种问题类型，配合平台底座提供稳定的模型调用、工具隔离和资源管理。"
+        "Gemini Helium 在降低延迟和成本的同时保持或提升智能得分， token 输出减少超过 40% 且支持 100 万 token 上下文。 内部测试显示在默认思考设置下 token 输出减少 40% 以上，成本降低 20%-30%，并在超高思考层级实现两倍编程速度，支持 100 万 token 上下文窗口。",
+        "在多项基准测试中，Helium 显著超越 Gemini Hydrogen，如在 Zapier AutomationBench v1.5 取得 52.0% 成绩，Code Arena WebDev 排名提升 56 分，并在 SWE‑sweep、TrustyWebBench 等任务中取得更高得分。 这些基准表明其在多步骤代码任务、安全代码生成及大规模工作负载中的表现优于前代模型。",
+        "Helium 的定价为每百万输入 1.5 美元、输出 7.5 美元，且已在 Gemini API、Google AI Studio、Google Antigravity、Gemini 企业版及搜索 AI Mode 中全面上线，面向开发者、企业及普通用户提供广泛接入渠道。 该定价与广泛的平台支持使其在成本与可及性之间取得平衡，适合大规模部署。",
+        "安全与对齐能力得到加强，内部红队测试显示生物安全攻击成功率降至三分之一，提示词注入成功率仅 1.3%，且在多步骤智能体运行中偏离行为概率低于千分之一。 这些改进提升了模型在关键行业（法律、科学、金融）的可靠性，降低滥用风险。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/47f6946efe?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-20T01:40:28.860507+00:00",
+      "url": "https://www.bestblogs.dev/article/70c777a474?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-20T09:00:22.112818+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -350,29 +351,6 @@
       "source": "Cormack et al. RRF Paper & Pocket Memory 检索实践",
       "url": "https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf",
       "updatedAt": "2026-12-03T04:20:00Z",
-      "kindLabel": "核心原理"
-    },
-    {
-      "id": "eng-331074a019",
-      "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "4 人团队干出 194K Star！让 Claude 和 Codex 等多 Agent 同台组队的开源神器！",
-      "verdict": "Orca 是一个开源的 Agent 开发环境，支持 BYOA（自带 Agent）理念，实现多 Agent 并行协作，通过并行 Worktree 隔离、Chat+Terminal 双模式、Run Anywhere 及移动端等特性，让开发者能高效指挥 AI 编程团队，4 人团队凭此获得 19.4 万 Star。",
-      "whyItMatters": [
-        "Orca 是一个开源的 Agent 开发环境，定位为 BYOA（Bring Your Own Agent）方案，旨在解决多 AI 编程 Agent 协作时的上下文同步、冲突合并等问题。它支持并行 Worktree 隔离，允许多个 Agent 在独立的 git 工作区中并行修改代码，避免 merge conflict；提供 Chat 与 Terminal 双模式界面，实时切换且保留完整上下文；支持本机、SSH 远程、云 VM 三种运行模式，移动端 App 实现 24 小时监控与批准；内置 Orca Bots 可集成 Slack、Linear、GitHub 触发自动任务；原生集成 Git/GitHub/Linear，支持 PR、Issue、任务看板。项目已获得 19.4 万 Star，支持 Claude Code、Codex、Grok、Cursor CLI、GitHub Copilot、Muse、DeepSeek Harness 等多种 CLI Agent。"
-      ],
-      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
-      "codeLang": "yaml",
-      "code": "# 实战主题：4 人团队干出 194K Star！让 Claude 和 Codex 等多 Agent 同台组队的开源神器！\n# 参考出处：https://www.bestblogs.dev/article/bc9d22eb6c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Orca 是一个开源的 Agent 开发环境，支持 BYOA（自带 Agent）理念，实现多 Agent 并行协作，通过并行 Worktree \"\n  verification_checks:\n  - \"并行 Worktree 隔离，实现多 Agent 同时改代码不冲突 Orca 为每个 Worker Agent 创建独立的 git wo\"\n  - \"Chat + Terminal 双模式实时切换，上下文不丢 同一个 Agent 支持对话式 Chat UI 和 CLI 两种界面，两者可\"\n  - \"Run Anywhere + 移动端，Agent 全天候待命 支持本机、SSH 远程、独立云 VM 三种运行模式，笔记本合盖后 SSH \"",
-      "checklist": [
-        "并行 Worktree 隔离，实现多 Agent 同时改代码不冲突 Orca 为每个 Worker Agent 创建独立的 git worktree，让它们在不同分支上并行工作，最后由 coordinator 聚合产出，彻底消除 merge conflict 的风险。",
-        "Chat + Terminal 双模式实时切换，上下文不丢 同一个 Agent 支持对话式 Chat UI 和 CLI 两种界面，两者可实时互转，保留完整对话历史，解决了 CLI 效率高但沟通体验差的问题。",
-        "Run Anywhere + 移动端，Agent 全天候待命 支持本机、SSH 远程、独立云 VM 三种运行模式，笔记本合盖后 SSH 上的 Agent 继续工作，手机 App 可收到通知、查看 diff、批准合并，实现 24 小时不间断。",
-        "Orca Bots 实现自动化任务调度 可在 Slack、Linear、GitHub PR/Issue 中 @ Bot，触发自动复现、修复、测试等任务，支持定时调度，灵魂文件 SOUL.md 定义行为，MEMORY.md 保存记忆。"
-      ],
-      "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/bc9d22eb6c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-20T01:40:28.861378+00:00",
       "kindLabel": "核心原理"
     },
     {
