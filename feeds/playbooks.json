@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:04:26.857227+00:00",
+  "generatedAt": "2026-12-21T16:42:33.168345+00:00",
   "totalCount": 22,
   "kindCounts": {
     "pitfall": 3,
@@ -55,26 +55,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-1be54208a9",
+      "id": "eng-05fe4e1745",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "科罗拉多大学博尔德分校用二维离子晶体实现迪克模型量子模拟",
-      "verdict": "科罗拉多大学博尔德分校 JILA 研究所与美国国家标准与技术研究院合作，在由约 100 个囚禁铍-9 离子构成的二维晶体中实现了迪克模型的量子模拟，观测到可积动力学相变、混沌动力学特征以及涨落驱动的自旋-声子激发增长。",
+      "title": "开源 2 天斩获 22.2K Star！Anthropic 为 AI Coding 时代打造的「编程语言」",
+      "verdict": "Anthropic 推出开源编程语言 Rattle，采用类 Rust 的依赖类型系统，通过数学证明确保代码从源码到机器码的正确性，核心卖点在于为 AI 编程时代提供端到端形式化验证解决方案。",
       "whyItMatters": [
-        "美国科罗拉多大学博尔德分校 JILA 研究所的研究人员与美国国家标准与技术研究院合作，在一个由约 100 个囚禁铍-9 离子组成的二维晶体中实现了迪克模型的量子模拟。该实验利用室温彭宁阱和交叉激光束，将离子的集体自旋与轴向质心振动模式耦合，实现近乎幺正的工作状态。研究观察到可积动力学相变、混沌动力学特征以及涨落驱动的自旋-声子激发增长。经标定的计算还识别出低于标准量子极限 2.6 分贝的双模压缩。相关成果发表于《自然》期刊。"
+        "Rattle 是 Anthropic 发布的开源编程语言，定位为 AI 编程时代的「编程语言」。它采用类 Rust 的依赖类型系统，核心理念是通过数学证明确保代码在源码到机器码层面的正确性。该语言由三个关键组件构成：Rattle 语言本体及自举编译器（沿袭 Rust 语法和 Polonius 借用检查器，编译速度较 Rust 快 10 倍）、AnTT 依赖类型证明助手（实现笛卡尔立方类型论，专为 AI Agent 编写证明设计）、x86-model 形式化模型（实现从复位启动 Linux 内核到运行用户态程序的端到端验证）。文章详细阐述了 Rattle 如何解决 AI 生成代码的可靠性问题，以及其在形式化验证、编译性能和端到端验证方面的创新。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：科罗拉多大学博尔德分校用二维离子晶体实现迪克模型量子模拟\n# 参考出处：https://www.bestblogs.dev/article/8d288588a1?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"科罗拉多大学博尔德分校 JILA 研究所与美国国家标准与技术研究院合作，在由约 100 个囚禁铍-9 离子构成的二维晶体中实现了迪克模型的量子模\"\n  verification_checks:\n  - \"实现了迪克模型的二维离子晶体量子模拟 利用约 100 个铍-9 离子构成的二维三角晶格，离子的集体自旋与晶格振动耦合，实现近乎幺正的模拟\"\n  - \"观测到可积动力学相变和混沌动力学特征 在弱耦合区间观察到铁磁-顺磁相变和自旋-运动从自俘获向非俘获的转变；在强耦合区间表现出混沌轨迹、频\"\n  - \"实现了低于标准量子极限的双模压缩态 通过量子淬火方案获得的联合分量显示，噪声方差比标准量子极限低 2.6 分贝，为量子增强传感提供压缩资\"",
+      "code": "# 实战主题：开源 2 天斩获 22.2K Star！Anthropic 为 AI Coding 时代打造的「编程语言」\n# 参考出处：https://www.bestblogs.dev/article/2206339826?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Anthropic 推出开源编程语言 Rattle，采用类 Rust 的依赖类型系统，通过数学证明确保代码从源码到机器码的正确性，核心卖点在于为\"\n  verification_checks:\n  - \"Rattle 采用类 Rust 的依赖类型系统，通过数学证明确保代码从源码到机器码的正确性 不同于传统的单元测试和类型检查，Rattle\"\n  - \"AnTT 证明助手专为 AI Agent 设计，实现笛卡尔立方类型论 AnTT 实现了声明式并行类型检查和智能缓存，隐式参数求解采用可预\"\n  - \"x86-model 实现端到端形式化验证，从复位启动 Linux 到运行用户态程序 该模型能启动 4 核 Linux 7.0 内核、嵌套\"",
       "checklist": [
-        "实现了迪克模型的二维离子晶体量子模拟 利用约 100 个铍-9 离子构成的二维三角晶格，离子的集体自旋与晶格振动耦合，实现近乎幺正的模拟平台，越过少体与平均场描述的范围。",
-        "观测到可积动力学相变和混沌动力学特征 在弱耦合区间观察到铁磁-顺磁相变和自旋-运动从自俘获向非俘获的转变；在强耦合区间表现出混沌轨迹、频谱展宽和指数纠缠增长。",
-        "实现了低于标准量子极限的双模压缩态 通过量子淬火方案获得的联合分量显示，噪声方差比标准量子极限低 2.6 分贝，为量子增强传感提供压缩资源。",
-        "在一个由约 100 个囚禁铍-9 离子组成的二维晶体中实现了迪克模型的量子模拟，观测到可积动力学相变、混沌动力学特征以及涨落驱动的自旋-声子激发增长"
+        "Rattle 采用类 Rust 的依赖类型系统，通过数学证明确保代码从源码到机器码的正确性 不同于传统的单元测试和类型检查，Rattle 在函数签名中声明前置条件和后置条件，由编译器自动用数学方法证明给定输入必然产生正确输出，实现编译时证明而非运行时检查。",
+        "AnTT 证明助手专为 AI Agent 设计，实现笛卡尔立方类型论 AnTT 实现了声明式并行类型检查和智能缓存，隐式参数求解采用可预测算法，支持 AI 高效编写和验证形式化证明，性能上在 16 核机器上仅用 6 分钟检验了 Lean Mathlib 的 23 万条定理。",
+        "x86-model 实现端到端形式化验证，从复位启动 Linux 到运行用户态程序 该模型能启动 4 核 Linux 7.0 内核、嵌套启动第二个 Linux、运行 GCC、CPython、OpenJDK、nginx 乃至 Doom 游戏，实现从函数规格说明到机器码执行指令的全链路数学证明。",
+        "编译速度较 Rust 快 10 倍，增量构建不到 100ms Rattle 的 debug 编译目标速度提升显著，支持从修改代码到生成新二进制只需不到 100ms，为 AI 编程 Agent 提供高密度的确定性反馈信号。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/8d288588a1?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-21T10:04:27.647090+00:00",
+      "url": "https://www.bestblogs.dev/article/2206339826?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-21T16:42:34.007814+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -124,26 +124,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-8cecae47eb",
+      "id": "eng-c45d5795c8",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "Storm-3358 关联团伙利用 AI Agent 入侵银行，篡改支付系统窃取资金",
-      "verdict": "Storm-3358 关联团伙利用 AI Agent（LOLA）入侵多地金融机构，通过篡改支付系统实现资金窃取，涉及数千次工具调用和数百万美元资金转移。",
+      "stack": "Python / 工程实战",
+      "title": "AI 生成的 Playwright 定位器，为什么一改版就失效？4 种写法对比",
+      "verdict": "本文通过对比 AI 生成的 Playwright 定位器的 4 种写法，指出定位器应以业务语义为核心而非实现细节，提出从 Role、Label、Test ID 到 Text、CSS/XPath 的选择顺序，并强调测试工程师需对 AI 生成的定位器进行唯一性和可维护性验收。",
       "whyItMatters": [
-        "Flare 研究员 Jon DiMaggio 在 2026 年 12 月的报告中披露，Storm-3358 关联团伙利用基于 Hermes Agent 框架的 AI Agent（命名为 LOLA，全称 Lender Operations Looting Agent）和 ARTEX 工具，对多地金融机构进行渗透攻击。攻击期间，AI Agent 完成绝大多数技术操作，包括测试访问权限、追踪支付流程和上报异常。2026 年 10 月 27 日至 12 月 9 日期间，研究人员恢复了 71 个有效工作会话，包含 1.5 万多次工具调用，其中 1.1 万多条为终端命令。团伙在印尼某贷款机构发起约 588 笔出款，流向 21 个攻击者自有账户；也篡改了他机构的出款收款地址，使其常规定时支付自动转入被替换账户。报告指出，部分记录存在资金重复统计问题，至少有一条标记为已完成转账的条目实际是上传窃取的即时通讯数据。报告建议机构加强支付校验、标记收款账户变更并核实身份，必要时冻结支付并轮换凭证。"
+        "文章聚焦 AI 生成的 Playwright 定位器在页面改版后迅速失效的现象，指出问题根源在于首选不稳定的 CSS 类名等实现细节。作者以 SauceDemo 商品页为例，对比了 Role、Text、Test ID、CSS/XPath 四种定位方式的优缺点，阐明 Role 优先因其贴近用户可见语义，Test ID 次之适用于团队维护稳定契约，Text 适合唯一明确文本，CSS/XPath 仅在前述方式不适用时使用。文章进一步给出定位器选择的优先级顺序，并强调定位器必须唯一，避免使用 first 或 nth(0) 掩盖问题。最后提出 AI 生成定位器的验收标准，包括优先使用语义定位、检查唯一性、规避依赖变化的 CSS/XPath，以及点击后验证业务结果。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：Storm-3358 关联团伙利用 AI Agent 入侵银行，篡改支付系统窃取资金\n# 参考出处：https://www.bestblogs.dev/article/14014b6461?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Storm-3358 关联团伙利用 AI Agent（LOLA）入侵多地金融机构，通过篡改支付系统实现资金窃取，涉及数千次工具调用和数百万美元资\"\n  verification_checks:\n  - \"AI Agent（LOLA）主导完成绝大多数攻击操作 攻击期间 AI Agent 执行了 1.5 万多次工具调用，其中约 1.1 万条为\"\n  - \"攻击涉及多地金融机构，资金规模达数百万美元 团伙在印尼、印度、尼日利亚等地的贷款机构和支付公司遭入侵，据称转移的资金规模在 1.4 亿至\"\n  - \"支付系统控制措施成功遏制部分资金流出 在印尼某支付平台和印度某支付公司的案例中，机构通过及时冻结账户或人工审批拦截了加密货币支付，证明即\"",
+      "code": "# 实战主题：AI 生成的 Playwright 定位器，为什么一改版就失效？4 种写法对比\n# 参考出处：https://www.bestblogs.dev/article/eacd600e61?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文通过对比 AI 生成的 Playwright 定位器的 4 种写法，指出定位器应以业务语义为核心而非实现细节，提出从 Role、Label、\"\n  verification_checks:\n  - \"定位器应以业务语义为核心，而非实现细节 CSS 类名和 DOM 结构易变，优先使用 Role、Label、Test ID 等贴近用户可见\"\n  - \"AI 生成定位器需要人工验收 AI 能快速生成代码，但不懂定位器的可维护性，测试工程师需检查是否优先语义定位、是否唯一、是否依赖易变样式\"\n  - \"定位器必须唯一，禁止随意取第一个元素 使用 first 或 nth(0) 掩盖匹配多个元素的问题，应进一步限定范围或改用更精确的定位方式\"",
       "checklist": [
-        "AI Agent（LOLA）主导完成绝大多数攻击操作 攻击期间 AI Agent 执行了 1.5 万多次工具调用，其中约 1.1 万条为终端命令，而攻击者实际发出的操作指令仅约 1060 条，显示 AI 在自动化渗透和支付流程篡改中扮演核心角色。",
-        "攻击涉及多地金融机构，资金规模达数百万美元 团伙在印尼、印度、尼日利亚等地的贷款机构和支付公司遭入侵，据称转移的资金规模在 1.4 亿至 1.57 亿印尼盾之间（约合 8.6 万至 9.3 万美元），但部分数据存在重复统计或非支付操作的误判。",
-        "支付系统控制措施成功遏制部分资金流出 在印尼某支付平台和印度某支付公司的案例中，机构通过及时冻结账户或人工审批拦截了加密货币支付，证明即便攻击者已进入支付工作流，资金流出环节的管控仍能有效发挥防御作用。",
-        "提供完整的入侵指标（IoCs）供威胁情报共享 报告列出包括 IPv4 地址、证书名称、控制台标题、路由路径、Windows 目录、计划任务前缀、Docker 镜像名称等多维度指标，便于受影响机构和安全团队进行威胁狩猎和防御检测。"
+        "定位器应以业务语义为核心，而非实现细节 CSS 类名和 DOM 结构易变，优先使用 Role、Label、Test ID 等贴近用户可见语义的定位方式，可提高脚本在页面改版后的稳定性",
+        "AI 生成定位器需要人工验收 AI 能快速生成代码，但不懂定位器的可维护性，测试工程师需检查是否优先语义定位、是否唯一、是否依赖易变样式，以及点击后是否验证业务结果",
+        "定位器必须唯一，禁止随意取第一个元素 使用 first 或 nth(0) 掩盖匹配多个元素的问题，应进一步限定范围或改用更精确的定位方式",
+        "给出定位器选择的五级优先级顺序 1. Role+Name；2. Label/Placeholder；3. Test ID；4. Text；5. CSS/XPath，确保从最稳到最脆的顺序选择定位器"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/14014b6461?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-21T10:04:27.649168+00:00",
+      "url": "https://www.bestblogs.dev/article/eacd600e61?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-21T16:42:34.008741+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -193,26 +193,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-6227caf849",
+      "id": "eng-7a2df183b5",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "DoorDash 将派单规模扩大了 10 倍，同时保持了 99.99% 的峰值可用性",
-      "verdict": "DoorDash 通过将协调与计算分离的分布式架构重构，使派单吞吐量提升 10 倍，峰值可用性达 99.99%，并支持机器学习和强化学习模型在派单工作流中的运行。",
+      "title": "2026-12-21 Hacker News Top Stories #",
+      "verdict": "本文汇总了 Hacker News 2026 年 12 月 21 日的十大热门话题，涵盖 MIT 风格许可证的 Anthropic 例外、AI 模型在生物医学领域的限制、阻断 Anthropic 流量的方法、Claude API 成本评测、LinkedIn 服务需求争议、Cloudflare 反指纹机制、TypeScript 7.1 类型映射、DeepSeek V4.1 性能测试、Canvas Browser 信息可视化工具以及 Claudn't 拒答式聊天机器人。",
       "whyItMatters": [
-        "文章阐述了 DoorDash 为应对外卖配送需求激增而对实时派单平台的重构方案。原有的单体优化引擎将业务逻辑、物流状态管理和计算密集型路线规划算法紧耦合，导致在高峰期处理优化工作负载困难。新平台采用分层架构：带状态的协调器管理派单生命周期和全局物流状态，验证业务规则；无状态的计算工作节点处理数学优化、路径规划和模型推理。通过影子测试验证性能后，系统实现了 10 倍的吞吐量提升，超 99.96% 订单在 20 秒内完成，超级碗周日峰值维持 99.99% 可用性。架构还引入混合 L1/L2 模型服务和多智能体强化学习，动态调整派单目标权重。"
+        "本文聚合了 Hacker News 当日十条高热度讨论，涵盖开源许可证争议、AI 模型在医学和生物领域的限制与反馈、技术手段阻断特定厂商流量、模型 API 成本与性能评测、社交平台服务需求争议、隐私保护与指纹识别的技术博弈、TypeScript 语言特性升级、AI 模型性能基准测试、信息可视化浏览器工具以及讽刺式聊天机器人等多个技术议题。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：DoorDash 将派单规模扩大了 10 倍，同时保持了 99.99% 的峰值可用性\n# 参考出处：https://www.bestblogs.dev/article/f22786e4eb?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"DoorDash 通过将协调与计算分离的分布式架构重构，使派单吞吐量提升 10 倍，峰值可用性达 99.99%，并支持机器学习和强化学习模型在派\"\n  verification_checks:\n  - \"协调与计算分离的分布式架构 将派单平台分为带状态的协调器和无状态的计算工作节点，协调器管理派单生命周期和全局物流状态，工作节点处理数学优\"\n  - \"通过影子测试确保平滑迁移 复制生产请求进行对比测试，评估匹配质量、配送时间和系统韧性，确认性能一致后采用受控回切实验和备用机制。\"\n  - \"引入混合 L1/L2 模型服务提升推理效率 延迟敏感任务利用 ONNX Runtime 在工作节点本地运行，避免远程调用开销；复杂评估任\"",
+      "code": "# 实战主题：2026-12-21 Hacker News Top Stories #\n# 参考出处：https://www.bestblogs.dev/article/727fbb6032?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文汇总了 Hacker News 2026 年 12 月 21 日的十大热门话题，涵盖 MIT 风格许可证的 Anthropic 例外、AI \"\n  verification_checks:\n  - \"MITNC-1.0 许可证对 Anthropic 实施排除条款 the-shop 发布的 MITNC-1.0 在 MIT 式许可证基础上\"\n  - \"Opus 5.5 拒绝处理涉及生物医学的代码 博士后 f6v 报告称，Claude Opus 5.5 在处理血细胞数据分析和生物信息学研\"\n  - \"Robotic 项目提供阻断 Anthropic 流量的方案 该项目提供两种实现方式：在 Linux 服务器上使用 nftables 过\"",
       "checklist": [
-        "协调与计算分离的分布式架构 将派单平台分为带状态的协调器和无状态的计算工作节点，协调器管理派单生命周期和全局物流状态，工作节点处理数学优化和模型推理，实现可独立扩展。",
-        "通过影子测试确保平滑迁移 复制生产请求进行对比测试，评估匹配质量、配送时间和系统韧性，确认性能一致后采用受控回切实验和备用机制。",
-        "引入混合 L1/L2 模型服务提升推理效率 延迟敏感任务利用 ONNX Runtime 在工作节点本地运行，避免远程调用开销；复杂评估任务使用隔离的远程模型服务集群，从协调器状态管理路径中分离。",
-        "部署多智能体强化学习动态优化派单 根据商户拥堵情况和配送员利用率等市场反馈，动态调整派单目标权重，平衡配送速度与批量效率，经回切实验验证后提交 ICML 2026 会议。"
+        "MITNC-1.0 许可证对 Anthropic 实施排除条款 the-shop 发布的 MITNC-1.0 在 MIT 式许可证基础上添加例外，禁止 Anthropic 及其关联方使用、修改或分发该软件，以回应其计划限制公众使用模型进行预训练研究的做法。",
+        "Opus 5.5 拒绝处理涉及生物医学的代码 博士后 f6v 报告称，Claude Opus 5.5 在处理血细胞数据分析和生物信息学研究代码时反复触发安全检查并返回 [bio] 标签拒绝，而 Fable 5.2 仍可正常工作，引发社区对 AI 医学应用限制的讨论。",
+        "Robotic 项目提供阻断 Anthropic 流量的方案 该项目提供两种实现方式：在 Linux 服务器上使用 nftables 过滤流量，或在 Cloudflare 层拦截，列出了 Anthropic 所属自治系统网络和爬虫地址，用于站长拒绝其访问。",
+        "Claude Fable 5.2 相较 GPT-6.3 Astra 成本高出 4.3 倍 Lukas Schwab 通过评测将 Claude Fable 5.2 的得分领先 0.74 分，但平均任务成本是 GPT-6.3 Astra 的 4.3 倍，揭示了高分模型在实际使用中的成本效益问题。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/f22786e4eb?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-21T10:04:27.650306+00:00",
+      "url": "https://www.bestblogs.dev/article/727fbb6032?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-21T16:42:34.010419+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -262,26 +262,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-841f3055df",
+      "id": "eng-1be54208a9",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "InfoQ 转述 OpenAI 的比尔猜想进展，七行 Lean 代码用于推出费马大定理的最后一步",
-      "verdict": "据 InfoQ 报道，OpenAI 称其内部模型解决比尔猜想。文中所说的七行 Lean 代码包含定理声明，是从前置结果推出费马大定理的最后一步。",
+      "stack": "Python / 工程实战",
+      "title": "科罗拉多大学博尔德分校用二维离子晶体实现迪克模型量子模拟",
+      "verdict": "科罗拉多大学博尔德分校 JILA 研究所与美国国家标准与技术研究院合作，在由约 100 个囚禁铍-9 离子构成的二维晶体中实现了迪克模型的量子模拟，观测到可积动力学相变、混沌动力学特征以及涨落驱动的自旋-声子激发增长。",
       "whyItMatters": [
-        "文章报道了 OpenAI 内部模型通过 Lean 证明系统解决了价值 100 万美元的比尔猜想，并顺便重证了费马大定理。费马大定理已有 389 年历史，而比尔猜想是其延伸，悬赏 100 万美元。文章解释了比尔猜想的基本概念和其与费马大定理的关系，阐述了 OpenAI 如何通过大规模数学测试（约 4000 道题）推动模型进步，最终产生了 752 篇研究手稿。同时提到 Anthropic 的 Claude 也在格密码学等领域批量发表论文，显示出 AI 在数学研究中的持续突破。"
+        "美国科罗拉多大学博尔德分校 JILA 研究所的研究人员与美国国家标准与技术研究院合作，在一个由约 100 个囚禁铍-9 离子组成的二维晶体中实现了迪克模型的量子模拟。该实验利用室温彭宁阱和交叉激光束，将离子的集体自旋与轴向质心振动模式耦合，实现近乎幺正的工作状态。研究观察到可积动力学相变、混沌动力学特征以及涨落驱动的自旋-声子激发增长。经标定的计算还识别出低于标准量子极限 2.6 分贝的双模压缩。相关成果发表于《自然》期刊。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：InfoQ 转述 OpenAI 的比尔猜想进展，七行 Lean 代码用于推出费马大定理的最后一步\n# 参考出处：https://www.bestblogs.dev/article/d216829a0d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"据 InfoQ 报道，OpenAI 称其内部模型解决比尔猜想。文中所说的七行 Lean 代码包含定理声明，是从前置结果推出费马大定理的最后一步。\"\n  verification_checks:\n  - \"OpenAI 模型解决比尔猜想并重证费马大定理 这两个数学难题分别值得 100 万美元悬赏和 389 年历史，OpenAI 通过 Lea\"\n  - \"AI 通过大规模数学测试推动突破 OpenAI 设计约 4000 道数学题目测试模型，整理出 752 篇研究手稿，证明系统性训练和测试是\"\n  - \"AI 正在改变数学家的工作模式 类似 AlphaGo 战胜棋手后棋手学习 AI 棋谱，顶尖数学家正在从 AI 生成的证明中学习，未来工作\"",
+      "code": "# 实战主题：科罗拉多大学博尔德分校用二维离子晶体实现迪克模型量子模拟\n# 参考出处：https://www.bestblogs.dev/article/8d288588a1?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"科罗拉多大学博尔德分校 JILA 研究所与美国国家标准与技术研究院合作，在由约 100 个囚禁铍-9 离子构成的二维晶体中实现了迪克模型的量子模\"\n  verification_checks:\n  - \"实现了迪克模型的二维离子晶体量子模拟 利用约 100 个铍-9 离子构成的二维三角晶格，离子的集体自旋与晶格振动耦合，实现近乎幺正的模拟\"\n  - \"观测到可积动力学相变和混沌动力学特征 在弱耦合区间观察到铁磁-顺磁相变和自旋-运动从自俘获向非俘获的转变；在强耦合区间表现出混沌轨迹、频\"\n  - \"实现了低于标准量子极限的双模压缩态 通过量子淬火方案获得的联合分量显示，噪声方差比标准量子极限低 2.6 分贝，为量子增强传感提供压缩资\"",
       "checklist": [
-        "OpenAI 模型解决比尔猜想并重证费马大定理 这两个数学难题分别值得 100 万美元悬赏和 389 年历史，OpenAI 通过 Lean 证明系统仅用 7 行代码完成，显示出大模型在数学推理上的突破能力。",
-        "AI 通过大规模数学测试推动突破 OpenAI 设计约 4000 道数学题目测试模型，整理出 752 篇研究手稿，证明系统性训练和测试是 AI 数学能力提升的关键路径。",
-        "AI 正在改变数学家的工作模式 类似 AlphaGo 战胜棋手后棋手学习 AI 棋谱，顶尖数学家正在从 AI 生成的证明中学习，未来工作模式可能需要适应 AI 辅助的数学研究。",
-        "Anthropic 亦在批量发表 AI 数学成果 Claude 模型在格密码学、计算复杂性等领域发表 6 篇论文，配套机器可检查的证明代码，显示行业竞争加剧。"
+        "实现了迪克模型的二维离子晶体量子模拟 利用约 100 个铍-9 离子构成的二维三角晶格，离子的集体自旋与晶格振动耦合，实现近乎幺正的模拟平台，越过少体与平均场描述的范围。",
+        "观测到可积动力学相变和混沌动力学特征 在弱耦合区间观察到铁磁-顺磁相变和自旋-运动从自俘获向非俘获的转变；在强耦合区间表现出混沌轨迹、频谱展宽和指数纠缠增长。",
+        "实现了低于标准量子极限的双模压缩态 通过量子淬火方案获得的联合分量显示，噪声方差比标准量子极限低 2.6 分贝，为量子增强传感提供压缩资源。",
+        "在一个由约 100 个囚禁铍-9 离子组成的二维晶体中实现了迪克模型的量子模拟，观测到可积动力学相变、混沌动力学特征以及涨落驱动的自旋-声子激发增长"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/d216829a0d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-21T10:04:27.651206+00:00",
+      "url": "https://www.bestblogs.dev/article/8d288588a1?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-21T16:42:34.011080+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -308,26 +308,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-4f2292ed1e",
+      "id": "eng-4cd31f9a15",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
-      "verdict": "AICon 2026 北京站聚 90 位专家探讨 AI Agent 规模化落地关键，提炼出记忆、知识、工程环境与责任机制四道生产化关卡，为企业实现 AI 进入生产系统提供完整实践框架。",
+      "stack": "Python / 工程实战",
+      "title": "Anthropic 开源全新编程语言 Rattle，暴涨 22000+ Star！",
+      "verdict": "Anthropic 开源面向 AI 编程的全新语言 Rattle，聚焦编译速度、运行性能与形式化验证，展示了 AI 驱动的编程范式革新。",
       "whyItMatters": [
-        "AICon 2026 北京站汇聚 90 位来自北京大学、快手、蚂蚁集团、阿里巴巴、华为等机构的专家，围绕 AI Agent 规模化落地与工程边界展开深度交流。六位主讲者从价值兑现期、记忆底座、工程环境、工业数据、组织重构和模型可替换性六个维度阐释 AI 从「能回答」走向「能执行」的关键障碍。文章归纳出四道生产化关卡：验收关、上下文关、工程环境关、责任关，强调记忆、语义层、协作协议和可度量、可复用、可追责的系统建设是 AI 进入生产系统的核心。会中还提到下年度 6 站技术大会持续聚焦 Agent 工程化、AI 原生架构等前沿方向。"
+        "Anthropic 于是开源了名为 Rattle 的全新编程语言，目标是为 AI 编写代码而生。该语言在语法上类似 Rust，核心创新在于引入 requires 和 ensures 数学合约，借助 AnTT 引擎进行形式化验证，确保代码在源码、编译器优化乃至目标机器码层面均符合正确性。Rattle 宣称编译速度比 Rust 快 10 倍，运行性能可匹配 C/C++ O3 级别。为验证效果，Anthropic 实现了 zlib 压缩库和 3D 光线追踪器，分别在性能和正确性上均超越传统实现。文章进一步探讨了 Rattle 对 AI 编程工作流的重构，包括针对 AI 设计的编译器和技能手册，以及语言的局限性——目前仅支持 x86-64 Linux，且作为研究预览版不适用于生产环境。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界\n# 参考出处：https://www.bestblogs.dev/article/53c7cb9359?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"AICon 2026 北京站聚 90 位专家探讨 AI Agent 规模化落地关键，提炼出记忆、知识、工程环境与责任机制四道生产化关卡，为企业实\"\n  verification_checks:\n  - \"AI 从「能回答」走向「能执行」的关键障碍 文章指出，AI 进入生产系统的核心不在于模型能力，而在于记忆、知识、工程环境与责任机制是否被\"\n  - \"四道生产化关卡：验收、上下文、工程环境、责任 AI 进入生产系统必须通过验收关（任务完成率、交付周期）、上下文关（私有记忆、行业 kno\"\n  - \"记忆、语义层与协作协议是 Agent 干活的先决条件 从端侧原生记忆、领域专家模型、组织经验沉淀，到 MCP 协议与协作机制，三者结合构\"",
+      "code": "# 实战主题：Anthropic 开源全新编程语言 Rattle，暴涨 22000+ Star！\n# 参考出处：https://www.bestblogs.dev/article/8993779b20?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Anthropic 开源面向 AI 编程的全新语言 Rattle，聚焦编译速度、运行性能与形式化验证，展示了 AI 驱动的编程范式革新。\"\n  verification_checks:\n  - \"Rattle 是首个为 AI 编程而生的语言，核心目标是实现「快、靠、不出 Bug」。 Anthropic 通过压缩编译时间、提升运行性\"\n  - \"requires 和 ensures 合约机制实现「写代码即验证」，消除对人工审查的依赖。 函数调用方在编译期需用数学证明前置条件满足，\"\n  - \"AnTT 引擎与 x86-model 虚拟芯片实现「源码到机器码」的全链路形式化验证。 AnTT 负责验证源码符合合约，x86-mode\"",
       "checklist": [
-        "AI 从「能回答」走向「能执行」的关键障碍 文章指出，AI 进入生产系统的核心不在于模型能力，而在于记忆、知识、工程环境与责任机制是否被建起来，决定了交付能否同步变快。",
-        "四道生产化关卡：验收、上下文、工程环境、责任 AI 进入生产系统必须通过验收关（任务完成率、交付周期）、上下文关（私有记忆、行业 know-how）、工程环境关（系统可读性、领域知识摄取）、责任关（权限边界、异常接管），缺一不可。",
-        "记忆、语义层与协作协议是 Agent 干活的先决条件 从端侧原生记忆、领域专家模型、组织经验沉淀，到 MCP 协议与协作机制，三者结合构成 Agent 真正进入业务场景的基础设施。",
-        "组织结构需从「人在回路中」转向「人在回路上」 传统组织设计角色与权限，AI 时代需要将任务抽离、评估标准显性化，让 AI 能自主跑工作流，人退到提需求、定标准、签发验证。"
+        "Rattle 是首个为 AI 编程而生的语言，核心目标是实现「快、靠、不出 Bug」。 Anthropic 通过压缩编译时间、提升运行性能、引入形式化数学合约，彻底改变了传统编程语言对人类开发者的顾虑，让 AI 在写完代码后即可得到可验证的正确性保证。",
+        "requires 和 ensures 合约机制实现「写代码即验证」，消除对人工审查的依赖。 函数调用方在编译期需用数学证明前置条件满足，函数内部保证后置条件，从而在 Rattle 中，AI 只需关注合约的正确性，编译器和 AnTT 引擎负责验证实现是否符合合约。",
+        "AnTT 引擎与 x86-model 虚拟芯片实现「源码到机器码」的全链路形式化验证。 AnTT 负责验证源码符合合约，x86-model 用数学公式模拟 Intel/AMD 芯片行为，确保编译器生成的机器码在执行后与原始代码语义一致，从而防范编译器本身引入的错误。",
+        "Rattle 通过 zlib 压缩库和 3D 光线追踪器 Demo 验证了性能与正确性双优。 zlib 实现在 1880 MiB/s 的解压速度超过最快的 C 库 libdeflate 1.5 倍；3D 追踪器渲染速度匹配 Intel 工业级光追库 Embree，同时揭示了若干几何错误，证明形式化验证不仅提升性能，也能发现潜在缺陷。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/53c7cb9359?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-21T10:04:27.652216+00:00",
+      "url": "https://www.bestblogs.dev/article/8993779b20?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-21T16:42:34.012562+00:00",
       "kindLabel": "核心原理"
     },
     {
