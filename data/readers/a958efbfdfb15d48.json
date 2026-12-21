@@ -1,0 +1,20 @@
+{
+  "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+  "source": "AI 前线 / InfoQ 中文",
+  "publishedAt": "2026-12-20T00:00:00Z",
+  "url": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r",
+  "paragraphs": [
+    "e2e 0.23 版本实现代理式测试与 ACP 协议的深度集成，支持复用现有 Claude Code/Codex 订阅，无需额外模型密钥，并新增真实移动设备连接与进程外引擎协议。",
+    "支持 ACP 协议的通用代理接入，降低模型调用门槛；步骤级工具隔离与缓存机制避免重放时重复调用模型；acp() 接口扩展了非 OpenAI 生态代理的兼容性。",
+    "e2e （原名 TesterArmy）是一款开源的代理式测试框架，其开发团队近日 宣布了 0.23 版本 。该版本允许开发者通过现有的 Claude Code 或 Codex 订阅来运行代理驱动的测试步骤，而无需单独的模型 API 密钥。该版本由框架联合创建人 Oskar Kwaśniewski 于 2026 年 11 月 5 日 在 X 平台上 宣布，同时带来了通过 BrowserStack 连接的真实 iOS 和 Android 设备、e2e doctor 预检命令、MCP 驱动的测试执行，以及可以在进程外运行引擎的引擎协议。",
+    "主要变更是一个新增的 @e2e-dev/acp 包。它将 e2e 与任何支持 Agent Client Protocol （ACP）的编码代理连接起来。该协议是一个开放规范，由 Zed Industries 发起，用于编辑器与代理之间的通信。",
+    "codex() 针对遵循 OpenAI 协议的代理，而 acp({ command, args }) 则为任何其他兼容 ACP 协议的代理打开了大门。e2e 适配器将代理限制在其自身的步骤级工具范围内，而且缓存的步骤在重放时完全不会调用模型。",
+    "迄今为止，通过编码代理运行端到端测试的成本一直很高。Slack 工程团队 今年早些时候发布的一项研究 称，当由编码代理本身驱动浏览器时，代理驱动的端到端测试每次运行成本在 15 到 30 美元之间，而且完成时间超过 10 分钟。这些数据说明，该方法实际上无法应用于持续集成（CI）。e2e 的观点是：模型应仅需规划一次路径，然后由确定性重放负责后续重跑；因此，将这些规划运行计入开发者现有的 Claude 或 Codex 订阅中，便能消除该项成本。",
+    "这个项目挺酷的，但我对将某些第三方 SaaS 作为测试的关键环节并不太热衷。代理式测试运行往往会在执行过程中因为认证令牌过期而直接崩溃。",
+    "除了 ACP 相关的工作外，0.23 版本还发布了 @e2e-dev/browserstack 包，用于按需申请真实的 App Automate 设备；通过添加 run_tests、run_code 和 resize_viewport 功能扩展了 e2e mcp，使编码代理能够驱动实时测试会话；新增 e2e doctor，用于进行符合持续集成（CI）要求的预检，以验证 Node.js、配置、目标以及每个已配置的模型。e2e/engine 中新增的引擎协议采用 LSP 风格的 JSON-RPC，可以在另一个进程、机器或语言中运行引擎。",
+    "升级前值得关注的破坏性变更包括：inputValue() 和 isChecked() 现在会在节点无值或未勾选时抛出 ACTION_FAILED 异常；app.baseUrl 不再以斜杠结尾；easSimulators() 已更名为 expoSimulators()。填写密钥时不再禁用截图功能，因此建议对包含敏感值的普通输入字段使用测试凭据。现有项目可通过 npx e2e@latest upgrade 进行升级。",
+    "e2e 采用 Apache 2.0 协议开源 ，并在 Node.js 上运行。11 月 3 日，该项目从 TesterArmy 更名为 e2e，并同步完成了 800 万美元的种子轮融资 。据该公司报告，自 10 月 1 日项目公开以来，npm 下载量已经超过 150 万次，GitHub 星标数达 12000 个。",
+    "原文链接： https://www.infoq.com/news/2026/12/e2e-agent-tests/"
+  ],
+  "isExcerpt": true
+}

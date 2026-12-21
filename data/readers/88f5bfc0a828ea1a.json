@@ -1,0 +1,25 @@
+{
+  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "source": "OpenAI",
+  "publishedAt": "2026-12-18T11:30:00Z",
+  "url": "https://openai.com/index/human-oversight-of-ai-research",
+  "paragraphs": [
+    "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "We believe that people must remain in control of the future ⁠ —including the future of AI development. If we continue to scale model capabilities without augmenting our capacity for understanding, we risk offloading ⁠ (opens in a new window) the key decisions shaping AI to AI itself. Making evidence-based decisions, especially regarding safety and alignment, is important for reducing l oss of control risks ⁠ .",
+    "We recently published reports on the rapid ⁠ adoption ⁠ of AI agents to conduct research at OpenAI, and a piece on the importance of preserving human understanding ⁠ . Today, we build on that work by sharing investigations on the most impactful decisions agents make during the research process, how human researchers oversee them, and how well researchers understand the systems they use.",
+    "At OpenAI, agents are not just carrying out experiments for researchers. They increasingly make design decisions that affect what research is testing and how the results should be interpreted.",
+    "Excluding bulk workflows, the number of research design decisions Codex made increased 16× from April to November, compared with an 8× increase in traffic.",
+    "As researchers leverage agents to carry out their work, they can struggle to understand the decisions their agents make and the details of the systems they rely on.",
+    "We asked OpenAI researchers to answer multiple-choice questions on what their agents did in a recent Codex session. For decisions personally rated most important to get right, researchers correctly selected what their agent had done 51 percent of the time (a random baseline would yield 33 percent correct).",
+    "When quizzed on how internal research systems work, researchers who joined recently could answer fewer questions than those with longer tenure. We are interested in seeing how this evolves in the future.",
+    "Agents can enable better oversight. Employees in charge of making consequential decisions expressed that agents allowed them to gather relevant information while retaining accountability over the final decision.",
+    "At OpenAI, agents are used extensively ⁠ to write code, run experiments, and conduct data analysis. In doing so, agents make many implementation decisions to complete the researcher’s task. Along the way, agents may also make decisions that alter what an experiment is testing and, as a result, how the results should be interpreted. Understanding the research design decisions agents make is especially important for researchers to draw sound conclusions from their experiments.",
+    "To measure the frequency of agent-driven design decisions, we apply a prompted classifier over 150,000 internal context windows 1 spanning April 1 through November 30 2 . Due to the increased adoption of agents, Codex made 16× more design decisions in November than in April. Among research staff, 20 percent of all conversations contained at least one agent-driven design decision.",
+    "We are especially interested in understanding how consequential these decisions are. To do so, we categorized each design decision into one of five levels.",
+    "Individual judgment (L1): a single degree of research freedom. For example, setting a hyperparameter for an experiment.",
+    "Methodological judgment (L2): a small number of degrees of research freedom. For example, altering a loss function when requested based on results or applying one or more criteria across a population of samples.",
+    "Experimental design (L3): deciding what experiment to run to answer a specified research question. For example, sequencing ablations to identify the cause of an emergent behavior.",
+    "Research question (L4): determining the set of hypotheses to investigate to solve a broader problem. For example, methods to improve one aspect of model behavior."
+  ],
+  "isExcerpt": true
+}

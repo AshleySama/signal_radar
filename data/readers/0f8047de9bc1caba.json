@@ -1,0 +1,20 @@
+{
+  "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
+  "source": "量子位",
+  "publishedAt": "2026-12-20T15:11:46Z",
+  "url": "https://www.qbitai.com/2026/12/518022.html",
+  "paragraphs": [
+    "就在刚刚，论文被引超10万次的 普林斯顿大学助理教授 刘壮 （Zhuang Liu） ，把自己过去10年积累的AI论文写作经验，一股脑儿开源了。",
+    "咱去扒拉了一圈，发现刘老师管得是真细啊！从论文怎么讲故事、实验怎么做，到柱状图能不能有圆角，甚至连AI写出来的破折号，都没逃过他的眼睛。",
+    "一篇《A ConvNet for the 2020s》，也就是后来大名鼎鼎的 ConvNeXt ，愣是让纯卷积网络又和当时主流的视觉Transformer打得有来有回。",
+    "这回也不局限于CV了，多模态、大语言模型领域的一些知名研究，像ImageBind、Wanda，翻开论文作者名单都能找到他的名字。",
+    "你想啊，读者刚看完Introduction（引言），好不容易搞明白你要解决什么问题，正好奇你是怎么解决的呢，结果迎面而来的却是一大段前人研究综述。",
+    "甚至连novel（新颖的）、critical（关键的）、great（出色的）这些用来自夸的词，刘壮都不建议学生使用。",
+    "GitHub上发布代码和模型，X上发长帖，LinkedIn上发动态，做项目主页或者博客，还可以录个5分钟左右的论文讲解视频传到YouTube。",
+    "理想情况下，读者拿到你的论文，正文一个字儿都没读，光是扒拉扒拉里面的几张图，就已经知道你这篇论文最重要的发现是啥了。",
+    "论文PDF、LaTeX源文件统统丢给AI，GPT、Claude、Gemini轮番上阵，一轮检查完了，还可以新开个对话再来一轮。",
+    "开源地址： https:// github.com/zlab-princet on-internal/figure-guide/blob/main/README_CN.md https:// github.com/zlab-princet on-internal/writing-guide/blob/main/README_CN.md",
+    "参考链接： https:// x.com/liuzhuang1234/sta tus/2133331389726736708"
+  ],
+  "isExcerpt": true
+}

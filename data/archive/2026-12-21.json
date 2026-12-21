@@ -1,0 +1,182 @@
+{
+  "updatedAt": "2026-12-21T03:47:43.171875Z",
+  "items": [
+    {
+      "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+      "summary": "e2e（原名 TesterArmy）是一款开源的代理式测试框架，其开发团队近日宣布了 0.23 版本。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r",
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "score": 28.61,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/a958efbfdfb15d48.json"
+    },
+    {
+      "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+      "summary": "A社禁止外人用Claude研究预训练，自家模型却不受限",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518018.html",
+      "publishedAt": "2026-12-20T15:02:36Z",
+      "score": 25.36,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/2218827a1628241f.json"
+    },
+    {
+      "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+      "summary": "编程成本暴降30%",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517989.html",
+      "publishedAt": "2026-12-19T08:38:55Z",
+      "score": 23.84,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/76dc10d40f2dbc21.json"
+    },
+    {
+      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+      "summary": "科学大模型正在突破人类感知极限",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518027.html",
+      "publishedAt": "2026-12-20T17:23:58Z",
+      "score": 23.48,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/df3f1c3407cb9390.json"
+    },
+    {
+      "title": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
+      "summary": "过去移动端优先看重用户活跃度、轻视服务成本；但按量计费的 AI 推理 API 让成本成为大头，延迟也难以把控。预先设定单次交互成本和响应等待上限，团队才能自主选型架构。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "score": 23.41,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/a38d2b41264be5e6.json"
+    },
+    {
+      "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
+      "summary": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518022.html",
+      "publishedAt": "2026-12-20T15:11:46Z",
+      "score": 23.37,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/0f8047de9bc1caba.json"
+    },
+    {
+      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+      "summary": "模型与硬件的协同边界，正在被重新定义",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518200.html",
+      "publishedAt": "2026-12-20T21:21:15Z",
+      "score": 21.68,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/9d394577f74c7735.json"
+    },
+    {
+      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+      "summary": "从算得更少转向硬件代价最小",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518186.html",
+      "publishedAt": "2026-12-20T21:10:09Z",
+      "score": 21.67,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/4b6ecefbf7093c8d.json"
+    },
+    {
+      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+      "summary": "俄罗斯方块专治顶级AI",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518072.html",
+      "publishedAt": "2026-12-20T20:53:41Z",
+      "score": 21.65,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/f95c494cabb3a345.json"
+    },
+    {
+      "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
+      "summary": "主会场六场演讲从趋势、记忆、研发、工业数据、组织、资本六维切入，直指“能执行”到“能交付”的断点。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ",
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "score": 20.61,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/960bda43983e1b1f.json"
+    },
+    {
+      "title": "Uber 通过模块化架构和隔离式集群重构广告市场",
+      "summary": "Uber 对其广告市场进行了重新设计，以支持外卖 、打车以及站外广告中的多种广告格式、供应来源和购买模式。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/7QwoNFONhuBDGP4amrPW",
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "score": 20.61,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/70834b0424ef366a.json"
+    },
+    {
+      "title": "Canva 为队列 Worker 引入自适应反压机制，缓解下游依赖过载",
+      "summary": "Canva 推出了 Worker Backpressure（Worker 反压机制），可根据消息处理失败情况动态调整队列 Worker 的并发度。该机制集成在 Canva 的共享队列库中，无需外部协调器，就能减轻异常依赖服务承受的压力。在一次持续 32.5 小时的过载测试中，Worker 成功处理了 6330 万条消息，另有 180 万次处理尝试失败，最终只有 22 条消息进入死信队列（DLQ）。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/rvcsF39DazicvjCEJEGD",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "score": 19.81,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/59e10b558f606e99.json"
+    },
+    {
+      "title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
+      "summary": "在医疗健康与生命科学领域评估 Agentic AI 供应商，需要在技术创新与监管要求之间取得平衡。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "score": 19.41,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/7cb0394135a87d54.json"
+    },
+    {
+      "title": "从 AI 试点到财务价值：Expedition 2026 带给财务领导者的启示 ｜ 技术趋势",
+      "summary": "只有当财务团队能够信任 AI 的输出结果时，AI 才能真正得到应用。而这种信任建立在完善的数据治理、清晰的权责划分之上，并且在所有需要专业判断的环节保留人工参与机制。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/GZzWNvLRwq5y0L503Id1",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "score": 17.41,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/2ec3a692562e954b.json"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "publishedAt": "2026-12-18T11:30:00Z",
+      "score": 27.79,
+      "language": "en",
+      "track": "regular",
+      "readerFile": "./data/readers/88f5bfc0a828ea1a.json"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "score": 21.61,
+      "language": "en",
+      "track": "regular",
+      "readerFile": "./data/readers/59a3bc9939b05d6b.json"
+    }
+  ],
+  "background": "./assets/backgrounds/scientific-archive.png"
+}
