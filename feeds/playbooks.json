@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T16:42:33.168345+00:00",
+  "generatedAt": "2026-12-21T20:09:07.597317+00:00",
   "totalCount": 22,
   "kindCounts": {
     "pitfall": 3,
@@ -55,26 +55,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-05fe4e1745",
+      "id": "eng-5087febb44",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "开源 2 天斩获 22.2K Star！Anthropic 为 AI Coding 时代打造的「编程语言」",
-      "verdict": "Anthropic 推出开源编程语言 Rattle，采用类 Rust 的依赖类型系统，通过数学证明确保代码从源码到机器码的正确性，核心卖点在于为 AI 编程时代提供端到端形式化验证解决方案。",
+      "title": "个人智能体真能管事了：用了三天灵光 2.0，我把盯新闻、盯货、翻账单都交给了它",
+      "verdict": "作者分享使用蚂蚁灵光 2.0 个人智能体三天的体验，验证了其在盯 AI 新闻、监控 iPhone 库存、翻查账单等长期任务上的主动事务管理能力，体现了个人智能体从聊天工具向主动管事工具的转变。",
       "whyItMatters": [
-        "Rattle 是 Anthropic 发布的开源编程语言，定位为 AI 编程时代的「编程语言」。它采用类 Rust 的依赖类型系统，核心理念是通过数学证明确保代码在源码到机器码层面的正确性。该语言由三个关键组件构成：Rattle 语言本体及自举编译器（沿袭 Rust 语法和 Polonius 借用检查器，编译速度较 Rust 快 10 倍）、AnTT 依赖类型证明助手（实现笛卡尔立方类型论，专为 AI Agent 编写证明设计）、x86-model 形式化模型（实现从复位启动 Linux 内核到运行用户态程序的端到端验证）。文章详细阐述了 Rattle 如何解决 AI 生成代码的可靠性问题，以及其在形式化验证、编译性能和端到端验证方面的创新。"
+        "本文作者在蚂蚁灵光 2.0 发布后三天内，尝试将三件日常事务交由 AI 个人智能体处理：盯 AI 新闻并整理选题写入飞书、监控 iPhone Duo 库存并在到货时推送、翻查支付宝账单并管理订阅。文章详细描述了资讯值守任务如何帮助作者第一时间捕捉 Kimi K3.1 Pro 发布消息，展示了个人智能体的实时推送、筛选与整理能力。iPhone Duo 盯货任务中，灵光主动发现库存变化并优化查询频率；账单翻查任务中，AI 成功识别并提醒停用不再使用的订阅。作者还探讨了灵光 2.0 的安全授权机制（APASS）以及其生态优势，指出个人智能体从「能聊会做」升级为「记得住、盯得住、办得了」的重要意义。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：开源 2 天斩获 22.2K Star！Anthropic 为 AI Coding 时代打造的「编程语言」\n# 参考出处：https://www.bestblogs.dev/article/2206339826?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Anthropic 推出开源编程语言 Rattle，采用类 Rust 的依赖类型系统，通过数学证明确保代码从源码到机器码的正确性，核心卖点在于为\"\n  verification_checks:\n  - \"Rattle 采用类 Rust 的依赖类型系统，通过数学证明确保代码从源码到机器码的正确性 不同于传统的单元测试和类型检查，Rattle\"\n  - \"AnTT 证明助手专为 AI Agent 设计，实现笛卡尔立方类型论 AnTT 实现了声明式并行类型检查和智能缓存，隐式参数求解采用可预\"\n  - \"x86-model 实现端到端形式化验证，从复位启动 Linux 到运行用户态程序 该模型能启动 4 核 Linux 7.0 内核、嵌套\"",
+      "code": "# 实战主题：个人智能体真能管事了：用了三天灵光 2.0，我把盯新闻、盯货、翻账单都交给了它\n# 参考出处：https://www.bestblogs.dev/article/29fe524ea8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者分享使用蚂蚁灵光 2.0 个人智能体三天的体验，验证了其在盯 AI 新闻、监控 iPhone 库存、翻查账单等长期任务上的主动事务管理能力，\"\n  verification_checks:\n  - \"灵光 2.0 通过'帮我管'功能实现长期任务的持续跟进，支持信息值守、盯货、账单等场景 作者将三件事交给 AI 后，任务页面自动运行，及\"\n  - \"资讯值守任务成功捕捉 Kimi K3.1 Pro 的早期发布消息，提升信息获取的时效性 灵光在官方发布前已抓到泄露消息，并在发布后及时推\"\n  - \"盯货任务中，AI 主动发现库存变化并优化查询频率，展现出自主决策能力 当京东库存从'无货'变为'有货'时，灵光判断为抢购前的备货，并主动\"",
       "checklist": [
-        "Rattle 采用类 Rust 的依赖类型系统，通过数学证明确保代码从源码到机器码的正确性 不同于传统的单元测试和类型检查，Rattle 在函数签名中声明前置条件和后置条件，由编译器自动用数学方法证明给定输入必然产生正确输出，实现编译时证明而非运行时检查。",
-        "AnTT 证明助手专为 AI Agent 设计，实现笛卡尔立方类型论 AnTT 实现了声明式并行类型检查和智能缓存，隐式参数求解采用可预测算法，支持 AI 高效编写和验证形式化证明，性能上在 16 核机器上仅用 6 分钟检验了 Lean Mathlib 的 23 万条定理。",
-        "x86-model 实现端到端形式化验证，从复位启动 Linux 到运行用户态程序 该模型能启动 4 核 Linux 7.0 内核、嵌套启动第二个 Linux、运行 GCC、CPython、OpenJDK、nginx 乃至 Doom 游戏，实现从函数规格说明到机器码执行指令的全链路数学证明。",
-        "编译速度较 Rust 快 10 倍，增量构建不到 100ms Rattle 的 debug 编译目标速度提升显著，支持从修改代码到生成新二进制只需不到 100ms，为 AI 编程 Agent 提供高密度的确定性反馈信号。"
+        "灵光 2.0 通过'帮我管'功能实现长期任务的持续跟进，支持信息值守、盯货、账单等场景 作者将三件事交给 AI 后，任务页面自动运行，及时推送新闻、库存变化和账单异常，形成从被动获取到主动推送的体验转变。",
+        "资讯值守任务成功捕捉 Kimi K3.1 Pro 的早期发布消息，提升信息获取的时效性 灵光在官方发布前已抓到泄露消息，并在发布后及时推送，作者获得了最早的消息，证明了 AI 在信息筛选和时效捕捉方面的能力。",
+        "盯货任务中，AI 主动发现库存变化并优化查询频率，展现出自主决策能力 当京东库存从'无货'变为'有货'时，灵光判断为抢购前的备货，并主动建议调整查询频率，最终成功提前捕捉到库存到货。",
+        "账单翻查任务帮助作者识别并停用不再使用的订阅，实现消费成本优化 AI 翻阅 7 月至今的账单，识别出 3 项月费订阅 146 元，发现其中 59 元的 App Store 订阅（剪映）已停，及时撤销提醒，避免不必要的扣费。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/2206339826?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-21T16:42:34.007814+00:00",
+      "url": "https://www.bestblogs.dev/article/29fe524ea8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-21T20:09:08.593797+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -124,26 +124,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-c45d5795c8",
+      "id": "eng-61119341e9",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "AI 生成的 Playwright 定位器，为什么一改版就失效？4 种写法对比",
-      "verdict": "本文通过对比 AI 生成的 Playwright 定位器的 4 种写法，指出定位器应以业务语义为核心而非实现细节，提出从 Role、Label、Test ID 到 Text、CSS/XPath 的选择顺序，并强调测试工程师需对 AI 生成的定位器进行唯一性和可维护性验收。",
+      "title": "UE 5.8 中的 Incremental Cooking｜Unreal Fest Shanghai 2026",
+      "verdict": "Epic Games 工程师陈拓介绍 UE 5.8 如何在无需加载包的前提下重新求值构建依赖，并用工具区分增量 Cook 的误跳过和额外重建。",
       "whyItMatters": [
-        "文章聚焦 AI 生成的 Playwright 定位器在页面改版后迅速失效的现象，指出问题根源在于首选不稳定的 CSS 类名等实现细节。作者以 SauceDemo 商品页为例，对比了 Role、Text、Test ID、CSS/XPath 四种定位方式的优缺点，阐明 Role 优先因其贴近用户可见语义，Test ID 次之适用于团队维护稳定契约，Text 适合唯一明确文本，CSS/XPath 仅在前述方式不适用时使用。文章进一步给出定位器选择的优先级顺序，并强调定位器必须唯一，避免使用 first 或 nth(0) 掩盖问题。最后提出 AI 生成定位器的验收标准，包括优先使用语义定位、检查唯一性、规避依赖变化的 CSS/XPath，以及点击后验证业务结果。"
+        "UE 5.8 的增量 Cook 将决定哪些包要处理的运行时依赖，与决定产物何时失效的构建依赖分开。陈拓用序列化函数变化、静态缓存配置和跨包裸指针说明为什么只跟踪包引用会漏判，也讲解包头摘要、配置读取、手动标记和自定义函数如何帮助引擎在不加载包时重新求值。IncrementalCompare 适合在 CI 中报警，IncrementalValidate 可进一步定位差异。Epic 分享了 Lyra、CitySample 和 Fortnite 的内部提速数据，并建议日常开发使用增量 Cook，正式发行仍走全量。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：AI 生成的 Playwright 定位器，为什么一改版就失效？4 种写法对比\n# 参考出处：https://www.bestblogs.dev/article/eacd600e61?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文通过对比 AI 生成的 Playwright 定位器的 4 种写法，指出定位器应以业务语义为核心而非实现细节，提出从 Role、Label、\"\n  verification_checks:\n  - \"定位器应以业务语义为核心，而非实现细节 CSS 类名和 DOM 结构易变，优先使用 Role、Label、Test ID 等贴近用户可见\"\n  - \"AI 生成定位器需要人工验收 AI 能快速生成代码，但不懂定位器的可维护性，测试工程师需检查是否优先语义定位、是否唯一、是否依赖易变样式\"\n  - \"定位器必须唯一，禁止随意取第一个元素 使用 first 或 nth(0) 掩盖匹配多个元素的问题，应进一步限定范围或改用更精确的定位方式\"",
+      "code": "# 实战主题：UE 5.8 中的 Incremental Cooking｜Unreal Fest Shanghai 2026\n# 参考出处：https://www.bestblogs.dev/video/4d81aca50?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Epic Games 工程师陈拓介绍 UE 5.8 如何在无需加载包的前提下重新求值构建依赖，并用工具区分增量 Cook 的误跳过和额外重建。\"\n  verification_checks:\n  - \"区分构建输入和运行时引用 运行时依赖决定哪些资源进入待 Cook 集合，构建依赖决定缓存产物能否复用。包依赖没变时，序列化代码变更仍可能\"\n  - \"既要收全，也要能低成本求值 配置 API 可自动记录部分读取。静态缓存、原生代码、文件和某些跨包引用需要额外标记，函数依赖应能在不加载 \"\n  - \"用两类工具定位误跳过 IncrementalCompare 能对比产物，用于 CI 报警。IncrementalValidate 对跳过\"",
       "checklist": [
-        "定位器应以业务语义为核心，而非实现细节 CSS 类名和 DOM 结构易变，优先使用 Role、Label、Test ID 等贴近用户可见语义的定位方式，可提高脚本在页面改版后的稳定性",
-        "AI 生成定位器需要人工验收 AI 能快速生成代码，但不懂定位器的可维护性，测试工程师需检查是否优先语义定位、是否唯一、是否依赖易变样式，以及点击后是否验证业务结果",
-        "定位器必须唯一，禁止随意取第一个元素 使用 first 或 nth(0) 掩盖匹配多个元素的问题，应进一步限定范围或改用更精确的定位方式",
-        "给出定位器选择的五级优先级顺序 1. Role+Name；2. Label/Placeholder；3. Test ID；4. Text；5. CSS/XPath，确保从最稳到最脆的顺序选择定位器"
+        "区分构建输入和运行时引用 运行时依赖决定哪些资源进入待 Cook 集合，构建依赖决定缓存产物能否复用。包依赖没变时，序列化代码变更仍可能使产物失效。",
+        "既要收全，也要能低成本求值 配置 API 可自动记录部分读取。静态缓存、原生代码、文件和某些跨包引用需要额外标记，函数依赖应能在不加载 UObject 的情况下求值。",
+        "用两类工具定位误跳过 IncrementalCompare 能对比产物，用于 CI 报警。IncrementalValidate 对跳过的包做复核，提供属性级差异，但不确定性和依赖清单变化会影响覆盖。",
+        "用实测决定适用范围 Lyra 从 2.7 分钟降至 28 秒，Fortnite 多进程构建从约 1.5 小时降到 30 分钟。即使未修改内容，仍可能有包需要重建，正式出版本建议全量 Cook。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/eacd600e61?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-21T16:42:34.008741+00:00",
+      "url": "https://www.bestblogs.dev/video/4d81aca50?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-21T20:09:08.594557+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -193,26 +193,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-7a2df183b5",
+      "id": "eng-baeafe4a70",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "2026-12-21 Hacker News Top Stories #",
-      "verdict": "本文汇总了 Hacker News 2026 年 12 月 21 日的十大热门话题，涵盖 MIT 风格许可证的 Anthropic 例外、AI 模型在生物医学领域的限制、阻断 Anthropic 流量的方法、Claude API 成本评测、LinkedIn 服务需求争议、Cloudflare 反指纹机制、TypeScript 7.1 类型映射、DeepSeek V4.1 性能测试、Canvas Browser 信息可视化工具以及 Claudn't 拒答式聊天机器人。",
+      "title": "GTA VI 下载峰值达 122 Tbps，按云厂商标价算一小时要 270 万美元？",
+      "verdict": "GTA VI 发售期间，Amazon CloudFront 处理了峰值 122 Tbps 的下载流量，按云厂商标价计算约需 270 万美元/小时，文章分析了 CDN 在大规模游戏发行中的挑战与技术实践。",
       "whyItMatters": [
-        "本文聚合了 Hacker News 当日十条高热度讨论，涵盖开源许可证争议、AI 模型在医学和生物领域的限制与反馈、技术手段阻断特定厂商流量、模型 API 成本与性能评测、社交平台服务需求争议、隐私保护与指纹识别的技术博弈、TypeScript 语言特性升级、AI 模型性能基准测试、信息可视化浏览器工具以及讽刺式聊天机器人等多个技术议题。"
+        "文章聚焦 GTA VI 发售期间 Amazon CloudFront 承担的超大规模下载流量。峰值达 122 Tbps（约 55 PB/小时），相当于日常峰值的 4.1 倍，边缘站点缓存命中率 98.4%，ISP 内嵌缓存命中率 99.5%。作者从 CDN 架构、缓存策略、边缘授权、成本估算等角度阐述了大规模内容分发的关键技术要点。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：2026-12-21 Hacker News Top Stories #\n# 参考出处：https://www.bestblogs.dev/article/727fbb6032?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文汇总了 Hacker News 2026 年 12 月 21 日的十大热门话题，涵盖 MIT 风格许可证的 Anthropic 例外、AI \"\n  verification_checks:\n  - \"MITNC-1.0 许可证对 Anthropic 实施排除条款 the-shop 发布的 MITNC-1.0 在 MIT 式许可证基础上\"\n  - \"Opus 5.5 拒绝处理涉及生物医学的代码 博士后 f6v 报告称，Claude Opus 5.5 在处理血细胞数据分析和生物信息学研\"\n  - \"Robotic 项目提供阻断 Anthropic 流量的方案 该项目提供两种实现方式：在 Linux 服务器上使用 nftables 过\"",
+      "code": "# 实战主题：GTA VI 下载峰值达 122 Tbps，按云厂商标价算一小时要 270 万美元？\n# 参考出处：https://www.bestblogs.dev/article/edc2061c47?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"GTA VI 发售期间，Amazon CloudFront 处理了峰值 122 Tbps 的下载流量，按云厂商标价计算约需 270 万美元/小时\"\n  verification_checks:\n  - \"CDN 在大规模游戏发售中的流量峰值与成本 GTA VI 下载峰值达 122 Tbps，按 0.05 美元/GB 计费约为 270 万美\"\n  - \"多层缓存架构降低源站负载 通过 750 个边缘站点和 1，550 个 ISP 内嵌接入点（PoP）实现本地化缓存，缓存命中率高达 99.\"\n  - \"边缘授权确保付费内容安全分发 利用签名 URL、签名 Cookie 或 CloudFront Functions 在边缘验证访问权限，避\"",
       "checklist": [
-        "MITNC-1.0 许可证对 Anthropic 实施排除条款 the-shop 发布的 MITNC-1.0 在 MIT 式许可证基础上添加例外，禁止 Anthropic 及其关联方使用、修改或分发该软件，以回应其计划限制公众使用模型进行预训练研究的做法。",
-        "Opus 5.5 拒绝处理涉及生物医学的代码 博士后 f6v 报告称，Claude Opus 5.5 在处理血细胞数据分析和生物信息学研究代码时反复触发安全检查并返回 [bio] 标签拒绝，而 Fable 5.2 仍可正常工作，引发社区对 AI 医学应用限制的讨论。",
-        "Robotic 项目提供阻断 Anthropic 流量的方案 该项目提供两种实现方式：在 Linux 服务器上使用 nftables 过滤流量，或在 Cloudflare 层拦截，列出了 Anthropic 所属自治系统网络和爬虫地址，用于站长拒绝其访问。",
-        "Claude Fable 5.2 相较 GPT-6.3 Astra 成本高出 4.3 倍 Lukas Schwab 通过评测将 Claude Fable 5.2 的得分领先 0.74 分，但平均任务成本是 GPT-6.3 Astra 的 4.3 倍，揭示了高分模型在实际使用中的成本效益问题。"
+        "CDN 在大规模游戏发售中的流量峰值与成本 GTA VI 下载峰值达 122 Tbps，按 0.05 美元/GB 计费约为 270 万美元/小时，体现了超大文件分发的成本挑战。",
+        "多层缓存架构降低源站负载 通过 750 个边缘站点和 1，550 个 ISP 内嵌接入点（PoP）实现本地化缓存，缓存命中率高达 99.5%，有效缓解网络拥塞。",
+        "边缘授权确保付费内容安全分发 利用签名 URL、签名 Cookie 或 CloudFront Functions 在边缘验证访问权限，避免敏感内容被未授权用户获取。",
+        "大文件拆块与请求合并提升下载效率 将 200 GB 游戏文件拆分为可缓存的分块，结合请求合并和 Origin Shield，减少源站请求并优化下载时延。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/727fbb6032?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-21T16:42:34.010419+00:00",
+      "url": "https://www.bestblogs.dev/article/edc2061c47?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-21T20:09:08.595565+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -262,26 +262,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-1be54208a9",
+      "id": "eng-292065a30a",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "科罗拉多大学博尔德分校用二维离子晶体实现迪克模型量子模拟",
-      "verdict": "科罗拉多大学博尔德分校 JILA 研究所与美国国家标准与技术研究院合作，在由约 100 个囚禁铍-9 离子构成的二维晶体中实现了迪克模型的量子模拟，观测到可积动力学相变、混沌动力学特征以及涨落驱动的自旋-声子激发增长。",
+      "stack": "LLM / Agent 实战",
+      "title": "当 Agent 成为研发主体，淘宝如何重构企业级生产体系？",
+      "verdict": "文章通过采访淘宝的四位团队成员，详述了 AI Agent 在研发、运维和设计领域的实践探索，展示了企业级生产体系如何在 Agent 成为研发主体的背景下进行重构。",
       "whyItMatters": [
-        "美国科罗拉多大学博尔德分校 JILA 研究所的研究人员与美国国家标准与技术研究院合作，在一个由约 100 个囚禁铍-9 离子组成的二维晶体中实现了迪克模型的量子模拟。该实验利用室温彭宁阱和交叉激光束，将离子的集体自旋与轴向质心振动模式耦合，实现近乎幺正的工作状态。研究观察到可积动力学相变、混沌动力学特征以及涨落驱动的自旋-声子激发增长。经标定的计算还识别出低于标准量子极限 2.6 分贝的双模压缩。相关成果发表于《自然》期刊。"
+        "InfoQ 采访淘宝四位工程团队成员，讨论 Agent 如何参与研发、运维和设计。吕行团队把自主交付率超过 90% 设为目标。据团队介绍，双十一期间两种模式支持淘宝直播营销和直播互动共交付 73 项需求，占同期需求 39.25%，平均交付周期较历史基线缩短约 56.8%。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：科罗拉多大学博尔德分校用二维离子晶体实现迪克模型量子模拟\n# 参考出处：https://www.bestblogs.dev/article/8d288588a1?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"科罗拉多大学博尔德分校 JILA 研究所与美国国家标准与技术研究院合作，在由约 100 个囚禁铍-9 离子构成的二维晶体中实现了迪克模型的量子模\"\n  verification_checks:\n  - \"实现了迪克模型的二维离子晶体量子模拟 利用约 100 个铍-9 离子构成的二维三角晶格，离子的集体自旋与晶格振动耦合，实现近乎幺正的模拟\"\n  - \"观测到可积动力学相变和混沌动力学特征 在弱耦合区间观察到铁磁-顺磁相变和自旋-运动从自俘获向非俘获的转变；在强耦合区间表现出混沌轨迹、频\"\n  - \"实现了低于标准量子极限的双模压缩态 通过量子淬火方案获得的联合分量显示，噪声方差比标准量子极限低 2.6 分贝，为量子增强传感提供压缩资\"",
+      "code": "# 实战主题：当 Agent 成为研发主体，淘宝如何重构企业级生产体系？\n# 参考出处：https://www.bestblogs.dev/article/fbfa476707?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章通过采访淘宝的四位团队成员，详述了 AI Agent 在研发、运维和设计领域的实践探索，展示了企业级生产体系如何在 Agent 成为研发主体\"\n  verification_checks:\n  - \"淘宝团队试行两种 Agent 交付模式 团队以超过 90% 的自主交付率为目标。两种模式双十一期间实际支持两个业务场景交付 73 项需求\"\n  - \"SRE Agent 提升生产系统可靠性 孟渊团队构建 All-in-One 架构的 SRE Agent，覆盖多技术领域工具体系，实现 7\"\n  - \"TaoDesign 重构设计与研发协作方式 承一和骊仁团队采用代码原生画板和结构化知识库，提升设计生成质量，使 50% 的设计需求通过 \"",
       "checklist": [
-        "实现了迪克模型的二维离子晶体量子模拟 利用约 100 个铍-9 离子构成的二维三角晶格，离子的集体自旋与晶格振动耦合，实现近乎幺正的模拟平台，越过少体与平均场描述的范围。",
-        "观测到可积动力学相变和混沌动力学特征 在弱耦合区间观察到铁磁-顺磁相变和自旋-运动从自俘获向非俘获的转变；在强耦合区间表现出混沌轨迹、频谱展宽和指数纠缠增长。",
-        "实现了低于标准量子极限的双模压缩态 通过量子淬火方案获得的联合分量显示，噪声方差比标准量子极限低 2.6 分贝，为量子增强传感提供压缩资源。",
-        "在一个由约 100 个囚禁铍-9 离子组成的二维晶体中实现了迪克模型的量子模拟，观测到可积动力学相变、混沌动力学特征以及涨落驱动的自旋-声子激发增长"
+        "淘宝团队试行两种 Agent 交付模式 团队以超过 90% 的自主交付率为目标。两种模式双十一期间实际支持两个业务场景交付 73 项需求。",
+        "SRE Agent 提升生产系统可靠性 孟渊团队构建 All-in-One 架构的 SRE Agent，覆盖多技术领域工具体系，实现 75% 应用全托管，每月拦截约 200 起风险变更，诊断正确率达 93%。",
+        "TaoDesign 重构设计与研发协作方式 承一和骊仁团队采用代码原生画板和结构化知识库，提升设计生成质量，使 50% 的设计需求通过 AI 完成，推动产研协作从多轮沟通转向设计上下文直接交付。",
+        "企业 AI 原生能力依赖工程积累 三个团队的实践表明，AI Agent 能否在复杂业务场景中可靠工作，关键取决于企业积累的知识、工具和质量保障机制的成熟度。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/8d288588a1?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-21T16:42:34.011080+00:00",
+      "url": "https://www.bestblogs.dev/article/fbfa476707?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-21T20:09:08.596286+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -308,26 +308,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-4cd31f9a15",
+      "id": "eng-a2a8289ba3",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "Anthropic 开源全新编程语言 Rattle，暴涨 22000+ Star！",
-      "verdict": "Anthropic 开源面向 AI 编程的全新语言 Rattle，聚焦编译速度、运行性能与形式化验证，展示了 AI 驱动的编程范式革新。",
+      "title": "国家数据局征求意见：商用密码应用纳入国家数据基础设施安全部署",
+      "verdict": "国家数据局征求意见稿提出加强密码保护能力，推动商用密码在国家数据基础设施中应用，涉及身份认证、可信接入、动态访问控制和安全审计等关键安全措施。",
       "whyItMatters": [
-        "Anthropic 于是开源了名为 Rattle 的全新编程语言，目标是为 AI 编写代码而生。该语言在语法上类似 Rust，核心创新在于引入 requires 和 ensures 数学合约，借助 AnTT 引擎进行形式化验证，确保代码在源码、编译器优化乃至目标机器码层面均符合正确性。Rattle 宣称编译速度比 Rust 快 10 倍，运行性能可匹配 C/C++ O3 级别。为验证效果，Anthropic 实现了 zlib 压缩库和 3D 光线追踪器，分别在性能和正确性上均超越传统实现。文章进一步探讨了 Rattle 对 AI 编程工作流的重构，包括针对 AI 设计的编译器和技能手册，以及语言的局限性——目前仅支持 x86-64 Linux，且作为研究预览版不适用于生产环境。"
+        "国家数据局于 2026 年 12 月 20 日公开征求《国家数据基础设施建设行动计划（公开征求意见稿）》意见，反馈截止至 12 月 26 日。该文件规划数据基础设施建设两阶段：2028 年夯实试点，2030 年提质完善。核心架构为\"3+6+N\"，其中\"3 大基础\"包括共享互联、运行监测、监督协调；\"6 大能力\"涵盖可信流通、高效供给等；\"5 大行动\"包括安全护航。安全护航部分明确强化身份认证、可信接入、动态访问控制、审计，重点推动商用密码在国家数据基础设施中应用，结合隐私计算、数据匿名化、存证溯源等技术防范数据风险。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：Anthropic 开源全新编程语言 Rattle，暴涨 22000+ Star！\n# 参考出处：https://www.bestblogs.dev/article/8993779b20?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Anthropic 开源面向 AI 编程的全新语言 Rattle，聚焦编译速度、运行性能与形式化验证，展示了 AI 驱动的编程范式革新。\"\n  verification_checks:\n  - \"Rattle 是首个为 AI 编程而生的语言，核心目标是实现「快、靠、不出 Bug」。 Anthropic 通过压缩编译时间、提升运行性\"\n  - \"requires 和 ensures 合约机制实现「写代码即验证」，消除对人工审查的依赖。 函数调用方在编译期需用数学证明前置条件满足，\"\n  - \"AnTT 引擎与 x86-model 虚拟芯片实现「源码到机器码」的全链路形式化验证。 AnTT 负责验证源码符合合约，x86-mode\"",
+      "code": "# 实战主题：国家数据局征求意见：商用密码应用纳入国家数据基础设施安全部署\n# 参考出处：https://www.bestblogs.dev/article/4dd35ede8c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"国家数据局征求意见稿提出加强密码保护能力，推动商用密码在国家数据基础设施中应用，涉及身份认证、可信接入、动态访问控制和安全审计等关键安全措施。\"\n  verification_checks:\n  - \"商用密码纳入国家数据基础设施安全部署 文件明确要求加强密码保护能力，推动商用密码在数据基础设施中应用，涉及身份认证、可信接入、动态访问控\"\n  - \"数据基础设施建设两阶段规划 三年夯基（2028 年）实现重点行业试点，两年提质（2030 年）形成功能完备、场景丰富的国家数据基础设施体\"\n  - \"密码应用驱动数据流通安全 结合隐私计算、数据匿名化、存证溯源等技术，有效防范数据泄露、违规流转、越权使用等风险，推动数据在可信流通、跨境\"",
       "checklist": [
-        "Rattle 是首个为 AI 编程而生的语言，核心目标是实现「快、靠、不出 Bug」。 Anthropic 通过压缩编译时间、提升运行性能、引入形式化数学合约，彻底改变了传统编程语言对人类开发者的顾虑，让 AI 在写完代码后即可得到可验证的正确性保证。",
-        "requires 和 ensures 合约机制实现「写代码即验证」，消除对人工审查的依赖。 函数调用方在编译期需用数学证明前置条件满足，函数内部保证后置条件，从而在 Rattle 中，AI 只需关注合约的正确性，编译器和 AnTT 引擎负责验证实现是否符合合约。",
-        "AnTT 引擎与 x86-model 虚拟芯片实现「源码到机器码」的全链路形式化验证。 AnTT 负责验证源码符合合约，x86-model 用数学公式模拟 Intel/AMD 芯片行为，确保编译器生成的机器码在执行后与原始代码语义一致，从而防范编译器本身引入的错误。",
-        "Rattle 通过 zlib 压缩库和 3D 光线追踪器 Demo 验证了性能与正确性双优。 zlib 实现在 1880 MiB/s 的解压速度超过最快的 C 库 libdeflate 1.5 倍；3D 追踪器渲染速度匹配 Intel 工业级光追库 Embree，同时揭示了若干几何错误，证明形式化验证不仅提升性能，也能发现潜在缺陷。"
+        "商用密码纳入国家数据基础设施安全部署 文件明确要求加强密码保护能力，推动商用密码在数据基础设施中应用，涉及身份认证、可信接入、动态访问控制和安全审计等关键安全措施。",
+        "数据基础设施建设两阶段规划 三年夯基（2028 年）实现重点行业试点，两年提质（2030 年）形成功能完备、场景丰富的国家数据基础设施体系。",
+        "密码应用驱动数据流通安全 结合隐私计算、数据匿名化、存证溯源等技术，有效防范数据泄露、违规流转、越权使用等风险，推动数据在可信流通、跨境流动等场景的安全应用。",
+        "加强密码保护能力，推动商用密码在国家数据基础设施中应用。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/8993779b20?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-21T16:42:34.012562+00:00",
+      "url": "https://www.bestblogs.dev/article/4dd35ede8c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-21T20:09:08.596951+00:00",
       "kindLabel": "核心原理"
     },
     {
