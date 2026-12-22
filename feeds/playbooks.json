@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T09:50:27.475723+00:00",
+  "generatedAt": "2026-12-22T14:50:15.865311+00:00",
   "totalCount": 22,
   "kindCounts": {
     "pitfall": 3,
@@ -55,26 +55,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-652872a276",
+      "id": "eng-a9e96801a9",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "GASP——提升玩法动画质感的实践参考｜Unreal Fest Shanghai 2026",
-      "verdict": "Epic Games 工程师张文用 GASP 的完整交互案例，串起 Motion Matching、动捕资产生产、程序化修正和物理动画，说明怎样保留操作响应与动作连贯性。",
+      "title": "淘宝闪购语义平台·语义模型实践：语义层的骨架及 AI 取数的基石",
+      "verdict": "本文系统阐述淘宝语义平台的语义模型架构、指标体系及 AI 取数实践，提供可复制的语义层建设方法论。",
       "whyItMatters": [
-        "分享从角色位移由谁决定切入，解释为什么胶囊体驱动、足够覆盖的动作库和及时重搜能影响操作响应。张文将起步、停步和循环等资产分库，为各库建立 Schema，并用相位曲线帮助搜索保持脚步连续。他还介绍如何先录运动模型轨迹再对齐动捕根运动，用几何短路线替代难以重录的长路线，并优先裁掉过渡和细节资产。细节修正包括在 Control Rig 中按真实地面映射脚步，用世界坐标锁脚和法线方向弹簧处理滑步与跳变，再通过叠加 Look At 保留原动画。最后以双人交互连起选帧、Warping、接触修正、Active Ragdoll 和姿势快照起身，并用两个调试器查帧和代价。状态机加 Blend Stack 的架构仍有实验性。"
+        "本文聚焦淘宝闪购语义平台的语义层建设，系统阐述语义模型的业务实体、指标、维度及关系设计，提出独立语义服务的能力矩阵，采用原子指标与声明式组合实现可复制的指标体系，并实现时间对齐抽象与星型数据模型，为 AI 取数提供可扩展、可治理的语义基础。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：GASP——提升玩法动画质感的实践参考｜Unreal Fest Shanghai 2026\n# 参考出处：https://bestblogs.dev/video/d47455f12?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Epic Games 工程师张文用 GASP 的完整交互案例，串起 Motion Matching、动捕资产生产、程序化修正和物理动画，说明怎样\"\n  verification_checks:\n  - \"操作响应取决于位移驱动、匹配策略和动作覆盖 Fortnite 与 GASP 采用胶囊体驱动。Pose Search 可逐帧更新或只为过渡\"\n  - \"把动画库和动捕原料按生产需要组织 起步、停步等动作可分库配置权重，避免共用策略相互牵制。裁剪时先减少过渡和细节，再缩减同类样本，尽量保留\"\n  - \"用程序化修正保留动作的原始意图 将动画中脚与地板的原始关系映射到真实地面，脚落地时以世界坐标和 IK 保持接触，并仅沿地面法线做根部弹簧\"",
+      "code": "# 实战主题：淘宝闪购语义平台·语义模型实践：语义层的骨架及 AI 取数的基石\n# 参考出处：https://bestblogs.dev/article/efa895b663?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文系统阐述淘宝语义平台的语义模型架构、指标体系及 AI 取数实践，提供可复制的语义层建设方法论。\"\n  verification_checks:\n  - \"语义层实现跨源术语消歧、可推理上下文、简化分析与提升数据一致性 通过统一业务术语定义消除同名不同义和不同名同义，提供可推理的语义上下文，\"\n  - \"独立语义服务提供可发现、可理解、可执行、可复验的业务计算契约 参考 Airbnb Minerva，通过 Git 版本管理、代码审查，实现\"\n  - \"语义模型采用原子指标、限定词、时间周期与衍生方式的组合语法，实现指标的声明式扩展并支持 AI 自然语言取数 通过声明式配置将原子指标与修\"",
       "checklist": [
-        "操作响应取决于位移驱动、匹配策略和动作覆盖 Fortnite 与 GASP 采用胶囊体驱动。Pose Search 可逐帧更新或只为过渡选一次姿势；Schema 规定比较轨迹、骨骼、速度等维度，Continuing Pose Bias 与 Interrupt Mode 分别影响切换倾向和重新搜索。",
-        "把动画库和动捕原料按生产需要组织 起步、停步等动作可分库配置权重，避免共用策略相互牵制。裁剪时先减少过渡和细节，再缩减同类样本，尽量保留循环。先录胶囊体轨迹供 DCC 对齐 Root Motion，再用方形、菱形等短路线分开采集转向，能减少因长路线上的失误而重录的成本。",
-        "用程序化修正保留动作的原始意图 将动画中脚与地板的原始关系映射到真实地面，脚落地时以世界坐标和 IK 保持接触，并仅沿地面法线做根部弹簧平滑。Look At 用动画标记与实际目标之间的差值做叠加，避免直接覆盖点头、摇头等细节。",
-        "把多人选帧、接触和物理起身连成一条链 Pose Search Interaction 参考角色之间的关系选择配对动画，再用 Warping 对齐位置、用 IK 或约束修正接触点。Physics Profile 切换到 Active Ragdoll 后，起身时把姿势快照纳入 Pose History，再匹配起身动画和起始帧。"
+        "语义层实现跨源术语消歧、可推理上下文、简化分析与提升数据一致性 通过统一业务术语定义消除同名不同义和不同名同义，提供可推理的语义上下文，屏蔽底层复杂性，确保指标解释一致。",
+        "独立语义服务提供可发现、可理解、可执行、可复验的业务计算契约 参考 Airbnb Minerva，通过 Git 版本管理、代码审查，实现指标可发现、可执行、可复验，支撑多业务场景统一平台。",
+        "语义模型采用原子指标、限定词、时间周期与衍生方式的组合语法，实现指标的声明式扩展并支持 AI 自然语言取数 通过声明式配置将原子指标与修饰词、时间限定组合，生成所需指标，同时通过同义词、值空间、AI Context 让大模型理解业务术语。",
+        "指标体系采用两级四层架构（物理原子/自定义指标层 + 逻辑派生/复合指标层），实现指标膨胀受控并提升可维护性 通过层级结构让 100 个业务指标仅需少量原子指标和修饰词组合，降低维护成本，支持自定义指标的准入与治理。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/video/d47455f12?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-22T09:50:28.951936+00:00",
+      "url": "https://bestblogs.dev/article/efa895b663?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-22T14:50:16.772474+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -124,26 +124,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-2f4c59bd49",
+      "id": "eng-e88e91cbb1",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "个人智能体真能管事了：用了三天灵光 2.0，我把盯新闻、盯货、翻账单都交给了它",
-      "verdict": "作者分享使用蚂蚁灵光 2.0 个人智能体三天的体验，验证了其在盯 AI 新闻、监控 iPhone 库存、翻查账单等长期任务上的主动事务管理能力，体现了个人智能体从聊天工具向主动管事工具的转变。",
+      "stack": "LLM / Agent 实战",
+      "title": "从 Prompt 到 Agent Runtime：WeClaw 从零开始做 Agent",
+      "verdict": "WeClaw 一年演进从简单聊天机器人到面向生产环境的 Agent 平台，解决了模型、稳定性、长任务和云端运行的工程挑战。",
       "whyItMatters": [
-        "本文作者在蚂蚁灵光 2.0 发布后三天内，尝试将三件日常事务交由 AI 个人智能体处理：盯 AI 新闻并整理选题写入飞书、监控 iPhone Duo 库存并在到货时推送、翻查支付宝账单并管理订阅。文章详细描述了资讯值守任务如何帮助作者第一时间捕捉 Kimi K3.1 Pro 发布消息，展示了个人智能体的实时推送、筛选与整理能力。iPhone Duo 盯货任务中，灵光主动发现库存变化并优化查询频率；账单翻查任务中，AI 成功识别并提醒停用不再使用的订阅。作者还探讨了灵光 2.0 的安全授权机制（APASS）以及其生态优势，指出个人智能体从「能聊会做」升级为「记得住、盯得住、办得了」的重要意义。"
+        "文章系统回顾 WeClaw 一年从简单聊天机器人到面向生产环境的 Agent 平台的演进，阐述了模型、Harness、Runtime、上下文工程、配置热更新、会话状态持久化与长任务恢复等关键工程实践，提供了架构图、设计决策与评测闭环，对构建可靠的 Agent 服务具有重要参考价值。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：个人智能体真能管事了：用了三天灵光 2.0，我把盯新闻、盯货、翻账单都交给了它\n# 参考出处：https://bestblogs.dev/article/29fe524ea8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者分享使用蚂蚁灵光 2.0 个人智能体三天的体验，验证了其在盯 AI 新闻、监控 iPhone 库存、翻查账单等长期任务上的主动事务管理能力，\"\n  verification_checks:\n  - \"灵光 2.0 通过'帮我管'功能实现长期任务的持续跟进，支持信息值守、盯货、账单等场景 作者将三件事交给 AI 后，任务页面自动运行，及\"\n  - \"资讯值守任务成功捕捉 Kimi K3.1 Pro 的早期发布消息，提升信息获取的时效性 灵光在官方发布前已抓到泄露消息，并在发布后及时推\"\n  - \"盯货任务中，AI 主动发现库存变化并优化查询频率，展现出自主决策能力 当京东库存从'无货'变为'有货'时，灵光判断为抢购前的备货，并主动\"",
+      "code": "# 实战主题：从 Prompt 到 Agent Runtime：WeClaw 从零开始做 Agent\n# 参考出处：https://bestblogs.dev/article/463af313de?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"WeClaw 一年演进从简单聊天机器人到面向生产环境的 Agent 平台，解决了模型、稳定性、长任务和云端运行的工程挑战。\"\n  verification_checks:\n  - \"Agent Loop 核心抽象收敛为五个：AgentBase、AgentState、GraphBuilder、BaseCheckpoin\"\n  - \"上下文工程采用分层工具、渐进式披露、外置大对象与可见状态展示 通过工具分层、Skill 目录化、MCP 统一执行以及压缩与外置机制，避免\"\n  - \"配置热更新采用 Provider‑Config‑Loader 三层结构，支持会话级版本快照 配置热更新让提示词、工具、Skill 等能在\"",
       "checklist": [
-        "灵光 2.0 通过'帮我管'功能实现长期任务的持续跟进，支持信息值守、盯货、账单等场景 作者将三件事交给 AI 后，任务页面自动运行，及时推送新闻、库存变化和账单异常，形成从被动获取到主动推送的体验转变。",
-        "资讯值守任务成功捕捉 Kimi K3.1 Pro 的早期发布消息，提升信息获取的时效性 灵光在官方发布前已抓到泄露消息，并在发布后及时推送，作者获得了最早的消息，证明了 AI 在信息筛选和时效捕捉方面的能力。",
-        "盯货任务中，AI 主动发现库存变化并优化查询频率，展现出自主决策能力 当京东库存从'无货'变为'有货'时，灵光判断为抢购前的备货，并主动建议调整查询频率，最终成功提前捕捉到库存到货。",
-        "账单翻查任务帮助作者识别并停用不再使用的订阅，实现消费成本优化 AI 翻阅 7 月至今的账单，识别出 3 项月费订阅 146 元，发现其中 59 元的 App Store 订阅（剪映）已停，及时撤销提醒，避免不必要的扣费。"
+        "Agent Loop 核心抽象收敛为五个：AgentBase、AgentState、GraphBuilder、BaseCheckpointSaver、StreamEventWriter 这五个抽象在多次迭代后成为 Agent 运行的基础，定义了从接收目标到循环决策、工具执行、状态持久化的完整流程。",
+        "上下文工程采用分层工具、渐进式披露、外置大对象与可见状态展示 通过工具分层、Skill 目录化、MCP 统一执行以及压缩与外置机制，避免上下文膨胀，提升模型利用效率。",
+        "配置热更新采用 Provider‑Config‑Loader 三层结构，支持会话级版本快照 配置热更新让提示词、工具、Skill 等能在不重启的情况下迭代，同时通过会话锁定防止长任务因配置变更产生精神分裂。",
+        "长任务可靠运行需要持久化会话状态、Checkpoint、幂等工具与恢复机制 通过会话日志的追加写、CAS 并发保护、状态机以及外部调用的幂等设计，确保任务中断后能够准确恢复并避免重复执行。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/29fe524ea8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-22T09:50:28.953266+00:00",
+      "url": "https://bestblogs.dev/article/463af313de?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-22T14:50:16.773041+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -193,26 +193,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-5786a86131",
+      "id": "eng-f4e93ca8b5",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "RednoteMT 技术报告：小红书联合浙大提出面向社媒文化有效性的智能体评估与翻译框架",
-      "verdict": "本文提出 RednoteMT 框架，结合动态检索与智能体后训练，实现社媒翻译的文化有效性评估与提升。",
+      "title": "量子前置窃取对金融安全的风险挑战与治理路径",
+      "verdict": "文章系统分析量子前置窃取对中国金融安全的根本性威胁，阐述其技术机理与长期风险，并提出基于国密与后量子密码的治理路径。",
       "whyItMatters": [
-        "本文系统阐述了小红书与浙大提出的 RednoteMT 框架，围绕社媒翻译的文化有效性展开评估、动态外部证据检索与智能体轨迹后训练，通过实验验证了文化无效率显著降低，并提出 RednoteKB 动态知识库以实现可持续知识沉淀，为跨文化社媒内容的高质量翻译提供方法论。"
+        "文章深入阐述量子计算对 SM2、SM9 等国密算法的根本性威胁，指出“先收集、后解密”攻击模式会使金融数据在长期保密期内面临系统性暴露风险，导致客户信息、交易记录及数字人民币等敏感数据难以通过后续密码升级补救。金融机构在技术改造成本、系统兼容性及声誉风险方面面临巨大挑战，而现行法律法规和标准缺乏对后量子密码的明确规范，亟需建立专项指引、完善认证体系并推动跨部门协同迁移，以在解密窗口期内完成制度构建与技术准备，守住金融安全底线。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：RednoteMT 技术报告：小红书联合浙大提出面向社媒文化有效性的智能体评估与翻译框架\n# 参考出处：https://bestblogs.dev/article/b601de2363?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文提出 RednoteMT 框架，结合动态检索与智能体后训练，实现社媒翻译的文化有效性评估与提升。\"\n  verification_checks:\n  - \"定义文化有效性评估标准 提出四档准则（0-1 文化无效，2-3 文化有效），强调译文需传达核心语义与交际意图，而非仅字面通顺。\"\n  - \"引入动态外部证据检索以提升翻译与评估准确性 Agent‑Judger 与 Agent‑Translation 通过按需检索热梗、术语等外\"\n  - \"通过轨迹学习与后训练降低文化无效率 利用离散文化评分、偏好反馈及 CoT 思考路径对模型进行 SFT/GRPO 或多轮轨迹微调，实验显示\"",
+      "code": "# 实战主题：量子前置窃取对金融安全的风险挑战与治理路径\n# 参考出处：https://bestblogs.dev/article/633b13d012?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章系统分析量子前置窃取对中国金融安全的根本性威胁，阐述其技术机理与长期风险，并提出基于国密与后量子密码的治理路径。\"\n  verification_checks:\n  - \"量子计算可能破解 SM2、SM9 等国密算法 Shor 算法在多项式时间内破解大整数分解和离散对数难题，使现行公钥密码体系安全基石受威胁\"\n  - \"“先收集、后解密”攻击模式使金融数据长期保存面临未来量子破解风险 攻击者只需在当前截获加密数据并长期存储，待具备足够量子算力时批量解密，\"\n  - \"金融机构迁移至后量子密码面临高成本与技术兼容挑战 密码算法更换需同步更新传输协议、硬件密码模块、证书体系及运维流程，且后量子密码验签耗时\"",
       "checklist": [
-        "定义文化有效性评估标准 提出四档准则（0-1 文化无效，2-3 文化有效），强调译文需传达核心语义与交际意图，而非仅字面通顺。",
-        "引入动态外部证据检索以提升翻译与评估准确性 Agent‑Judger 与 Agent‑Translation 通过按需检索热梗、术语等外部信息，提升文化有效率判别准确率并降低翻译知识缺口。",
-        "通过轨迹学习与后训练降低文化无效率 利用离散文化评分、偏好反馈及 CoT 思考路径对模型进行 SFT/GRPO 或多轮轨迹微调，实验显示文化无效率从 8.79% 降至 5.82%，显著提升译文质量。",
-        "构建 RednoteKB 动态知识库以实现上下文化义项管理 将检索轨迹沉淀为可审查的非参数化外部记忆，记录释义、社群线索与时间，支持多语种、多模态扩展并复用于后续任务。"
+        "量子计算可能破解 SM2、SM9 等国密算法 Shor 算法在多项式时间内破解大整数分解和离散对数难题，使现行公钥密码体系安全基石受威胁，金融系统的身份认证、交易签名等将面临系统性失效。",
+        "“先收集、后解密”攻击模式使金融数据长期保存面临未来量子破解风险 攻击者只需在当前截获加密数据并长期存储，待具备足够量子算力时批量解密，导致历史数据在数年甚至数十年后仍被暴露，难以通过后续密码升级补救。",
+        "金融机构迁移至后量子密码面临高成本与技术兼容挑战 密码算法更换需同步更新传输协议、硬件密码模块、证书体系及运维流程，且后量子密码验签耗时显著提升，可能导致业务中断或清算延迟。",
+        "现行法规与标准缺乏后量子密码的明确规范与迁移要求 《密码法》《数据安全法》《网络安全法》等现行法规侧重当前合规，未对跨期风险作前瞻性安排，且行业标准尚未纳入后量子密码评估，导致金融机构缺乏制度支撑与监管推动。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/b601de2363?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-22T09:50:28.954137+00:00",
+      "url": "https://bestblogs.dev/article/633b13d012?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-22T14:50:16.773480+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -262,26 +262,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-9c11a60095",
+      "id": "eng-a344dc7549",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "UE 5.8 中的 Incremental Cooking｜Unreal Fest Shanghai 2026",
-      "verdict": "Epic Games 工程师陈拓介绍 UE 5.8 如何在无需加载包的前提下重新求值构建依赖，并用工具区分增量 Cook 的误跳过和额外重建。",
+      "stack": "LLM / Agent 实战",
+      "title": "开源两份 AI 元数据注册表：@agent-nota/agents 与 @agent-nota/providers - V2EX",
+      "verdict": "文章介绍了两个开源元数据注册表，分别记录 AI Agent 配置位置和模型服务商接入信息，提供在线检索、npm 导入和免安装 HTTP 访问的统一、机器可读方案。",
       "whyItMatters": [
-        "UE 5.8 的增量 Cook 将决定哪些包要处理的运行时依赖，与决定产物何时失效的构建依赖分开。陈拓用序列化函数变化、静态缓存配置和跨包裸指针说明为什么只跟踪包引用会漏判，也讲解包头摘要、配置读取、手动标记和自定义函数如何帮助引擎在不加载包时重新求值。IncrementalCompare 适合在 CI 中报警，IncrementalValidate 可进一步定位差异。Epic 分享了 Lyra、CitySample 和 Fortnite 的内部提速数据，并建议日常开发使用增量 Cook，正式发行仍走全量。"
+        "文章系统介绍了 @agent-nota/agents 与 @agent-nota/providers 两套开源元数据注册表，分别记录 AI Agent 配置位置和模型服务商接入信息，提供在线检索、npm 导入及免安装 HTTP 访问，结构清晰、边界明确，适用于多平台开发场景。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：UE 5.8 中的 Incremental Cooking｜Unreal Fest Shanghai 2026\n# 参考出处：https://bestblogs.dev/video/4d81aca50?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Epic Games 工程师陈拓介绍 UE 5.8 如何在无需加载包的前提下重新求值构建依赖，并用工具区分增量 Cook 的误跳过和额外重建。\"\n  verification_checks:\n  - \"区分构建输入和运行时引用 运行时依赖决定哪些资源进入待 Cook 集合，构建依赖决定缓存产物能否复用。包依赖没变时，序列化代码变更仍可能\"\n  - \"既要收全，也要能低成本求值 配置 API 可自动记录部分读取。静态缓存、原生代码、文件和某些跨包引用需要额外标记，函数依赖应能在不加载 \"\n  - \"用两类工具定位误跳过 IncrementalCompare 能对比产物，用于 CI 报警。IncrementalValidate 对跳过\"",
+      "code": "# 实战主题：开源两份 AI 元数据注册表：@agent-nota/agents 与 @agent-nota/providers - V2EX\n# 参考出处：https://bestblogs.dev/article/17cad0be9c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章介绍了两个开源元数据注册表，分别记录 AI Agent 配置位置和模型服务商接入信息，提供在线检索、npm 导入和免安装 HTTP 访问的统\"\n  verification_checks:\n  - \"两套注册表分别记录 AI Agent 配置和模型服务商接入信息，提供统一、机器可读的结构化事实 通过明确的角色划分和标准化字段，使不同场\"\n  - \"设计上按角色分类、能力正交、动态占位符与变量说明，确保长期可维护 采用四类角色、能力标签、占位符模板以及受控词表，使记录具备可扩展性和跨\"\n  - \"只记客观公开事实，不包含私有凭据或内部配置细节，使用官方文档链接保持可信 每条记录严格限定内容范围，只包含公开的接入点、协议、链接等，避\"",
       "checklist": [
-        "区分构建输入和运行时引用 运行时依赖决定哪些资源进入待 Cook 集合，构建依赖决定缓存产物能否复用。包依赖没变时，序列化代码变更仍可能使产物失效。",
-        "既要收全，也要能低成本求值 配置 API 可自动记录部分读取。静态缓存、原生代码、文件和某些跨包引用需要额外标记，函数依赖应能在不加载 UObject 的情况下求值。",
-        "用两类工具定位误跳过 IncrementalCompare 能对比产物，用于 CI 报警。IncrementalValidate 对跳过的包做复核，提供属性级差异，但不确定性和依赖清单变化会影响覆盖。",
-        "用实测决定适用范围 Lyra 从 2.7 分钟降至 28 秒，Fortnite 多进程构建从约 1.5 小时降到 30 分钟。即使未修改内容，仍可能有包需要重建，正式出版本建议全量 Cook。"
+        "两套注册表分别记录 AI Agent 配置和模型服务商接入信息，提供统一、机器可读的结构化事实 通过明确的角色划分和标准化字段，使不同场景下的元数据能够统一管理、检索和复用，避免重复维护和信息漂移。",
+        "设计上按角色分类、能力正交、动态占位符与变量说明，确保长期可维护 采用四类角色、能力标签、占位符模板以及受控词表，使记录具备可扩展性和跨平台适配性，便于后续扩展与自动化生成。",
+        "只记客观公开事实，不包含私有凭据或内部配置细节，使用官方文档链接保持可信 每条记录严格限定内容范围，只包含公开的接入点、协议、链接等，避免因私有信息或内部实现细节导致数据失效或安全风险。",
+        "提供三种使用方式：在线目录直接查询、npm 包导入、免安装 HTTP 静态镜像，适配不同开发场景 开发者可根据需求选择直接访问网站、通过 npm 包在代码中引用，或在脚本中通过 HTTP 拉取 JSON，实现灵活集成。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/video/4d81aca50?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-22T09:50:28.954951+00:00",
+      "url": "https://bestblogs.dev/article/17cad0be9c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-22T14:50:16.773980+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -308,26 +308,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-879ff037f7",
+      "id": "eng-652872a276",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "业务负债与身体负债",
-      "verdict": "文章从业务负债与身体负债两个维度，借助熵增定律、因果律和康威定律阐释负债的必然性，并提出结构化思考、学习生物智慧和监控反馈机制等方法论，帮助读者理解并有序化解负债。",
+      "title": "GASP——提升玩法动画质感的实践参考｜Unreal Fest Shanghai 2026",
+      "verdict": "Epic Games 工程师张文用 GASP 的完整交互案例，串起 Motion Matching、动捕资产生产、程序化修正和物理动画，说明怎样保留操作响应与动作连贯性。",
       "whyItMatters": [
-        "本文从业务负债与身体负债两个角度探讨负债的本质与治理。首先通过熵增定律说明系统复杂度随时间必然上升，业务与身体都需逆熵维持秩序；其次借助因果律的 5why 分析法，指出问题根源往在时间管理、精力管理、情绪管理等深层因素；再论康威定律揭示沟通损耗导致的组织复杂度爆炸；随后提出结构化思考方法，将业务负债问题构建分类树，强调透过现象看本质、激发系统 2 深度思考；接着以睡眠为例，学习生物智慧，提出身体需定期清理负债的周期性机制；最后从运维视角建议建立身体的监控、日志与反馈机制，强调心理健康同样关键。全文系统化地将计算机运维思维迁移至身体管理，提供可复用的负债治理方法论。"
+        "分享从角色位移由谁决定切入，解释为什么胶囊体驱动、足够覆盖的动作库和及时重搜能影响操作响应。张文将起步、停步和循环等资产分库，为各库建立 Schema，并用相位曲线帮助搜索保持脚步连续。他还介绍如何先录运动模型轨迹再对齐动捕根运动，用几何短路线替代难以重录的长路线，并优先裁掉过渡和细节资产。细节修正包括在 Control Rig 中按真实地面映射脚步，用世界坐标锁脚和法线方向弹簧处理滑步与跳变，再通过叠加 Look At 保留原动画。最后以双人交互连起选帧、Warping、接触修正、Active Ragdoll 和姿势快照起身，并用两个调试器查帧和代价。状态机加 Blend Stack 的架构仍有实验性。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：业务负债与身体负债\n# 参考出处：https://bestblogs.dev/article/023f2de264?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章从业务负债与身体负债两个维度，借助熵增定律、因果律和康威定律阐释负债的必然性，并提出结构化思考、学习生物智慧和监控反馈机制等方法论，帮助读者\"\n  verification_checks:\n  - \"负债的必然性源于熵增定律，系统复杂度随时间必然上升 熵增定律指出孤立系统趋向混乱，业务系统和身体都需通过努力逆熵过程来维持秩序，负债是复\"\n  - \"因果律的 5why 分析法揭示问题根源在于时间、精力、情绪三大管理缺失 通过追溯问题链条到第五层原因，发现大多数负债问题最终归结到时间管\"\n  - \"康威定律说明组织沟通复杂度呈指数增长，导致业务负债 沟通复杂度 O(n²)导致大团队比小团队更易产生负债，微服务架构的通信问题正是这种规\"",
+      "code": "# 实战主题：GASP——提升玩法动画质感的实践参考｜Unreal Fest Shanghai 2026\n# 参考出处：https://bestblogs.dev/video/d47455f12?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Epic Games 工程师张文用 GASP 的完整交互案例，串起 Motion Matching、动捕资产生产、程序化修正和物理动画，说明怎样\"\n  verification_checks:\n  - \"操作响应取决于位移驱动、匹配策略和动作覆盖 Fortnite 与 GASP 采用胶囊体驱动。Pose Search 可逐帧更新或只为过渡\"\n  - \"把动画库和动捕原料按生产需要组织 起步、停步等动作可分库配置权重，避免共用策略相互牵制。裁剪时先减少过渡和细节，再缩减同类样本，尽量保留\"\n  - \"用程序化修正保留动作的原始意图 将动画中脚与地板的原始关系映射到真实地面，脚落地时以世界坐标和 IK 保持接触，并仅沿地面法线做根部弹簧\"",
       "checklist": [
-        "负债的必然性源于熵增定律，系统复杂度随时间必然上升 熵增定律指出孤立系统趋向混乱，业务系统和身体都需通过努力逆熵过程来维持秩序，负债是复杂度积累的必然结果",
-        "因果律的 5why 分析法揭示问题根源在于时间、精力、情绪三大管理缺失 通过追溯问题链条到第五层原因，发现大多数负债问题最终归结到时间管理意识、精力调度和情绪调节能力的不足",
-        "康威定律说明组织沟通复杂度呈指数增长，导致业务负债 沟通复杂度 O(n²)导致大团队比小团队更易产生负债，微服务架构的通信问题正是这种规律的映射",
-        "借鉴计算机运维思维，建立身体的监控、日志与反馈机制 通过定期体检、睡眠监测、体重记录等数据化手段，为身体健康提供可量化的监控指标和周期性复盘机制"
+        "操作响应取决于位移驱动、匹配策略和动作覆盖 Fortnite 与 GASP 采用胶囊体驱动。Pose Search 可逐帧更新或只为过渡选一次姿势；Schema 规定比较轨迹、骨骼、速度等维度，Continuing Pose Bias 与 Interrupt Mode 分别影响切换倾向和重新搜索。",
+        "把动画库和动捕原料按生产需要组织 起步、停步等动作可分库配置权重，避免共用策略相互牵制。裁剪时先减少过渡和细节，再缩减同类样本，尽量保留循环。先录胶囊体轨迹供 DCC 对齐 Root Motion，再用方形、菱形等短路线分开采集转向，能减少因长路线上的失误而重录的成本。",
+        "用程序化修正保留动作的原始意图 将动画中脚与地板的原始关系映射到真实地面，脚落地时以世界坐标和 IK 保持接触，并仅沿地面法线做根部弹簧平滑。Look At 用动画标记与实际目标之间的差值做叠加，避免直接覆盖点头、摇头等细节。",
+        "把多人选帧、接触和物理起身连成一条链 Pose Search Interaction 参考角色之间的关系选择配对动画，再用 Warping 对齐位置、用 IK 或约束修正接触点。Physics Profile 切换到 Active Ragdoll 后，起身时把姿势快照纳入 Pose History，再匹配起身动画和起始帧。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/023f2de264?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-22T09:50:28.955778+00:00",
+      "url": "https://bestblogs.dev/video/d47455f12?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-22T14:50:16.774523+00:00",
       "kindLabel": "核心原理"
     },
     {
