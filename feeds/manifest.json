@@ -1,16 +1,16 @@
 {
-  "builtAt": "2026-12-22T14:50:48.058783+00:00",
+  "builtAt": "2026-12-22T17:55:58.837223+00:00",
   "commit": "5ff488d6d1dd-pm8a41faa3",
   "gitCommit": "5ff488d6d1dde6bce68e1de4ddee74a0e8182881",
   "pocketMemoryHash": "8a41faa3",
-  "releaseZipSha256": "cbbd8b8ef1ced31cacf5ae64a8dad75e9f25d142056fe0ffe0a835415f75f579",
-  "globalNewsUpdatedAt": "2026-12-22T14:50:14.977128+00:00",
+  "releaseZipSha256": "8cd13ccff514f4d8343fb80485ed106c7505584c2bd0c806c70a86207f75b04d",
+  "globalNewsUpdatedAt": "2026-12-22T17:55:20.032561+00:00",
   "globalNewsCount": 748,
-  "playbooksUpdatedAt": "2026-12-22T14:50:15.865311+00:00",
+  "playbooksUpdatedAt": "2026-12-22T17:55:21.165311+00:00",
   "playbooksCount": 22,
-  "techRadarUpdatedAt": "2026-12-22T14:49:15.015675+00:00",
+  "techRadarUpdatedAt": "2026-12-22T17:53:44.814988+00:00",
   "techRadarCount": 33,
-  "modelPulseUpdatedAt": "2026-12-22T14:50:37.402097+00:00",
+  "modelPulseUpdatedAt": "2026-12-22T17:55:45.258619+00:00",
   "modelPulseResets": 15,
   "modelPulseModels": 12
 }

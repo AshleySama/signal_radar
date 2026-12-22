@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:50:15.865311+00:00",
+  "generatedAt": "2026-12-22T17:55:21.165311+00:00",
   "totalCount": 22,
   "kindCounts": {
     "pitfall": 3,
@@ -55,26 +55,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-a9e96801a9",
+      "id": "eng-c92b8e6ab9",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "淘宝闪购语义平台·语义模型实践：语义层的骨架及 AI 取数的基石",
-      "verdict": "本文系统阐述淘宝语义平台的语义模型架构、指标体系及 AI 取数实践，提供可复制的语义层建设方法论。",
+      "title": "单张 GPU 模拟 100 万个量子比特：经典计算再次挑战量子优势的边界",
+      "verdict": "阿联酋技术创新研究院量子研究中心的研究人员报告，用单张 GPU 完成一项特定百万量子比特量子退火过程的近似模拟。",
       "whyItMatters": [
-        "本文聚焦淘宝闪购语义平台的语义层建设，系统阐述语义模型的业务实体、指标、维度及关系设计，提出独立语义服务的能力矩阵，采用原子指标与声明式组合实现可复制的指标体系，并实现时间对齐抽象与星型数据模型，为 AI 取数提供可扩展、可治理的语义基础。"
+        "量子客解读阿联酋技术创新研究院量子研究中心三位研究人员的预印本。研究在单张 RTX A6000 上完成特定百万量子比特量子退火过程的近似模拟。正文提示，算法间计算时间预算不同，研究并未验证该规模下完整量子态的保真度。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：淘宝闪购语义平台·语义模型实践：语义层的骨架及 AI 取数的基石\n# 参考出处：https://bestblogs.dev/article/efa895b663?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文系统阐述淘宝语义平台的语义模型架构、指标体系及 AI 取数实践，提供可复制的语义层建设方法论。\"\n  verification_checks:\n  - \"语义层实现跨源术语消歧、可推理上下文、简化分析与提升数据一致性 通过统一业务术语定义消除同名不同义和不同名同义，提供可推理的语义上下文，\"\n  - \"独立语义服务提供可发现、可理解、可执行、可复验的业务计算契约 参考 Airbnb Minerva，通过 Git 版本管理、代码审查，实现\"\n  - \"语义模型采用原子指标、限定词、时间周期与衍生方式的组合语法，实现指标的声明式扩展并支持 AI 自然语言取数 通过声明式配置将原子指标与修\"",
+      "code": "# 实战主题：单张 GPU 模拟 100 万个量子比特：经典计算再次挑战量子优势的边界\n# 参考出处：https://bestblogs.dev/article/2ce5da81e1?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"阿联酋技术创新研究院量子研究中心的研究人员报告，用单张 GPU 完成一项特定百万量子比特量子退火过程的近似模拟。\"\n  verification_checks:\n  - \"单张 RTX A6000 GPU 成功模拟 100 万量子比特的量子退火过程 利用 48 GB 显存的 GPU 通过张量网络与信念传播压\"\n  - \"张量网络与信念传播显著降低内存需求 通过控制键维数和局部张量表示，将原本指数级的状态空间压缩为可在 GPU 显存中存储的规模，使百万量子\"\n  - \"模拟耗时随规模线性增长，但不如显存增长快 虽然显存需求随比特数近似线性提升，但算法迭代次数增加导致运行时间以数十倍方式增长，体现计算效率\"",
       "checklist": [
-        "语义层实现跨源术语消歧、可推理上下文、简化分析与提升数据一致性 通过统一业务术语定义消除同名不同义和不同名同义，提供可推理的语义上下文，屏蔽底层复杂性，确保指标解释一致。",
-        "独立语义服务提供可发现、可理解、可执行、可复验的业务计算契约 参考 Airbnb Minerva，通过 Git 版本管理、代码审查，实现指标可发现、可执行、可复验，支撑多业务场景统一平台。",
-        "语义模型采用原子指标、限定词、时间周期与衍生方式的组合语法，实现指标的声明式扩展并支持 AI 自然语言取数 通过声明式配置将原子指标与修饰词、时间限定组合，生成所需指标，同时通过同义词、值空间、AI Context 让大模型理解业务术语。",
-        "指标体系采用两级四层架构（物理原子/自定义指标层 + 逻辑派生/复合指标层），实现指标膨胀受控并提升可维护性 通过层级结构让 100 个业务指标仅需少量原子指标和修饰词组合，降低维护成本，支持自定义指标的准入与治理。"
+        "单张 RTX A6000 GPU 成功模拟 100 万量子比特的量子退火过程 利用 48 GB 显存的 GPU 通过张量网络与信念传播压缩量子态，在 172 小时内完成近似模拟，显示经典计算可在有限硬件上处理极大规模量子任务。",
+        "张量网络与信念传播显著降低内存需求 通过控制键维数和局部张量表示，将原本指数级的状态空间压缩为可在 GPU 显存中存储的规模，使百万量子比特仿真得以在单卡上完成。",
+        "模拟耗时随规模线性增长，但不如显存增长快 虽然显存需求随比特数近似线性提升，但算法迭代次数增加导致运行时间以数十倍方式增长，体现计算效率与问题结构的关联。",
+        "该模拟针对特定退火任务而非通用量子算法 研究使用随机三正则图构建的特定退火过程，说明量子优势的实现依赖于问题的专属结构和所需信息的提取方式。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/efa895b663?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-22T14:50:16.772474+00:00",
+      "url": "https://bestblogs.dev/article/2ce5da81e1?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-22T17:55:21.734764+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -124,26 +124,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-e88e91cbb1",
+      "id": "eng-037b80c6a7",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "从 Prompt 到 Agent Runtime：WeClaw 从零开始做 Agent",
-      "verdict": "WeClaw 一年演进从简单聊天机器人到面向生产环境的 Agent 平台，解决了模型、稳定性、长任务和云端运行的工程挑战。",
+      "stack": "Python / 工程实战",
+      "title": "加拿大量子冠军计划二期拟投 2 亿加元“留人”，打响本土量子能力保卫战",
+      "verdict": "加拿大计划拟投 2 亿加元用于留住本土量子计算公司并推动容错量子计算发展。",
       "whyItMatters": [
-        "文章系统回顾 WeClaw 一年从简单聊天机器人到面向生产环境的 Agent 平台的演进，阐述了模型、Harness、Runtime、上下文工程、配置热更新、会话状态持久化与长任务恢复等关键工程实践，提供了架构图、设计决策与评测闭环，对构建可靠的 Agent 服务具有重要参考价值。"
+        "加拿大人工智能与数字创新部长埃文·所罗门与工业部长梅拉妮·若利于 2026 年 12 月 21 日启动加拿大量子冠军计划第二阶段，拟提供最高 2 亿美元加元资金，旨在留住国内量子计算企业并推动向容错量子计算转型，以提升经济竞争力和主权。该计划系国家量子战略及国防工业战略的一部分，第一阶段已向 Anyon Systems、Nord Quantique、Photonic 和 Xanadu 等四家公司提供最高约 2300 万加元，并通过国家研究委员会持续评估；只有通过评估的公司才可申请第二阶段。相较英国通过采购合同留住企业的做法，加拿大采用贡献资金方式强调技术主权，回应美国 DARPA 量子基准测试计划，体现全球量子政策竞争。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：从 Prompt 到 Agent Runtime：WeClaw 从零开始做 Agent\n# 参考出处：https://bestblogs.dev/article/463af313de?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"WeClaw 一年演进从简单聊天机器人到面向生产环境的 Agent 平台，解决了模型、稳定性、长任务和云端运行的工程挑战。\"\n  verification_checks:\n  - \"Agent Loop 核心抽象收敛为五个：AgentBase、AgentState、GraphBuilder、BaseCheckpoin\"\n  - \"上下文工程采用分层工具、渐进式披露、外置大对象与可见状态展示 通过工具分层、Skill 目录化、MCP 统一执行以及压缩与外置机制，避免\"\n  - \"配置热更新采用 Provider‑Config‑Loader 三层结构，支持会话级版本快照 配置热更新让提示词、工具、Skill 等能在\"",
+      "code": "# 实战主题：加拿大量子冠军计划二期拟投 2 亿加元“留人”，打响本土量子能力保卫战\n# 参考出处：https://bestblogs.dev/article/ae455ca8d4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"加拿大计划拟投 2 亿加元用于留住本土量子计算公司并推动容错量子计算发展。\"\n  verification_checks:\n  - \"拟投入最高 2 亿美元加元用于留住本土量子计算公司 第二阶段资金旨在通过贡献方式鼓励国内量子企业继续发展，防止技术与人才外流，提升加拿大\"\n  - \"第一阶段已向 Anyon Systems、Nord Quantique、Photonic 和 Xanadu 四家公司提供最高约 2300\"\n  - \"计划强调技术主权，与英国采购驱动的 ProQure 模式形成对比 加拿大通过直接资金支持而非购买服务的方式，确保关键量子技术和知识产权留\"",
       "checklist": [
-        "Agent Loop 核心抽象收敛为五个：AgentBase、AgentState、GraphBuilder、BaseCheckpointSaver、StreamEventWriter 这五个抽象在多次迭代后成为 Agent 运行的基础，定义了从接收目标到循环决策、工具执行、状态持久化的完整流程。",
-        "上下文工程采用分层工具、渐进式披露、外置大对象与可见状态展示 通过工具分层、Skill 目录化、MCP 统一执行以及压缩与外置机制，避免上下文膨胀，提升模型利用效率。",
-        "配置热更新采用 Provider‑Config‑Loader 三层结构，支持会话级版本快照 配置热更新让提示词、工具、Skill 等能在不重启的情况下迭代，同时通过会话锁定防止长任务因配置变更产生精神分裂。",
-        "长任务可靠运行需要持久化会话状态、Checkpoint、幂等工具与恢复机制 通过会话日志的追加写、CAS 并发保护、状态机以及外部调用的幂等设计，确保任务中断后能够准确恢复并避免重复执行。"
+        "拟投入最高 2 亿美元加元用于留住本土量子计算公司 第二阶段资金旨在通过贡献方式鼓励国内量子企业继续发展，防止技术与人才外流，提升加拿大在容错量子计算领域的自主能力。",
+        "第一阶段已向 Anyon Systems、Nord Quantique、Photonic 和 Xanadu 四家公司提供最高约 2300 万加元 这四家代表超导、玻色子、硅基光子和光子计算等不同技术路线，正在接受国家研究委员会的独立基准测试，只有通过评估的公司才能申请第二阶段。",
+        "计划强调技术主权，与英国采购驱动的 ProQure 模式形成对比 加拿大通过直接资金支持而非购买服务的方式，确保关键量子技术和知识产权留在本土，回应美国 DARPA 等国际竞争。",
+        "第二阶段将于 2027 年初启动申请，资金上限为 2 亿美元，仍为拟议金额 申请时间表和资金规模仍在政策磋商中，体现政府在确保资源有效配置与国家安全之间的平衡。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/463af313de?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-22T14:50:16.773041+00:00",
+      "url": "https://bestblogs.dev/article/ae455ca8d4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-22T17:55:21.735669+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -193,26 +193,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-f4e93ca8b5",
+      "id": "eng-48fcf0d222",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "量子前置窃取对金融安全的风险挑战与治理路径",
-      "verdict": "文章系统分析量子前置窃取对中国金融安全的根本性威胁，阐述其技术机理与长期风险，并提出基于国密与后量子密码的治理路径。",
+      "stack": "LLM / Agent 实战",
+      "title": "Tianmu-Video：Agent 与模型协同设计，拓展电商视频生成的质量–成本帕累托前沿",
+      "verdict": "快手提出 Tianmu-Video 框架，通过 Agent 任务规划与模型协同优化，显著提升电商视频生成的可用率并降低算力成本。",
       "whyItMatters": [
-        "文章深入阐述量子计算对 SM2、SM9 等国密算法的根本性威胁，指出“先收集、后解密”攻击模式会使金融数据在长期保密期内面临系统性暴露风险，导致客户信息、交易记录及数字人民币等敏感数据难以通过后续密码升级补救。金融机构在技术改造成本、系统兼容性及声誉风险方面面临巨大挑战，而现行法律法规和标准缺乏对后量子密码的明确规范，亟需建立专项指引、完善认证体系并推动跨部门协同迁移，以在解密窗口期内完成制度构建与技术准备，守住金融安全底线。"
+        "快手技术团队提出 Tianmu-Video 框架，利用 Agent 根据生成模型能力边界重新组织视频生成任务，并结合领域后训练、商品级奖励强化学习、少步蒸馏及全链路推理，实现电商视频生成的质量与成本帕累托前沿。实验在 500 真实任务上显示可用率 91.8%，成本约为通用 SOTA 模型 API 费用的 1/155，并在多项指标上取得显著提升。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：量子前置窃取对金融安全的风险挑战与治理路径\n# 参考出处：https://bestblogs.dev/article/633b13d012?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章系统分析量子前置窃取对中国金融安全的根本性威胁，阐述其技术机理与长期风险，并提出基于国密与后量子密码的治理路径。\"\n  verification_checks:\n  - \"量子计算可能破解 SM2、SM9 等国密算法 Shor 算法在多项式时间内破解大整数分解和离散对数难题，使现行公钥密码体系安全基石受威胁\"\n  - \"“先收集、后解密”攻击模式使金融数据长期保存面临未来量子破解风险 攻击者只需在当前截获加密数据并长期存储，待具备足够量子算力时批量解密，\"\n  - \"金融机构迁移至后量子密码面临高成本与技术兼容挑战 密码算法更换需同步更新传输协议、硬件密码模块、证书体系及运维流程，且后量子密码验签耗时\"",
+      "code": "# 实战主题：Tianmu-Video：Agent 与模型协同设计，拓展电商视频生成的质量–成本帕累托前沿\n# 参考出处：https://bestblogs.dev/article/e16e0e10e8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"快手提出 Tianmu-Video 框架，通过 Agent 任务规划与模型协同优化，显著提升电商视频生成的可用率并降低算力成本。\"\n  verification_checks:\n  - \"Agent 与模型协同提升视频可用率 Agent 编排与领域后训练交互实现 90% 视频可用率，显著高于单独使用 Agent (38%)\"\n  - \"任务规划与执行闭环 通过共享执行条件 x 构建任务内闭环和跨任务训练闭环，使模型能够根据实际执行条件动态调整并持续优化。\"\n  - \"高质量数据构建与标注 从 1500 万条直播回放中筛选出 300 万条、超过 1 万小时的电商视频语料，并使用专项标注模型 Tianmu\"",
       "checklist": [
-        "量子计算可能破解 SM2、SM9 等国密算法 Shor 算法在多项式时间内破解大整数分解和离散对数难题，使现行公钥密码体系安全基石受威胁，金融系统的身份认证、交易签名等将面临系统性失效。",
-        "“先收集、后解密”攻击模式使金融数据长期保存面临未来量子破解风险 攻击者只需在当前截获加密数据并长期存储，待具备足够量子算力时批量解密，导致历史数据在数年甚至数十年后仍被暴露，难以通过后续密码升级补救。",
-        "金融机构迁移至后量子密码面临高成本与技术兼容挑战 密码算法更换需同步更新传输协议、硬件密码模块、证书体系及运维流程，且后量子密码验签耗时显著提升，可能导致业务中断或清算延迟。",
-        "现行法规与标准缺乏后量子密码的明确规范与迁移要求 《密码法》《数据安全法》《网络安全法》等现行法规侧重当前合规，未对跨期风险作前瞻性安排，且行业标准尚未纳入后量子密码评估，导致金融机构缺乏制度支撑与监管推动。"
+        "Agent 与模型协同提升视频可用率 Agent 编排与领域后训练交互实现 90% 视频可用率，显著高于单独使用 Agent (38%) 或领域后训练 (32%)，体现正向交互效应。",
+        "任务规划与执行闭环 通过共享执行条件 x 构建任务内闭环和跨任务训练闭环，使模型能够根据实际执行条件动态调整并持续优化。",
+        "高质量数据构建与标注 从 1500 万条直播回放中筛选出 300 万条、超过 1 万小时的电商视频语料，并使用专项标注模型 Tianmu-Video-Captioner 保证标注准确性。",
+        "奖励驱动在线强化学习 引入 Tianmu-Video-Judge 奖励模型，实现组内奖励优化，提升生成质量并更好对齐人工偏好。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/633b13d012?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-22T14:50:16.773480+00:00",
+      "url": "https://bestblogs.dev/article/e16e0e10e8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-22T17:55:21.736607+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -262,26 +262,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-a344dc7549",
+      "id": "eng-a9e96801a9",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "开源两份 AI 元数据注册表：@agent-nota/agents 与 @agent-nota/providers - V2EX",
-      "verdict": "文章介绍了两个开源元数据注册表，分别记录 AI Agent 配置位置和模型服务商接入信息，提供在线检索、npm 导入和免安装 HTTP 访问的统一、机器可读方案。",
+      "stack": "Python / 工程实战",
+      "title": "淘宝闪购语义平台·语义模型实践：语义层的骨架及 AI 取数的基石",
+      "verdict": "本文系统阐述淘宝语义平台的语义模型架构、指标体系及 AI 取数实践，提供可复制的语义层建设方法论。",
       "whyItMatters": [
-        "文章系统介绍了 @agent-nota/agents 与 @agent-nota/providers 两套开源元数据注册表，分别记录 AI Agent 配置位置和模型服务商接入信息，提供在线检索、npm 导入及免安装 HTTP 访问，结构清晰、边界明确，适用于多平台开发场景。"
+        "本文聚焦淘宝闪购语义平台的语义层建设，系统阐述语义模型的业务实体、指标、维度及关系设计，提出独立语义服务的能力矩阵，采用原子指标与声明式组合实现可复制的指标体系，并实现时间对齐抽象与星型数据模型，为 AI 取数提供可扩展、可治理的语义基础。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：开源两份 AI 元数据注册表：@agent-nota/agents 与 @agent-nota/providers - V2EX\n# 参考出处：https://bestblogs.dev/article/17cad0be9c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章介绍了两个开源元数据注册表，分别记录 AI Agent 配置位置和模型服务商接入信息，提供在线检索、npm 导入和免安装 HTTP 访问的统\"\n  verification_checks:\n  - \"两套注册表分别记录 AI Agent 配置和模型服务商接入信息，提供统一、机器可读的结构化事实 通过明确的角色划分和标准化字段，使不同场\"\n  - \"设计上按角色分类、能力正交、动态占位符与变量说明，确保长期可维护 采用四类角色、能力标签、占位符模板以及受控词表，使记录具备可扩展性和跨\"\n  - \"只记客观公开事实，不包含私有凭据或内部配置细节，使用官方文档链接保持可信 每条记录严格限定内容范围，只包含公开的接入点、协议、链接等，避\"",
+      "code": "# 实战主题：淘宝闪购语义平台·语义模型实践：语义层的骨架及 AI 取数的基石\n# 参考出处：https://bestblogs.dev/article/efa895b663?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文系统阐述淘宝语义平台的语义模型架构、指标体系及 AI 取数实践，提供可复制的语义层建设方法论。\"\n  verification_checks:\n  - \"语义层实现跨源术语消歧、可推理上下文、简化分析与提升数据一致性 通过统一业务术语定义消除同名不同义和不同名同义，提供可推理的语义上下文，\"\n  - \"独立语义服务提供可发现、可理解、可执行、可复验的业务计算契约 参考 Airbnb Minerva，通过 Git 版本管理、代码审查，实现\"\n  - \"语义模型采用原子指标、限定词、时间周期与衍生方式的组合语法，实现指标的声明式扩展并支持 AI 自然语言取数 通过声明式配置将原子指标与修\"",
       "checklist": [
-        "两套注册表分别记录 AI Agent 配置和模型服务商接入信息，提供统一、机器可读的结构化事实 通过明确的角色划分和标准化字段，使不同场景下的元数据能够统一管理、检索和复用，避免重复维护和信息漂移。",
-        "设计上按角色分类、能力正交、动态占位符与变量说明，确保长期可维护 采用四类角色、能力标签、占位符模板以及受控词表，使记录具备可扩展性和跨平台适配性，便于后续扩展与自动化生成。",
-        "只记客观公开事实，不包含私有凭据或内部配置细节，使用官方文档链接保持可信 每条记录严格限定内容范围，只包含公开的接入点、协议、链接等，避免因私有信息或内部实现细节导致数据失效或安全风险。",
-        "提供三种使用方式：在线目录直接查询、npm 包导入、免安装 HTTP 静态镜像，适配不同开发场景 开发者可根据需求选择直接访问网站、通过 npm 包在代码中引用，或在脚本中通过 HTTP 拉取 JSON，实现灵活集成。"
+        "语义层实现跨源术语消歧、可推理上下文、简化分析与提升数据一致性 通过统一业务术语定义消除同名不同义和不同名同义，提供可推理的语义上下文，屏蔽底层复杂性，确保指标解释一致。",
+        "独立语义服务提供可发现、可理解、可执行、可复验的业务计算契约 参考 Airbnb Minerva，通过 Git 版本管理、代码审查，实现指标可发现、可执行、可复验，支撑多业务场景统一平台。",
+        "语义模型采用原子指标、限定词、时间周期与衍生方式的组合语法，实现指标的声明式扩展并支持 AI 自然语言取数 通过声明式配置将原子指标与修饰词、时间限定组合，生成所需指标，同时通过同义词、值空间、AI Context 让大模型理解业务术语。",
+        "指标体系采用两级四层架构（物理原子/自定义指标层 + 逻辑派生/复合指标层），实现指标膨胀受控并提升可维护性 通过层级结构让 100 个业务指标仅需少量原子指标和修饰词组合，降低维护成本，支持自定义指标的准入与治理。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/17cad0be9c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-22T14:50:16.773980+00:00",
+      "url": "https://bestblogs.dev/article/efa895b663?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-22T17:55:21.737587+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -308,26 +308,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-652872a276",
+      "id": "eng-e88e91cbb1",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "GASP——提升玩法动画质感的实践参考｜Unreal Fest Shanghai 2026",
-      "verdict": "Epic Games 工程师张文用 GASP 的完整交互案例，串起 Motion Matching、动捕资产生产、程序化修正和物理动画，说明怎样保留操作响应与动作连贯性。",
+      "stack": "LLM / Agent 实战",
+      "title": "从 Prompt 到 Agent Runtime：WeClaw 从零开始做 Agent",
+      "verdict": "WeClaw 一年演进从简单聊天机器人到面向生产环境的 Agent 平台，解决了模型、稳定性、长任务和云端运行的工程挑战。",
       "whyItMatters": [
-        "分享从角色位移由谁决定切入，解释为什么胶囊体驱动、足够覆盖的动作库和及时重搜能影响操作响应。张文将起步、停步和循环等资产分库，为各库建立 Schema，并用相位曲线帮助搜索保持脚步连续。他还介绍如何先录运动模型轨迹再对齐动捕根运动，用几何短路线替代难以重录的长路线，并优先裁掉过渡和细节资产。细节修正包括在 Control Rig 中按真实地面映射脚步，用世界坐标锁脚和法线方向弹簧处理滑步与跳变，再通过叠加 Look At 保留原动画。最后以双人交互连起选帧、Warping、接触修正、Active Ragdoll 和姿势快照起身，并用两个调试器查帧和代价。状态机加 Blend Stack 的架构仍有实验性。"
+        "文章系统回顾 WeClaw 一年从简单聊天机器人到面向生产环境的 Agent 平台的演进，阐述了模型、Harness、Runtime、上下文工程、配置热更新、会话状态持久化与长任务恢复等关键工程实践，提供了架构图、设计决策与评测闭环，对构建可靠的 Agent 服务具有重要参考价值。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：GASP——提升玩法动画质感的实践参考｜Unreal Fest Shanghai 2026\n# 参考出处：https://bestblogs.dev/video/d47455f12?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Epic Games 工程师张文用 GASP 的完整交互案例，串起 Motion Matching、动捕资产生产、程序化修正和物理动画，说明怎样\"\n  verification_checks:\n  - \"操作响应取决于位移驱动、匹配策略和动作覆盖 Fortnite 与 GASP 采用胶囊体驱动。Pose Search 可逐帧更新或只为过渡\"\n  - \"把动画库和动捕原料按生产需要组织 起步、停步等动作可分库配置权重，避免共用策略相互牵制。裁剪时先减少过渡和细节，再缩减同类样本，尽量保留\"\n  - \"用程序化修正保留动作的原始意图 将动画中脚与地板的原始关系映射到真实地面，脚落地时以世界坐标和 IK 保持接触，并仅沿地面法线做根部弹簧\"",
+      "code": "# 实战主题：从 Prompt 到 Agent Runtime：WeClaw 从零开始做 Agent\n# 参考出处：https://bestblogs.dev/article/463af313de?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"WeClaw 一年演进从简单聊天机器人到面向生产环境的 Agent 平台，解决了模型、稳定性、长任务和云端运行的工程挑战。\"\n  verification_checks:\n  - \"Agent Loop 核心抽象收敛为五个：AgentBase、AgentState、GraphBuilder、BaseCheckpoin\"\n  - \"上下文工程采用分层工具、渐进式披露、外置大对象与可见状态展示 通过工具分层、Skill 目录化、MCP 统一执行以及压缩与外置机制，避免\"\n  - \"配置热更新采用 Provider‑Config‑Loader 三层结构，支持会话级版本快照 配置热更新让提示词、工具、Skill 等能在\"",
       "checklist": [
-        "操作响应取决于位移驱动、匹配策略和动作覆盖 Fortnite 与 GASP 采用胶囊体驱动。Pose Search 可逐帧更新或只为过渡选一次姿势；Schema 规定比较轨迹、骨骼、速度等维度，Continuing Pose Bias 与 Interrupt Mode 分别影响切换倾向和重新搜索。",
-        "把动画库和动捕原料按生产需要组织 起步、停步等动作可分库配置权重，避免共用策略相互牵制。裁剪时先减少过渡和细节，再缩减同类样本，尽量保留循环。先录胶囊体轨迹供 DCC 对齐 Root Motion，再用方形、菱形等短路线分开采集转向，能减少因长路线上的失误而重录的成本。",
-        "用程序化修正保留动作的原始意图 将动画中脚与地板的原始关系映射到真实地面，脚落地时以世界坐标和 IK 保持接触，并仅沿地面法线做根部弹簧平滑。Look At 用动画标记与实际目标之间的差值做叠加，避免直接覆盖点头、摇头等细节。",
-        "把多人选帧、接触和物理起身连成一条链 Pose Search Interaction 参考角色之间的关系选择配对动画，再用 Warping 对齐位置、用 IK 或约束修正接触点。Physics Profile 切换到 Active Ragdoll 后，起身时把姿势快照纳入 Pose History，再匹配起身动画和起始帧。"
+        "Agent Loop 核心抽象收敛为五个：AgentBase、AgentState、GraphBuilder、BaseCheckpointSaver、StreamEventWriter 这五个抽象在多次迭代后成为 Agent 运行的基础，定义了从接收目标到循环决策、工具执行、状态持久化的完整流程。",
+        "上下文工程采用分层工具、渐进式披露、外置大对象与可见状态展示 通过工具分层、Skill 目录化、MCP 统一执行以及压缩与外置机制，避免上下文膨胀，提升模型利用效率。",
+        "配置热更新采用 Provider‑Config‑Loader 三层结构，支持会话级版本快照 配置热更新让提示词、工具、Skill 等能在不重启的情况下迭代，同时通过会话锁定防止长任务因配置变更产生精神分裂。",
+        "长任务可靠运行需要持久化会话状态、Checkpoint、幂等工具与恢复机制 通过会话日志的追加写、CAS 并发保护、状态机以及外部调用的幂等设计，确保任务中断后能够准确恢复并避免重复执行。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/video/d47455f12?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-22T14:50:16.774523+00:00",
+      "url": "https://bestblogs.dev/article/463af313de?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-22T17:55:21.738434+00:00",
       "kindLabel": "核心原理"
     },
     {
