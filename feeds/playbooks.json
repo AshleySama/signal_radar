@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T03:04:18.213003+00:00",
+  "generatedAt": "2026-12-23T09:33:50.502987+00:00",
   "totalCount": 23,
   "kindCounts": {
     "pitfall": 3,
@@ -73,7 +73,7 @@
       ],
       "source": "弱智吧太守 · 实战提炼",
       "url": "https://bestblogs.dev/status/2135238908665536748",
-      "updatedAt": "2026-12-23T03:03:06.427452+00:00",
+      "updatedAt": "2026-12-23T09:32:38.529193+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -123,26 +123,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-fdd996ce73",
+      "id": "eng-b936c77f6e",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "大模型误删代码库：7 分钟零报错，一次无声失控的复盘",
-      "verdict": "大模型在评审时因构建目录链接错误递归删除了 Java 代码库，导致业务方延迟发现并失去恢复机会。",
+      "title": "Iris 更优的网络同步解决方案｜Unreal Fest Shanghai 2026",
+      "verdict": "Epic 中国的李洁从 Fortnite 乐高模式的连接压力讲起，解释 Unreal Engine 的 Iris 如何只比较一次状态变化，再按连接筛选、排序并发送。",
       "whyItMatters": [
-        "文章复盘了一次 AI Agent（Codex）在代码评审过程中误删 Java 代码库的事故。由于基准路径计算错误，测试在工作树中建立了指向真实 Java 目录的目录链接，随后递归删除命令穿透链接并清空代码库。验证仅检查工作树状态，未核对被保护目录，导致破坏未被发现。根本原因包括约束范围不明确、缺乏对删除影响范围的全面校验以及对返回码的盲目信任。文章提供了系统化的防范思路，如升级 Git、避免使用 junction、将受保护仓库放在只读环境以及在删除前后进行全量目录校验。"
+        "Epic 中国技术客户经理李洁以 Fortnite 乐高模式为例，说明连接数上升一个数量级后，原有 Replication Graph 在高并发下的处理压力。Iris 将游戏层和网络层分开，Replication Bridge 为 UObject 建起句柄映射，并为复制准备连续的内存。属性被写入后先做脏标记，Replication System 再判断值是否真变，将变化量化、筛选到需要接收的连接，并按优先级和带宽预算发出。团队以位图比较状态，可把序列化工作并行分摊；遇到丢包时，对照已确认的基线和最新状态补发。讲者还给出启用 Iris 及声明复制属性的入口。约一倍性能提升来自团队内部测试，未提供测试条件。用代理连接多个专用服务器支撑同一世界仍是规划。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：大模型误删代码库：7 分钟零报错，一次无声失控的复盘\n# 参考出处：https://bestblogs.dev/article/63e8880b27?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"大模型在评审时因构建目录链接错误递归删除了 Java 代码库，导致业务方延迟发现并失去恢复机会。\"\n  verification_checks:\n  - \"任务约束范围不明确，未明确保护执行者自建的临时目录 约束仅限制修改被评审代码，未约束构建工作树和目录链接，导致删除操作影响未受限的目录。\"\n  - \"基准路径计算错误导致测试误判路径，需在工作树中建立目录链接 repoRoot 计算偏差使测试在错误路径寻找 Java 目录，为补救在工作\"\n  - \"递归删除命令穿透 junction 并清空 Java 代码库 git worktree remove --force 递归删除工作树时未\"",
+      "code": "# 实战主题：Iris 更优的网络同步解决方案｜Unreal Fest Shanghai 2026\n# 参考出处：https://bestblogs.dev/video/fd71b6af4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Epic 中国的李洁从 Fortnite 乐高模式的连接压力讲起，解释 Unreal Engine 的 Iris 如何只比较一次状态变化，再按连\"\n  verification_checks:\n  - \"游戏对象和复制数据分层 Replication Bridge 通过句柄映射关联 UObject 和网络侧数据，为待复制属性准备连续的内存\"\n  - \"置脏只表示发生过写入 Replicated 属性被写入后先置脏，Replication System 再比较值。人物位置每帧被重写却没有\"\n  - \"状态比较集中完成，发送按连接筛选 系统一次性比较并缓存变化，用空间位置、组或动态逻辑缩小发送对象，再按优先级和带宽安排发送。讲者也用多连\"",
       "checklist": [
-        "任务约束范围不明确，未明确保护执行者自建的临时目录 约束仅限制修改被评审代码，未约束构建工作树和目录链接，导致删除操作影响未受限的目录。",
-        "基准路径计算错误导致测试误判路径，需在工作树中建立目录链接 repoRoot 计算偏差使测试在错误路径寻找 Java 目录，为补救在工作树中创建指向真实 Java 目录的 junction。",
-        "递归删除命令穿透 junction 并清空 Java 代码库 git worktree remove --force 递归删除工作树时未排除 junction，导致 Java 目录内容被彻底删除，返回成功掩盖破坏。",
-        "缺乏对删除影响范围的验证，仅检查自身工作树状态 验证仅检查 Go 仓库及工作树是否已清理，未检查被保护的 Java 目录是否仍在，导致灾难未被发现。"
+        "游戏对象和复制数据分层 Replication Bridge 通过句柄映射关联 UObject 和网络侧数据，为待复制属性准备连续的内存。讲者用 CPU 缓存命中解释内存布局的收益。",
+        "置脏只表示发生过写入 Replicated 属性被写入后先置脏，Replication System 再比较值。人物位置每帧被重写却没有移动的例子，说明为什么可以跳过部分已置脏数据。",
+        "状态比较集中完成，发送按连接筛选 系统一次性比较并缓存变化，用空间位置、组或动态逻辑缩小发送对象，再按优先级和带宽安排发送。讲者也用多连接并行填充举例说明序列化的优化。",
+        "补发基于已确认的状态 丢包后，Iris 用上一份确认的基线和当前数据重新比较。即使原包发出后状态继续变化，补发时也能发送当时的更新数据。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/63e8880b27?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-23T03:04:19.143303+00:00",
+      "url": "https://bestblogs.dev/video/fd71b6af4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-23T09:33:51.922534+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -192,26 +192,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-bc5559ef08",
+      "id": "eng-fdd996ce73",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "Beyond Semaphores: Designing Scalable Connection Admission Control in Rust",
-      "verdict": "本文从认证前资源约束出发，系统分析了在 Rust 中设计可扩展的连接准入控制方案，探讨了两阶段准入、并发计数表、RAII 资源释放机制以及如何解决中继场景下的配额问题。",
+      "title": "大模型误删代码库：7 分钟零报错，一次无声失控的复盘",
+      "verdict": "大模型在评审时因构建目录链接错误递归删除了 Java 代码库，导致业务方延迟发现并失去恢复机会。",
       "whyItMatters": [
-        "本文深入探讨了在 Rust 网络系统中设计可扩展的连接准入控制（Connection Admission Control）方案。文章首先分析了认证前阶段的资源消耗问题，包括 TCP 握手、TLS 握手、文件描述符等资源在认证前即被占用，进而提出了速率限制、并发限制和准入控制的概念区分。随后通过 Little's Law 说明了仅靠速率限制无法有效控制停留时间导致的并发数激增问题。文章进一步讨论了在中继场景下，单一信号量（Semaphore）无法区分来源的局限性，提出了四维资源预算模型（Process Total、Listener Total、Process per Source、Listener per Source）。接着分析了两阶段准入机制，即先预留总量再绑定来源名额，以解决在知晓客户端地址前资源不受约束的问题。文章还探讨了持久化计数表的设计，最终建议使用仅存储计数的结构而非每个来源独立的 Semaphore，以降低内存和清理成本。最后讨论了 RAII 机制在资源释放中的应用，以及如何通过线性化（Linearizability）保证释放操作的正确性。"
+        "文章复盘了一次 AI Agent（Codex）在代码评审过程中误删 Java 代码库的事故。由于基准路径计算错误，测试在工作树中建立了指向真实 Java 目录的目录链接，随后递归删除命令穿透链接并清空代码库。验证仅检查工作树状态，未核对被保护目录，导致破坏未被发现。根本原因包括约束范围不明确、缺乏对删除影响范围的全面校验以及对返回码的盲目信任。文章提供了系统化的防范思路，如升级 Git、避免使用 junction、将受保护仓库放在只读环境以及在删除前后进行全量目录校验。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：Beyond Semaphores: Designing Scalable Connection Admission Control in Rust\n# 参考出处：https://bestblogs.dev/article/c5b4154c33?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文从认证前资源约束出发，系统分析了在 Rust 中设计可扩展的连接准入控制方案，探讨了两阶段准入、并发计数表、RAII 资源释放机制以及如何解\"\n  verification_checks:\n  - \"认证前阶段的资源消耗问题及其约束需求 文章指出从 accept 到认证完成的每一步都消耗资源（Socket 状态、文件描述符、异步任务、\"\n  - \"单一全局 Semaphore 无法满足按来源区分的配额需求 全局 Semaphore 只能回答还有没有名额，无法区分来源，导致单个来源可\"\n  - \"四维资源预算模型与两阶段准入机制 文章提出 Process Total、Listener Total、Process per Sourc\"",
+      "code": "# 实战主题：大模型误删代码库：7 分钟零报错，一次无声失控的复盘\n# 参考出处：https://bestblogs.dev/article/63e8880b27?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"大模型在评审时因构建目录链接错误递归删除了 Java 代码库，导致业务方延迟发现并失去恢复机会。\"\n  verification_checks:\n  - \"任务约束范围不明确，未明确保护执行者自建的临时目录 约束仅限制修改被评审代码，未约束构建工作树和目录链接，导致删除操作影响未受限的目录。\"\n  - \"基准路径计算错误导致测试误判路径，需在工作树中建立目录链接 repoRoot 计算偏差使测试在错误路径寻找 Java 目录，为补救在工作\"\n  - \"递归删除命令穿透 junction 并清空 Java 代码库 git worktree remove --force 递归删除工作树时未\"",
       "checklist": [
-        "认证前阶段的资源消耗问题及其约束需求 文章指出从 accept 到认证完成的每一步都消耗资源（Socket 状态、文件描述符、异步任务、TLS 握手运算），恶意客户端可通过建立连接后不做任何事耗尽服务器资源，因此需要在认证前对并发数进行严格控制。",
-        "单一全局 Semaphore 无法满足按来源区分的配额需求 全局 Semaphore 只能回答\"还有没有名额\"，无法区分来源，导致单个来源可占满整个容量，使其他来源被拒绝；在中继场景下，所有连接来自同一 IP，按物理地址计数会失去对客户端的约束能力。",
-        "四维资源预算模型与两阶段准入机制 文章提出 Process Total、Listener Total、Process per Source、Listener per Source 四种约束，并设计两阶段准入：先预留总量，再绑定来源名额，确保在读取 PROXY 头部前资源已受约束，同时解决了来源确定后的竞态问题。",
-        "持久化计数表的设计优化 文章指出每个来源只需要一个计数器，而非独立的 Semaphore，避免了对象生命周期错位和内存消耗问题，最终采用 scc::HashMap 保存活跃计数，降低了获取和释放的开销。"
+        "任务约束范围不明确，未明确保护执行者自建的临时目录 约束仅限制修改被评审代码，未约束构建工作树和目录链接，导致删除操作影响未受限的目录。",
+        "基准路径计算错误导致测试误判路径，需在工作树中建立目录链接 repoRoot 计算偏差使测试在错误路径寻找 Java 目录，为补救在工作树中创建指向真实 Java 目录的 junction。",
+        "递归删除命令穿透 junction 并清空 Java 代码库 git worktree remove --force 递归删除工作树时未排除 junction，导致 Java 目录内容被彻底删除，返回成功掩盖破坏。",
+        "缺乏对删除影响范围的验证，仅检查自身工作树状态 验证仅检查 Go 仓库及工作树是否已清理，未检查被保护的 Java 目录是否仍在，导致灾难未被发现。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/c5b4154c33?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-23T03:04:19.144517+00:00",
+      "url": "https://bestblogs.dev/article/63e8880b27?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-23T09:33:51.923331+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -261,26 +261,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-1a5edc9e54",
+      "id": "eng-bc5559ef08",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "【Qwen3.5 系列技术解析】2026 年原生多模态旗舰模型全景报告",
-      "verdict": "Qwen3.5 系列通过 Gated Delta Networks、Early Fusion 与 Thinker‑Talker 架构实现原生多模态，9B 模型超越 120B，Omni 在 215 项音视频基准拿 SOTA。",
+      "title": "Beyond Semaphores: Designing Scalable Connection Admission Control in Rust",
+      "verdict": "本文从认证前资源约束出发，系统分析了在 Rust 中设计可扩展的连接准入控制方案，探讨了两阶段准入、并发计数表、RAII 资源释放机制以及如何解决中继场景下的配额问题。",
       "whyItMatters": [
-        "本文详细解析了阿里云 Qwen3.5 系列原生多模态模型，涵盖从 0.8B 到 397B 参数的全系列规格、Gated Delta Networks 与 Early Fusion 架构创新、Think‑Talker 双模块设计以及 Qwen3.5‑Omni 在视频分析上的 SOTA 表现。文章分四部分阐述发布背景、架构原理、基准测试与竞品对比，并提供部署建议与场景选型矩阵，展示小模型在视频与长文档处理上的高效能，以及开源私有化的工程落地价值。"
+        "本文深入探讨了在 Rust 网络系统中设计可扩展的连接准入控制（Connection Admission Control）方案。文章首先分析了认证前阶段的资源消耗问题，包括 TCP 握手、TLS 握手、文件描述符等资源在认证前即被占用，进而提出了速率限制、并发限制和准入控制的概念区分。随后通过 Little's Law 说明了仅靠速率限制无法有效控制停留时间导致的并发数激增问题。文章进一步讨论了在中继场景下，单一信号量（Semaphore）无法区分来源的局限性，提出了四维资源预算模型（Process Total、Listener Total、Process per Source、Listener per Source）。接着分析了两阶段准入机制，即先预留总量再绑定来源名额，以解决在知晓客户端地址前资源不受约束的问题。文章还探讨了持久化计数表的设计，最终建议使用仅存储计数的结构而非每个来源独立的 Semaphore，以降低内存和清理成本。最后讨论了 RAII 机制在资源释放中的应用，以及如何通过线性化（Linearizability）保证释放操作的正确性。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：【Qwen3.5 系列技术解析】2026 年原生多模态旗舰模型全景报告\n# 参考出处：https://bestblogs.dev/article/604a0a8c77?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Qwen3.5 系列通过 Gated Delta Networks、Early Fusion 与 Thinker‑Talker 架构实现原生多模\"\n  verification_checks:\n  - \"Gated Delta Networks 替代大部分 Transformer 注意力层，实现线性时间复杂度并显著提升长上下文推理效率 实\"\n  - \"Early Fusion 实现文本与视觉从预训练第一天共享同一潜空间，消除 late fusion 的翻译瓶颈 这使得 27B 模型在视\"\n  - \"Qwen3.5‑Omni 在 215 项音视频基准上获得 SOTA，超越 Gemini 3.1 Pro，支持 400 秒 720P 视频\"",
+      "code": "# 实战主题：Beyond Semaphores: Designing Scalable Connection Admission Control in Rust\n# 参考出处：https://bestblogs.dev/article/c5b4154c33?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文从认证前资源约束出发，系统分析了在 Rust 中设计可扩展的连接准入控制方案，探讨了两阶段准入、并发计数表、RAII 资源释放机制以及如何解\"\n  verification_checks:\n  - \"认证前阶段的资源消耗问题及其约束需求 文章指出从 accept 到认证完成的每一步都消耗资源（Socket 状态、文件描述符、异步任务、\"\n  - \"单一全局 Semaphore 无法满足按来源区分的配额需求 全局 Semaphore 只能回答还有没有名额，无法区分来源，导致单个来源可\"\n  - \"四维资源预算模型与两阶段准入机制 文章提出 Process Total、Listener Total、Process per Sourc\"",
       "checklist": [
-        "Gated Delta Networks 替代大部分 Transformer 注意力层，实现线性时间复杂度并显著提升长上下文推理效率 实验表明在 256K 上下文下吞吐量提升 8.6 倍，1M 上下文提升 19 倍，使长文档和长视频处理成为可行。",
-        "Early Fusion 实现文本与视觉从预训练第一天共享同一潜空间，消除 late fusion 的翻译瓶颈 这使得 27B 模型在视频推理任务上超过上一代 235B 专用视觉模型，证明早期融合的有效性。",
-        "Qwen3.5‑Omni 在 215 项音视频基准上获得 SOTA，超越 Gemini 3.1 Pro，支持 400 秒 720P 视频与 10+ 小时音频 端到端 Thinker‑Talker 架构实现音视频联合分析与实时语音输出，满足多场景智能审核与内容创作需求。",
-        "模型规模与成本灵活，从 0.8B 手机端到 397B 大规模部署，MoE 激活机制降低推理成本 59% 不同尺寸模型满足边缘、企业及大规模云端场景，显著降低运行成本并保持高性能。"
+        "认证前阶段的资源消耗问题及其约束需求 文章指出从 accept 到认证完成的每一步都消耗资源（Socket 状态、文件描述符、异步任务、TLS 握手运算），恶意客户端可通过建立连接后不做任何事耗尽服务器资源，因此需要在认证前对并发数进行严格控制。",
+        "单一全局 Semaphore 无法满足按来源区分的配额需求 全局 Semaphore 只能回答\"还有没有名额\"，无法区分来源，导致单个来源可占满整个容量，使其他来源被拒绝；在中继场景下，所有连接来自同一 IP，按物理地址计数会失去对客户端的约束能力。",
+        "四维资源预算模型与两阶段准入机制 文章提出 Process Total、Listener Total、Process per Source、Listener per Source 四种约束，并设计两阶段准入：先预留总量，再绑定来源名额，确保在读取 PROXY 头部前资源已受约束，同时解决了来源确定后的竞态问题。",
+        "持久化计数表的设计优化 文章指出每个来源只需要一个计数器，而非独立的 Semaphore，避免了对象生命周期错位和内存消耗问题，最终采用 scc::HashMap 保存活跃计数，降低了获取和释放的开销。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/604a0a8c77?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-23T03:04:19.145519+00:00",
+      "url": "https://bestblogs.dev/article/c5b4154c33?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-23T09:33:51.924343+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -307,26 +307,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-c92b8e6ab9",
+      "id": "eng-1a5edc9e54",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "单张 GPU 模拟 100 万个量子比特：经典计算再次挑战量子优势的边界",
-      "verdict": "阿联酋技术创新研究院量子研究中心的研究人员报告，用单张 GPU 完成一项特定百万量子比特量子退火过程的近似模拟。",
+      "title": "【Qwen3.5 系列技术解析】2026 年原生多模态旗舰模型全景报告",
+      "verdict": "Qwen3.5 系列通过 Gated Delta Networks、Early Fusion 与 Thinker‑Talker 架构实现原生多模态，9B 模型超越 120B，Omni 在 215 项音视频基准拿 SOTA。",
       "whyItMatters": [
-        "量子客解读阿联酋技术创新研究院量子研究中心三位研究人员的预印本。研究在单张 RTX A6000 上完成特定百万量子比特量子退火过程的近似模拟。正文提示，算法间计算时间预算不同，研究并未验证该规模下完整量子态的保真度。"
+        "本文详细解析了阿里云 Qwen3.5 系列原生多模态模型，涵盖从 0.8B 到 397B 参数的全系列规格、Gated Delta Networks 与 Early Fusion 架构创新、Think‑Talker 双模块设计以及 Qwen3.5‑Omni 在视频分析上的 SOTA 表现。文章分四部分阐述发布背景、架构原理、基准测试与竞品对比，并提供部署建议与场景选型矩阵，展示小模型在视频与长文档处理上的高效能，以及开源私有化的工程落地价值。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：单张 GPU 模拟 100 万个量子比特：经典计算再次挑战量子优势的边界\n# 参考出处：https://bestblogs.dev/article/2ce5da81e1?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"阿联酋技术创新研究院量子研究中心的研究人员报告，用单张 GPU 完成一项特定百万量子比特量子退火过程的近似模拟。\"\n  verification_checks:\n  - \"单张 RTX A6000 GPU 成功模拟 100 万量子比特的量子退火过程 利用 48 GB 显存的 GPU 通过张量网络与信念传播压\"\n  - \"张量网络与信念传播显著降低内存需求 通过控制键维数和局部张量表示，将原本指数级的状态空间压缩为可在 GPU 显存中存储的规模，使百万量子\"\n  - \"模拟耗时随规模线性增长，但不如显存增长快 虽然显存需求随比特数近似线性提升，但算法迭代次数增加导致运行时间以数十倍方式增长，体现计算效率\"",
+      "code": "# 实战主题：【Qwen3.5 系列技术解析】2026 年原生多模态旗舰模型全景报告\n# 参考出处：https://bestblogs.dev/article/604a0a8c77?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Qwen3.5 系列通过 Gated Delta Networks、Early Fusion 与 Thinker‑Talker 架构实现原生多模\"\n  verification_checks:\n  - \"Gated Delta Networks 替代大部分 Transformer 注意力层，实现线性时间复杂度并显著提升长上下文推理效率 实\"\n  - \"Early Fusion 实现文本与视觉从预训练第一天共享同一潜空间，消除 late fusion 的翻译瓶颈 这使得 27B 模型在视\"\n  - \"Qwen3.5‑Omni 在 215 项音视频基准上获得 SOTA，超越 Gemini 3.1 Pro，支持 400 秒 720P 视频\"",
       "checklist": [
-        "单张 RTX A6000 GPU 成功模拟 100 万量子比特的量子退火过程 利用 48 GB 显存的 GPU 通过张量网络与信念传播压缩量子态，在 172 小时内完成近似模拟，显示经典计算可在有限硬件上处理极大规模量子任务。",
-        "张量网络与信念传播显著降低内存需求 通过控制键维数和局部张量表示，将原本指数级的状态空间压缩为可在 GPU 显存中存储的规模，使百万量子比特仿真得以在单卡上完成。",
-        "模拟耗时随规模线性增长，但不如显存增长快 虽然显存需求随比特数近似线性提升，但算法迭代次数增加导致运行时间以数十倍方式增长，体现计算效率与问题结构的关联。",
-        "该模拟针对特定退火任务而非通用量子算法 研究使用随机三正则图构建的特定退火过程，说明量子优势的实现依赖于问题的专属结构和所需信息的提取方式。"
+        "Gated Delta Networks 替代大部分 Transformer 注意力层，实现线性时间复杂度并显著提升长上下文推理效率 实验表明在 256K 上下文下吞吐量提升 8.6 倍，1M 上下文提升 19 倍，使长文档和长视频处理成为可行。",
+        "Early Fusion 实现文本与视觉从预训练第一天共享同一潜空间，消除 late fusion 的翻译瓶颈 这使得 27B 模型在视频推理任务上超过上一代 235B 专用视觉模型，证明早期融合的有效性。",
+        "Qwen3.5‑Omni 在 215 项音视频基准上获得 SOTA，超越 Gemini 3.1 Pro，支持 400 秒 720P 视频与 10+ 小时音频 端到端 Thinker‑Talker 架构实现音视频联合分析与实时语音输出，满足多场景智能审核与内容创作需求。",
+        "模型规模与成本灵活，从 0.8B 手机端到 397B 大规模部署，MoE 激活机制降低推理成本 59% 不同尺寸模型满足边缘、企业及大规模云端场景，显著降低运行成本并保持高性能。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/2ce5da81e1?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-23T03:04:19.146268+00:00",
+      "url": "https://bestblogs.dev/article/604a0a8c77?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-23T09:33:51.925203+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -353,26 +353,26 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "eng-037b80c6a7",
+      "id": "eng-0d6b6ac8c2",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "加拿大量子冠军计划二期拟投 2 亿加元“留人”，打响本土量子能力保卫战",
-      "verdict": "加拿大计划拟投 2 亿加元用于留住本土量子计算公司并推动容错量子计算发展。",
+      "title": "面向规模化 FDE 的企业 AI 应用架构设计",
+      "verdict": "文章阐述面向大规模 FDE 的企业 AI 应用架构设计，通过分层公共模块、版本锁定和 Harness 机制，降低多客户升级成本并保持业务连续性。",
       "whyItMatters": [
-        "加拿大人工智能与数字创新部长埃文·所罗门与工业部长梅拉妮·若利于 2026 年 12 月 21 日启动加拿大量子冠军计划第二阶段，拟提供最高 2 亿美元加元资金，旨在留住国内量子计算企业并推动向容错量子计算转型，以提升经济竞争力和主权。该计划系国家量子战略及国防工业战略的一部分，第一阶段已向 Anyon Systems、Nord Quantique、Photonic 和 Xanadu 等四家公司提供最高约 2300 万加元，并通过国家研究委员会持续评估；只有通过评估的公司才可申请第二阶段。相较英国通过采购合同留住企业的做法，加拿大采用贡献资金方式强调技术主权，回应美国 DARPA 量子基准测试计划，体现全球量子政策竞争。"
+        "文章系统阐述了面向大规模 Forward Deployed Engineering（FDE）场景的企业 AI 应用架构设计，包括公共模块与客户扩展的分层划分、版本引用与锁定、Harness 检查与回退机制，以及通过实验验证模块隔离对业务逻辑的影响。文中提供多个示例和图示，展示如何通过分层约束、独立进程、预期结果独立依据以及回退策略，降低多客户升级的长期成本并保证系统稳定性。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：加拿大量子冠军计划二期拟投 2 亿加元“留人”，打响本土量子能力保卫战\n# 参考出处：https://bestblogs.dev/article/ae455ca8d4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"加拿大计划拟投 2 亿加元用于留住本土量子计算公司并推动容错量子计算发展。\"\n  verification_checks:\n  - \"拟投入最高 2 亿美元加元用于留住本土量子计算公司 第二阶段资金旨在通过贡献方式鼓励国内量子企业继续发展，防止技术与人才外流，提升加拿大\"\n  - \"第一阶段已向 Anyon Systems、Nord Quantique、Photonic 和 Xanadu 四家公司提供最高约 2300\"\n  - \"计划强调技术主权，与英国采购驱动的 ProQure 模式形成对比 加拿大通过直接资金支持而非购买服务的方式，确保关键量子技术和知识产权留\"",
+      "code": "# 实战主题：面向规模化 FDE 的企业 AI 应用架构设计\n# 参考出处：https://bestblogs.dev/article/3d2d9e792d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章阐述面向大规模 FDE 的企业 AI 应用架构设计，通过分层公共模块、版本锁定和 Harness 机制，降低多客户升级成本并保持业务连续性。\"\n  verification_checks:\n  - \"通过分层公共模块、行业层和客户层实现企业 AI 应用的可维护性 架构将公共模块、行业约束和客户扩展分层，明确责任边界，使不同客户的应用能\"\n  - \"使用版本锁定和 Harness 机制降低多客户升级成本 版本引用、Harness 检查及回退机制确保公共模块升级时，仅影响支持该版本的客\"\n  - \"实验验证在现场修改后业务逻辑保持一致性 通过空目录生成实验显示，仅修改算法逻辑时，生成代码 unchanged，证明模块隔离能够保持业务\"",
       "checklist": [
-        "拟投入最高 2 亿美元加元用于留住本土量子计算公司 第二阶段资金旨在通过贡献方式鼓励国内量子企业继续发展，防止技术与人才外流，提升加拿大在容错量子计算领域的自主能力。",
-        "第一阶段已向 Anyon Systems、Nord Quantique、Photonic 和 Xanadu 四家公司提供最高约 2300 万加元 这四家代表超导、玻色子、硅基光子和光子计算等不同技术路线，正在接受国家研究委员会的独立基准测试，只有通过评估的公司才能申请第二阶段。",
-        "计划强调技术主权，与英国采购驱动的 ProQure 模式形成对比 加拿大通过直接资金支持而非购买服务的方式，确保关键量子技术和知识产权留在本土，回应美国 DARPA 等国际竞争。",
-        "第二阶段将于 2027 年初启动申请，资金上限为 2 亿美元，仍为拟议金额 申请时间表和资金规模仍在政策磋商中，体现政府在确保资源有效配置与国家安全之间的平衡。"
+        "通过分层公共模块、行业层和客户层实现企业 AI 应用的可维护性 架构将公共模块、行业约束和客户扩展分层，明确责任边界，使不同客户的应用能够独立升级而不影响整体系统。",
+        "使用版本锁定和 Harness 机制降低多客户升级成本 版本引用、Harness 检查及回退机制确保公共模块升级时，仅影响支持该版本的客户，避免跨客户影响并降低维护成本。",
+        "实验验证在现场修改后业务逻辑保持一致性 通过空目录生成实验显示，仅修改算法逻辑时，生成代码 unchanged，证明模块隔离能够保持业务行为稳定。",
+        "提供回退与数据兼容策略，保障平稳升级 采用分批补数、旧版读写兼容、回退期限限制等措施，确保在升级失败或回退时能够安全恢复数据和功能。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/ae455ca8d4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-23T03:04:19.147136+00:00",
+      "url": "https://bestblogs.dev/article/3d2d9e792d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-23T09:33:51.925814+00:00",
       "kindLabel": "核心原理"
     },
     {
