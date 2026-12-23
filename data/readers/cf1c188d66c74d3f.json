@@ -1,0 +1,25 @@
+{
+  "title": "前谷歌华人女工程师带队、4人9个月干出18万星开源爆款Orca：让Claude和Codex同台组队写代码",
+  "source": "AI 前线 / InfoQ 中文",
+  "publishedAt": "2026-12-21T00:00:00Z",
+  "url": "https://www.infoq.cn/article/gEssMDuvMIQ48YmtMrPk",
+  "paragraphs": [
+    "一个程序员同时开着 Claude Code、Codex、Gemini，让几个 AI 各自写代码、修 Bug、做测试，这应该不算新鲜事了。听起来效率很高，但很快就会发现：一个 Agent 改了文件，另一个还在读旧版本；这边代码写完了，那边不知道任务已经变了；几个 AI 忙得热火朝天，最后还得自己挨个检查。",
+    "一个叫 Orca 的开源项目，正是冲着这个问题来的。而这个上线仅 9 个月的 AI 开发工具，已经挤进了全球最受欢迎的开源项目行列。",
+    "从 2026 年 3 月 17 日 GitHub 仓库创建至今，仅 9 个月，Orca 已经狂揽 18.6 万颗 Star，冲进 GitHub Star 总榜前 50，最新排名来到第 47 位。它已经超过 Google 推出的跨平台开发框架 Flutter、曾经爆红的 Awesome ChatGPT Prompts（现名 prompts.chat），以及 GitHub 官方维护的 gitignore 模板库，甚至反超了 JavaScript 经典开源书系《You Don’t Know JS》。",
+    "根据第三方 GitHub 趋势追踪数据，截至 12 月 15 日，Orca 过去 7 天新增 Star 约 1.9 万颗，近 30 天新增约 5.9 万颗，而 12 月 10 日单日就新增超过 3000 颗，在 AI Agent 及 AI Coding 相关项目的增星榜单中位居前列。",
+    "简单说，Orca 想让一个程序员，同时带着一支 AI 开发团队干活。它没有自己训练模型，也没有推出新的编程 Agent，而是把 Claude Code、Codex、Grok、Gemini 等知名工具放进同一个工作台，让它们各自接活、并行开发，再由人类统一管理。",
+    "最核心的设计是 Git 工作树。每启动一个任务，Orca 就自动创建独立的工作树、Git 分支和 Agent 终端。每个 Agent 都有自己的代码工作区，可以同时处理不同任务，而不会直接覆盖其他 Agent 的修改。",
+    "比如，Claude Code 负责修 Bug，Codex 负责升级依赖，另一个 Agent 开发新功能，大家可以同时开工，不必挤在同一个文件夹里抢代码。等任务完成，开发者再统一查看 Diff，给出修改意见，让 Agent 继续调整，最后提交代码或创建 PR。",
+    "Orca 将自己定位为 Agent 开发环境（Agent Development Environment，ADE），创始人梁津晶（Jinjing Liang）解释，ADE 和 Harness 不是一回事。",
+    "Harness 可以理解为 Agent 背后的执行机制。用户给 AI 一条指令，AI 调用工具、执行操作、返回结果，再根据结果决定下一步做什么，这个循环不断重复，最终完成任务。Claude Code 和 Codex 本身就拥有各自的 Harness。",
+    "ADE 则建立在这些 Harness 之上，负责把不同 Agent 组织起来，让人能够管理它们的任务、状态、协作和交付。",
+    "一位在 DEV Community 分享使用体验的工程师 Angélo Lima 表示，自己之前不敢同时运行两个 Agent，因为它们可能修改同一个文件，或者读取对方尚未完成的代码。使用 Orca 后，他可以同时打开多个工作区，分别处理 Bug、依赖迁移和新功能探索。经过约 6 周使用，他表示自己终于不再急着寻找其他替代工具。",
+    "另一位用户则分享了更夸张的使用方式：他同时维护 5 个代码仓库，每个仓库运行 2 至 6 个 Agent 会话，最多同时运行约 15 个会话，还要在两台电脑之间切换。Orca 的侧边栏让他可以集中查看这些任务，远程功能则让不同电脑上的工作不必分开管理。",
+    "它支持 Claude Code、Codex、Grok、Gemini CLI、Cursor CLI、GitHub Copilot CLI、OpenCode、Kimi Code、Qwen Code 等大量编程 Agent。原则上，只要能够在命令行中运行，就可以接入 Orca，但不同工具的状态监控、用量追踪和账号管理等集成能力有所区别。",
+    "梁津晶认为，这种供应商中立性非常重要。今天 Claude Code 可能更好用，明天 Codex 或者其他开放模型可能更适合某项任务，开发者没有必要把整个工作流绑定在一家供应商身上。",
+    "尤其当 Claude Code 达到额度上限时，Orca 可以通过一键交接启动 Codex 等其他 Agent，并将此前任务的关键信息整理成交接提示，让新 Agent 继续处理。开发者不必从零开始描述需求，但仍需要关注上下文是否完整、关键决策有没有丢失。",
+    "这不仅是工具选择的问题，也涉及成本。梁津晶透露，如果完全按照 API 价格计算，她自己的 Agent 使用量每个月可能需要花费数万美元。但通过购买 Claude Code、Codex 等不同厂商的官方订阅，实际成本可以大幅降低。她通常会购买各家相对划算的高档订阅，利用不同服务的额度完成自动化任务。"
+  ],
+  "isExcerpt": true
+}
