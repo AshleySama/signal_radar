@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T17:55:21.165311+00:00",
-  "totalCount": 22,
+  "generatedAt": "2026-12-23T03:04:18.213003+00:00",
+  "totalCount": 23,
   "kindCounts": {
     "pitfall": 3,
     "template": 4,
-    "principle": 8,
+    "principle": 9,
     "recipe": 7
   },
   "items": [
@@ -55,26 +55,25 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-c92b8e6ab9",
+      "id": "gn-eng-25ec0095d2",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "单张 GPU 模拟 100 万个量子比特：经典计算再次挑战量子优势的边界",
-      "verdict": "阿联酋技术创新研究院量子研究中心的研究人员报告，用单张 GPU 完成一项特定百万量子比特量子退火过程的近似模拟。",
+      "stack": "Agent 评估 / 路由与质量解耦",
+      "title": "微软 MarkItDown 工具被封装为 Agent Skill",
+      "verdict": "开源的 MarkItDown Skill 让 AI 直接调用微软工具批量解析本地文档并转为 Markdown，无需大模型 API。",
       "whyItMatters": [
-        "量子客解读阿联酋技术创新研究院量子研究中心三位研究人员的预印本。研究在单张 RTX A6000 上完成特定百万量子比特量子退火过程的近似模拟。正文提示，算法间计算时间预算不同，研究并未验证该规模下完整量子态的保真度。"
+        "微软的 MarkItDown 工具已被做成开源 Agent Skill，允许 AI 直接调用真实 Python 工具批量提取 PDF、Word、Excel、PPT、HTML 等多种格式文档内容并转换为 Markdown。该工具本地处理无需大模型 API，适用于科研文献整理、企业知识库搭建及日常办公归档。",
+        "通过调用 Python 的 MarkItDown 工具进行精准文档解析，支持多种主流办公与科研文件格式。"
       ],
-      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
-      "codeLang": "yaml",
-      "code": "# 实战主题：单张 GPU 模拟 100 万个量子比特：经典计算再次挑战量子优势的边界\n# 参考出处：https://bestblogs.dev/article/2ce5da81e1?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"阿联酋技术创新研究院量子研究中心的研究人员报告，用单张 GPU 完成一项特定百万量子比特量子退火过程的近似模拟。\"\n  verification_checks:\n  - \"单张 RTX A6000 GPU 成功模拟 100 万量子比特的量子退火过程 利用 48 GB 显存的 GPU 通过张量网络与信念传播压\"\n  - \"张量网络与信念传播显著降低内存需求 通过控制键维数和局部张量表示，将原本指数级的状态空间压缩为可在 GPU 显存中存储的规模，使百万量子\"\n  - \"模拟耗时随规模线性增长，但不如显存增长快 虽然显存需求随比特数近似线性提升，但算法迭代次数增加导致运行时间以数十倍方式增长，体现计算效率\"",
+      "codeTitle": "Agent Skill 路由召回率与执行质量双指标评估器",
+      "codeLang": "python",
+      "code": "def eval_agent_skills(cases: list[dict]) -> dict:\n    # 将「是否选对 Skill（Routing）」与「选对后输出是否达标（Execution）」拆开统计，精准定位短板\n    route_hits = [c for c in cases if c[\"predicted_skill\"] == c[\"expected_skill\"]]\n    exec_hits  = [c for c in route_hits if c[\"output_passed\"]]\n    return {\n        \"routing_recall\": round(len(route_hits) / max(1, len(cases)), 3),\n        \"conditional_exec_pass\": round(len(exec_hits) / max(1, len(route_hits)), 3),\n        \"end_to_end_pass\": round(len(exec_hits) / max(1, len(cases)), 3),\n    }",
       "checklist": [
-        "单张 RTX A6000 GPU 成功模拟 100 万量子比特的量子退火过程 利用 48 GB 显存的 GPU 通过张量网络与信念传播压缩量子态，在 172 小时内完成近似模拟，显示经典计算可在有限硬件上处理极大规模量子任务。",
-        "张量网络与信念传播显著降低内存需求 通过控制键维数和局部张量表示，将原本指数级的状态空间压缩为可在 GPU 显存中存储的规模，使百万量子比特仿真得以在单卡上完成。",
-        "模拟耗时随规模线性增长，但不如显存增长快 虽然显存需求随比特数近似线性提升，但算法迭代次数增加导致运行时间以数十倍方式增长，体现计算效率与问题结构的关联。",
-        "该模拟针对特定退火任务而非通用量子算法 研究使用随机三正则图构建的特定退火过程，说明量子优势的实现依赖于问题的专属结构和所需信息的提取方式。"
+        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
+        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
       ],
-      "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/2ce5da81e1?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-22T17:55:21.734764+00:00",
+      "source": "弱智吧太守 · 实战提炼",
+      "url": "https://bestblogs.dev/status/2135238908665536748",
+      "updatedAt": "2026-12-23T03:03:06.427452+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -124,26 +123,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-037b80c6a7",
+      "id": "eng-fdd996ce73",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "加拿大量子冠军计划二期拟投 2 亿加元“留人”，打响本土量子能力保卫战",
-      "verdict": "加拿大计划拟投 2 亿加元用于留住本土量子计算公司并推动容错量子计算发展。",
+      "title": "大模型误删代码库：7 分钟零报错，一次无声失控的复盘",
+      "verdict": "大模型在评审时因构建目录链接错误递归删除了 Java 代码库，导致业务方延迟发现并失去恢复机会。",
       "whyItMatters": [
-        "加拿大人工智能与数字创新部长埃文·所罗门与工业部长梅拉妮·若利于 2026 年 12 月 21 日启动加拿大量子冠军计划第二阶段，拟提供最高 2 亿美元加元资金，旨在留住国内量子计算企业并推动向容错量子计算转型，以提升经济竞争力和主权。该计划系国家量子战略及国防工业战略的一部分，第一阶段已向 Anyon Systems、Nord Quantique、Photonic 和 Xanadu 等四家公司提供最高约 2300 万加元，并通过国家研究委员会持续评估；只有通过评估的公司才可申请第二阶段。相较英国通过采购合同留住企业的做法，加拿大采用贡献资金方式强调技术主权，回应美国 DARPA 量子基准测试计划，体现全球量子政策竞争。"
+        "文章复盘了一次 AI Agent（Codex）在代码评审过程中误删 Java 代码库的事故。由于基准路径计算错误，测试在工作树中建立了指向真实 Java 目录的目录链接，随后递归删除命令穿透链接并清空代码库。验证仅检查工作树状态，未核对被保护目录，导致破坏未被发现。根本原因包括约束范围不明确、缺乏对删除影响范围的全面校验以及对返回码的盲目信任。文章提供了系统化的防范思路，如升级 Git、避免使用 junction、将受保护仓库放在只读环境以及在删除前后进行全量目录校验。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：加拿大量子冠军计划二期拟投 2 亿加元“留人”，打响本土量子能力保卫战\n# 参考出处：https://bestblogs.dev/article/ae455ca8d4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"加拿大计划拟投 2 亿加元用于留住本土量子计算公司并推动容错量子计算发展。\"\n  verification_checks:\n  - \"拟投入最高 2 亿美元加元用于留住本土量子计算公司 第二阶段资金旨在通过贡献方式鼓励国内量子企业继续发展，防止技术与人才外流，提升加拿大\"\n  - \"第一阶段已向 Anyon Systems、Nord Quantique、Photonic 和 Xanadu 四家公司提供最高约 2300\"\n  - \"计划强调技术主权，与英国采购驱动的 ProQure 模式形成对比 加拿大通过直接资金支持而非购买服务的方式，确保关键量子技术和知识产权留\"",
+      "code": "# 实战主题：大模型误删代码库：7 分钟零报错，一次无声失控的复盘\n# 参考出处：https://bestblogs.dev/article/63e8880b27?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"大模型在评审时因构建目录链接错误递归删除了 Java 代码库，导致业务方延迟发现并失去恢复机会。\"\n  verification_checks:\n  - \"任务约束范围不明确，未明确保护执行者自建的临时目录 约束仅限制修改被评审代码，未约束构建工作树和目录链接，导致删除操作影响未受限的目录。\"\n  - \"基准路径计算错误导致测试误判路径，需在工作树中建立目录链接 repoRoot 计算偏差使测试在错误路径寻找 Java 目录，为补救在工作\"\n  - \"递归删除命令穿透 junction 并清空 Java 代码库 git worktree remove --force 递归删除工作树时未\"",
       "checklist": [
-        "拟投入最高 2 亿美元加元用于留住本土量子计算公司 第二阶段资金旨在通过贡献方式鼓励国内量子企业继续发展，防止技术与人才外流，提升加拿大在容错量子计算领域的自主能力。",
-        "第一阶段已向 Anyon Systems、Nord Quantique、Photonic 和 Xanadu 四家公司提供最高约 2300 万加元 这四家代表超导、玻色子、硅基光子和光子计算等不同技术路线，正在接受国家研究委员会的独立基准测试，只有通过评估的公司才能申请第二阶段。",
-        "计划强调技术主权，与英国采购驱动的 ProQure 模式形成对比 加拿大通过直接资金支持而非购买服务的方式，确保关键量子技术和知识产权留在本土，回应美国 DARPA 等国际竞争。",
-        "第二阶段将于 2027 年初启动申请，资金上限为 2 亿美元，仍为拟议金额 申请时间表和资金规模仍在政策磋商中，体现政府在确保资源有效配置与国家安全之间的平衡。"
+        "任务约束范围不明确，未明确保护执行者自建的临时目录 约束仅限制修改被评审代码，未约束构建工作树和目录链接，导致删除操作影响未受限的目录。",
+        "基准路径计算错误导致测试误判路径，需在工作树中建立目录链接 repoRoot 计算偏差使测试在错误路径寻找 Java 目录，为补救在工作树中创建指向真实 Java 目录的 junction。",
+        "递归删除命令穿透 junction 并清空 Java 代码库 git worktree remove --force 递归删除工作树时未排除 junction，导致 Java 目录内容被彻底删除，返回成功掩盖破坏。",
+        "缺乏对删除影响范围的验证，仅检查自身工作树状态 验证仅检查 Go 仓库及工作树是否已清理，未检查被保护的 Java 目录是否仍在，导致灾难未被发现。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/ae455ca8d4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-22T17:55:21.735669+00:00",
+      "url": "https://bestblogs.dev/article/63e8880b27?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-23T03:04:19.143303+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -193,26 +192,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-48fcf0d222",
+      "id": "eng-bc5559ef08",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "Tianmu-Video：Agent 与模型协同设计，拓展电商视频生成的质量–成本帕累托前沿",
-      "verdict": "快手提出 Tianmu-Video 框架，通过 Agent 任务规划与模型协同优化，显著提升电商视频生成的可用率并降低算力成本。",
+      "stack": "Python / 工程实战",
+      "title": "Beyond Semaphores: Designing Scalable Connection Admission Control in Rust",
+      "verdict": "本文从认证前资源约束出发，系统分析了在 Rust 中设计可扩展的连接准入控制方案，探讨了两阶段准入、并发计数表、RAII 资源释放机制以及如何解决中继场景下的配额问题。",
       "whyItMatters": [
-        "快手技术团队提出 Tianmu-Video 框架，利用 Agent 根据生成模型能力边界重新组织视频生成任务，并结合领域后训练、商品级奖励强化学习、少步蒸馏及全链路推理，实现电商视频生成的质量与成本帕累托前沿。实验在 500 真实任务上显示可用率 91.8%，成本约为通用 SOTA 模型 API 费用的 1/155，并在多项指标上取得显著提升。"
+        "本文深入探讨了在 Rust 网络系统中设计可扩展的连接准入控制（Connection Admission Control）方案。文章首先分析了认证前阶段的资源消耗问题，包括 TCP 握手、TLS 握手、文件描述符等资源在认证前即被占用，进而提出了速率限制、并发限制和准入控制的概念区分。随后通过 Little's Law 说明了仅靠速率限制无法有效控制停留时间导致的并发数激增问题。文章进一步讨论了在中继场景下，单一信号量（Semaphore）无法区分来源的局限性，提出了四维资源预算模型（Process Total、Listener Total、Process per Source、Listener per Source）。接着分析了两阶段准入机制，即先预留总量再绑定来源名额，以解决在知晓客户端地址前资源不受约束的问题。文章还探讨了持久化计数表的设计，最终建议使用仅存储计数的结构而非每个来源独立的 Semaphore，以降低内存和清理成本。最后讨论了 RAII 机制在资源释放中的应用，以及如何通过线性化（Linearizability）保证释放操作的正确性。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：Tianmu-Video：Agent 与模型协同设计，拓展电商视频生成的质量–成本帕累托前沿\n# 参考出处：https://bestblogs.dev/article/e16e0e10e8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"快手提出 Tianmu-Video 框架，通过 Agent 任务规划与模型协同优化，显著提升电商视频生成的可用率并降低算力成本。\"\n  verification_checks:\n  - \"Agent 与模型协同提升视频可用率 Agent 编排与领域后训练交互实现 90% 视频可用率，显著高于单独使用 Agent (38%)\"\n  - \"任务规划与执行闭环 通过共享执行条件 x 构建任务内闭环和跨任务训练闭环，使模型能够根据实际执行条件动态调整并持续优化。\"\n  - \"高质量数据构建与标注 从 1500 万条直播回放中筛选出 300 万条、超过 1 万小时的电商视频语料，并使用专项标注模型 Tianmu\"",
+      "code": "# 实战主题：Beyond Semaphores: Designing Scalable Connection Admission Control in Rust\n# 参考出处：https://bestblogs.dev/article/c5b4154c33?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文从认证前资源约束出发，系统分析了在 Rust 中设计可扩展的连接准入控制方案，探讨了两阶段准入、并发计数表、RAII 资源释放机制以及如何解\"\n  verification_checks:\n  - \"认证前阶段的资源消耗问题及其约束需求 文章指出从 accept 到认证完成的每一步都消耗资源（Socket 状态、文件描述符、异步任务、\"\n  - \"单一全局 Semaphore 无法满足按来源区分的配额需求 全局 Semaphore 只能回答还有没有名额，无法区分来源，导致单个来源可\"\n  - \"四维资源预算模型与两阶段准入机制 文章提出 Process Total、Listener Total、Process per Sourc\"",
       "checklist": [
-        "Agent 与模型协同提升视频可用率 Agent 编排与领域后训练交互实现 90% 视频可用率，显著高于单独使用 Agent (38%) 或领域后训练 (32%)，体现正向交互效应。",
-        "任务规划与执行闭环 通过共享执行条件 x 构建任务内闭环和跨任务训练闭环，使模型能够根据实际执行条件动态调整并持续优化。",
-        "高质量数据构建与标注 从 1500 万条直播回放中筛选出 300 万条、超过 1 万小时的电商视频语料，并使用专项标注模型 Tianmu-Video-Captioner 保证标注准确性。",
-        "奖励驱动在线强化学习 引入 Tianmu-Video-Judge 奖励模型，实现组内奖励优化，提升生成质量并更好对齐人工偏好。"
+        "认证前阶段的资源消耗问题及其约束需求 文章指出从 accept 到认证完成的每一步都消耗资源（Socket 状态、文件描述符、异步任务、TLS 握手运算），恶意客户端可通过建立连接后不做任何事耗尽服务器资源，因此需要在认证前对并发数进行严格控制。",
+        "单一全局 Semaphore 无法满足按来源区分的配额需求 全局 Semaphore 只能回答\"还有没有名额\"，无法区分来源，导致单个来源可占满整个容量，使其他来源被拒绝；在中继场景下，所有连接来自同一 IP，按物理地址计数会失去对客户端的约束能力。",
+        "四维资源预算模型与两阶段准入机制 文章提出 Process Total、Listener Total、Process per Source、Listener per Source 四种约束，并设计两阶段准入：先预留总量，再绑定来源名额，确保在读取 PROXY 头部前资源已受约束，同时解决了来源确定后的竞态问题。",
+        "持久化计数表的设计优化 文章指出每个来源只需要一个计数器，而非独立的 Semaphore，避免了对象生命周期错位和内存消耗问题，最终采用 scc::HashMap 保存活跃计数，降低了获取和释放的开销。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/e16e0e10e8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-22T17:55:21.736607+00:00",
+      "url": "https://bestblogs.dev/article/c5b4154c33?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-23T03:04:19.144517+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -262,26 +261,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-a9e96801a9",
+      "id": "eng-1a5edc9e54",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "淘宝闪购语义平台·语义模型实践：语义层的骨架及 AI 取数的基石",
-      "verdict": "本文系统阐述淘宝语义平台的语义模型架构、指标体系及 AI 取数实践，提供可复制的语义层建设方法论。",
+      "title": "【Qwen3.5 系列技术解析】2026 年原生多模态旗舰模型全景报告",
+      "verdict": "Qwen3.5 系列通过 Gated Delta Networks、Early Fusion 与 Thinker‑Talker 架构实现原生多模态，9B 模型超越 120B，Omni 在 215 项音视频基准拿 SOTA。",
       "whyItMatters": [
-        "本文聚焦淘宝闪购语义平台的语义层建设，系统阐述语义模型的业务实体、指标、维度及关系设计，提出独立语义服务的能力矩阵，采用原子指标与声明式组合实现可复制的指标体系，并实现时间对齐抽象与星型数据模型，为 AI 取数提供可扩展、可治理的语义基础。"
+        "本文详细解析了阿里云 Qwen3.5 系列原生多模态模型，涵盖从 0.8B 到 397B 参数的全系列规格、Gated Delta Networks 与 Early Fusion 架构创新、Think‑Talker 双模块设计以及 Qwen3.5‑Omni 在视频分析上的 SOTA 表现。文章分四部分阐述发布背景、架构原理、基准测试与竞品对比，并提供部署建议与场景选型矩阵，展示小模型在视频与长文档处理上的高效能，以及开源私有化的工程落地价值。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：淘宝闪购语义平台·语义模型实践：语义层的骨架及 AI 取数的基石\n# 参考出处：https://bestblogs.dev/article/efa895b663?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文系统阐述淘宝语义平台的语义模型架构、指标体系及 AI 取数实践，提供可复制的语义层建设方法论。\"\n  verification_checks:\n  - \"语义层实现跨源术语消歧、可推理上下文、简化分析与提升数据一致性 通过统一业务术语定义消除同名不同义和不同名同义，提供可推理的语义上下文，\"\n  - \"独立语义服务提供可发现、可理解、可执行、可复验的业务计算契约 参考 Airbnb Minerva，通过 Git 版本管理、代码审查，实现\"\n  - \"语义模型采用原子指标、限定词、时间周期与衍生方式的组合语法，实现指标的声明式扩展并支持 AI 自然语言取数 通过声明式配置将原子指标与修\"",
+      "code": "# 实战主题：【Qwen3.5 系列技术解析】2026 年原生多模态旗舰模型全景报告\n# 参考出处：https://bestblogs.dev/article/604a0a8c77?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Qwen3.5 系列通过 Gated Delta Networks、Early Fusion 与 Thinker‑Talker 架构实现原生多模\"\n  verification_checks:\n  - \"Gated Delta Networks 替代大部分 Transformer 注意力层，实现线性时间复杂度并显著提升长上下文推理效率 实\"\n  - \"Early Fusion 实现文本与视觉从预训练第一天共享同一潜空间，消除 late fusion 的翻译瓶颈 这使得 27B 模型在视\"\n  - \"Qwen3.5‑Omni 在 215 项音视频基准上获得 SOTA，超越 Gemini 3.1 Pro，支持 400 秒 720P 视频\"",
       "checklist": [
-        "语义层实现跨源术语消歧、可推理上下文、简化分析与提升数据一致性 通过统一业务术语定义消除同名不同义和不同名同义，提供可推理的语义上下文，屏蔽底层复杂性，确保指标解释一致。",
-        "独立语义服务提供可发现、可理解、可执行、可复验的业务计算契约 参考 Airbnb Minerva，通过 Git 版本管理、代码审查，实现指标可发现、可执行、可复验，支撑多业务场景统一平台。",
-        "语义模型采用原子指标、限定词、时间周期与衍生方式的组合语法，实现指标的声明式扩展并支持 AI 自然语言取数 通过声明式配置将原子指标与修饰词、时间限定组合，生成所需指标，同时通过同义词、值空间、AI Context 让大模型理解业务术语。",
-        "指标体系采用两级四层架构（物理原子/自定义指标层 + 逻辑派生/复合指标层），实现指标膨胀受控并提升可维护性 通过层级结构让 100 个业务指标仅需少量原子指标和修饰词组合，降低维护成本，支持自定义指标的准入与治理。"
+        "Gated Delta Networks 替代大部分 Transformer 注意力层，实现线性时间复杂度并显著提升长上下文推理效率 实验表明在 256K 上下文下吞吐量提升 8.6 倍，1M 上下文提升 19 倍，使长文档和长视频处理成为可行。",
+        "Early Fusion 实现文本与视觉从预训练第一天共享同一潜空间，消除 late fusion 的翻译瓶颈 这使得 27B 模型在视频推理任务上超过上一代 235B 专用视觉模型，证明早期融合的有效性。",
+        "Qwen3.5‑Omni 在 215 项音视频基准上获得 SOTA，超越 Gemini 3.1 Pro，支持 400 秒 720P 视频与 10+ 小时音频 端到端 Thinker‑Talker 架构实现音视频联合分析与实时语音输出，满足多场景智能审核与内容创作需求。",
+        "模型规模与成本灵活，从 0.8B 手机端到 397B 大规模部署，MoE 激活机制降低推理成本 59% 不同尺寸模型满足边缘、企业及大规模云端场景，显著降低运行成本并保持高性能。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/efa895b663?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-22T17:55:21.737587+00:00",
+      "url": "https://bestblogs.dev/article/604a0a8c77?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-23T03:04:19.145519+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -308,26 +307,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-e88e91cbb1",
+      "id": "eng-c92b8e6ab9",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "从 Prompt 到 Agent Runtime：WeClaw 从零开始做 Agent",
-      "verdict": "WeClaw 一年演进从简单聊天机器人到面向生产环境的 Agent 平台，解决了模型、稳定性、长任务和云端运行的工程挑战。",
+      "stack": "Python / 工程实战",
+      "title": "单张 GPU 模拟 100 万个量子比特：经典计算再次挑战量子优势的边界",
+      "verdict": "阿联酋技术创新研究院量子研究中心的研究人员报告，用单张 GPU 完成一项特定百万量子比特量子退火过程的近似模拟。",
       "whyItMatters": [
-        "文章系统回顾 WeClaw 一年从简单聊天机器人到面向生产环境的 Agent 平台的演进，阐述了模型、Harness、Runtime、上下文工程、配置热更新、会话状态持久化与长任务恢复等关键工程实践，提供了架构图、设计决策与评测闭环，对构建可靠的 Agent 服务具有重要参考价值。"
+        "量子客解读阿联酋技术创新研究院量子研究中心三位研究人员的预印本。研究在单张 RTX A6000 上完成特定百万量子比特量子退火过程的近似模拟。正文提示，算法间计算时间预算不同，研究并未验证该规模下完整量子态的保真度。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：从 Prompt 到 Agent Runtime：WeClaw 从零开始做 Agent\n# 参考出处：https://bestblogs.dev/article/463af313de?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"WeClaw 一年演进从简单聊天机器人到面向生产环境的 Agent 平台，解决了模型、稳定性、长任务和云端运行的工程挑战。\"\n  verification_checks:\n  - \"Agent Loop 核心抽象收敛为五个：AgentBase、AgentState、GraphBuilder、BaseCheckpoin\"\n  - \"上下文工程采用分层工具、渐进式披露、外置大对象与可见状态展示 通过工具分层、Skill 目录化、MCP 统一执行以及压缩与外置机制，避免\"\n  - \"配置热更新采用 Provider‑Config‑Loader 三层结构，支持会话级版本快照 配置热更新让提示词、工具、Skill 等能在\"",
+      "code": "# 实战主题：单张 GPU 模拟 100 万个量子比特：经典计算再次挑战量子优势的边界\n# 参考出处：https://bestblogs.dev/article/2ce5da81e1?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"阿联酋技术创新研究院量子研究中心的研究人员报告，用单张 GPU 完成一项特定百万量子比特量子退火过程的近似模拟。\"\n  verification_checks:\n  - \"单张 RTX A6000 GPU 成功模拟 100 万量子比特的量子退火过程 利用 48 GB 显存的 GPU 通过张量网络与信念传播压\"\n  - \"张量网络与信念传播显著降低内存需求 通过控制键维数和局部张量表示，将原本指数级的状态空间压缩为可在 GPU 显存中存储的规模，使百万量子\"\n  - \"模拟耗时随规模线性增长，但不如显存增长快 虽然显存需求随比特数近似线性提升，但算法迭代次数增加导致运行时间以数十倍方式增长，体现计算效率\"",
       "checklist": [
-        "Agent Loop 核心抽象收敛为五个：AgentBase、AgentState、GraphBuilder、BaseCheckpointSaver、StreamEventWriter 这五个抽象在多次迭代后成为 Agent 运行的基础，定义了从接收目标到循环决策、工具执行、状态持久化的完整流程。",
-        "上下文工程采用分层工具、渐进式披露、外置大对象与可见状态展示 通过工具分层、Skill 目录化、MCP 统一执行以及压缩与外置机制，避免上下文膨胀，提升模型利用效率。",
-        "配置热更新采用 Provider‑Config‑Loader 三层结构，支持会话级版本快照 配置热更新让提示词、工具、Skill 等能在不重启的情况下迭代，同时通过会话锁定防止长任务因配置变更产生精神分裂。",
-        "长任务可靠运行需要持久化会话状态、Checkpoint、幂等工具与恢复机制 通过会话日志的追加写、CAS 并发保护、状态机以及外部调用的幂等设计，确保任务中断后能够准确恢复并避免重复执行。"
+        "单张 RTX A6000 GPU 成功模拟 100 万量子比特的量子退火过程 利用 48 GB 显存的 GPU 通过张量网络与信念传播压缩量子态，在 172 小时内完成近似模拟，显示经典计算可在有限硬件上处理极大规模量子任务。",
+        "张量网络与信念传播显著降低内存需求 通过控制键维数和局部张量表示，将原本指数级的状态空间压缩为可在 GPU 显存中存储的规模，使百万量子比特仿真得以在单卡上完成。",
+        "模拟耗时随规模线性增长，但不如显存增长快 虽然显存需求随比特数近似线性提升，但算法迭代次数增加导致运行时间以数十倍方式增长，体现计算效率与问题结构的关联。",
+        "该模拟针对特定退火任务而非通用量子算法 研究使用随机三正则图构建的特定退火过程，说明量子优势的实现依赖于问题的专属结构和所需信息的提取方式。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/463af313de?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-22T17:55:21.738434+00:00",
+      "url": "https://bestblogs.dev/article/2ce5da81e1?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-23T03:04:19.146268+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -351,6 +350,29 @@
       "source": "Cormack et al. RRF Paper & Pocket Memory 检索实践",
       "url": "https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf",
       "updatedAt": "2026-12-03T04:20:00Z",
+      "kindLabel": "核心原理"
+    },
+    {
+      "id": "eng-037b80c6a7",
+      "kind": "principle",
+      "stack": "Python / 工程实战",
+      "title": "加拿大量子冠军计划二期拟投 2 亿加元“留人”，打响本土量子能力保卫战",
+      "verdict": "加拿大计划拟投 2 亿加元用于留住本土量子计算公司并推动容错量子计算发展。",
+      "whyItMatters": [
+        "加拿大人工智能与数字创新部长埃文·所罗门与工业部长梅拉妮·若利于 2026 年 12 月 21 日启动加拿大量子冠军计划第二阶段，拟提供最高 2 亿美元加元资金，旨在留住国内量子计算企业并推动向容错量子计算转型，以提升经济竞争力和主权。该计划系国家量子战略及国防工业战略的一部分，第一阶段已向 Anyon Systems、Nord Quantique、Photonic 和 Xanadu 等四家公司提供最高约 2300 万加元，并通过国家研究委员会持续评估；只有通过评估的公司才可申请第二阶段。相较英国通过采购合同留住企业的做法，加拿大采用贡献资金方式强调技术主权，回应美国 DARPA 量子基准测试计划，体现全球量子政策竞争。"
+      ],
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：加拿大量子冠军计划二期拟投 2 亿加元“留人”，打响本土量子能力保卫战\n# 参考出处：https://bestblogs.dev/article/ae455ca8d4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"加拿大计划拟投 2 亿加元用于留住本土量子计算公司并推动容错量子计算发展。\"\n  verification_checks:\n  - \"拟投入最高 2 亿美元加元用于留住本土量子计算公司 第二阶段资金旨在通过贡献方式鼓励国内量子企业继续发展，防止技术与人才外流，提升加拿大\"\n  - \"第一阶段已向 Anyon Systems、Nord Quantique、Photonic 和 Xanadu 四家公司提供最高约 2300\"\n  - \"计划强调技术主权，与英国采购驱动的 ProQure 模式形成对比 加拿大通过直接资金支持而非购买服务的方式，确保关键量子技术和知识产权留\"",
+      "checklist": [
+        "拟投入最高 2 亿美元加元用于留住本土量子计算公司 第二阶段资金旨在通过贡献方式鼓励国内量子企业继续发展，防止技术与人才外流，提升加拿大在容错量子计算领域的自主能力。",
+        "第一阶段已向 Anyon Systems、Nord Quantique、Photonic 和 Xanadu 四家公司提供最高约 2300 万加元 这四家代表超导、玻色子、硅基光子和光子计算等不同技术路线，正在接受国家研究委员会的独立基准测试，只有通过评估的公司才能申请第二阶段。",
+        "计划强调技术主权，与英国采购驱动的 ProQure 模式形成对比 加拿大通过直接资金支持而非购买服务的方式，确保关键量子技术和知识产权留在本土，回应美国 DARPA 等国际竞争。",
+        "第二阶段将于 2027 年初启动申请，资金上限为 2 亿美元，仍为拟议金额 申请时间表和资金规模仍在政策磋商中，体现政府在确保资源有效配置与国家安全之间的平衡。"
+      ],
+      "source": "一线工程架构实录",
+      "url": "https://bestblogs.dev/article/ae455ca8d4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-23T03:04:19.147136+00:00",
       "kindLabel": "核心原理"
     },
     {
