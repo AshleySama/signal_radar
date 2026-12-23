@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T14:42:31.026505+00:00",
+  "generatedAt": "2026-12-23T17:49:15.457264+00:00",
   "totalCount": 23,
   "kindCounts": {
     "pitfall": 3,
@@ -73,7 +73,7 @@
       ],
       "source": "弱智吧太守 · 实战提炼",
       "url": "https://bestblogs.dev/status/2135238908665536748",
-      "updatedAt": "2026-12-23T14:41:25.069112+00:00",
+      "updatedAt": "2026-12-23T17:48:07.943011+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -142,7 +142,7 @@
       ],
       "source": "一线工程架构实录",
       "url": "https://bestblogs.dev/article/9f9f700f62?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-23T14:42:32.716870+00:00",
+      "updatedAt": "2026-12-23T17:49:16.348668+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -192,26 +192,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-bd275acd2a",
+      "id": "eng-6cd5400ac0",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "35 岁还在干项目经理，很丢人吗？",
-      "verdict": "35 岁 后 不 必 焦 虑 ， 项目 经 理 仍 有 三 条 成 长 路 径 可 选 ， 关 键 是 继 续 成 长 而 非 停 滞 。",
+      "title": "AI + Rime 输入法写了 34.4 万字，发布 macOS / Windows / Android 三端正式版",
+      "verdict": "作者使用自研 AI+Rime 输入法写了 34.4 万字，并发布 macOS、Windows、Android 三端正式版。",
       "whyItMatters": [
-        "文章指出 35 岁并非必须转岗或焦虑，项目经理仍有三条成长路径：深耕专业成为不可替代的专家、稳健晋升至总监但不强迫、或跨界利用已有能力转向产品、运营等新领域。文中强调保持学习态度，避免停滞，才是真正的成长。"
+        "灵言 TypeFree v4.1.0 发布 macOS、Windows 和 Android 版。作者称一个多月把它作为主力输入法，累计输入 34.4 万字。帖子展示语音改口后整理文本、原生 Rime 和快捷模板，以及手机和电脑的局域网联动。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：35 岁还在干项目经理，很丢人吗？\n# 参考出处：https://bestblogs.dev/article/d245e7f67b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"35 岁 后 不 必 焦 虑 ， 项目 经 理 仍 有 三 条 成 长 路 径 可 选 ， 关 键 是 继 续 成 长 而 非 停 滞 。\"\n  verification_checks:\n  - \"死磕专业，成为不可替代的项目管理专家 在细分领域（如金融、AI、大数据）深度积累，能够独立解决复杂问题，市场需求高，替代性低，比普通总监\"\n  - \"稳健晋升至总监，但不强迫自己 若愿意管理人、争取资源、承担业绩，可走管理路线；但不必硬上，避免过度疲劳和政治斗争。\"\n  - \"跨界发展，将项目管理能力转化为产品、运营、咨询等角色 目标感、协调能力、抗压能力等可迁移，只需补足相应领域知识，可实现更广阔职业空间。\"",
+      "code": "# 实战主题：AI + Rime 输入法写了 34.4 万字，发布 macOS / Windows / Android 三端正式版\n# 参考出处：https://bestblogs.dev/article/601db4b3e4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者使用自研 AI+Rime 输入法写了 34.4 万字，并发布 macOS、Windows、Android 三端正式版。\"\n  verification_checks:\n  - \"使用自研 AI+Rime 输入法高效写作 作者在一个月内使用该输入法敲了 34.4 万字，证明其提升了写作效率和工作流畅度。\"\n  - \"输入法具备低延迟原生 Rime 与斜杠快捷指令 基于原生 Rime 实现 15ms 失败打开，支持通过斜杠快速调用模板、GitHub 搜\"\n  - \"三端正式版开放源码并提供社区反馈渠道 项目已发布 macOS、Windows、Android 三端正式版，官网与 GitHub 页面提供\"",
       "checklist": [
-        "死磕专业，成为不可替代的项目管理专家 在细分领域（如金融、AI、大数据）深度积累，能够独立解决复杂问题，市场需求高，替代性低，比普通总监更稀缺。",
-        "稳健晋升至总监，但不强迫自己 若愿意管理人、争取资源、承担业绩，可走管理路线；但不必硬上，避免过度疲劳和政治斗争。",
-        "跨界发展，将项目管理能力转化为产品、运营、咨询等角色 目标感、协调能力、抗压能力等可迁移，只需补足相应领域知识，可实现更广阔职业空间。",
-        "保持持续学习，防止成长停滞 35 岁后最危险的是固守旧经验，主动学习新工具、新方法，方能在竞争激烈的职场中保持竞争力。"
+        "使用自研 AI+Rime 输入法高效写作 作者在一个月内使用该输入法敲了 34.4 万字，证明其提升了写作效率和工作流畅度。",
+        "输入法具备低延迟原生 Rime 与斜杠快捷指令 基于原生 Rime 实现 15ms 失败打开，支持通过斜杠快速调用模板、GitHub 搜索及自定义宏，提高操作速度。",
+        "三端正式版开放源码并提供社区反馈渠道 项目已发布 macOS、Windows、Android 三端正式版，官网与 GitHub 页面提供实录和 bug 修复机制，便于社区共建。",
+        "灵言 TypeFree v4.1.0（macOS / Windows / Android 三端正式版）"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/d245e7f67b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-23T14:42:32.717833+00:00",
+      "url": "https://bestblogs.dev/article/601db4b3e4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-23T17:49:16.349760+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -261,26 +261,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-6cd5400ac0",
+      "id": "eng-b936c77f6e",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "AI + Rime 输入法写了 34.4 万字，发布 macOS / Windows / Android 三端正式版",
-      "verdict": "作者使用自研 AI+Rime 输入法写了 34.4 万字，并发布 macOS、Windows、Android 三端正式版。",
+      "title": "Iris 更优的网络同步解决方案｜Unreal Fest Shanghai 2026",
+      "verdict": "Epic 中国的李洁从 Fortnite 乐高模式的连接压力讲起，解释 Unreal Engine 的 Iris 如何只比较一次状态变化，再按连接筛选、排序并发送。",
       "whyItMatters": [
-        "灵言 TypeFree v4.1.0 发布 macOS、Windows 和 Android 版。作者称一个多月把它作为主力输入法，累计输入 34.4 万字。帖子展示语音改口后整理文本、原生 Rime 和快捷模板，以及手机和电脑的局域网联动。"
+        "Epic 中国技术客户经理李洁以 Fortnite 乐高模式为例，说明连接数上升一个数量级后，原有 Replication Graph 在高并发下的处理压力。Iris 将游戏层和网络层分开，Replication Bridge 为 UObject 建起句柄映射，并为复制准备连续的内存。属性被写入后先做脏标记，Replication System 再判断值是否真变，将变化量化、筛选到需要接收的连接，并按优先级和带宽预算发出。团队以位图比较状态，可把序列化工作并行分摊；遇到丢包时，对照已确认的基线和最新状态补发。讲者还给出启用 Iris 及声明复制属性的入口。约一倍性能提升来自团队内部测试，未提供测试条件。用代理连接多个专用服务器支撑同一世界仍是规划。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：AI + Rime 输入法写了 34.4 万字，发布 macOS / Windows / Android 三端正式版\n# 参考出处：https://bestblogs.dev/article/601db4b3e4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者使用自研 AI+Rime 输入法写了 34.4 万字，并发布 macOS、Windows、Android 三端正式版。\"\n  verification_checks:\n  - \"使用自研 AI+Rime 输入法高效写作 作者在一个月内使用该输入法敲了 34.4 万字，证明其提升了写作效率和工作流畅度。\"\n  - \"输入法具备低延迟原生 Rime 与斜杠快捷指令 基于原生 Rime 实现 15ms 失败打开，支持通过斜杠快速调用模板、GitHub 搜\"\n  - \"三端正式版开放源码并提供社区反馈渠道 项目已发布 macOS、Windows、Android 三端正式版，官网与 GitHub 页面提供\"",
+      "code": "# 实战主题：Iris 更优的网络同步解决方案｜Unreal Fest Shanghai 2026\n# 参考出处：https://bestblogs.dev/video/fd71b6af4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Epic 中国的李洁从 Fortnite 乐高模式的连接压力讲起，解释 Unreal Engine 的 Iris 如何只比较一次状态变化，再按连\"\n  verification_checks:\n  - \"游戏对象和复制数据分层 Replication Bridge 通过句柄映射关联 UObject 和网络侧数据，为待复制属性准备连续的内存\"\n  - \"置脏只表示发生过写入 Replicated 属性被写入后先置脏，Replication System 再比较值。人物位置每帧被重写却没有\"\n  - \"状态比较集中完成，发送按连接筛选 系统一次性比较并缓存变化，用空间位置、组或动态逻辑缩小发送对象，再按优先级和带宽安排发送。讲者也用多连\"",
       "checklist": [
-        "使用自研 AI+Rime 输入法高效写作 作者在一个月内使用该输入法敲了 34.4 万字，证明其提升了写作效率和工作流畅度。",
-        "输入法具备低延迟原生 Rime 与斜杠快捷指令 基于原生 Rime 实现 15ms 失败打开，支持通过斜杠快速调用模板、GitHub 搜索及自定义宏，提高操作速度。",
-        "三端正式版开放源码并提供社区反馈渠道 项目已发布 macOS、Windows、Android 三端正式版，官网与 GitHub 页面提供实录和 bug 修复机制，便于社区共建。",
-        "灵言 TypeFree v4.1.0（macOS / Windows / Android 三端正式版）"
+        "游戏对象和复制数据分层 Replication Bridge 通过句柄映射关联 UObject 和网络侧数据，为待复制属性准备连续的内存。讲者用 CPU 缓存命中解释内存布局的收益。",
+        "置脏只表示发生过写入 Replicated 属性被写入后先置脏，Replication System 再比较值。人物位置每帧被重写却没有移动的例子，说明为什么可以跳过部分已置脏数据。",
+        "状态比较集中完成，发送按连接筛选 系统一次性比较并缓存变化，用空间位置、组或动态逻辑缩小发送对象，再按优先级和带宽安排发送。讲者也用多连接并行填充举例说明序列化的优化。",
+        "补发基于已确认的状态 丢包后，Iris 用上一份确认的基线和当前数据重新比较。即使原包发出后状态继续变化，补发时也能发送当时的更新数据。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/601db4b3e4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-23T14:42:32.719130+00:00",
+      "url": "https://bestblogs.dev/video/fd71b6af4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-23T17:49:16.350513+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -307,26 +307,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-b936c77f6e",
+      "id": "eng-a57c215929",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "Iris 更优的网络同步解决方案｜Unreal Fest Shanghai 2026",
-      "verdict": "Epic 中国的李洁从 Fortnite 乐高模式的连接压力讲起，解释 Unreal Engine 的 Iris 如何只比较一次状态变化，再按连接筛选、排序并发送。",
+      "title": "AI 实践，稳定输出比跑通一次难多了（1/20）",
+      "verdict": "作者通过 AI 工具对贴图号垂直场景进行定位、内容创作与流程提效，展示从账号定位到四版 AI 辅助方案的完整实践路径。",
       "whyItMatters": [
-        "Epic 中国技术客户经理李洁以 Fortnite 乐高模式为例，说明连接数上升一个数量级后，原有 Replication Graph 在高并发下的处理压力。Iris 将游戏层和网络层分开，Replication Bridge 为 UObject 建起句柄映射，并为复制准备连续的内存。属性被写入后先做脏标记，Replication System 再判断值是否真变，将变化量化、筛选到需要接收的连接，并按优先级和带宽预算发出。团队以位图比较状态，可把序列化工作并行分摊；遇到丢包时，对照已确认的基线和最新状态补发。讲者还给出启用 Iris 及声明复制属性的入口。约一倍性能提升来自团队内部测试，未提供测试条件。用代理连接多个专用服务器支撑同一世界仍是规划。"
+        "文章阐述业务场景对 AI 应用的重要性，提出三维账号定位法，并分四版 AI 辅助内容创作流程，强调人工决策在选题与核心观点制定中的关键作用，旨在帮助创作者通过 AI 提升贴图号内容的稳定产出与效率，文中还分享了具体的 AI 工具使用技巧和提示词，提供可复制的实操案例，适合技术从业者和内容创作者参考。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：Iris 更优的网络同步解决方案｜Unreal Fest Shanghai 2026\n# 参考出处：https://bestblogs.dev/video/fd71b6af4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Epic 中国的李洁从 Fortnite 乐高模式的连接压力讲起，解释 Unreal Engine 的 Iris 如何只比较一次状态变化，再按连\"\n  verification_checks:\n  - \"游戏对象和复制数据分层 Replication Bridge 通过句柄映射关联 UObject 和网络侧数据，为待复制属性准备连续的内存\"\n  - \"置脏只表示发生过写入 Replicated 属性被写入后先置脏，Replication System 再比较值。人物位置每帧被重写却没有\"\n  - \"状态比较集中完成，发送按连接筛选 系统一次性比较并缓存变化，用空间位置、组或动态逻辑缩小发送对象，再按优先级和带宽安排发送。讲者也用多连\"",
+      "code": "# 实战主题：AI 实践，稳定输出比跑通一次难多了（1/20）\n# 参考出处：https://bestblogs.dev/article/10366335db?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者通过 AI 工具对贴图号垂直场景进行定位、内容创作与流程提效，展示从账号定位到四版 AI 辅助方案的完整实践路径。\"\n  verification_checks:\n  - \"业务场景决定 AI 应用价值 文章指出业务场景比 AI 本身更重要，只有明确垂直业务场景才能有效使用 AI 提升内容产出。\"\n  - \"三维账号定位法指导精准定位 通过内在优势、外在市场需求、差异化三个维度进行定位，AI skill 可自动生成定位卡，提高定位效率。\"\n  - \"四版 AI 辅助创作流程展示渐进提升 作者从基础 agents 到加入人工 hook 点再到工程代码，展示了如何逐步提升内容创作的稳定性\"",
       "checklist": [
-        "游戏对象和复制数据分层 Replication Bridge 通过句柄映射关联 UObject 和网络侧数据，为待复制属性准备连续的内存。讲者用 CPU 缓存命中解释内存布局的收益。",
-        "置脏只表示发生过写入 Replicated 属性被写入后先置脏，Replication System 再比较值。人物位置每帧被重写却没有移动的例子，说明为什么可以跳过部分已置脏数据。",
-        "状态比较集中完成，发送按连接筛选 系统一次性比较并缓存变化，用空间位置、组或动态逻辑缩小发送对象，再按优先级和带宽安排发送。讲者也用多连接并行填充举例说明序列化的优化。",
-        "补发基于已确认的状态 丢包后，Iris 用上一份确认的基线和当前数据重新比较。即使原包发出后状态继续变化，补发时也能发送当时的更新数据。"
+        "业务场景决定 AI 应用价值 文章指出业务场景比 AI 本身更重要，只有明确垂直业务场景才能有效使用 AI 提升内容产出。",
+        "三维账号定位法指导精准定位 通过内在优势、外在市场需求、差异化三个维度进行定位，AI skill 可自动生成定位卡，提高定位效率。",
+        "四版 AI 辅助创作流程展示渐进提升 作者从基础 agents 到加入人工 hook 点再到工程代码，展示了如何逐步提升内容创作的稳定性与质量。",
+        "人工决策仍是选题与核心观点制定的关键 尽管 AI 可辅助生成内容，但作者强调选题、核心观点需要人工判断，确保内容贴合目标受众与业务目标。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/video/fd71b6af4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-23T14:42:32.720007+00:00",
+      "url": "https://bestblogs.dev/article/10366335db?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-23T17:49:16.351121+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -353,26 +353,26 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "eng-a57c215929",
+      "id": "eng-d9842cc453",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "AI 实践，稳定输出比跑通一次难多了（1/20）",
-      "verdict": "作者通过 AI 工具对贴图号垂直场景进行定位、内容创作与流程提效，展示从账号定位到四版 AI 辅助方案的完整实践路径。",
+      "stack": "LLM / Agent 实战",
+      "title": "Agent 排障还在翻日志？该换观测方式了",
+      "verdict": "蚂蚁技术推出开源 AI 可观测产品 AI Vision，解决 Agent 在多步任务中缺乏可追溯、耗时、Token 浪费等排障难题，提供可并行、可读懂、可改进的轨迹观测功能。",
       "whyItMatters": [
-        "文章阐述业务场景对 AI 应用的重要性，提出三维账号定位法，并分四版 AI 辅助内容创作流程，强调人工决策在选题与核心观点制定中的关键作用，旨在帮助创作者通过 AI 提升贴图号内容的稳定产出与效率，文中还分享了具体的 AI 工具使用技巧和提示词，提供可复制的实操案例，适合技术从业者和内容创作者参考。"
+        "文章指出大模型与 Agent 能力提升后，传统监控无法定位多步任务中的具体故障，需要可追溯的执行记录。蚂蚁技术推出开源 AI Vision 可观测产品，通过轨迹（Trace）记录每一步工具调用、耗时、Token 使用等细节，实现“看得清、读得懂、改得好”三大特性，帮助团队批量筛选、并行对比、自动诊断，以提升 Agent 运维效率。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：AI 实践，稳定输出比跑通一次难多了（1/20）\n# 参考出处：https://bestblogs.dev/article/10366335db?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者通过 AI 工具对贴图号垂直场景进行定位、内容创作与流程提效，展示从账号定位到四版 AI 辅助方案的完整实践路径。\"\n  verification_checks:\n  - \"业务场景决定 AI 应用价值 文章指出业务场景比 AI 本身更重要，只有明确垂直业务场景才能有效使用 AI 提升内容产出。\"\n  - \"三维账号定位法指导精准定位 通过内在优势、外在市场需求、差异化三个维度进行定位，AI skill 可自动生成定位卡，提高定位效率。\"\n  - \"四版 AI 辅助创作流程展示渐进提升 作者从基础 agents 到加入人工 hook 点再到工程代码，展示了如何逐步提升内容创作的稳定性\"",
+      "code": "# 实战主题：Agent 排障还在翻日志？该换观测方式了\n# 参考出处：https://bestblogs.dev/article/13774a2ceb?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"蚂蚁技术推出开源 AI 可观测产品 AI Vision，解决 Agent 在多步任务中缺乏可追溯、耗时、Token 浪费等排障难题，提供可并行、\"\n  verification_checks:\n  - \"Agent 排障仍依赖日志，缺乏可追溯的执行记录 传统监控只能看到系统指标，无法定位 Agent 在多步任务中的具体失败点，导致调试困难\"\n  - \"AI Vision 提出可观测的轨迹（Trace）功能，记录每一步工具调用、耗时、Token 消耗等细节 通过捕获完整的执行过程，用户能\"\n  - \"产品提供三大特性：看得清、读得懂、改得好，支持批量筛选、并行对比、规则诊断 帮助团队快速定位关键步骤、对比不同运行、自动化异常检测与验证\"",
       "checklist": [
-        "业务场景决定 AI 应用价值 文章指出业务场景比 AI 本身更重要，只有明确垂直业务场景才能有效使用 AI 提升内容产出。",
-        "三维账号定位法指导精准定位 通过内在优势、外在市场需求、差异化三个维度进行定位，AI skill 可自动生成定位卡，提高定位效率。",
-        "四版 AI 辅助创作流程展示渐进提升 作者从基础 agents 到加入人工 hook 点再到工程代码，展示了如何逐步提升内容创作的稳定性与质量。",
-        "人工决策仍是选题与核心观点制定的关键 尽管 AI 可辅助生成内容，但作者强调选题、核心观点需要人工判断，确保内容贴合目标受众与业务目标。"
+        "Agent 排障仍依赖日志，缺乏可追溯的执行记录 传统监控只能看到系统指标，无法定位 Agent 在多步任务中的具体失败点，导致调试困难。",
+        "AI Vision 提出可观测的轨迹（Trace）功能，记录每一步工具调用、耗时、Token 消耗等细节 通过捕获完整的执行过程，用户能够回放任务、定位瓶颈、分析 Token 使用和延迟原因。",
+        "产品提供三大特性：看得清、读得懂、改得好，支持批量筛选、并行对比、规则诊断 帮助团队快速定位关键步骤、对比不同运行、自动化异常检测与验证。",
+        "面向未来，平台计划批量诊断、话题洞察以及社区共建，提升大规模 Agent 运维的效率 通过自动归纳常见问题、提供洞察报告、以及开放社区贡献，实现更智能的运维与持续改进。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/10366335db?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-23T14:42:32.720747+00:00",
+      "url": "https://bestblogs.dev/article/13774a2ceb?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-23T17:49:16.351806+00:00",
       "kindLabel": "核心原理"
     },
     {
