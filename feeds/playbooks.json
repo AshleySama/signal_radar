@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-23T17:49:15.457264+00:00",
-  "totalCount": 23,
+  "generatedAt": "2026-12-24T03:05:49.253339+00:00",
+  "totalCount": 22,
   "kindCounts": {
     "pitfall": 3,
     "template": 4,
-    "principle": 9,
+    "principle": 8,
     "recipe": 7
   },
   "items": [
@@ -55,25 +55,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "gn-eng-25ec0095d2",
+      "id": "eng-5aec4edf01",
       "kind": "principle",
-      "stack": "Agent 评估 / 路由与质量解耦",
-      "title": "微软 MarkItDown 工具被封装为 Agent Skill",
-      "verdict": "开源的 MarkItDown Skill 让 AI 直接调用微软工具批量解析本地文档并转为 Markdown，无需大模型 API。",
+      "stack": "LLM / Agent 实战",
+      "title": "Claude Opus 5.6 实测，半价反超自家顶配？！不过问题很严重。。",
+      "verdict": "作者对比实测了 Claude Opus 5.6 与 GPT-6.3 Astra、Gemini 4 Neon、Claude Fable 5.2 四款模型，发现 Opus 5.6 在前端、3D 空间和交互方面表现优异，性价比高，但安全护栏过严且存在双标问题引发争议。",
       "whyItMatters": [
-        "微软的 MarkItDown 工具已被做成开源 Agent Skill，允许 AI 直接调用真实 Python 工具批量提取 PDF、Word、Excel、PPT、HTML 等多种格式文档内容并转换为 Markdown。该工具本地处理无需大模型 API，适用于科研文献整理、企业知识库搭建及日常办公归档。",
-        "通过调用 Python 的 MarkItDown 工具进行精准文档解析，支持多种主流办公与科研文件格式。"
+        "文章首次对 Anthropic 官方发布的 Claude Opus 5.6 进行系统实测，结合 FrontierCode 2.0 和 BenchCAD 2.1 评测指标，Opus 5.6 在工程编程能力上冲至 57.6%，视觉空间推理提升至 91.4%，显著超越自家 Fable 5.2。作者在 47 个真实网站案例中对比测试，挑选 8 个典型案例（如浏览器 AI IDE、3D 青绿山水卷轴、镂空腕表、控件风格博物馆等），发现 Opus 5.6 在前端审美、3D 建模和交互体验上均能与 GPT-6.3 Astra 甚至超越 Fable 5.2。尽管价格仅为对手一半，但安全护栏过严导致误拦和账号风控问题，加之对外部用户禁止大模型预训练的“双标”政策，引发广泛争议。"
       ],
-      "codeTitle": "Agent Skill 路由召回率与执行质量双指标评估器",
-      "codeLang": "python",
-      "code": "def eval_agent_skills(cases: list[dict]) -> dict:\n    # 将「是否选对 Skill（Routing）」与「选对后输出是否达标（Execution）」拆开统计，精准定位短板\n    route_hits = [c for c in cases if c[\"predicted_skill\"] == c[\"expected_skill\"]]\n    exec_hits  = [c for c in route_hits if c[\"output_passed\"]]\n    return {\n        \"routing_recall\": round(len(route_hits) / max(1, len(cases)), 3),\n        \"conditional_exec_pass\": round(len(exec_hits) / max(1, len(route_hits)), 3),\n        \"end_to_end_pass\": round(len(exec_hits) / max(1, len(cases)), 3),\n    }",
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：Claude Opus 5.6 实测，半价反超自家顶配？！不过问题很严重。。\n# 参考出处：https://bestblogs.dev/article/cb6ef5240d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者对比实测了 Claude Opus 5.6 与 GPT-6.3 Astra、Gemini 4 Neon、Claude Fable 5.2 四\"\n  verification_checks:\n  - \"Claude Opus 5.6 在编程能力和视觉推理上显著提升 在 FrontierCode 2.0 上的得分提升至 57.6%，视觉空\"\n  - \"价格优势明显，性价比高 输入 4 万美元、输出 20 万美元的定价仅为 GPT-6.3 Astra 和 Fable 5.2 的一半，且圣\"\n  - \"安全护栏过严导致实际使用困难 不少开发者反馈被误拦甚至自动切换回旧模型，Anthropic 对账号风控严苛，实际可用的用户群较少。\"",
       "checklist": [
-        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
-        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
+        "Claude Opus 5.6 在编程能力和视觉推理上显著提升 在 FrontierCode 2.0 上的得分提升至 57.6%，视觉空间推理 BenchCAD 2.1 达 91.4%，均超越自家顶配 Fable 5.2，且在多数前端和 3D 场景中表现出色。",
+        "价格优势明显，性价比高 输入 4 万美元、输出 20 万美元的定价仅为 GPT-6.3 Astra 和 Fable 5.2 的一半，且圣诞至元旦期间额度翻倍，性价比远超竞争对手。",
+        "安全护栏过严导致实际使用困难 不少开发者反馈被误拦甚至自动切换回旧模型，Anthropic 对账号风控严苛，实际可用的用户群较少。",
+        "双标政策引发社区反弹 禁止外部用户用于大模型预训练研究，而内部模型不受限制，导致 GitHub 上迅速发起「MIT + NO CLAUDE」协议，两万多 Star。"
       ],
-      "source": "弱智吧太守 · 实战提炼",
-      "url": "https://bestblogs.dev/status/2135238908665536748",
-      "updatedAt": "2026-12-23T17:48:07.943011+00:00",
+      "source": "一线工程架构实录",
+      "url": "https://bestblogs.dev/article/cb6ef5240d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-24T03:05:52.622816+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -123,26 +124,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-64b378cc7e",
+      "id": "eng-3556fac512",
       "kind": "principle",
-      "stack": "Web 前端 / 浏览器工程",
-      "title": "Vite 插件实现 React Chrome 扩展脚手架，Write Less Manifest，Save More Token",
-      "verdict": "作者基于 Vite 为 React 开发了 Chrome 扩展脚手架，实现 Write Less Manifest，省 Token，提供自动化 manifest 配置与权限推导功能。",
+      "stack": "Python / 工程实战",
+      "title": "点击&相关性双提升！得物社区搜索端到端改写召回框架 SPEAR 入选 RecSys 2026 Main Track Oral",
+      "verdict": "本文介绍了得物社区搜索团队与新加坡国立大学合作开发的 SPEAR 框架，通过乘性门控、动态改写选择器和双空间嵌入隔离三大技术，实现了个性化端到端改写与召回，显著提升了搜索相关性与消费转化率。",
       "whyItMatters": [
-        "文章介绍了一个基于 Vite 的 Chrome 扩展脚手架，使用 React + TypeScript 模板，能够从项目目录和代码中自动推导页面入口、脚本路径以及常用权限，并自动填充 web_accessible_resources，提供 Write Less Manifest 以减少 token 消耗。作者给出快速上手的 pnpm 或 npx 命令，并附带 manifest 诊断工具，帮助开发者快速搭建和调试扩展。"
+        "在社区搜索场景中，传统的两阶段 Query 改写方案存在相关性与消费目标错位的问题。SPEAR 框架通过端到端建模，将改写选择与内容召回融入同一计算图，利用乘性门控确保改写置信度与内容匹配度双高；动态改写选择器引入语义参照消偏，抑制泛词与热度偏置；双空间嵌入隔离解耦召回与排序任务。离线实验显示，SPEAR 在多个指标上均显著优于基线模型，线上 A/B 测试验证了其在提升点击率和转化率方面的有效性。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：Vite 插件实现 React Chrome 扩展脚手架，Write Less Manifest，Save More Token\n# 参考出处：https://bestblogs.dev/article/9f9f700f62?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者基于 Vite 为 React 开发了 Chrome 扩展脚手架，实现 Write Less Manifest，省 Token，提供自动化 \"\n  verification_checks:\n  - \"提供基于 Vite 的 React + TypeScript Chrome 扩展脚手架，自动从目录和代码推导 manifest 入口、脚\"\n  - \"支持 Write Less Manifest 设计，让开发者只需编写简洁的配置，插件自动补全常用字段 该原则降低了 manifest 写\"\n  - \"内置 manifest 诊断命令 (chrome-extension-doctor) 可检测路径、语法及权限等常见错误 提供一键诊断功能\"",
+      "code": "# 实战主题：点击&相关性双提升！得物社区搜索端到端改写召回框架 SPEAR 入选 RecSys 2026 Main Track Oral\n# 参考出处：https://bestblogs.dev/article/a1cefdc9fc?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文介绍了得物社区搜索团队与新加坡国立大学合作开发的 SPEAR 框架，通过乘性门控、动态改写选择器和双空间嵌入隔离三大技术，实现了个性化端到端\"\n  verification_checks:\n  - \"SPEAR 通过端到端路径建模解决了改写与召回之间的目标错位问题 传统两阶段方案中改写与召回解耦，导致改写词虽相关却难驱动消费。SPEA\"\n  - \"乘性门控（MG）确保改写置信度与内容匹配度同时高才贡献高分 不同于加性耦合，乘性门控要求改写权重与内容匹配分数同时较高，任何一项偏低都会\"\n  - \"动态改写选择器（DRS）通过语义参照消偏，抑制泛词与热度偏置 DRS 引入用户偏好特征、原词编码与改写编码的语义相似度，对候选改写施加停\"",
       "checklist": [
-        "提供基于 Vite 的 React + TypeScript Chrome 扩展脚手架，自动从目录和代码推导 manifest 入口、脚本路径和权限 通过自动化分析，免去手动编写繁琐的 manifest 配置，显著降低 token 消耗并简化项目初始化。",
-        "支持 Write Less Manifest 设计，让开发者只需编写简洁的配置，插件自动补全常用字段 该原则降低了 manifest 写作难度，使扩展开发更加高效，同时保持与官方规范兼容。",
-        "内置 manifest 诊断命令 (chrome-extension-doctor) 可检测路径、语法及权限等常见错误 提供一键诊断功能，帮助开发者快速定位并修复 manifest 配置问题，提升开发体验。",
-        "通过 pnpm dlx 或 npx 快速创建项目并运行开发 server，配合 HMR 实现实时预览 简化项目 setup 步骤，让开发者能够快速启动并实时调试扩展功能，提升工作效率。"
+        "SPEAR 通过端到端路径建模解决了改写与召回之间的目标错位问题 传统两阶段方案中改写与召回解耦，导致改写词虽相关却难驱动消费。SPEAR 将候选改写与内容召回放入同一计算图，沿着 Q→改写→内容的多路径进行聚合，使消费反馈能直接反向传播更新改写权重与召回向量。",
+        "乘性门控（MG）确保改写置信度与内容匹配度同时高才贡献高分 不同于加性耦合，乘性门控要求改写权重与内容匹配分数同时较高，任何一项偏低都会压制该路径得分，有效防止宽泛改写通过高匹配分拉高不相关结果。",
+        "动态改写选择器（DRS）通过语义参照消偏，抑制泛词与热度偏置 DRS 引入用户偏好特征、原词编码与改写编码的语义相似度，对候选改写施加停止梯度；同时在请求内做 Mask 归一化和温度退火，确保权重集中于既符合原词意图又契合用户的改写上。",
+        "双空间嵌入隔离（DEI）解耦召回与排序任务的向量冲突 召回与排序在同一向量空间中存在目标冲突，DEI 在共享底层编码的基础上构建独立的召回空间与排序空间，避免任务干扰，提升双任务性能。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/9f9f700f62?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-23T17:49:16.348668+00:00",
+      "url": "https://bestblogs.dev/article/a1cefdc9fc?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-24T03:05:52.623766+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -192,26 +193,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-6cd5400ac0",
+      "id": "eng-da89f2585b",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "AI + Rime 输入法写了 34.4 万字，发布 macOS / Windows / Android 三端正式版",
-      "verdict": "作者使用自研 AI+Rime 输入法写了 34.4 万字，并发布 macOS、Windows、Android 三端正式版。",
+      "stack": "LLM / Agent 实战",
+      "title": "Agent 重塑操作系统调度范式，中兴新支点 AIOS 实践融入龙蜥生态",
+      "verdict": "InfoQ 采访中兴新支点王健雄，了解 AIOS 如何把调度对象扩到整个 Agent 任务，以及龙蜥生态的异构算力、隔离和审计合作。",
       "whyItMatters": [
-        "灵言 TypeFree v4.1.0 发布 macOS、Windows 和 Android 版。作者称一个多月把它作为主力输入法，累计输入 34.4 万字。帖子展示语音改口后整理文本、原生 Rime 和快捷模板，以及手机和电脑的局域网联动。"
+        "InfoQ 采访中兴通讯副总裁王健雄，介绍新支点 AIOS 在龙蜥生态中的实践，聚焦 Agent 任务调度、异构算力管理和安全边界。文章阐述 Agent 从对话助手演进为能够拆解、调用工具并执行复杂流程的智能体，导致传统操作系统在资源占用、任务链路感知和权限管控方面面临新挑战。中兴通过在内核层实现 Agent 生命周期管理、统一 CPU‑GPU 调度、资源配额隔离以及峰谷潮汐调度，显著提升算力利用率并保障生产可控。案例展示运维告警压缩、工厂自动巡检以及安全审计需求，表明 Agent 与操作系统深度融合的必要性与潜在价值。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：AI + Rime 输入法写了 34.4 万字，发布 macOS / Windows / Android 三端正式版\n# 参考出处：https://bestblogs.dev/article/601db4b3e4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者使用自研 AI+Rime 输入法写了 34.4 万字，并发布 macOS、Windows、Android 三端正式版。\"\n  verification_checks:\n  - \"使用自研 AI+Rime 输入法高效写作 作者在一个月内使用该输入法敲了 34.4 万字，证明其提升了写作效率和工作流畅度。\"\n  - \"输入法具备低延迟原生 Rime 与斜杠快捷指令 基于原生 Rime 实现 15ms 失败打开，支持通过斜杠快速调用模板、GitHub 搜\"\n  - \"三端正式版开放源码并提供社区反馈渠道 项目已发布 macOS、Windows、Android 三端正式版，官网与 GitHub 页面提供\"",
+      "code": "# 实战主题：Agent 重塑操作系统调度范式，中兴新支点 AIOS 实践融入龙蜥生态\n# 参考出处：https://bestblogs.dev/article/09babca90f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"InfoQ 采访中兴新支点王健雄，了解 AIOS 如何把调度对象扩到整个 Agent 任务，以及龙蜥生态的异构算力、隔离和审计合作。\"\n  verification_checks:\n  - \"Agent 任务需全生命周期调度，而非仅管理进程 Agent 任务包含多步骤、动态调用工具和资源，操作系统必须感知任务进度、资源消耗和时\"\n  - \"中兴新支点 AIOS 在龙蜥生态中提供统一的 Agent 开发、运行与资源管理平台 AIOS 在通用服务器操作系统基础上，向上管理智能体\"\n  - \"内核层优化实现统一 CPU‑GPU 调度与资源隔离，算力利用率提升至 50% 以上 通过在内核中将 Agent 任务作为调度对象、实施资\"",
       "checklist": [
-        "使用自研 AI+Rime 输入法高效写作 作者在一个月内使用该输入法敲了 34.4 万字，证明其提升了写作效率和工作流畅度。",
-        "输入法具备低延迟原生 Rime 与斜杠快捷指令 基于原生 Rime 实现 15ms 失败打开，支持通过斜杠快速调用模板、GitHub 搜索及自定义宏，提高操作速度。",
-        "三端正式版开放源码并提供社区反馈渠道 项目已发布 macOS、Windows、Android 三端正式版，官网与 GitHub 页面提供实录和 bug 修复机制，便于社区共建。",
-        "灵言 TypeFree v4.1.0（macOS / Windows / Android 三端正式版）"
+        "Agent 任务需全生命周期调度，而非仅管理进程 Agent 任务包含多步骤、动态调用工具和资源，操作系统必须感知任务进度、资源消耗和时延要求，而非仅管理由单个进程占用的 CPU、内存。",
+        "中兴新支点 AIOS 在龙蜥生态中提供统一的 Agent 开发、运行与资源管理平台 AIOS 在通用服务器操作系统基础上，向上管理智能体的开发与运行，向下统一管理 Agent 所需的运行资源，实现与龙蜥社区的深度协作。",
+        "内核层优化实现统一 CPU‑GPU 调度与资源隔离，算力利用率提升至 50% 以上 通过在内核中将 Agent 任务作为调度对象、实施资源配额和峰谷潮汐策略，系统能够在突发负载时保持 CPU 与 GPU 的协同使用，提高整体资源利用率。",
+        "安全与审计是 Agent 生产环境的关键需求 Agent 需在受控的权限边界、沙箱执行和高危操作拦截机制下工作，确保任务可审计、可回放，防止权限越界和生产影响。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/601db4b3e4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-23T17:49:16.349760+00:00",
+      "url": "https://bestblogs.dev/article/09babca90f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-24T03:05:52.624843+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -261,26 +262,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-b936c77f6e",
+      "id": "eng-3eca75e9b7",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "Iris 更优的网络同步解决方案｜Unreal Fest Shanghai 2026",
-      "verdict": "Epic 中国的李洁从 Fortnite 乐高模式的连接压力讲起，解释 Unreal Engine 的 Iris 如何只比较一次状态变化，再按连接筛选、排序并发送。",
+      "title": "AI 开发加速之下，如何保持 ChatGPT 的运行速度",
+      "verdict": "文章阐述 OpenAI 通过持续运行的 AI Agent 自动化性能分析、回归检测和优化，以保持 ChatGPT 在用户规模激增和交付速度提升下的运行速度。",
       "whyItMatters": [
-        "Epic 中国技术客户经理李洁以 Fortnite 乐高模式为例，说明连接数上升一个数量级后，原有 Replication Graph 在高并发下的处理压力。Iris 将游戏层和网络层分开，Replication Bridge 为 UObject 建起句柄映射，并为复制准备连续的内存。属性被写入后先做脏标记，Replication System 再判断值是否真变，将变化量化、筛选到需要接收的连接，并按优先级和带宽预算发出。团队以位图比较状态，可把序列化工作并行分摊；遇到丢包时，对照已确认的基线和最新状态补发。讲者还给出启用 Iris 及声明复制属性的入口。约一倍性能提升来自团队内部测试，未提供测试条件。用代理连接多个专用服务器支撑同一世界仍是规划。"
+        "文章通过 Martin Spier 的阐述，分析 AI Agent 化工作流导致 OpenAI 代码变更量激增，进而增加系统性能成本；提出利用持续运行的 AI Agent 实现性能分析、回归检测和自动优化，以在用户规模快速增长和交付频率提升的背景下保持 ChatGPT 的响应速度和可扩展性。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：Iris 更优的网络同步解决方案｜Unreal Fest Shanghai 2026\n# 参考出处：https://bestblogs.dev/video/fd71b6af4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Epic 中国的李洁从 Fortnite 乐高模式的连接压力讲起，解释 Unreal Engine 的 Iris 如何只比较一次状态变化，再按连\"\n  verification_checks:\n  - \"游戏对象和复制数据分层 Replication Bridge 通过句柄映射关联 UObject 和网络侧数据，为待复制属性准备连续的内存\"\n  - \"置脏只表示发生过写入 Replicated 属性被写入后先置脏，Replication System 再比较值。人物位置每帧被重写却没有\"\n  - \"状态比较集中完成，发送按连接筛选 系统一次性比较并缓存变化，用空间位置、组或动态逻辑缩小发送对象，再按优先级和带宽安排发送。讲者也用多连\"",
+      "code": "# 实战主题：AI 开发加速之下，如何保持 ChatGPT 的运行速度\n# 参考出处：https://bestblogs.dev/article/3bcae7e267?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章阐述 OpenAI 通过持续运行的 AI Agent 自动化性能分析、回归检测和优化，以保持 ChatGPT 在用户规模激增和交付速度提升下\"\n  verification_checks:\n  - \"AI Agent 加速导致代码变更量大幅增加，引入额外性能成本 文中指出 Agent 让开发者委托更多任务，代码提交量激增，产生更多网络\"\n  - \"通过持续运行的 AI Agent 实现性能分析、回归检测和自动优化 OpenAI 部署 Agent 自动完成性能基准、CPU 分析和回归\"\n  - \"性能工程需加快响应周期并实现自动化闭环 文章强调需要缩短性能回归发现与修复的时间，让 Agent 持续主动监控并实施优化，而非依赖人工逐\"",
       "checklist": [
-        "游戏对象和复制数据分层 Replication Bridge 通过句柄映射关联 UObject 和网络侧数据，为待复制属性准备连续的内存。讲者用 CPU 缓存命中解释内存布局的收益。",
-        "置脏只表示发生过写入 Replicated 属性被写入后先置脏，Replication System 再比较值。人物位置每帧被重写却没有移动的例子，说明为什么可以跳过部分已置脏数据。",
-        "状态比较集中完成，发送按连接筛选 系统一次性比较并缓存变化，用空间位置、组或动态逻辑缩小发送对象，再按优先级和带宽安排发送。讲者也用多连接并行填充举例说明序列化的优化。",
-        "补发基于已确认的状态 丢包后，Iris 用上一份确认的基线和当前数据重新比较。即使原包发出后状态继续变化，补发时也能发送当时的更新数据。"
+        "AI Agent 加速导致代码变更量大幅增加，引入额外性能成本 文中指出 Agent 让开发者委托更多任务，代码提交量激增，产生更多网络请求、内存占用和 CPU 消耗，这些隐藏成本会累积影响系统延迟。",
+        "通过持续运行的 AI Agent 实现性能分析、回归检测和自动优化 OpenAI 部署 Agent 自动完成性能基准、CPU 分析和回归检测，并在发现问题时自动提交修复 PR 并验证，使性能问题响应周期大幅缩短。",
+        "性能工程需加快响应周期并实现自动化闭环 文章强调需要缩短性能回归发现与修复的时间，让 Agent 持续主动监控并实施优化，而非依赖人工逐步处理，以保持与快速交付步伐同步。",
+        "关注用户意图制定合适的延迟指标 不同用户任务对响应速度的预期不同，文章提出根据 intent 设定 First Visible Value、Stream Cadence 等指标，以确保真正的用户价值而非单纯的首 Token 完成时间。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/video/fd71b6af4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-23T17:49:16.350513+00:00",
+      "url": "https://bestblogs.dev/article/3bcae7e267?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-24T03:05:52.625698+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -307,26 +308,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-a57c215929",
+      "id": "eng-7dc9e0350d",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "AI 实践，稳定输出比跑通一次难多了（1/20）",
-      "verdict": "作者通过 AI 工具对贴图号垂直场景进行定位、内容创作与流程提效，展示从账号定位到四版 AI 辅助方案的完整实践路径。",
+      "stack": "LLM / Agent 实战",
+      "title": "从在线协作到离线训练：火山引擎 Agent 存储的六个应用场景",
+      "verdict": "文章阐述了火山引擎存储在六个场景中如何支撑 Agent 场景的协作、创作、并行试验、评测、跨端交互及运营。",
       "whyItMatters": [
-        "文章阐述业务场景对 AI 应用的重要性，提出三维账号定位法，并分四版 AI 辅助内容创作流程，强调人工决策在选题与核心观点制定中的关键作用，旨在帮助创作者通过 AI 提升贴图号内容的稳定产出与效率，文中还分享了具体的 AI 工具使用技巧和提示词，提供可复制的实操案例，适合技术从业者和内容创作者参考。"
+        "本文从在线协作到离线训练，系统介绍了火山引擎存储在六个业务场景中的应用：沙箱快照与文件工作区支撑任务回收与持久；对象存储与智能网盘实现素材归集与批量加工；快照与批量创盘提升离线试验的起始一致性；日志与任务状态总线保证跨设备进度同步；专属存储运营 Agent 与 CLI 让运维与排障融入业务流程。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：AI 实践，稳定输出比跑通一次难多了（1/20）\n# 参考出处：https://bestblogs.dev/article/10366335db?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者通过 AI 工具对贴图号垂直场景进行定位、内容创作与流程提效，展示从账号定位到四版 AI 辅助方案的完整实践路径。\"\n  verification_checks:\n  - \"业务场景决定 AI 应用价值 文章指出业务场景比 AI 本身更重要，只有明确垂直业务场景才能有效使用 AI 提升内容产出。\"\n  - \"三维账号定位法指导精准定位 通过内在优势、外在市场需求、差异化三个维度进行定位，AI skill 可自动生成定位卡，提高定位效率。\"\n  - \"四版 AI 辅助创作流程展示渐进提升 作者从基础 agents 到加入人工 hook 点再到工程代码，展示了如何逐步提升内容创作的稳定性\"",
+      "code": "# 实战主题：从在线协作到离线训练：火山引擎 Agent 存储的六个应用场景\n# 参考出处：https://bestblogs.dev/article/97eba5afcb?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章阐述了火山引擎存储在六个场景中如何支撑 Agent 场景的协作、创作、并行试验、评测、跨端交互及运营。\"\n  verification_checks:\n  - \"沙箱快照与文件工作区支撑任务回收与持久 通过 EBS 快照和 EFS Agentic Workspace，新沙箱可快速加载运行环境并从持\"\n  - \"对象存储与智能网盘实现素材归集与批量加工 TOS Agent Bucket 和 ADrive 智能网盘按项目或用户组织对象，配合 TOS\"\n  - \"快照与批量创盘提升离线试验的起始一致性 EBS 支持批量创盘和高频快照，使多组试验能够从同一磁盘状态克隆出独立可写环境，避免重复准备并保\"",
       "checklist": [
-        "业务场景决定 AI 应用价值 文章指出业务场景比 AI 本身更重要，只有明确垂直业务场景才能有效使用 AI 提升内容产出。",
-        "三维账号定位法指导精准定位 通过内在优势、外在市场需求、差异化三个维度进行定位，AI skill 可自动生成定位卡，提高定位效率。",
-        "四版 AI 辅助创作流程展示渐进提升 作者从基础 agents 到加入人工 hook 点再到工程代码，展示了如何逐步提升内容创作的稳定性与质量。",
-        "人工决策仍是选题与核心观点制定的关键 尽管 AI 可辅助生成内容，但作者强调选题、核心观点需要人工判断，确保内容贴合目标受众与业务目标。"
+        "沙箱快照与文件工作区支撑任务回收与持久 通过 EBS 快照和 EFS Agentic Workspace，新沙箱可快速加载运行环境并从持久工作目录读取脚本与中间文件，实现任务的无缝接续。",
+        "对象存储与智能网盘实现素材归集与批量加工 TOS Agent Bucket 和 ADrive 智能网盘按项目或用户组织对象，配合 TOS SenseFlow 实现内容感知检索和工作流编排，支持批量转码和统一处理规则。",
+        "快照与批量创盘提升离线试验的起始一致性 EBS 支持批量创盘和高频快照，使多组试验能够从同一磁盘状态克隆出独立可写环境，避免重复准备并保证实验可比性。",
+        "日志与任务状态总线保证跨设备进度同步 RocketMQ LiteTopic 为 Agent 任务提供轻量可靠的状态总线，实现跨端实时进度同步、严格有序及断线续传，确保用户在不同终端看到一致的任务进度。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/10366335db?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-23T17:49:16.351121+00:00",
+      "url": "https://bestblogs.dev/article/97eba5afcb?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-24T03:05:52.626554+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -350,29 +351,6 @@
       "source": "Cormack et al. RRF Paper & Pocket Memory 检索实践",
       "url": "https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf",
       "updatedAt": "2026-12-03T04:20:00Z",
-      "kindLabel": "核心原理"
-    },
-    {
-      "id": "eng-d9842cc453",
-      "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "Agent 排障还在翻日志？该换观测方式了",
-      "verdict": "蚂蚁技术推出开源 AI 可观测产品 AI Vision，解决 Agent 在多步任务中缺乏可追溯、耗时、Token 浪费等排障难题，提供可并行、可读懂、可改进的轨迹观测功能。",
-      "whyItMatters": [
-        "文章指出大模型与 Agent 能力提升后，传统监控无法定位多步任务中的具体故障，需要可追溯的执行记录。蚂蚁技术推出开源 AI Vision 可观测产品，通过轨迹（Trace）记录每一步工具调用、耗时、Token 使用等细节，实现“看得清、读得懂、改得好”三大特性，帮助团队批量筛选、并行对比、自动诊断，以提升 Agent 运维效率。"
-      ],
-      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
-      "codeLang": "yaml",
-      "code": "# 实战主题：Agent 排障还在翻日志？该换观测方式了\n# 参考出处：https://bestblogs.dev/article/13774a2ceb?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"蚂蚁技术推出开源 AI 可观测产品 AI Vision，解决 Agent 在多步任务中缺乏可追溯、耗时、Token 浪费等排障难题，提供可并行、\"\n  verification_checks:\n  - \"Agent 排障仍依赖日志，缺乏可追溯的执行记录 传统监控只能看到系统指标，无法定位 Agent 在多步任务中的具体失败点，导致调试困难\"\n  - \"AI Vision 提出可观测的轨迹（Trace）功能，记录每一步工具调用、耗时、Token 消耗等细节 通过捕获完整的执行过程，用户能\"\n  - \"产品提供三大特性：看得清、读得懂、改得好，支持批量筛选、并行对比、规则诊断 帮助团队快速定位关键步骤、对比不同运行、自动化异常检测与验证\"",
-      "checklist": [
-        "Agent 排障仍依赖日志，缺乏可追溯的执行记录 传统监控只能看到系统指标，无法定位 Agent 在多步任务中的具体失败点，导致调试困难。",
-        "AI Vision 提出可观测的轨迹（Trace）功能，记录每一步工具调用、耗时、Token 消耗等细节 通过捕获完整的执行过程，用户能够回放任务、定位瓶颈、分析 Token 使用和延迟原因。",
-        "产品提供三大特性：看得清、读得懂、改得好，支持批量筛选、并行对比、规则诊断 帮助团队快速定位关键步骤、对比不同运行、自动化异常检测与验证。",
-        "面向未来，平台计划批量诊断、话题洞察以及社区共建，提升大规模 Agent 运维的效率 通过自动归纳常见问题、提供洞察报告、以及开放社区贡献，实现更智能的运维与持续改进。"
-      ],
-      "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/13774a2ceb?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-23T17:49:16.351806+00:00",
       "kindLabel": "核心原理"
     },
     {
