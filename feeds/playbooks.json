@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:41:10.628040+00:00",
+  "generatedAt": "2026-12-24T17:38:24.613842+00:00",
   "totalCount": 22,
   "kindCounts": {
     "pitfall": 3,
@@ -74,7 +74,7 @@
       ],
       "source": "一线工程架构实录",
       "url": "https://bestblogs.dev/article/4c0fffbb42?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-24T14:41:12.701018+00:00",
+      "updatedAt": "2026-12-24T17:38:25.114099+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -143,7 +143,7 @@
       ],
       "source": "一线工程架构实录",
       "url": "https://bestblogs.dev/article/67389893f1?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-24T14:41:12.701762+00:00",
+      "updatedAt": "2026-12-24T17:38:25.115190+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -193,26 +193,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-e5c796b0da",
+      "id": "eng-74fe67d361",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "开源一个类 Folo 的 RSS 阅读器，前后端齐全，Cloudflare 即可部署",
-      "verdict": "作者开源 Leaflow，一款前后端完整且可在 Cloudflare 上部署的 RSS 阅读器，支持自定义 API Key、跨设备同步和 MCP 集成，提供类 Folo 的阅读体验并可自托管。",
+      "stack": "LLM / Agent 实战",
+      "title": "当程序员当上了三个 Agent 的项目经理：AI 自动接力实践",
+      "verdict": "程序员通过构建人与三个 AI Agent 的协作工作流，实现需求对齐、实现、审查和验收的自动化接力，显著提升前端需求交付效率。",
       "whyItMatters": [
-        "文章介绍了作者自行开发的 Leaflow，一款前后端完整且可在 Cloudflare Worker 上部署的 RSS 阅读器，采用 MIT 许可证，支持自定义 API Key（兼容 OpenAI 格式）、MCP 集成以及跨设备数据同步。项目实现了类 Folo 的阅读体验，AI 功能可按需开启且默认不干扰，前端为 PWA，后端提供账号认证、数据库与定时抓取服务，无需额外 VPS，仅需一个 Worker 和 D1 数据库即可自托管。"
+        "张颖以一项前端需求为例，把需求确认、开发、自审、部署与联调通过一张 htalk 工单交接。团队借助 Spec、Plan、覆盖矩阵、独立 worktree 和 Mock 数据，让实现与验收证据可追溯。首轮从调研到真实联调约 4 天 2 小时，扣除周末不到三个工作日，未计提测后追加工作。以往同类工作至少一周是作者的经验估计。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：开源一个类 Folo 的 RSS 阅读器，前后端齐全，Cloudflare 即可部署\n# 参考出处：https://bestblogs.dev/article/ef580fc80d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者开源 Leaflow，一款前后端完整且可在 Cloudflare 上部署的 RSS 阅读器，支持自定义 API Key、跨设备同步和 MCP\"\n  verification_checks:\n  - \"完整前后端实现，支持账号认证、数据库与定时抓取，实现跨设备同步 前端为 Web PWA，后端为同一 Worker，使用 D1 数据库，无\"\n  - \"支持自定义 API Key（BYOK），兼容 OpenAI 接口格式 使用者可自行提供 LLM API Key，无需依赖付费服务，提升灵\"\n  - \"集成 MCP 协议，可直接在 AI 客户端查询订阅和文章 通过 MCP 与 AI 客户端交互，实现快速检索和智能推荐，增强阅读体验\"",
+      "code": "# 实战主题：当程序员当上了三个 Agent 的项目经理：AI 自动接力实践\n# 参考出处：https://bestblogs.dev/article/91d8b4dce2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"程序员通过构建人与三个 AI Agent 的协作工作流，实现需求对齐、实现、审查和验收的自动化接力，显著提升前端需求交付效率。\"\n  verification_checks:\n  - \"人负责需求对齐与验收，Agent 接力实现、审查、测试与部署 人在开工前确认业务与验收标准，Agent 在明确约定下自动完成中间环节，提\"\n  - \"四大瓶颈：需求模板不贴合、审查跟不上、页面自测不全、任务跨环节难自动化 通过 htalk 工单、Spec、Plan、覆盖矩阵等结构化文档\"\n  - \"四要素：需求与业务/代码知识、任务与证据交接、验证可复现、发布核对 Agent 需要查询项目文档、任务与证据通过 htalk 交接、使用\"",
       "checklist": [
-        "完整前后端实现，支持账号认证、数据库与定时抓取，实现跨设备同步 前端为 Web PWA，后端为同一 Worker，使用 D1 数据库，无需额外服务器，可在 Cloudflare 直接部署，满足自托管需求",
-        "支持自定义 API Key（BYOK），兼容 OpenAI 接口格式 使用者可自行提供 LLM API Key，无需依赖付费服务，提升灵活性并降低成本",
-        "集成 MCP 协议，可直接在 AI 客户端查询订阅和文章 通过 MCP 与 AI 客户端交互，实现快速检索和智能推荐，增强阅读体验",
-        "提供 PWA 支持，可安装至桌面，暂无原生客户端 Web 端即可安装为 PWA，提升可访问性，但目前缺乏 iOS/Android 原生客户端"
+        "人负责需求对齐与验收，Agent 接力实现、审查、测试与部署 人在开工前确认业务与验收标准，Agent 在明确约定下自动完成中间环节，提升效率并保证交付质量。",
+        "四大瓶颈：需求模板不贴合、审查跟不上、页面自测不全、任务跨环节难自动化 通过 htalk 工单、Spec、Plan、覆盖矩阵等结构化文档与工具，使各环节对账、证据可复现，显著缩短交付周期。",
+        "四要素：需求与业务/代码知识、任务与证据交接、验证可复现、发布核对 Agent 需要查询项目文档、任务与证据通过 htalk 交接、使用独立 worktree 与 Mock 数据实现可复现验证，确保部署可核对。",
+        "实践表明，该工作流将需求交付周期从一周压缩至不到三天，整体效率接近翻倍 通过自动化接力与结构化证据，实现快速实现、审查与验证，显著提升前端需求交付效率。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/ef580fc80d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-24T14:41:12.702305+00:00",
+      "url": "https://bestblogs.dev/article/91d8b4dce2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-24T17:38:25.115949+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -262,26 +262,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-74fe67d361",
+      "id": "eng-5aec4edf01",
       "kind": "principle",
       "stack": "LLM / Agent 实战",
-      "title": "当程序员当上了三个 Agent 的项目经理：AI 自动接力实践",
-      "verdict": "程序员通过构建人与三个 AI Agent 的协作工作流，实现需求对齐、实现、审查和验收的自动化接力，显著提升前端需求交付效率。",
+      "title": "Claude Opus 5.6 实测，半价反超自家顶配？！不过问题很严重。。",
+      "verdict": "作者对比实测了 Claude Opus 5.6 与 GPT-6.3 Astra、Gemini 4 Neon、Claude Fable 5.2 四款模型，发现 Opus 5.6 在前端、3D 空间和交互方面表现优异，性价比高，但安全护栏过严且存在双标问题引发争议。",
       "whyItMatters": [
-        "张颖以一项前端需求为例，把需求确认、开发、自审、部署与联调通过一张 htalk 工单交接。团队借助 Spec、Plan、覆盖矩阵、独立 worktree 和 Mock 数据，让实现与验收证据可追溯。首轮从调研到真实联调约 4 天 2 小时，扣除周末不到三个工作日，未计提测后追加工作。以往同类工作至少一周是作者的经验估计。"
+        "文章首次对 Anthropic 官方发布的 Claude Opus 5.6 进行系统实测，结合 FrontierCode 2.0 和 BenchCAD 2.1 评测指标，Opus 5.6 在工程编程能力上冲至 57.6%，视觉空间推理提升至 91.4%，显著超越自家 Fable 5.2。作者在 47 个真实网站案例中对比测试，挑选 8 个典型案例（如浏览器 AI IDE、3D 青绿山水卷轴、镂空腕表、控件风格博物馆等），发现 Opus 5.6 在前端审美、3D 建模和交互体验上均能与 GPT-6.3 Astra 甚至超越 Fable 5.2。尽管价格仅为对手一半，但安全护栏过严导致误拦和账号风控问题，加之对外部用户禁止大模型预训练的“双标”政策，引发广泛争议。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：当程序员当上了三个 Agent 的项目经理：AI 自动接力实践\n# 参考出处：https://bestblogs.dev/article/91d8b4dce2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"程序员通过构建人与三个 AI Agent 的协作工作流，实现需求对齐、实现、审查和验收的自动化接力，显著提升前端需求交付效率。\"\n  verification_checks:\n  - \"人负责需求对齐与验收，Agent 接力实现、审查、测试与部署 人在开工前确认业务与验收标准，Agent 在明确约定下自动完成中间环节，提\"\n  - \"四大瓶颈：需求模板不贴合、审查跟不上、页面自测不全、任务跨环节难自动化 通过 htalk 工单、Spec、Plan、覆盖矩阵等结构化文档\"\n  - \"四要素：需求与业务/代码知识、任务与证据交接、验证可复现、发布核对 Agent 需要查询项目文档、任务与证据通过 htalk 交接、使用\"",
+      "code": "# 实战主题：Claude Opus 5.6 实测，半价反超自家顶配？！不过问题很严重。。\n# 参考出处：https://bestblogs.dev/article/cb6ef5240d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者对比实测了 Claude Opus 5.6 与 GPT-6.3 Astra、Gemini 4 Neon、Claude Fable 5.2 四\"\n  verification_checks:\n  - \"Claude Opus 5.6 在编程能力和视觉推理上显著提升 在 FrontierCode 2.0 上的得分提升至 57.6%，视觉空\"\n  - \"价格优势明显，性价比高 输入 4 万美元、输出 20 万美元的定价仅为 GPT-6.3 Astra 和 Fable 5.2 的一半，且圣\"\n  - \"安全护栏过严导致实际使用困难 不少开发者反馈被误拦甚至自动切换回旧模型，Anthropic 对账号风控严苛，实际可用的用户群较少。\"",
       "checklist": [
-        "人负责需求对齐与验收，Agent 接力实现、审查、测试与部署 人在开工前确认业务与验收标准，Agent 在明确约定下自动完成中间环节，提升效率并保证交付质量。",
-        "四大瓶颈：需求模板不贴合、审查跟不上、页面自测不全、任务跨环节难自动化 通过 htalk 工单、Spec、Plan、覆盖矩阵等结构化文档与工具，使各环节对账、证据可复现，显著缩短交付周期。",
-        "四要素：需求与业务/代码知识、任务与证据交接、验证可复现、发布核对 Agent 需要查询项目文档、任务与证据通过 htalk 交接、使用独立 worktree 与 Mock 数据实现可复现验证，确保部署可核对。",
-        "实践表明，该工作流将需求交付周期从一周压缩至不到三天，整体效率接近翻倍 通过自动化接力与结构化证据，实现快速实现、审查与验证，显著提升前端需求交付效率。"
+        "Claude Opus 5.6 在编程能力和视觉推理上显著提升 在 FrontierCode 2.0 上的得分提升至 57.6%，视觉空间推理 BenchCAD 2.1 达 91.4%，均超越自家顶配 Fable 5.2，且在多数前端和 3D 场景中表现出色。",
+        "价格优势明显，性价比高 输入 4 万美元、输出 20 万美元的定价仅为 GPT-6.3 Astra 和 Fable 5.2 的一半，且圣诞至元旦期间额度翻倍，性价比远超竞争对手。",
+        "安全护栏过严导致实际使用困难 不少开发者反馈被误拦甚至自动切换回旧模型，Anthropic 对账号风控严苛，实际可用的用户群较少。",
+        "双标政策引发社区反弹 禁止外部用户用于大模型预训练研究，而内部模型不受限制，导致 GitHub 上迅速发起「MIT + NO CLAUDE」协议，两万多 Star。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/91d8b4dce2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-24T14:41:12.702770+00:00",
+      "url": "https://bestblogs.dev/article/cb6ef5240d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-24T17:38:25.117280+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -308,26 +308,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-5aec4edf01",
+      "id": "eng-3556fac512",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "Claude Opus 5.6 实测，半价反超自家顶配？！不过问题很严重。。",
-      "verdict": "作者对比实测了 Claude Opus 5.6 与 GPT-6.3 Astra、Gemini 4 Neon、Claude Fable 5.2 四款模型，发现 Opus 5.6 在前端、3D 空间和交互方面表现优异，性价比高，但安全护栏过严且存在双标问题引发争议。",
+      "stack": "Python / 工程实战",
+      "title": "点击&相关性双提升！得物社区搜索端到端改写召回框架 SPEAR 入选 RecSys 2026 Main Track Oral",
+      "verdict": "本文介绍了得物社区搜索团队与新加坡国立大学合作开发的 SPEAR 框架，通过乘性门控、动态改写选择器和双空间嵌入隔离三大技术，实现了个性化端到端改写与召回，显著提升了搜索相关性与消费转化率。",
       "whyItMatters": [
-        "文章首次对 Anthropic 官方发布的 Claude Opus 5.6 进行系统实测，结合 FrontierCode 2.0 和 BenchCAD 2.1 评测指标，Opus 5.6 在工程编程能力上冲至 57.6%，视觉空间推理提升至 91.4%，显著超越自家 Fable 5.2。作者在 47 个真实网站案例中对比测试，挑选 8 个典型案例（如浏览器 AI IDE、3D 青绿山水卷轴、镂空腕表、控件风格博物馆等），发现 Opus 5.6 在前端审美、3D 建模和交互体验上均能与 GPT-6.3 Astra 甚至超越 Fable 5.2。尽管价格仅为对手一半，但安全护栏过严导致误拦和账号风控问题，加之对外部用户禁止大模型预训练的“双标”政策，引发广泛争议。"
+        "在社区搜索场景中，传统的两阶段 Query 改写方案存在相关性与消费目标错位的问题。SPEAR 框架通过端到端建模，将改写选择与内容召回融入同一计算图，利用乘性门控确保改写置信度与内容匹配度双高；动态改写选择器引入语义参照消偏，抑制泛词与热度偏置；双空间嵌入隔离解耦召回与排序任务。离线实验显示，SPEAR 在多个指标上均显著优于基线模型，线上 A/B 测试验证了其在提升点击率和转化率方面的有效性。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：Claude Opus 5.6 实测，半价反超自家顶配？！不过问题很严重。。\n# 参考出处：https://bestblogs.dev/article/cb6ef5240d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者对比实测了 Claude Opus 5.6 与 GPT-6.3 Astra、Gemini 4 Neon、Claude Fable 5.2 四\"\n  verification_checks:\n  - \"Claude Opus 5.6 在编程能力和视觉推理上显著提升 在 FrontierCode 2.0 上的得分提升至 57.6%，视觉空\"\n  - \"价格优势明显，性价比高 输入 4 万美元、输出 20 万美元的定价仅为 GPT-6.3 Astra 和 Fable 5.2 的一半，且圣\"\n  - \"安全护栏过严导致实际使用困难 不少开发者反馈被误拦甚至自动切换回旧模型，Anthropic 对账号风控严苛，实际可用的用户群较少。\"",
+      "code": "# 实战主题：点击&相关性双提升！得物社区搜索端到端改写召回框架 SPEAR 入选 RecSys 2026 Main Track Oral\n# 参考出处：https://bestblogs.dev/article/a1cefdc9fc?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文介绍了得物社区搜索团队与新加坡国立大学合作开发的 SPEAR 框架，通过乘性门控、动态改写选择器和双空间嵌入隔离三大技术，实现了个性化端到端\"\n  verification_checks:\n  - \"SPEAR 通过端到端路径建模解决了改写与召回之间的目标错位问题 传统两阶段方案中改写与召回解耦，导致改写词虽相关却难驱动消费。SPEA\"\n  - \"乘性门控（MG）确保改写置信度与内容匹配度同时高才贡献高分 不同于加性耦合，乘性门控要求改写权重与内容匹配分数同时较高，任何一项偏低都会\"\n  - \"动态改写选择器（DRS）通过语义参照消偏，抑制泛词与热度偏置 DRS 引入用户偏好特征、原词编码与改写编码的语义相似度，对候选改写施加停\"",
       "checklist": [
-        "Claude Opus 5.6 在编程能力和视觉推理上显著提升 在 FrontierCode 2.0 上的得分提升至 57.6%，视觉空间推理 BenchCAD 2.1 达 91.4%，均超越自家顶配 Fable 5.2，且在多数前端和 3D 场景中表现出色。",
-        "价格优势明显，性价比高 输入 4 万美元、输出 20 万美元的定价仅为 GPT-6.3 Astra 和 Fable 5.2 的一半，且圣诞至元旦期间额度翻倍，性价比远超竞争对手。",
-        "安全护栏过严导致实际使用困难 不少开发者反馈被误拦甚至自动切换回旧模型，Anthropic 对账号风控严苛，实际可用的用户群较少。",
-        "双标政策引发社区反弹 禁止外部用户用于大模型预训练研究，而内部模型不受限制，导致 GitHub 上迅速发起「MIT + NO CLAUDE」协议，两万多 Star。"
+        "SPEAR 通过端到端路径建模解决了改写与召回之间的目标错位问题 传统两阶段方案中改写与召回解耦，导致改写词虽相关却难驱动消费。SPEAR 将候选改写与内容召回放入同一计算图，沿着 Q→改写→内容的多路径进行聚合，使消费反馈能直接反向传播更新改写权重与召回向量。",
+        "乘性门控（MG）确保改写置信度与内容匹配度同时高才贡献高分 不同于加性耦合，乘性门控要求改写权重与内容匹配分数同时较高，任何一项偏低都会压制该路径得分，有效防止宽泛改写通过高匹配分拉高不相关结果。",
+        "动态改写选择器（DRS）通过语义参照消偏，抑制泛词与热度偏置 DRS 引入用户偏好特征、原词编码与改写编码的语义相似度，对候选改写施加停止梯度；同时在请求内做 Mask 归一化和温度退火，确保权重集中于既符合原词意图又契合用户的改写上。",
+        "双空间嵌入隔离（DEI）解耦召回与排序任务的向量冲突 召回与排序在同一向量空间中存在目标冲突，DEI 在共享底层编码的基础上构建独立的召回空间与排序空间，避免任务干扰，提升双任务性能。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/cb6ef5240d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-24T14:41:12.703717+00:00",
+      "url": "https://bestblogs.dev/article/a1cefdc9fc?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-24T17:38:25.117999+00:00",
       "kindLabel": "核心原理"
     },
     {
