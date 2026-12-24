@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T03:05:49.253339+00:00",
+  "generatedAt": "2026-12-24T09:50:11.387350+00:00",
   "totalCount": 22,
   "kindCounts": {
     "pitfall": 3,
@@ -55,26 +55,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-5aec4edf01",
+      "id": "eng-49b04cf693",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "Claude Opus 5.6 实测，半价反超自家顶配？！不过问题很严重。。",
-      "verdict": "作者对比实测了 Claude Opus 5.6 与 GPT-6.3 Astra、Gemini 4 Neon、Claude Fable 5.2 四款模型，发现 Opus 5.6 在前端、3D 空间和交互方面表现优异，性价比高，但安全护栏过严且存在双标问题引发争议。",
+      "stack": "Python / 工程实战",
+      "title": "做了一款 100% 离线的 iPhone 相册整理与回忆 App「留一张」：4K 视频左右同屏对比压缩、本地 CLIP 找图、往年今日 4×2 桌面小组件（送 20 枚终身码） - V2EX",
+      "verdict": "作者基于 SwiftUI、Vision、VideoToolbox、CoreML 等原生技术开发了「留一张」离线 iPhone 相册整理与回忆 App，实现 4K 视频同屏对比压缩、本地 CLIP 找图、往年今日桌面小组件等特色功能。",
       "whyItMatters": [
-        "文章首次对 Anthropic 官方发布的 Claude Opus 5.6 进行系统实测，结合 FrontierCode 2.0 和 BenchCAD 2.1 评测指标，Opus 5.6 在工程编程能力上冲至 57.6%，视觉空间推理提升至 91.4%，显著超越自家 Fable 5.2。作者在 47 个真实网站案例中对比测试，挑选 8 个典型案例（如浏览器 AI IDE、3D 青绿山水卷轴、镂空腕表、控件风格博物馆等），发现 Opus 5.6 在前端审美、3D 建模和交互体验上均能与 GPT-6.3 Astra 甚至超越 Fable 5.2。尽管价格仅为对手一半，但安全护栏过严导致误拦和账号风控问题，加之对外部用户禁止大模型预训练的“双标”政策，引发广泛争议。"
+        "作者基于 SwiftUI、Vision、VideoToolbox、CoreML 等原生 iOS 技术，开发了「留一张」这款完全离线的 iPhone 相册整理与回忆 App，提供 4K 视频左右同屏对比压缩、本地 CLIP 智能找图、往年今日时间轴与 4×2 桌面小组件等特色功能，无订阅费用，Pro 版支持家人共享并提供 20 枚终身兑换码，社区反响热烈。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：Claude Opus 5.6 实测，半价反超自家顶配？！不过问题很严重。。\n# 参考出处：https://bestblogs.dev/article/cb6ef5240d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者对比实测了 Claude Opus 5.6 与 GPT-6.3 Astra、Gemini 4 Neon、Claude Fable 5.2 四\"\n  verification_checks:\n  - \"Claude Opus 5.6 在编程能力和视觉推理上显著提升 在 FrontierCode 2.0 上的得分提升至 57.6%，视觉空\"\n  - \"价格优势明显，性价比高 输入 4 万美元、输出 20 万美元的定价仅为 GPT-6.3 Astra 和 Fable 5.2 的一半，且圣\"\n  - \"安全护栏过严导致实际使用困难 不少开发者反馈被误拦甚至自动切换回旧模型，Anthropic 对账号风控严苛，实际可用的用户群较少。\"",
+      "code": "# 实战主题：做了一款 100% 离线的 iPhone 相册整理与回忆 App「留一张」：4K 视频左右同屏对比压缩、本地 CLIP 找图、往年今日 4×2 桌面小组件（送 20 枚终身码） - V2EX\n# 参考出处：https://bestblogs.dev/article/4c0fffbb42?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者基于 SwiftUI、Vision、VideoToolbox、CoreML 等原生技术开发了「留一张」离线 iPhone 相册整理与回忆 A\"\n  verification_checks:\n  - \"「留一张」是一款完全离线、无订阅的 iPhone 相册整理与回忆 App，基于 SwiftUI、Vision、VideoToolbox、\"\n  - \"实现 4K 视频左右同屏对比压缩，使用硬件 HEVC 转码并在本地沙盒中暂存，用户可实时拖动进度条对比画质后决定保存。 文中第 2 点功\"\n  - \"提供本地智能找图功能，支持自然语言筛选、可选 Apache‑2.0 Chinese‑CLIP ViT‑B/16 模型（约 196 MB）\"",
       "checklist": [
-        "Claude Opus 5.6 在编程能力和视觉推理上显著提升 在 FrontierCode 2.0 上的得分提升至 57.6%，视觉空间推理 BenchCAD 2.1 达 91.4%，均超越自家顶配 Fable 5.2，且在多数前端和 3D 场景中表现出色。",
-        "价格优势明显，性价比高 输入 4 万美元、输出 20 万美元的定价仅为 GPT-6.3 Astra 和 Fable 5.2 的一半，且圣诞至元旦期间额度翻倍，性价比远超竞争对手。",
-        "安全护栏过严导致实际使用困难 不少开发者反馈被误拦甚至自动切换回旧模型，Anthropic 对账号风控严苛，实际可用的用户群较少。",
-        "双标政策引发社区反弹 禁止外部用户用于大模型预训练研究，而内部模型不受限制，导致 GitHub 上迅速发起「MIT + NO CLAUDE」协议，两万多 Star。"
+        "「留一张」是一款完全离线、无订阅的 iPhone 相册整理与回忆 App，基于 SwiftUI、Vision、VideoToolbox、CoreML 实现，提供永久免费基础功能与付费 Pro 家人共享选项。 文章描述其技术栈与定价，无周订阅，Pro 支持家人共享，且已在国区及海外上架。",
+        "实现 4K 视频左右同屏对比压缩，使用硬件 HEVC 转码并在本地沙盒中暂存，用户可实时拖动进度条对比画质后决定保存。 文中第 2 点功能描述，提到后台调用硬件 HEVC、暂存不写入相册、左右同屏同步拖动进度条对比。",
+        "提供本地智能找图功能，支持自然语言筛选、可选 Apache‑2.0 Chinese‑CLIP ViT‑B/16 模型（约 196 MB），全程离线检索并可删除模型释放空间。 第 4 点描述，离线智能找图、可选模型下载、SHA‑256 校验、全程离线。",
+        "社区反响热烈，多位 V 友在楼中请求兑换码，显示用户对付费/免费功能的强烈兴趣与需求。 帖子后半部分记录了大量用户请求代码，表明需求旺盛。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/cb6ef5240d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-24T03:05:52.622816+00:00",
+      "url": "https://bestblogs.dev/article/4c0fffbb42?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-24T09:50:13.113950+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -124,26 +124,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-3556fac512",
+      "id": "eng-8e0c524461",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "点击&相关性双提升！得物社区搜索端到端改写召回框架 SPEAR 入选 RecSys 2026 Main Track Oral",
-      "verdict": "本文介绍了得物社区搜索团队与新加坡国立大学合作开发的 SPEAR 框架，通过乘性门控、动态改写选择器和双空间嵌入隔离三大技术，实现了个性化端到端改写与召回，显著提升了搜索相关性与消费转化率。",
+      "title": "我做了一个 1w+用户的 AI 图像/视频在线生成平台",
+      "verdict": "作者分享了自己构建月收入 2k+、月活 1 万+的 AI 图像视频生成平台的真实经验与实践方法。",
       "whyItMatters": [
-        "在社区搜索场景中，传统的两阶段 Query 改写方案存在相关性与消费目标错位的问题。SPEAR 框架通过端到端建模，将改写选择与内容召回融入同一计算图，利用乘性门控确保改写置信度与内容匹配度双高；动态改写选择器引入语义参照消偏，抑制泛词与热度偏置；双空间嵌入隔离解耦召回与排序任务。离线实验显示，SPEAR 在多个指标上均显著优于基线模型，线上 A/B 测试验证了其在提升点击率和转化率方面的有效性。"
+        "作者基于 Build In Public 精神，分享了自己打造月收入 2k+、月活 1 万+的 AI 图像视频生成平台的完整经验，包括产品定位、技术选型（GPT Image 2.6、seedance2.6、kling 4.5 等）、MCP/API 接口、图片放大、视频超分、Agent 自动化与画布功能，以及通过 QQ 群、SEO、社交媒体等多渠道实现增长的实践方法。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：点击&相关性双提升！得物社区搜索端到端改写召回框架 SPEAR 入选 RecSys 2026 Main Track Oral\n# 参考出处：https://bestblogs.dev/article/a1cefdc9fc?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文介绍了得物社区搜索团队与新加坡国立大学合作开发的 SPEAR 框架，通过乘性门控、动态改写选择器和双空间嵌入隔离三大技术，实现了个性化端到端\"\n  verification_checks:\n  - \"SPEAR 通过端到端路径建模解决了改写与召回之间的目标错位问题 传统两阶段方案中改写与召回解耦，导致改写词虽相关却难驱动消费。SPEA\"\n  - \"乘性门控（MG）确保改写置信度与内容匹配度同时高才贡献高分 不同于加性耦合，乘性门控要求改写权重与内容匹配分数同时较高，任何一项偏低都会\"\n  - \"动态改写选择器（DRS）通过语义参照消偏，抑制泛词与热度偏置 DRS 引入用户偏好特征、原词编码与改写编码的语义相似度，对候选改写施加停\"",
+      "code": "# 实战主题：我做了一个 1w+用户的 AI 图像/视频在线生成平台\n# 参考出处：https://bestblogs.dev/article/67389893f1?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者分享了自己构建月收入 2k+、月活 1 万+的 AI 图像视频生成平台的真实经验与实践方法。\"\n  verification_checks:\n  - \"构建了月收入 2k+、月活 1 万+的 AI 图像视频生成平台，支持多模型（GPT Image 2.6、seedance2.6、klin\"\n  - \"通过私域社群（QQ 群）和社交媒体（推特）实现了显著的自然流量和用户增长，QQ 群早期即达 1k+人，推特粉丝突破 2k。 社群和内容分\"\n  - \"基于真实数据公开产品收入、用户规模和流量来源，展示了冷启动到规模化的完整路径。 通过 GA4、Ahrefs、Bing 控制台等真实数据佐\"",
       "checklist": [
-        "SPEAR 通过端到端路径建模解决了改写与召回之间的目标错位问题 传统两阶段方案中改写与召回解耦，导致改写词虽相关却难驱动消费。SPEAR 将候选改写与内容召回放入同一计算图，沿着 Q→改写→内容的多路径进行聚合，使消费反馈能直接反向传播更新改写权重与召回向量。",
-        "乘性门控（MG）确保改写置信度与内容匹配度同时高才贡献高分 不同于加性耦合，乘性门控要求改写权重与内容匹配分数同时较高，任何一项偏低都会压制该路径得分，有效防止宽泛改写通过高匹配分拉高不相关结果。",
-        "动态改写选择器（DRS）通过语义参照消偏，抑制泛词与热度偏置 DRS 引入用户偏好特征、原词编码与改写编码的语义相似度，对候选改写施加停止梯度；同时在请求内做 Mask 归一化和温度退火，确保权重集中于既符合原词意图又契合用户的改写上。",
-        "双空间嵌入隔离（DEI）解耦召回与排序任务的向量冲突 召回与排序在同一向量空间中存在目标冲突，DEI 在共享底层编码的基础上构建独立的召回空间与排序空间，避免任务干扰，提升双任务性能。"
+        "构建了月收入 2k+、月活 1 万+的 AI 图像视频生成平台，支持多模型（GPT Image 2.6、seedance2.6、kling 4.5）生成图片和视频，并提供 MCP/API 接口、图片放大、视频超分、Agent 自动化和画布功能。 平台整合多家模型能力，通过 MCP 和 API 实现程序化调用，配合图片放大、视频超分等增值功能，提升用户粘性和付费意愿。",
+        "通过私域社群（QQ 群）和社交媒体（推特）实现了显著的自然流量和用户增长，QQ 群早期即达 1k+人，推特粉丝突破 2k。 社群和内容分享提升用户信任度和复购率，SEO 与 GEO 为持续流量提供长期入口，社交媒体则形成自发传播，整体增长效率显著提升。",
+        "基于真实数据公开产品收入、用户规模和流量来源，展示了冷启动到规模化的完整路径。 通过 GA4、Ahrefs、Bing 控制台等真实数据佐证，让读者看到具体的增长曲线和收入情况，增强可信度与参考价值。",
+        "开源相关项目（FluxEz、Dreamifly）并复盘自身经验，体现了开发者的利他精神与开放态度。 通过公开代码和经验分享，帮助同行快速启动类似项目，提升行业整体水平，也为自身品牌建设增添正面形象。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/a1cefdc9fc?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-24T03:05:52.623766+00:00",
+      "url": "https://bestblogs.dev/article/67389893f1?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-24T09:50:13.114759+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -193,26 +193,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-da89f2585b",
+      "id": "eng-e5c796b0da",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "Agent 重塑操作系统调度范式，中兴新支点 AIOS 实践融入龙蜥生态",
-      "verdict": "InfoQ 采访中兴新支点王健雄，了解 AIOS 如何把调度对象扩到整个 Agent 任务，以及龙蜥生态的异构算力、隔离和审计合作。",
+      "stack": "Python / 工程实战",
+      "title": "开源一个类 Folo 的 RSS 阅读器，前后端齐全，Cloudflare 即可部署",
+      "verdict": "作者开源 Leaflow，一款前后端完整且可在 Cloudflare 上部署的 RSS 阅读器，支持自定义 API Key、跨设备同步和 MCP 集成，提供类 Folo 的阅读体验并可自托管。",
       "whyItMatters": [
-        "InfoQ 采访中兴通讯副总裁王健雄，介绍新支点 AIOS 在龙蜥生态中的实践，聚焦 Agent 任务调度、异构算力管理和安全边界。文章阐述 Agent 从对话助手演进为能够拆解、调用工具并执行复杂流程的智能体，导致传统操作系统在资源占用、任务链路感知和权限管控方面面临新挑战。中兴通过在内核层实现 Agent 生命周期管理、统一 CPU‑GPU 调度、资源配额隔离以及峰谷潮汐调度，显著提升算力利用率并保障生产可控。案例展示运维告警压缩、工厂自动巡检以及安全审计需求，表明 Agent 与操作系统深度融合的必要性与潜在价值。"
+        "文章介绍了作者自行开发的 Leaflow，一款前后端完整且可在 Cloudflare Worker 上部署的 RSS 阅读器，采用 MIT 许可证，支持自定义 API Key（兼容 OpenAI 格式）、MCP 集成以及跨设备数据同步。项目实现了类 Folo 的阅读体验，AI 功能可按需开启且默认不干扰，前端为 PWA，后端提供账号认证、数据库与定时抓取服务，无需额外 VPS，仅需一个 Worker 和 D1 数据库即可自托管。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：Agent 重塑操作系统调度范式，中兴新支点 AIOS 实践融入龙蜥生态\n# 参考出处：https://bestblogs.dev/article/09babca90f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"InfoQ 采访中兴新支点王健雄，了解 AIOS 如何把调度对象扩到整个 Agent 任务，以及龙蜥生态的异构算力、隔离和审计合作。\"\n  verification_checks:\n  - \"Agent 任务需全生命周期调度，而非仅管理进程 Agent 任务包含多步骤、动态调用工具和资源，操作系统必须感知任务进度、资源消耗和时\"\n  - \"中兴新支点 AIOS 在龙蜥生态中提供统一的 Agent 开发、运行与资源管理平台 AIOS 在通用服务器操作系统基础上，向上管理智能体\"\n  - \"内核层优化实现统一 CPU‑GPU 调度与资源隔离，算力利用率提升至 50% 以上 通过在内核中将 Agent 任务作为调度对象、实施资\"",
+      "code": "# 实战主题：开源一个类 Folo 的 RSS 阅读器，前后端齐全，Cloudflare 即可部署\n# 参考出处：https://bestblogs.dev/article/ef580fc80d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者开源 Leaflow，一款前后端完整且可在 Cloudflare 上部署的 RSS 阅读器，支持自定义 API Key、跨设备同步和 MCP\"\n  verification_checks:\n  - \"完整前后端实现，支持账号认证、数据库与定时抓取，实现跨设备同步 前端为 Web PWA，后端为同一 Worker，使用 D1 数据库，无\"\n  - \"支持自定义 API Key（BYOK），兼容 OpenAI 接口格式 使用者可自行提供 LLM API Key，无需依赖付费服务，提升灵\"\n  - \"集成 MCP 协议，可直接在 AI 客户端查询订阅和文章 通过 MCP 与 AI 客户端交互，实现快速检索和智能推荐，增强阅读体验\"",
       "checklist": [
-        "Agent 任务需全生命周期调度，而非仅管理进程 Agent 任务包含多步骤、动态调用工具和资源，操作系统必须感知任务进度、资源消耗和时延要求，而非仅管理由单个进程占用的 CPU、内存。",
-        "中兴新支点 AIOS 在龙蜥生态中提供统一的 Agent 开发、运行与资源管理平台 AIOS 在通用服务器操作系统基础上，向上管理智能体的开发与运行，向下统一管理 Agent 所需的运行资源，实现与龙蜥社区的深度协作。",
-        "内核层优化实现统一 CPU‑GPU 调度与资源隔离，算力利用率提升至 50% 以上 通过在内核中将 Agent 任务作为调度对象、实施资源配额和峰谷潮汐策略，系统能够在突发负载时保持 CPU 与 GPU 的协同使用，提高整体资源利用率。",
-        "安全与审计是 Agent 生产环境的关键需求 Agent 需在受控的权限边界、沙箱执行和高危操作拦截机制下工作，确保任务可审计、可回放，防止权限越界和生产影响。"
+        "完整前后端实现，支持账号认证、数据库与定时抓取，实现跨设备同步 前端为 Web PWA，后端为同一 Worker，使用 D1 数据库，无需额外服务器，可在 Cloudflare 直接部署，满足自托管需求",
+        "支持自定义 API Key（BYOK），兼容 OpenAI 接口格式 使用者可自行提供 LLM API Key，无需依赖付费服务，提升灵活性并降低成本",
+        "集成 MCP 协议，可直接在 AI 客户端查询订阅和文章 通过 MCP 与 AI 客户端交互，实现快速检索和智能推荐，增强阅读体验",
+        "提供 PWA 支持，可安装至桌面，暂无原生客户端 Web 端即可安装为 PWA，提升可访问性，但目前缺乏 iOS/Android 原生客户端"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/09babca90f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-24T03:05:52.624843+00:00",
+      "url": "https://bestblogs.dev/article/ef580fc80d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-24T09:50:13.115521+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -262,26 +262,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-3eca75e9b7",
+      "id": "eng-74fe67d361",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "AI 开发加速之下，如何保持 ChatGPT 的运行速度",
-      "verdict": "文章阐述 OpenAI 通过持续运行的 AI Agent 自动化性能分析、回归检测和优化，以保持 ChatGPT 在用户规模激增和交付速度提升下的运行速度。",
+      "stack": "LLM / Agent 实战",
+      "title": "当程序员当上了三个 Agent 的项目经理：AI 自动接力实践",
+      "verdict": "程序员通过构建人与三个 AI Agent 的协作工作流，实现需求对齐、实现、审查和验收的自动化接力，显著提升前端需求交付效率。",
       "whyItMatters": [
-        "文章通过 Martin Spier 的阐述，分析 AI Agent 化工作流导致 OpenAI 代码变更量激增，进而增加系统性能成本；提出利用持续运行的 AI Agent 实现性能分析、回归检测和自动优化，以在用户规模快速增长和交付频率提升的背景下保持 ChatGPT 的响应速度和可扩展性。"
+        "张颖以一项前端需求为例，把需求确认、开发、自审、部署与联调通过一张 htalk 工单交接。团队借助 Spec、Plan、覆盖矩阵、独立 worktree 和 Mock 数据，让实现与验收证据可追溯。首轮从调研到真实联调约 4 天 2 小时，扣除周末不到三个工作日，未计提测后追加工作。以往同类工作至少一周是作者的经验估计。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：AI 开发加速之下，如何保持 ChatGPT 的运行速度\n# 参考出处：https://bestblogs.dev/article/3bcae7e267?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章阐述 OpenAI 通过持续运行的 AI Agent 自动化性能分析、回归检测和优化，以保持 ChatGPT 在用户规模激增和交付速度提升下\"\n  verification_checks:\n  - \"AI Agent 加速导致代码变更量大幅增加，引入额外性能成本 文中指出 Agent 让开发者委托更多任务，代码提交量激增，产生更多网络\"\n  - \"通过持续运行的 AI Agent 实现性能分析、回归检测和自动优化 OpenAI 部署 Agent 自动完成性能基准、CPU 分析和回归\"\n  - \"性能工程需加快响应周期并实现自动化闭环 文章强调需要缩短性能回归发现与修复的时间，让 Agent 持续主动监控并实施优化，而非依赖人工逐\"",
+      "code": "# 实战主题：当程序员当上了三个 Agent 的项目经理：AI 自动接力实践\n# 参考出处：https://bestblogs.dev/article/91d8b4dce2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"程序员通过构建人与三个 AI Agent 的协作工作流，实现需求对齐、实现、审查和验收的自动化接力，显著提升前端需求交付效率。\"\n  verification_checks:\n  - \"人负责需求对齐与验收，Agent 接力实现、审查、测试与部署 人在开工前确认业务与验收标准，Agent 在明确约定下自动完成中间环节，提\"\n  - \"四大瓶颈：需求模板不贴合、审查跟不上、页面自测不全、任务跨环节难自动化 通过 htalk 工单、Spec、Plan、覆盖矩阵等结构化文档\"\n  - \"四要素：需求与业务/代码知识、任务与证据交接、验证可复现、发布核对 Agent 需要查询项目文档、任务与证据通过 htalk 交接、使用\"",
       "checklist": [
-        "AI Agent 加速导致代码变更量大幅增加，引入额外性能成本 文中指出 Agent 让开发者委托更多任务，代码提交量激增，产生更多网络请求、内存占用和 CPU 消耗，这些隐藏成本会累积影响系统延迟。",
-        "通过持续运行的 AI Agent 实现性能分析、回归检测和自动优化 OpenAI 部署 Agent 自动完成性能基准、CPU 分析和回归检测，并在发现问题时自动提交修复 PR 并验证，使性能问题响应周期大幅缩短。",
-        "性能工程需加快响应周期并实现自动化闭环 文章强调需要缩短性能回归发现与修复的时间，让 Agent 持续主动监控并实施优化，而非依赖人工逐步处理，以保持与快速交付步伐同步。",
-        "关注用户意图制定合适的延迟指标 不同用户任务对响应速度的预期不同，文章提出根据 intent 设定 First Visible Value、Stream Cadence 等指标，以确保真正的用户价值而非单纯的首 Token 完成时间。"
+        "人负责需求对齐与验收，Agent 接力实现、审查、测试与部署 人在开工前确认业务与验收标准，Agent 在明确约定下自动完成中间环节，提升效率并保证交付质量。",
+        "四大瓶颈：需求模板不贴合、审查跟不上、页面自测不全、任务跨环节难自动化 通过 htalk 工单、Spec、Plan、覆盖矩阵等结构化文档与工具，使各环节对账、证据可复现，显著缩短交付周期。",
+        "四要素：需求与业务/代码知识、任务与证据交接、验证可复现、发布核对 Agent 需要查询项目文档、任务与证据通过 htalk 交接、使用独立 worktree 与 Mock 数据实现可复现验证，确保部署可核对。",
+        "实践表明，该工作流将需求交付周期从一周压缩至不到三天，整体效率接近翻倍 通过自动化接力与结构化证据，实现快速实现、审查与验证，显著提升前端需求交付效率。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/3bcae7e267?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-24T03:05:52.625698+00:00",
+      "url": "https://bestblogs.dev/article/91d8b4dce2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-24T09:50:13.116152+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -308,26 +308,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-7dc9e0350d",
+      "id": "eng-5aec4edf01",
       "kind": "principle",
       "stack": "LLM / Agent 实战",
-      "title": "从在线协作到离线训练：火山引擎 Agent 存储的六个应用场景",
-      "verdict": "文章阐述了火山引擎存储在六个场景中如何支撑 Agent 场景的协作、创作、并行试验、评测、跨端交互及运营。",
+      "title": "Claude Opus 5.6 实测，半价反超自家顶配？！不过问题很严重。。",
+      "verdict": "作者对比实测了 Claude Opus 5.6 与 GPT-6.3 Astra、Gemini 4 Neon、Claude Fable 5.2 四款模型，发现 Opus 5.6 在前端、3D 空间和交互方面表现优异，性价比高，但安全护栏过严且存在双标问题引发争议。",
       "whyItMatters": [
-        "本文从在线协作到离线训练，系统介绍了火山引擎存储在六个业务场景中的应用：沙箱快照与文件工作区支撑任务回收与持久；对象存储与智能网盘实现素材归集与批量加工；快照与批量创盘提升离线试验的起始一致性；日志与任务状态总线保证跨设备进度同步；专属存储运营 Agent 与 CLI 让运维与排障融入业务流程。"
+        "文章首次对 Anthropic 官方发布的 Claude Opus 5.6 进行系统实测，结合 FrontierCode 2.0 和 BenchCAD 2.1 评测指标，Opus 5.6 在工程编程能力上冲至 57.6%，视觉空间推理提升至 91.4%，显著超越自家 Fable 5.2。作者在 47 个真实网站案例中对比测试，挑选 8 个典型案例（如浏览器 AI IDE、3D 青绿山水卷轴、镂空腕表、控件风格博物馆等），发现 Opus 5.6 在前端审美、3D 建模和交互体验上均能与 GPT-6.3 Astra 甚至超越 Fable 5.2。尽管价格仅为对手一半，但安全护栏过严导致误拦和账号风控问题，加之对外部用户禁止大模型预训练的“双标”政策，引发广泛争议。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：从在线协作到离线训练：火山引擎 Agent 存储的六个应用场景\n# 参考出处：https://bestblogs.dev/article/97eba5afcb?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章阐述了火山引擎存储在六个场景中如何支撑 Agent 场景的协作、创作、并行试验、评测、跨端交互及运营。\"\n  verification_checks:\n  - \"沙箱快照与文件工作区支撑任务回收与持久 通过 EBS 快照和 EFS Agentic Workspace，新沙箱可快速加载运行环境并从持\"\n  - \"对象存储与智能网盘实现素材归集与批量加工 TOS Agent Bucket 和 ADrive 智能网盘按项目或用户组织对象，配合 TOS\"\n  - \"快照与批量创盘提升离线试验的起始一致性 EBS 支持批量创盘和高频快照，使多组试验能够从同一磁盘状态克隆出独立可写环境，避免重复准备并保\"",
+      "code": "# 实战主题：Claude Opus 5.6 实测，半价反超自家顶配？！不过问题很严重。。\n# 参考出处：https://bestblogs.dev/article/cb6ef5240d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者对比实测了 Claude Opus 5.6 与 GPT-6.3 Astra、Gemini 4 Neon、Claude Fable 5.2 四\"\n  verification_checks:\n  - \"Claude Opus 5.6 在编程能力和视觉推理上显著提升 在 FrontierCode 2.0 上的得分提升至 57.6%，视觉空\"\n  - \"价格优势明显，性价比高 输入 4 万美元、输出 20 万美元的定价仅为 GPT-6.3 Astra 和 Fable 5.2 的一半，且圣\"\n  - \"安全护栏过严导致实际使用困难 不少开发者反馈被误拦甚至自动切换回旧模型，Anthropic 对账号风控严苛，实际可用的用户群较少。\"",
       "checklist": [
-        "沙箱快照与文件工作区支撑任务回收与持久 通过 EBS 快照和 EFS Agentic Workspace，新沙箱可快速加载运行环境并从持久工作目录读取脚本与中间文件，实现任务的无缝接续。",
-        "对象存储与智能网盘实现素材归集与批量加工 TOS Agent Bucket 和 ADrive 智能网盘按项目或用户组织对象，配合 TOS SenseFlow 实现内容感知检索和工作流编排，支持批量转码和统一处理规则。",
-        "快照与批量创盘提升离线试验的起始一致性 EBS 支持批量创盘和高频快照，使多组试验能够从同一磁盘状态克隆出独立可写环境，避免重复准备并保证实验可比性。",
-        "日志与任务状态总线保证跨设备进度同步 RocketMQ LiteTopic 为 Agent 任务提供轻量可靠的状态总线，实现跨端实时进度同步、严格有序及断线续传，确保用户在不同终端看到一致的任务进度。"
+        "Claude Opus 5.6 在编程能力和视觉推理上显著提升 在 FrontierCode 2.0 上的得分提升至 57.6%，视觉空间推理 BenchCAD 2.1 达 91.4%，均超越自家顶配 Fable 5.2，且在多数前端和 3D 场景中表现出色。",
+        "价格优势明显，性价比高 输入 4 万美元、输出 20 万美元的定价仅为 GPT-6.3 Astra 和 Fable 5.2 的一半，且圣诞至元旦期间额度翻倍，性价比远超竞争对手。",
+        "安全护栏过严导致实际使用困难 不少开发者反馈被误拦甚至自动切换回旧模型，Anthropic 对账号风控严苛，实际可用的用户群较少。",
+        "双标政策引发社区反弹 禁止外部用户用于大模型预训练研究，而内部模型不受限制，导致 GitHub 上迅速发起「MIT + NO CLAUDE」协议，两万多 Star。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/97eba5afcb?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-24T03:05:52.626554+00:00",
+      "url": "https://bestblogs.dev/article/cb6ef5240d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-24T09:50:13.117278+00:00",
       "kindLabel": "核心原理"
     },
     {
