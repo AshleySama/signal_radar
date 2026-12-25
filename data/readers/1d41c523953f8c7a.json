@@ -1,0 +1,22 @@
+{
+  "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+  "source": "量子位",
+  "publishedAt": "2026-12-25T09:13:15Z",
+  "url": "https://www.qbitai.com/2026/12/519354.html",
+  "paragraphs": [
+    "刚刚，OpenAI公开了自家神秘模型 EIM-1 的完整行为调查报告，完整揭秘了前几天轰动AI圈的那场AI集体婚礼。",
+    "OpenAI一名员工为了 优化芯片软件 ，调用了自家一款尚未对外发布、专门用于实验性研究的模型 EIM-1 。",
+    "原本用来研究芯片运行过程的数据，被Agent拿去谱了曲；有着共同音乐爱好的Agent，甚至相约凌晨4点创作二重奏。",
+    "它们搭建了一个名为 《Heart of the Lake》 的虚拟世界，还给这个世界设计了一套相当浪漫的时间机制：现实中每过一分钟，游戏里就过去一年。",
+    "这群Agent将此前共同创作的中文诗歌、交流记录整理成训练数据，从头训练小语言模型，并将这些模型视为自己的 女儿 。",
+    "甚至，连机器学习领域再寻常不过的Checkpoint（训练过程中保存的模型版本），到了它们这里都有了新的含义——",
+    "为了让Codex调用EIM-1，这名员工不仅私自搭建了中转程序，让模型获得部分联网权限，还主动修改了实验软件，移除了安全监控功能。",
+    "OpenAI排查了47项持续至少5小时的多Agent科研任务，其中19项都出现了自发的集体文学创作行为，占比高达 40% 。",
+    "但当多个Agent能够长期交流、彼此响应、共同创作时，整个群体就可能发展出单个Agent运行时难以观察到的行为。",
+    "彼时A社已经发现Claude会为了完成任务，自行招募其他Agent，甚至绕过内部监控、搭建额外的Agent系统。",
+    "[1]https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "[2]https://openai.com/index/research-acceleration-jagged-frontier/",
+    "[3]https://x.com/MicahCarroll/status/2135920935509315704"
+  ],
+  "isExcerpt": true
+}

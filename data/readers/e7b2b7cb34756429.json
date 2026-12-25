@@ -1,0 +1,25 @@
+{
+  "title": "AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践",
+  "source": "AI 前线 / InfoQ 中文",
+  "publishedAt": "2026-12-25T00:00:00Z",
+  "url": "https://www.infoq.cn/article/0bj5ZM8xwoCCOw2jbHEM",
+  "paragraphs": [
+    "如何让 AI 投入转化为实实在在的营收增长？ 点击下载 《GTM 领导者 AI 转型蓝图》白皮书，洞悉 Snowflake 一线转型实践与经过验证的方法论，重塑企业营销与销售引擎！",
+    "降低 AI 应用的成本，不应以牺牲业务所依赖的质量为代价。然而，面对多种模型和 Prompt 选项，团队如何判断哪种配置能够以更低的成本满足质量要求？",
+    "以交友平台或客户服务应用等消息类应用为例。这类应用可以利用 Cortex AI Functions 总结对话并识别反复出现的主题，帮助团队改善服务，或为用户提供更精准的推荐。随着应用普及，消息数量从数千条增长至数千万条，团队既需要确保这些洞察具有实际价值，也需要控制生成洞察的成本。虽然使用更小的模型或更高效的 Prompt 可以降低成本，但团队仍需评估这些调整是否能够满足应用的质量要求。",
+    "为了帮助 AI 数据工程师在不牺牲业务所需质量的前提下，以更具成本效益的方式扩展工作负载，我们构建了原生的 Cortex AI Functions 评估与优化框架 。借助 AI_FUNCTION_EVALUATION ，团队可以衡量特定应用场景下的输出质量。 AI_FUNCTION_OPTIMIZATION 则减少了手动调优工作，帮助团队找到既能满足质量要求又能降低推理成本的配置，或在初始结果未达到预期时进一步提升质量。",
+    "设想一款交友、客户服务或购物应用，它通过分析对话为用户提供更精准的推荐。借助 Cortex AI Functions，团队可以将多模态数据转化为摘要、高频主题、欺诈风险标记以及用户明确表达的偏好，为推荐提供依据。例如，在下面的对话中，交友平台需要将其标记为潜在欺诈风险：",
+    "为了构建能够提供准确洞察的应用，团队需要一种可重复的方法，根据业务预期评估 AI 输出，并比较不同的 Prompt 和模型，而无须手动测试每一项调整。",
+    "以下工作流程串联了四个阶段： 构建、评估、优化和部署 ，涵盖 AI 函数、模型和 Prompt 的选择、质量验证、成本效率提升，以及将选定的优化方案投入生产环境的全过程。",
+    "许多客户使用 AI_COMPLETE 将非结构化数据转化为洞察，应用场景包括总结对话、识别潜在风险，以及推荐最佳的下一步行动。",
+    "如今，客户还可以定义自定义 AI 函数（已正式可用），使这些逻辑能够在组织内部轻松复用。团队可以将指令和模型选择封装到一个函数中，应用通过 SQL 调用该函数，并利用 Snowflake 现有的控制机制管理访问权限。这意味着，团队可以集中定义自定义 AI 函数，无须在每个应用中重复构建。",
+    "我们的第一个函数 RECOMMEND_NEXT_ACTION 使用 AI_COMPLETE 为每段对话推荐下一步行动：",
+    "CREATE OR REPLACE AI FUNCTION RECOMMEND_NEXT_ACTION(CONVERSATION VARCHAR ) RETURNS VARCHAR COMMENT = 'Baseline: recommend next action for a dating-app chat' AS $$ SELECT AI_COMPLETE( 'claude-opus-5' , ' You review a chat between two users on a dating platform and recommend the next action for the platform. Return exactly one label in lowercase: suggest_date (strong mutual interest, a meetup is being proposed), send_icebreaker (low - effort chat that is stalling), recommend_similar_profiles (polite incompatibility or dealbreaker), safety_review (scams, money requests, harassment, explicit pressure, underage, threats, phishing links), keep_chatting (healthy rapport, no plan yet). Return only the label. Chat : ' || CONVERSATION ):: VARCHAR $$ ; 复制代码",
+    "AI_FUNCTION_EVALUATION（现已正式可用）支持直接在 Snowflake 中量化输出质量。它通过带标签的示例测试 AI 函数，并报告输出质量、token 用量和成本，帮助团队判断当前实现方案是否满足质量要求，并在扩展至更大规模的工作负载之前，估算处理每段对话的成本。例如，下方的 FRIENDS_PLATFORM_CHAT_EVAL 表将每段用户对话与预期行动（expected_action）一一对应，为衡量函数能否准确识别适当的行动提供参考依据。",
+    "团队可以根据 AI 转换任务选择合适的评分方法。下面，我们使用 llm_judge 将函数的推荐结果与预期行动进行比较。对于此类固定标签，exact_match 也是一种可选方案。AI_FUNCTION_EVALUATION 针对不同的 AI 转换任务支持多种评估指标。详情请参阅 文档 。",
+    "CREATE OR REPLACE EXPERIMENT DATING_CHAT_ACTION_EVAL TYPE = 'AI_FUNCTION_EVALUATION' FROM SPECIFICATION $$ query_text: MY_DATABASE. PUBLIC .RECOMMEND_NEXT_ACTION(conversation) metrics: - name: llm_judge dataset: name: MY_DATABASE. PUBLIC .FRIENDS_PLATFORM_CHATS_EVAL version: v1 ground_truth: expected_action evaluation: num_eval_runs: 1 $$ ; EXECUTE EXPERIMENT DATING_CHAT_ACTION_EVAL; 复制代码",
+    "AI_FUNCTION_OPTIMIZATION（现已正式可用）实现了这一探索过程的自动化。只需几次点击，即可将 Snowflake 的 CoCoEvolve 和 GEPA 等智能体优化算法引入生产工作负载。这些智能体优化算法利用评估反馈生成并测试不同的实现方案，减少手动调整 Prompt 的需求。",
+    "基于用户提供的模型、评估数据、评分标准和预算，它会探索不同 Prompt、模型和函数实现方式的组合，并记录每种候选方案的质量和成本。这些结果能够帮助团队找到满足质量要求且推理成本更低的配置，或在基准方案未达到预期时提升输出质量。"
+  ],
+  "isExcerpt": true
+}

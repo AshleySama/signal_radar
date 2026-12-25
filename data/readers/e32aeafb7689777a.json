@@ -1,0 +1,25 @@
+{
+  "title": "Claude Code之父自曝已告别命令行",
+  "source": "量子位",
+  "publishedAt": "2026-12-24T15:39:15Z",
+  "url": "https://www.qbitai.com/2026/12/519147.html",
+  "paragraphs": [
+    "没错，说的就是 Boris Cherny ——Anthropic核心技术成员、在2024年一手创造出Claude Code的那个男人。",
+    "极客们还在津津乐道怎么在本地终端里开十几个标签页、用各种骚操作切git worktree ，这位祖师爷直接掀了桌子：",
+    "Boris的核心改变，就是放弃本地多开终端，转而在Claude桌面应用的Code标签页里建Project，并将几乎所有开发任务搬上云端。",
+    "现在Boris的解法，就是 直接在Claude桌面应用的Code标签页里建Project，有95%的工作都是这么做的。",
+    "接单之后，Claude会自己编排底下的 Subagents 去拆解，只有在真正遇到卡点需要人类拍板时，才会向上冒泡求助。",
+    "比如笔记本电脑必须一直开机，本地得维护一堆代码检出副本并定期清理陈旧的git worktree，多个并行任务同时拉起一堆tsc （TypeScript编译进程） 甚至会把电脑内存直接挤爆死机。",
+    "Auto模式的底层逻辑，是直接调用了 第二个辅助Claude模型 ，专门在后台替人类判断当前这次工具调用该不该放行。",
+    "万一遇到它误拦了不该拦的操作，敲一下 /permissions，告诉它“这次允许”或者“以后永远允许”，它还会越用越懂规矩。",
+    "在工程落地上，最优雅的做法是在代码库里专门写一个叫verify的Skill，把怎么启动环境、怎么验收的指令写清楚。",
+    "一个大型代码库里可以塞无数个verify技能，甚至支持多层目录嵌套，Claude工作时会自动翻出最匹配的那一个来自己验收。",
+    "Boris现在重度依赖 Routines 功能，给Claude排好日程表，每周定时自动去仓库里“打扫卫生”，包括清理无人调用的Dead code、对应用进行模糊测试抓取崩溃漏洞等等，全程无需人工签到。",
+    "审计tests/unit/下的每一个单元测试，把它们各跑5遍找出不稳定测试。把结果记录在results.txt里。然后启动一个新的代理去检查每一条结果。接着把清单发来确认，等通知再决定修哪几个。",
+    "针对这一点，Boris会评估一次性做对需要哪些上下文，并将团队核心工具链通过 MCP （Model Context Protocol） 接入Claude Code会话，包括GitHub、Datadog、Slack、BigQuery、Google Docs等，让模型与人类工程师获取一致的信息。",
+    "Boris最近开始在各个代码仓库里固定塞进三个Markdown文档，分别是定义产品原则的PRODUCT.md、规范设计原则的DESIGN.md，以及明确安全与威胁模型的SECURITY.md。",
+    "当上下文彻底对齐之后，Anthropic 把Code Review、Stewarding乃至最后的PR合并审批，大头全交给了Claude自动化处理。",
+    "在实操当中，开发者可以按需指定审查力度，而Boris自己的习惯是直接把所有自动审查全部挂在CI流水线上静默跑完。"
+  ],
+  "isExcerpt": true
+}

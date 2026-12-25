@@ -1,0 +1,21 @@
+{
+  "title": "Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
+  "source": "AI 前线 / InfoQ 中文",
+  "publishedAt": "2026-12-25T00:00:00Z",
+  "url": "https://www.infoq.cn/article/wJWQwf2hpa4oftfEF7Pd",
+  "paragraphs": [
+    "GitHub Copilot 应用正式支持 Azure Repos，实现跨平台仓库的 AI 辅助开发闭环。Agent Merge 功能可自动响应评审意见、修复 CI 问题并策略驱动合并 PR。该集成延续会话隔离与多任务并行设计，扩展至 Azure DevOps 生态。",
+    "微软宣布，GitHub Copilot 应用与 Azure DevOps 的集成进入公开预览阶段。代码仓库托管在 Azure Repos 上的团队，也可以使用 GitHub 桌面应用中的编码智能体。Azure DevOps 产品经理 Dan Hellem 在 Azure DevOps 博客 上表示，这项集成让智能体可以在会话中直接操作 Azure DevOps 仓库，包括创建分支、修改代码、提交变更和发起拉取请求（PR）。",
+    "Copilot 应用是一款独立的桌面应用，用于将编码任务委派给 AI 智能体。InfoQ 曾在 6 月报道该应用的 技术预览 。当时，GitHub 将它定位为并行管理多个智能体任务的控制中心，每个会话都隔离在各自的 Git 工作树中。此前，该应用只支持托管在 GitHub 上的仓库。现在，同样的会话模式也适用于 Azure Repos。",
+    "根据 发布公告 ，在预览版中，开发者先将 Azure Repos 仓库连接到应用，随后就可以让智能体查看代码库、实现变更、修复缺陷或创建 PR。多个会话可以同时运行，让不同任务并行推进。开发者也可以在应用内审查代码、添加评论和管理 PR。",
+    "影响范围最广的是 Agent Merge。Hellem 表示，借助这项功能，智能体“ 可以监控 PR、处理审查意见、解决 CI 问题，并在变更就绪后自动合并 ”。 GitHub 更新日志 补充说，审查者可以点击评论旁的“Fix”（修复），让智能体处理这条意见。满足 Azure DevOps 的检查与策略要求后，Agent Merge 会合并 PR。",
+    "这项集成需要手动启用。Hellem 指引用户依次进入“Settings”（设置）和“Experimental”（实验性功能），开启集成，并建议从“Customize”（自定义）菜单添加 Azure DevOps Remote MCP Server。InfoQ 曾在 8 月报道， Remote MCP Server 已正式可用 ，它为 AI 助手提供了一个托管端点，用于访问工作项、PR、仓库和流水线。",
+    "这是微软在 Ignite 大会前后发布的一系列更新之一。微软产品总监 Rajesh Ramamurthy 在 Azure DevOps 博客 上写道，公司正在“为将代码保存在 Azure Repos 中的 Azure DevOps 团队带来更多此类智能体体验”。面向 Azure DevOps 的 Copilot Code Review 已于 9 月 正式可用 ，GitHub Advanced Security 的 Copilot Autofix 则于 6 月进入 公开预览 。InfoQ 在 Ignite 大会回顾 中提到，这款应用可以处理 Azure DevOps 仓库中的任务，一直推进到合并。",
+    "文档列出了企业团队需要仔细考虑的几项限制。集成默认关闭。 GitHub 文档 指出，目前没有设置可以将集成限制在选定的仓库，也没有单独的审计日志。相关操作在 Azure DevOps 中会记在当前登录用户的名下，Azure DevOps 仓库也不支持云端会话。",
+    "文档还说明了哪些内容会被送入大语言模型（LLM）。Azure DevOps 返回给智能体的内容可能包括私有代码、PR 描述和代码差异、审查评论以及构建日志片段。这些内容会保存在本地会话历史中。Ramamurthy 在文章中指出，GitHub Enterprise Cloud 许可证包含 Azure DevOps Basic 使用权，也已包含 GitHub Copilot 的访问权限，无须另付席位费，AI 用量则通过 AI Credits 单独计费。",
+    "外界对这项公告的反应较为谨慎。James Snape 在 博客评论区 写道：“如果你是某个 DevOps 组织的 B2B 来宾，这项集成似乎无法使用。它找不到项目和组织。”Azure DevOps 用户此前就指出了支持上的缺口。早在 5 月，Reddit 用户 Lacutis 在 回应应用的技术预览 时，引用了 GitHub 所说的“你的工作已经在 GitHub 上”，并补了一句：“我们这些用 Azure DevOps 的人除外。”",
+    "Hellem 在文章结尾邀请用户到 Copilot 应用的 GitHub 仓库 提交 Issue，反馈使用体验。对于已经统一使用 Azure Repos 的团队，这次预览提供了一种无须迁移仓库就能评估智能体驱动开发的方式。计划中的工作项和 Projects 支持，将进一步说明这款应用能否在处理代码的同时覆盖项目规划。",
+    "https://www.infoq.com/news/2026/12/azure-devops-copilot/"
+  ],
+  "isExcerpt": true
+}

@@ -1,0 +1,182 @@
+{
+  "updatedAt": "2026-12-25T04:26:49.337468Z",
+  "items": [
+    {
+      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+      "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519396.html",
+      "publishedAt": "2026-12-25T11:44:33Z",
+      "score": 26.0,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/0428b21985f92ecc.json"
+    },
+    {
+      "title": "从试点到价值兑现：2026年企业AI落地的五大关键转向",
+      "summary": "2026 年 AI 产业进入价值兑现期，技术重心从模型调用转向 Agent 工程化落地。实验表明，工程框架升级可使任务首次通过率提升13个百分点，显著优于单纯模型迭代。技术演进主线聚焦 Agent 的稳定性、可观测性与业务闭环嵌入能力。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/KDjuqv4AzdbJIflaiMyX",
+      "publishedAt": "2026-12-25T00:00:00Z",
+      "score": 25.78,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/74ace123b634fec7.json"
+    },
+    {
+      "title": "AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践",
+      "summary": "面对多种模型和 Prompt 选项，团队如何判断哪种配置能够以更低的成本满足质量要求？",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/0bj5ZM8xwoCCOw2jbHEM",
+      "publishedAt": "2026-12-25T00:00:00Z",
+      "score": 23.78,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/e7b2b7cb34756429.json"
+    },
+    {
+      "title": "每天创建 50 万个代码仓库！AI Agent 正在逼 Git 基础设施重新设计",
+      "summary": "面向 Agent 扩展 Git：揭秘 Cloudflare 支撑 4000 万个代码仓库的架构。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/8K0d7v7HNFVxhkH5y5yo",
+      "publishedAt": "2026-12-25T00:00:00Z",
+      "score": 23.78,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/6b360eb24fc050bd.json"
+    },
+    {
+      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+      "summary": "开源RSI4S-Bench，实测科研Agent递归自我改进",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519301.html",
+      "publishedAt": "2026-12-24T17:07:01Z",
+      "score": 23.43,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/9cddf07a7ee18673.json"
+    },
+    {
+      "title": "Claude Code之父自曝已告别命令行",
+      "summary": "95%任务在云端运行",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519147.html",
+      "publishedAt": "2026-12-24T15:39:15Z",
+      "score": 23.36,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/e32aeafb7689777a.json"
+    },
+    {
+      "title": "三线并进：2027年AI或将拓展企业任务边界，重塑组织形态",
+      "summary": "2027年AI产业主线转向拓展任务边界，大模型、智能体与具身智能协同突破能力天花板，但商业化仍受工程验证瓶颈制约。RSI与持续学习成为大模型演进关键方向，AI正尝试参与自身研发闭环，但方案有效性验证仍是核心障碍。AI定位为能力放大器，不替代人类决策与业务责任。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/m606MAcsbeTJXsoVJU9V",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "score": 22.58,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/e5de470cc2a52c7c.json"
+    },
+    {
+      "title": "让视频 AI 真正走进生产，火山引擎 AI 视频云的新答案",
+      "summary": "多年来，视频云一直在做一件事，就是把人和视频、人和人连接起来；如今，智能体和模型也成为我们连接的重要一端。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/Il2JDxUoMkVl9rtV8swV",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "score": 22.58,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/fc8c2025269933ea.json"
+    },
+    {
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519067.html",
+      "publishedAt": "2026-12-23T18:32:35Z",
+      "score": 22.3,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/a7b3b58dee710d17.json"
+    },
+    {
+      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+      "summary": "17个Agent，自己把婚结了、娃养了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519354.html",
+      "publishedAt": "2026-12-25T09:13:15Z",
+      "score": 22.0,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/1d41c523953f8c7a.json"
+    },
+    {
+      "title": "Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
+      "summary": "GitHub Copilot 桌面应用接入 Azure DevOps。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/wJWQwf2hpa4oftfEF7Pd",
+      "publishedAt": "2026-12-25T00:00:00Z",
+      "score": 21.78,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/99fd0de3b8465f43.json"
+    },
+    {
+      "title": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+      "summary": "FDE 岗位一年增长超 729%，反映 AI 落地重心正从模型能力转向工程化交付；DeployCo 等资本动作印证基础设施服务正规模化成型；企业卡点已不在算法，而在系统集成、权限治理与组织责任闭环。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/qZhIygPwtDjKYIWiKkV8",
+      "publishedAt": "2026-12-25T00:00:00Z",
+      "score": 21.78,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/74de44df55bc6742.json"
+    },
+    {
+      "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
+      "summary": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519330.html",
+      "publishedAt": "2026-12-24T18:35:52Z",
+      "score": 21.51,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/41fd6a2e054cf9a9.json"
+    },
+    {
+      "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+      "summary": "将大语言模型领域的强化学习方法，用到机器人操作上。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519232.html",
+      "publishedAt": "2026-12-24T14:59:29Z",
+      "score": 21.33,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/93de8f907fd0aabd.json"
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "score": 22.38,
+      "language": "en",
+      "track": "regular",
+      "readerFile": "./data/readers/4fab33da78714cc2.json"
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "publishedAt": "2026-12-22T14:02:46Z",
+      "score": 21.88,
+      "language": "en",
+      "track": "regular",
+      "readerFile": "./data/readers/3df0162a4f68cdb9.json"
+    }
+  ],
+  "background": "./assets/backgrounds/scientific-archive.png"
+}
