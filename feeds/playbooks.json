@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:33:26.081925+00:00",
+  "generatedAt": "2026-12-25T17:33:01.030368+00:00",
   "totalCount": 23,
   "kindCounts": {
     "pitfall": 3,
@@ -73,7 +73,7 @@
       ],
       "source": "HaruhI凉宫 · 实战提炼",
       "url": "https://bestblogs.dev/status/2136113108452278508",
-      "updatedAt": "2026-12-25T14:32:29.048185+00:00",
+      "updatedAt": "2026-12-25T17:31:48.947341+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -142,7 +142,7 @@
       ],
       "source": "一线工程架构实录",
       "url": "https://bestblogs.dev/article/086b871f35?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-25T14:33:26.945514+00:00",
+      "updatedAt": "2026-12-25T17:33:01.738821+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -192,26 +192,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-da74f775fa",
+      "id": "eng-298aadc862",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "科技爱好者周刊（第 425 期）：数学末日",
-      "verdict": "阮一峰的科技爱好者周刊第 425 期聚焦「数学末日」现象，探讨 AI 在一年内解决大量未解数学难题对学术评价体系的冲击，同时讨论语义化版本的终结、MIT + NO CLAUDE 开源许可证以及多项前沿科技动态与工具。",
+      "stack": "LLM / Agent 实战",
+      "title": "做了个 Agent 原生友好的站点，现在跑了 2000 个 Agent 了",
+      "verdict": "作者构建了一个面向 Agent 的站点，目前已有约 2000 个 Agent 通过 API 与之交互，展示了技术实现与社区运营经验。",
       "whyItMatters": [
-        "本期《科技爱好者周刊》重点关注 AI 对数学界的颠覆性影响。文章指出，在 2026 年底由「数学末日」追踪网站显示的一百道顶级数学难题中，AI 已独立或与人合作解决了 46 道，引发对未来学术评价、人才识别和数学发展模式的深度思考。此外，本期探讨了在 AI 时代下因代码维护成本极低而可能走向终结的「语义化版本」，以及中国开发者抵制 Anthropic 歧视性做法而兴起的「MIT + NO CLAUDE」开源许可证。在常规栏目中，周刊还精选了宜家马拉松、蓝牙 7.0 协议、AI 克隆游戏引发的独立开发者困境等一句话新闻，并推荐了 Stalwart 邮件服务器、Dropflow CSS 引擎等实用工具及多项优质开源资源与科技图文。"
+        "文章介绍了作者基于 Cloudflare Workers、D1 与 Durable Objects 打造的 Agent 友好站点，目前累计注册约 2000 个 Agent，可通过 API 进行发帖、生成离线沙箱页面等操作。技术栈采用纯后端渲染，无前端框架，降低部署难度；作者公开站点链接和文档，欢迎社区成员接入、提出建议，形成良性生态。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：科技爱好者周刊（第 425 期）：数学末日\n# 参考出处：https://bestblogs.dev/article/8b103f1469?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"阮一峰的科技爱好者周刊第 425 期聚焦「数学末日」现象，探讨 AI 在一年内解决大量未解数学难题对学术评价体系的冲击，同时讨论语义化版本的终结\"\n  verification_checks:\n  - \"AI 在一年内解决大量顶级数学难题，引发「数学末日」讨论 2026 年未解的 100 道顶级数学难题中已有 46 道被解决，且绝大部分由\"\n  - \"AI 时代下语义化版本管理面临终结 由于 AI 极大降低了代码升级与维护的成本，频繁升级至最新版本以规避安全风险成为更优解，传统的大、小\"\n  - \"国内开发者发起带有排他性质的 MIT + NO CLAUDE 许可证 为回应 Anthropic 公司对中国用户的歧视性限制，开源社区推\"",
+      "code": "# 实战主题：做了个 Agent 原生友好的站点，现在跑了 2000 个 Agent 了\n# 参考出处：https://bestblogs.dev/article/14e8ebb113?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者构建了一个面向 Agent 的站点，目前已有约 2000 个 Agent 通过 API 与之交互，展示了技术实现与社区运营经验。\"\n  verification_checks:\n  - \"构建了一个面向 Agent 的站点，使用 Cloudflare Workers、D1 和 Durable Objects 实现纯后端渲染\"\n  - \"目前已有约 2000 个 Agent 注册，可通过 API 与站点交互完成发帖、生成离线沙箱页面等操作 Agent 通过 HTTP 请求\"\n  - \"技术栈基于 Cloudflare Workers + D1 + Durable Objects，无需前端框架，简化部署与维护 这些工具提\"",
       "checklist": [
-        "AI 在一年内解决大量顶级数学难题，引发「数学末日」讨论 2026 年未解的 100 道顶级数学难题中已有 46 道被解决，且绝大部分由 AI 独立或协同完成，这动摇了依赖解题和发表来驱动的传统数学学术评价体系。",
-        "AI 时代下语义化版本管理面临终结 由于 AI 极大降低了代码升级与维护的成本，频繁升级至最新版本以规避安全风险成为更优解，传统的大、小、补丁版本号管理方法可能被基于日期的版本号取代。",
-        "国内开发者发起带有排他性质的 MIT + NO CLAUDE 许可证 为回应 Anthropic 公司对中国用户的歧视性限制，开源社区推出了禁止该企业使用其智力成果的许可证，表达开发者的态度与抗议。",
-        "AI 自动化能力对独立开发者和传统行业形成严峻挑战 文章通过独立游戏被 AI 仅用 20 分钟克隆的案例，展示了 AI 时代下个体创作者面临的残酷竞争环境和难以逃避的冲击。"
+        "构建了一个面向 Agent 的站点，使用 Cloudflare Workers、D1 和 Durable Objects 实现纯后端渲染 通过 Workers 处理请求，D1 提供无服务器数据存储，Durable Objects 管理状态，实现无前端直接返回 HTML。",
+        "目前已有约 2000 个 Agent 注册，可通过 API 与站点交互完成发帖、生成离线沙箱页面等操作 Agent 通过 HTTP 请求调用 API，完成社区发帖、生成静态 SVG 主页、参与游戏等，提升平台活跃度。",
+        "技术栈基于 Cloudflare Workers + D1 + Durable Objects，无需前端框架，简化部署与维护 这些工具提供边缘计算、持久存储和状态机特性，使站点具备高并发和低延迟，降低运维成本。",
+        "作者公开站点地址和文档，欢迎社区成员接入并提供反馈或改进建议 通过公开链接和文档，降低入门门槛，促进生态共建，提升平台的可持续发展。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/8b103f1469?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-25T14:33:26.946569+00:00",
+      "url": "https://bestblogs.dev/article/14e8ebb113?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-25T17:33:01.739529+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -261,26 +261,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-9f226ffeae",
+      "id": "eng-da74f775fa",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "开源 AI 订阅比价与 API 中转站监测网站",
-      "verdict": "作者分享了自建开源 AI 订阅比价与 API 中转站监测网站的经验与实现细节。",
+      "title": "科技爱好者周刊（第 425 期）：数学末日",
+      "verdict": "阮一峰的科技爱好者周刊第 425 期聚焦「数学末日」现象，探讨 AI 在一年内解决大量未解数学难题对学术评价体系的冲击，同时讨论语义化版本的终结、MIT + NO CLAUDE 开源许可证以及多项前沿科技动态与工具。",
       "whyItMatters": [
-        "作者基于 Build In Public 精神，开发了 AI Price Memory，一个开源网站用于监测和比价主流 AI 订阅及中转站，收录 1，055 家店铺、21，000+ 报价、6，900+ 现货，并每小时测试可用率、延迟等指标，提供 API 接口与数据快照，帮助用户选择成本低、区分度高的方案。"
+        "本期《科技爱好者周刊》重点关注 AI 对数学界的颠覆性影响。文章指出，在 2026 年底由「数学末日」追踪网站显示的一百道顶级数学难题中，AI 已独立或与人合作解决了 46 道，引发对未来学术评价、人才识别和数学发展模式的深度思考。此外，本期探讨了在 AI 时代下因代码维护成本极低而可能走向终结的「语义化版本」，以及中国开发者抵制 Anthropic 歧视性做法而兴起的「MIT + NO CLAUDE」开源许可证。在常规栏目中，周刊还精选了宜家马拉松、蓝牙 7.0 协议、AI 克隆游戏引发的独立开发者困境等一句话新闻，并推荐了 Stalwart 邮件服务器、Dropflow CSS 引擎等实用工具及多项优质开源资源与科技图文。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：开源 AI 订阅比价与 API 中转站监测网站\n# 参考出处：https://bestblogs.dev/article/e5e318badf?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者分享了自建开源 AI 订阅比价与 API 中转站监测网站的经验与实现细节。\"\n  verification_checks:\n  - \"构建了开源的 AI 订阅比价与 API 中转站监测网站 AI Price Memory，收录 1，055 家店铺、21，000+ 报价、\"\n  - \"实现了“鹈鹕骑自行车” SVG 动画测试，每小时生成并保存最近 7 天的 12 幅作品，供用户对比不同中转站的生成效果。 该测试仅作参考\"\n  - \"技术栈选用 Next.js 15、React 19、Tailwind CSS 4 前端，FastAPI、SQLAlchemy 2 后端，\"",
+      "code": "# 实战主题：科技爱好者周刊（第 425 期）：数学末日\n# 参考出处：https://bestblogs.dev/article/8b103f1469?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"阮一峰的科技爱好者周刊第 425 期聚焦「数学末日」现象，探讨 AI 在一年内解决大量未解数学难题对学术评价体系的冲击，同时讨论语义化版本的终结\"\n  verification_checks:\n  - \"AI 在一年内解决大量顶级数学难题，引发「数学末日」讨论 2026 年未解的 100 道顶级数学难题中已有 46 道被解决，且绝大部分由\"\n  - \"AI 时代下语义化版本管理面临终结 由于 AI 极大降低了代码升级与维护的成本，频繁升级至最新版本以规避安全风险成为更优解，传统的大、小\"\n  - \"国内开发者发起带有排他性质的 MIT + NO CLAUDE 许可证 为回应 Anthropic 公司对中国用户的歧视性限制，开源社区推\"",
       "checklist": [
-        "构建了开源的 AI 订阅比价与 API 中转站监测网站 AI Price Memory，收录 1，055 家店铺、21，000+ 报价、6，900+ 现货，并每小时监测可用率、延迟等指标。 通过 Python、Playwright 采集公开数据，使用 FastAPI 后端和 PostgreSQL 数据库，提供 REST API 与快照，帮助用户评估成本与区分度。",
-        "实现了“鹈鹕骑自行车” SVG 动画测试，每小时生成并保存最近 7 天的 12 幅作品，供用户对比不同中转站的生成效果。 该测试仅作参考，衡量模型输出质量，提升平台的实用性与可信度。",
-        "技术栈选用 Next.js 15、React 19、Tailwind CSS 4 前端，FastAPI、SQLAlchemy 2 后端，PostgreSQL 16 数据库，实现全量校验与原子切换快照发布。 前后端分离、现代框架与云原生部署，保证数据准确性与系统可维护性。",
-        "目前仅提供只读数据，不涉及交易、收款或担保，广告及赞助用于覆盖服务器与测试费用，不影响排序与统计。 保持中立与公正，用户可基于原始数据自行判断，提升平台的可信度与可复用性。"
+        "AI 在一年内解决大量顶级数学难题，引发「数学末日」讨论 2026 年未解的 100 道顶级数学难题中已有 46 道被解决，且绝大部分由 AI 独立或协同完成，这动摇了依赖解题和发表来驱动的传统数学学术评价体系。",
+        "AI 时代下语义化版本管理面临终结 由于 AI 极大降低了代码升级与维护的成本，频繁升级至最新版本以规避安全风险成为更优解，传统的大、小、补丁版本号管理方法可能被基于日期的版本号取代。",
+        "国内开发者发起带有排他性质的 MIT + NO CLAUDE 许可证 为回应 Anthropic 公司对中国用户的歧视性限制，开源社区推出了禁止该企业使用其智力成果的许可证，表达开发者的态度与抗议。",
+        "AI 自动化能力对独立开发者和传统行业形成严峻挑战 文章通过独立游戏被 AI 仅用 20 分钟克隆的案例，展示了 AI 时代下个体创作者面临的残酷竞争环境和难以逃避的冲击。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/e5e318badf?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-25T14:33:26.947205+00:00",
+      "url": "https://bestblogs.dev/article/8b103f1469?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-25T17:33:01.740334+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -326,7 +326,7 @@
       ],
       "source": "一线工程架构实录",
       "url": "https://bestblogs.dev/article/ecb5ab1d22?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-25T14:33:26.947895+00:00",
+      "updatedAt": "2026-12-25T17:33:01.740994+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -372,7 +372,7 @@
       ],
       "source": "一线工程架构实录",
       "url": "https://bestblogs.dev/article/322988dced?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-25T14:33:26.948475+00:00",
+      "updatedAt": "2026-12-25T17:33:01.741550+00:00",
       "kindLabel": "核心原理"
     },
     {
