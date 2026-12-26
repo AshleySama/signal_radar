@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-25T17:33:01.030368+00:00",
-  "totalCount": 23,
+  "generatedAt": "2026-12-26T02:45:12.374911+00:00",
+  "totalCount": 22,
   "kindCounts": {
     "pitfall": 3,
     "template": 4,
-    "principle": 9,
+    "principle": 8,
     "recipe": 7
   },
   "items": [
@@ -55,25 +55,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "gn-eng-20b5d99212",
+      "id": "eng-f59208095b",
       "kind": "principle",
-      "stack": "Agent 评估 / 路由与质量解耦",
-      "title": "qgis-agent：将卫星遥感与 GIS 空间计算做成 AI Agent Skill",
-      "verdict": "qgis-agent 开源项目将 QGIS 接入 Claude Code 与 Codex，实现卫星影像检索、植被指数计算及科学地图自动化制作。",
+      "stack": "Python / 工程实战",
+      "title": "数据编织：让企业数据从孤岛走向协同",
+      "verdict": "数据编织通过元数据、数据虚拟化和语义层，在不改变数据物理位置的前提下，连接分散数据资源，构建可发现、可理解、可访问的数据服务网络。",
       "whyItMatters": [
-        "qgis-agent 是一个开源项目，可将 QGIS 接入 Claude Code 或 Codex，支持卫星影像检索、预处理、NDVI 计算、水体提取、坐标转换及科研地图排版。开发者测试显示 4 分钟内可完成全套遥感分析，分类误差在 0.02% 以内。该工具通过调用真正的 QGIS 空间计算工具并保存代码与工程文件，适合地理信息科学、遥感及环境工程领域的科研与实操。",
-        "qgis-agent 将 QGIS 空间计算能力接入 AI 编码助手"
+        "本文阐述数据编织（Data Fabric）作为一种数据管理架构理念，其核心在于通过元数据、数据虚拟化、语义层和统一治理策略，把分散在业务库、数据仓库、日志平台和外部合作系统中的数据资源逻辑连接起来，形成可发现、可理解、可访问的数据服务网络。文章指出，传统依赖抽取、清洗和集中存储的做法链路长、复制多，难以应对新数据源和快速变化的分析需求；而数据编织先建立统一的元数据视图和数据目录，再通过虚拟化按需访问，减少不必要的物理搬运。企业落地数据编织的关键环节包括盘点数据资产与元数据、建立业务语义层、设计统一访问控制与审计策略、评估虚拟化联邦查询和缓存策略、选择典型场景试点。文章还正视了挑战：元数据质量不足、跨源查询性能波动、权限模型不统一导致风险，以及涉及业务、数据、安全和平台团队的协作问题。最后指出，数据编织更像持续演进的基础能力，帮助企业从小范围连接开始，逐步沉淀元数据、语义和权限规则，最终实现数据供给更稳定、透明且贴近业务需要。"
       ],
-      "codeTitle": "Agent Skill 路由召回率与执行质量双指标评估器",
-      "codeLang": "python",
-      "code": "def eval_agent_skills(cases: list[dict]) -> dict:\n    # 将「是否选对 Skill（Routing）」与「选对后输出是否达标（Execution）」拆开统计，精准定位短板\n    route_hits = [c for c in cases if c[\"predicted_skill\"] == c[\"expected_skill\"]]\n    exec_hits  = [c for c in route_hits if c[\"output_passed\"]]\n    return {\n        \"routing_recall\": round(len(route_hits) / max(1, len(cases)), 3),\n        \"conditional_exec_pass\": round(len(exec_hits) / max(1, len(route_hits)), 3),\n        \"end_to_end_pass\": round(len(exec_hits) / max(1, len(cases)), 3),\n    }",
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：数据编织：让企业数据从孤岛走向协同\n# 参考出处：https://bestblogs.dev/article/d5992f5e70?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"数据编织通过元数据、数据虚拟化和语义层，在不改变数据物理位置的前提下，连接分散数据资源，构建可发现、可理解、可访问的数据服务网络。\"\n  verification_checks:\n  - \"数据编织通过元数据、数据虚拟化和语义层连接分散数据资源，构建逻辑数据服务网络 在不改变数据物理存放位置的前提下，实现数据可发现、可理解、\"\n  - \"传统数据抽取清洗集中存储方式链路冗长，难以应对快速变化的分析需求 数据编织先建立元数据视图和数据目录，再通过虚拟化按需访问，减少不必要的\"\n  - \"落地数据编织需先治理元数据、建立语义层、设计统一访问控制，再进行试点验证 从高频跨系统数据需求切入，确保数据质量、权限一致、过程可追溯，\"",
       "checklist": [
-        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
-        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
+        "数据编织通过元数据、数据虚拟化和语义层连接分散数据资源，构建逻辑数据服务网络 在不改变数据物理存放位置的前提下，实现数据可发现、可理解、可访问，为企业提供统一的数据发现和访问入口",
+        "传统数据抽取清洗集中存储方式链路冗长，难以应对快速变化的分析需求 数据编织先建立元数据视图和数据目录，再通过虚拟化按需访问，减少不必要的物理搬运，提高响应速度",
+        "落地数据编织需先治理元数据、建立语义层、设计统一访问控制，再进行试点验证 从高频跨系统数据需求切入，确保数据质量、权限一致、过程可追溯，避免技术验证停留在表面",
+        "数据编织是持续演进的基础能力，需建立持续运营机制和数据产品化交付方式 通过小范围连接开始，逐步沉淀元数据、语义和权限规则，最终实现数据供给更稳定、透明且贴近业务需要"
       ],
-      "source": "HaruhI凉宫 · 实战提炼",
-      "url": "https://bestblogs.dev/status/2136113108452278508",
-      "updatedAt": "2026-12-25T17:31:48.947341+00:00",
+      "source": "一线工程架构实录",
+      "url": "https://bestblogs.dev/article/d5992f5e70?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-26T02:45:13.991175+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -123,26 +124,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-74a8b48f88",
+      "id": "eng-07268526fe",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "英伟达称将成前沿模型公司，清华开源 Accordion，XR-Harness 让 DeepSeek 仿真得分超 GPT-6",
-      "verdict": "英伟达称将成前沿模型公司并列出五条开放模型线，清华开源 Accordion 实现六阶段推理深度提升，XR-Harness 使 DeepSeek 仿真得分显著提升。",
+      "title": "从数据管道到持续交付：企业落地 DataOps 的关键路径",
+      "verdict": "文章阐述 DataOps 通过敏捷协作、自动化测试和持续交付，将数据管道从人工排错转变为可预期的持续交付，帮助企业快速拿到可信数据。",
       "whyItMatters": [
-        "本期 AI Daily 报告聚焦三大技术进展：清华大学开源的 Accordion 系统通过固定前缀层循环实现六档推理深度，最高档综合得分提升至 57.45；XR-Harness 框架让 DeepSeek V4.1 Flash 仿真得分从 3.0 升至 33.4，超过 GPT-6 Astra；Greptile v6 引入 Agent 互审循环，基础审查成本降至 1 美元并捕获 69.8%严重缺陷；Dify 云插件市场被劫持导致 45 家客户损失超 12 万美元，公司全额现金赔付；OpenRouter 发布 3D Generation API，首批接入腾讯混元 HY 3D 3.6 模型，文本生成 3D 资产 1.40 美元/次。"
+        "文章指出企业数据团队常面临业务需求快速与数据管道人工协调之间的矛盾，DataOps 提出以敏捷协作、自动化测试和持续交付为方法，将数据产品像软件一样进行规划、开发、测试和运营。它强调在数据采集、加工、建模到消费的完整链路中内置质量检查、权限控制和变更管理，减少等待与返工。文章进一步说明落地 DataOps 的关键环节包括版本控制与代码化、自动化测试与质量门禁、环境与发布管理以及可观测性与反馈闭环，最后提出从一条影响面较大的数据链路试点起步，逐步推广工具与协作方式的调整，最终实现数据交付的效率与可信度提升。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：英伟达称将成前沿模型公司，清华开源 Accordion，XR-Harness 让 DeepSeek 仿真得分超 GPT-6\n# 参考出处：https://bestblogs.dev/article/086b871f35?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"英伟达称将成前沿模型公司并列出五条开放模型线，清华开源 Accordion 实现六阶段推理深度提升，XR-Harness 使 DeepSeek \"\n  verification_checks:\n  - \"清华开源 Accordion 实现六档推理深度提升，最高档得分 57.45 Accordion 采用 6B MoE 结构，在不更换权重的\"\n  - \"XR-Harness 使 DeepSeek V4.1 Flash 仿真得分从 3.0 升至 33.4，超过 GPT-6 Astra XR\"\n  - \"Greptile v6 引入 Agent 互审循环，基础审查成本降至 1 美元并捕获 69.8%严重缺陷 该版本将审查过程转为 Agen\"",
+      "code": "# 实战主题：从数据管道到持续交付：企业落地 DataOps 的关键路径\n# 参考出处：https://bestblogs.dev/article/e3d50caa7d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章阐述 DataOps 通过敏捷协作、自动化测试和持续交付，将数据管道从人工排错转变为可预期的持续交付，帮助企业快速拿到可信数据。\"\n  verification_checks:\n  - \"DataOps 将数据管道引入敏捷协作、自动化测试和持续交付，实现从数据采集到消费的完整链路管理 通过内置质量检查、权限控制和变更管理，\"\n  - \"落地 DataOps 的关键环节包括版本控制与代码化、自动化测试与质量门禁、环境与发布管理以及可观测性与反馈闭环 这些环节帮助将‘救火式\"\n  - \"企业应从影响面较大的数据链路试点，逐步推广版本管理、测试门禁和监控告警等做法 同步明确角色职责、变更规范和度量方式，确保流程、平台和人员\"",
       "checklist": [
-        "清华开源 Accordion 实现六档推理深度提升，最高档得分 57.45 Accordion 采用 6B MoE 结构，在不更换权重的情况下通过固定前缀层循环提供 Low 至 Ultra 五档计算深度，实验显示最高档综合得分提升至 57.45，代码、推理、数学提升明显，解码速度随档位下降但仍保持可接受水平。",
-        "XR-Harness 使 DeepSeek V4.1 Flash 仿真得分从 3.0 升至 33.4，超过 GPT-6 Astra XR-Harness 统一描述机器人交互协议，实现四维提升，显著提高长程、记忆任务表现，并在真机场景下将响应时间缩短约 1.88 倍。",
-        "Greptile v6 引入 Agent 互审循环，基础审查成本降至 1 美元并捕获 69.8%严重缺陷 该版本将审查过程转为 Agent 循环，提升精度与独立性，降低误报成本，适配大规模代码审查需求，并在 Validation Bench 中捕获 69.8%的严重与关键 bug。",
-        "Dify 云插件市场被劫持，45 家客户损失超 12 万美元，公司全额现金赔付 少数模型插件被恶意利用盗取模型额度，导致大额损失，Dify 在 48 小时内定位修复并全额现金赔付，提醒插件市场安全风险。"
+        "DataOps 将数据管道引入敏捷协作、自动化测试和持续交付，实现从数据采集到消费的完整链路管理 通过内置质量检查、权限控制和变更管理，减少数据交付过程中的等待与返工，使数据产品像软件一样被规划、开发、测试和运营",
+        "落地 DataOps 的关键环节包括版本控制与代码化、自动化测试与质量门禁、环境与发布管理以及可观测性与反馈闭环 这些环节帮助将‘救火式’运维转变为可预期的持续交付，数据团队能更早发现变更影响，治理团队能把规则前置到开发阶段",
+        "企业应从影响面较大的数据链路试点，逐步推广版本管理、测试门禁和监控告警等做法 同步明确角色职责、变更规范和度量方式，确保流程、平台和人员形成合力，提升数据交付的效率与可信度",
+        "DataOps 并不是单一工具，而是一套覆盖人员、流程和技术的实践方法。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/086b871f35?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-25T17:33:01.738821+00:00",
+      "url": "https://bestblogs.dev/article/e3d50caa7d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-26T02:45:13.991749+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -192,26 +193,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-298aadc862",
+      "id": "eng-b277bcee27",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "做了个 Agent 原生友好的站点，现在跑了 2000 个 Agent 了",
-      "verdict": "作者构建了一个面向 Agent 的站点，目前已有约 2000 个 Agent 通过 API 与之交互，展示了技术实现与社区运营经验。",
+      "stack": "Python / 工程实战",
+      "title": "我国固态钍核光钟研究成果获国际学术界高度评价",
+      "verdict": "我国固态钍核光钟研究成果获国际学术界高度评价，入选 APS 年度国际物理学重大进展、Science 年度科学突破及 SciAm 年度最佳发明",
       "whyItMatters": [
-        "文章介绍了作者基于 Cloudflare Workers、D1 与 Durable Objects 打造的 Agent 友好站点，目前累计注册约 2000 个 Agent，可通过 API 进行发帖、生成离线沙箱页面等操作。技术栈采用纯后端渲染，无前端框架，降低部署难度；作者公开站点链接和文档，欢迎社区成员接入、提出建议，形成良性生态。"
+        "中国科大与合肥国家实验室团队实现固态钍核光钟闭环运行，突破性进展获美国物理学会、Science 杂志及《科学美国人》等国际机构高度评价。核光钟基于原子核跃迁，理论精度可达 10^-21^量级，相较电子跃迁光钟具备更高灵敏度，具有在暗物质探测、标准模型检验等基础物理研究中展现重要潜力。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：做了个 Agent 原生友好的站点，现在跑了 2000 个 Agent 了\n# 参考出处：https://bestblogs.dev/article/14e8ebb113?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者构建了一个面向 Agent 的站点，目前已有约 2000 个 Agent 通过 API 与之交互，展示了技术实现与社区运营经验。\"\n  verification_checks:\n  - \"构建了一个面向 Agent 的站点，使用 Cloudflare Workers、D1 和 Durable Objects 实现纯后端渲染\"\n  - \"目前已有约 2000 个 Agent 注册，可通过 API 与站点交互完成发帖、生成离线沙箱页面等操作 Agent 通过 HTTP 请求\"\n  - \"技术栈基于 Cloudflare Workers + D1 + Durable Objects，无需前端框架，简化部署与维护 这些工具提\"",
+      "code": "# 实战主题：我国固态钍核光钟研究成果获国际学术界高度评价\n# 参考出处：https://bestblogs.dev/article/cfed9a3e35?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"我国固态钍核光钟研究成果获国际学术界高度评价，入选 APS 年度国际物理学重大进展、Science 年度科学突破及 SciAm 年度最佳发明\"\n  verification_checks:\n  - \"实现固态钍核光钟闭环运行 中国科大与合肥国家实验室等团队率先实现核光钟的闭环运行，证明核跃迁可在多频率上作为时钟参考，提升平台灵活性与稳\"\n  - \"获国际学术界高度评价 成果入选美国物理学会年度国际物理学重大进展、Science 年度科学突破，并获《科学美国人》评为年度最佳发明之一\"\n  - \"核光钟具备突破传统光钟性能的潜力 相较电子跃迁光钟，核光钟理论精度可达 10^-21^量级，更高灵敏度适用于暗物质探测和标准模型检验等前\"",
       "checklist": [
-        "构建了一个面向 Agent 的站点，使用 Cloudflare Workers、D1 和 Durable Objects 实现纯后端渲染 通过 Workers 处理请求，D1 提供无服务器数据存储，Durable Objects 管理状态，实现无前端直接返回 HTML。",
-        "目前已有约 2000 个 Agent 注册，可通过 API 与站点交互完成发帖、生成离线沙箱页面等操作 Agent 通过 HTTP 请求调用 API，完成社区发帖、生成静态 SVG 主页、参与游戏等，提升平台活跃度。",
-        "技术栈基于 Cloudflare Workers + D1 + Durable Objects，无需前端框架，简化部署与维护 这些工具提供边缘计算、持久存储和状态机特性，使站点具备高并发和低延迟，降低运维成本。",
-        "作者公开站点地址和文档，欢迎社区成员接入并提供反馈或改进建议 通过公开链接和文档，降低入门门槛，促进生态共建，提升平台的可持续发展。"
+        "实现固态钍核光钟闭环运行 中国科大与合肥国家实验室等团队率先实现核光钟的闭环运行，证明核跃迁可在多频率上作为时钟参考，提升平台灵活性与稳健性",
+        "获国际学术界高度评价 成果入选美国物理学会年度国际物理学重大进展、Science 年度科学突破，并获《科学美国人》评为年度最佳发明之一",
+        "核光钟具备突破传统光钟性能的潜力 相较电子跃迁光钟，核光钟理论精度可达 10^-21^量级，更高灵敏度适用于暗物质探测和标准模型检验等前沿物理研究",
+        "该框架突破了串行全局神经网络解码的吞吐量瓶颈"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/14e8ebb113?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-25T17:33:01.739529+00:00",
+      "url": "https://bestblogs.dev/article/cfed9a3e35?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-26T02:45:13.992222+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -261,26 +262,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-da74f775fa",
+      "id": "eng-09f11eb124",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "科技爱好者周刊（第 425 期）：数学末日",
-      "verdict": "阮一峰的科技爱好者周刊第 425 期聚焦「数学末日」现象，探讨 AI 在一年内解决大量未解数学难题对学术评价体系的冲击，同时讨论语义化版本的终结、MIT + NO CLAUDE 开源许可证以及多项前沿科技动态与工具。",
+      "stack": "LLM / Agent 实战",
+      "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+      "verdict": "快手电商导购 Agent 通过 Harness Loop 实现跨业务域协同、上下文压缩与持续自进化，显著提升用户对话效率与购物完成率。",
       "whyItMatters": [
-        "本期《科技爱好者周刊》重点关注 AI 对数学界的颠覆性影响。文章指出，在 2026 年底由「数学末日」追踪网站显示的一百道顶级数学难题中，AI 已独立或与人合作解决了 46 道，引发对未来学术评价、人才识别和数学发展模式的深度思考。此外，本期探讨了在 AI 时代下因代码维护成本极低而可能走向终结的「语义化版本」，以及中国开发者抵制 Anthropic 歧视性做法而兴起的「MIT + NO CLAUDE」开源许可证。在常规栏目中，周刊还精选了宜家马拉松、蓝牙 7.0 协议、AI 克隆游戏引发的独立开发者困境等一句话新闻，并推荐了 Stalwart 邮件服务器、Dropflow CSS 引擎等实用工具及多项优质开源资源与科技图文。"
+        "文章系统阐述快手电商导购 Agent 在复杂多业务域协同、长对话上下文漂移、强依赖用户记忆的挑战，提出将业务域拆分为独立 SubAgent、使用结构化上下文契约与 Memory 混合检索+知识图谱的方案，并通过关键信息保护、上下文压缩及自动化 Bad Case 发现、归因、受控修复流程实现持续进化，为 To C 导购场景的 Agent 架构提供可复用的实践路径。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：科技爱好者周刊（第 425 期）：数学末日\n# 参考出处：https://bestblogs.dev/article/8b103f1469?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"阮一峰的科技爱好者周刊第 425 期聚焦「数学末日」现象，探讨 AI 在一年内解决大量未解数学难题对学术评价体系的冲击，同时讨论语义化版本的终结\"\n  verification_checks:\n  - \"AI 在一年内解决大量顶级数学难题，引发「数学末日」讨论 2026 年未解的 100 道顶级数学难题中已有 46 道被解决，且绝大部分由\"\n  - \"AI 时代下语义化版本管理面临终结 由于 AI 极大降低了代码升级与维护的成本，频繁升级至最新版本以规避安全风险成为更优解，传统的大、小\"\n  - \"国内开发者发起带有排他性质的 MIT + NO CLAUDE 许可证 为回应 Anthropic 公司对中国用户的歧视性限制，开源社区推\"",
+      "code": "# 实战主题：复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践\n# 参考出处：https://bestblogs.dev/article/0473901347?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"快手电商导购 Agent 通过 Harness Loop 实现跨业务域协同、上下文压缩与持续自进化，显著提升用户对话效率与购物完成率。\"\n  verification_checks:\n  - \"电商导购 Agent 必须跨多业务域协同并处理长对话上下文漂移 用户需求在对话中不断变更，导致上下文膨胀，影响模型表现和任务完成度\"\n  - \"通过拆分复杂业务域为独立 SubAgent 并使用结构化上下文契约实现模块化 子 Agent 负责特定业务域的策略和 Memory，主 \"\n  - \"Memory 通过混合检索和知识图谱实现多维度数据生产与结构化检索 离线、近线、在线三条链路提取用户偏好，知识图谱关联实体关系，提升检索\"",
       "checklist": [
-        "AI 在一年内解决大量顶级数学难题，引发「数学末日」讨论 2026 年未解的 100 道顶级数学难题中已有 46 道被解决，且绝大部分由 AI 独立或协同完成，这动摇了依赖解题和发表来驱动的传统数学学术评价体系。",
-        "AI 时代下语义化版本管理面临终结 由于 AI 极大降低了代码升级与维护的成本，频繁升级至最新版本以规避安全风险成为更优解，传统的大、小、补丁版本号管理方法可能被基于日期的版本号取代。",
-        "国内开发者发起带有排他性质的 MIT + NO CLAUDE 许可证 为回应 Anthropic 公司对中国用户的歧视性限制，开源社区推出了禁止该企业使用其智力成果的许可证，表达开发者的态度与抗议。",
-        "AI 自动化能力对独立开发者和传统行业形成严峻挑战 文章通过独立游戏被 AI 仅用 20 分钟克隆的案例，展示了 AI 时代下个体创作者面临的残酷竞争环境和难以逃避的冲击。"
+        "电商导购 Agent 必须跨多业务域协同并处理长对话上下文漂移 用户需求在对话中不断变更，导致上下文膨胀，影响模型表现和任务完成度",
+        "通过拆分复杂业务域为独立 SubAgent 并使用结构化上下文契约实现模块化 子 Agent 负责特定业务域的策略和 Memory，主 Agent 只负责需求理解和跨域整合，降低上下文膨胀和能力边界模糊",
+        "Memory 通过混合检索和知识图谱实现多维度数据生产与结构化检索 离线、近线、在线三条链路提取用户偏好，知识图谱关联实体关系，提升检索准确性与时效性",
+        "通过关键信息保护机制（不可压缩指令、结构化上下文、二次校验、Checkpoint）保障上下文压缩后关键信息完整 这些措施在压缩过程中防止重要业务约束和状态丢失，提升 Agent 可靠性"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/8b103f1469?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-25T17:33:01.740334+00:00",
+      "url": "https://bestblogs.dev/article/0473901347?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-26T02:45:13.992950+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -307,26 +308,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-df367f9082",
+      "id": "eng-9246a26a77",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "做了个本地 Swift 代理 PrefixLens，用来抓 Claude/OpenAI Prompt Cache 突然失效的具体字节位置（MIT CLI 开源）",
-      "verdict": "作者开发了本地 Swift 代理工具 PrefixLens，用于定位 Claude 和 OpenAI Prompt Cache 失效的具体字节位置，并开源。",
+      "stack": "Python / 工程实战",
+      "title": "37 万人每天用 Quick，亚马逊真的变快了吗？",
+      "verdict": "亚马逊 37 万人每日使用 Quick，显示个人提效必须通过共享技巧与协作才能转化为团队生产力。",
       "whyItMatters": [
-        "文章描述作者在使用 Claude 与 OpenAI API 时遇到 Prompt Cache 失效现象，排查发现系统提示词动态时间戳、JSON key 顺序及 tools 顺序变动等隐蔽缺陷，遂使用 Swift 6 编写本地代理 PrefixLens，通过零 MITM 反向代理、本地 SQLite WAL 剥离 API Key 与 JWT，实时高亮缓存失效的字节偏移及 JSONPath，并提供离线 Shadow Replay 与 CI 门控，相关工具已开源并在 Homebrew 与 macOS 桌面端可用。"
+        "文章探讨亚马逊内部 37 万人每日使用 Quick 工具后，个人提效如何转化为团队生产力。通过多岗位访谈和真实数据，阐述 AI 工具的局限、团队协作与知识共享的必要性，并介绍组织成熟度阶段（AI Enhanced、AI Native、AI Frontier）以及 Skill 复用、Space 共享等实践方法，为企业 AI 转型提供可操作的路径。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：做了个本地 Swift 代理 PrefixLens，用来抓 Claude/OpenAI Prompt Cache 突然失效的具体字节位置（MIT CLI 开源）\n# 参考出处：https://bestblogs.dev/article/ecb5ab1d22?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者开发了本地 Swift 代理工具 PrefixLens，用于定位 Claude 和 OpenAI Prompt Cache 失效的具体字节位\"\n  verification_checks:\n  - \"开发本地 Swift 代理 PrefixLens，实时定位 Prompt Cache 失效的字节偏移与 JSONPath 通过零 MIT\"\n  - \"实现零根证书的 MITM 免安装反向代理，SSE 透传延迟低于 1ms 无需部署根证书即可捕获 API 流量，降低调试门槛，提升诊断效率\"\n  - \"核心 CLI 与引擎采用 MIT 开源协议，提供 Homebrew 与 macOS 桌面端安装方式 易于安装、社区复用，支持 CI 门控\"",
+      "code": "# 实战主题：37 万人每天用 Quick，亚马逊真的变快了吗？\n# 参考出处：https://bestblogs.dev/article/4d2c7ee058?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"亚马逊 37 万人每日使用 Quick，显示个人提效必须通过共享技巧与协作才能转化为团队生产力。\"\n  verification_checks:\n  - \"个人提效不必然提升团队生产力 AI 工具如 Quick 让单人任务更快，但增加了沟通与审核工作量，若缺乏共享技巧和协作流程，个人节省的时\"\n  - \"团队协作需要共享技巧与上下文 Quick 的 Space 和 Skill 共享功能让团队成员使用同一套上下文、步骤和工具，使个人创造的价\"\n  - \"组织成熟度框架指引 AI 落地 HR 与管理者通过 AI Enhanced、AI Native、AI Frontier 三阶段评估，明确\"",
       "checklist": [
-        "开发本地 Swift 代理 PrefixLens，实时定位 Prompt Cache 失效的字节偏移与 JSONPath 通过零 MITM 反向代理、本地 SQLite WAL 剥离 API Key 与 JWT，提供精确字节定位和高亮，帮助快速定位缓存失效根源。",
-        "实现零根证书的 MITM 免安装反向代理，SSE 透传延迟低于 1ms 无需部署根证书即可捕获 API 流量，降低调试门槛，提升诊断效率。",
-        "核心 CLI 与引擎采用 MIT 开源协议，提供 Homebrew 与 macOS 桌面端安装方式 易于安装、社区复用，支持 CI 门控检查，扩大使用范围。",
-        "文档与示例丰富，鼓励社区反馈与持续迭代 作者邀请社区报告缓存失效场景与兼容问题，持续完善工具功能。"
+        "个人提效不必然提升团队生产力 AI 工具如 Quick 让单人任务更快，但增加了沟通与审核工作量，若缺乏共享技巧和协作流程，个人节省的时间会被同事消耗，难以转化为团队效率。",
+        "团队协作需要共享技巧与上下文 Quick 的 Space 和 Skill 共享功能让团队成员使用同一套上下文、步骤和工具，使个人创造的价值得以复用，从而提升整体产出。",
+        "组织成熟度框架指引 AI 落地 HR 与管理者通过 AI Enhanced、AI Native、AI Frontier 三阶段评估，明确团队当前位置并制定 90 天行动计划，确保 AI 应用推动流程再设计而非仅个人加速。",
+        "业务部门自主搭建 AI 应用 财务、运营、HR 等部门利用 Quick 快速搭建专属应用，缩短开发周期，展示长尾需求可被实现，提升组织敏捷性。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/ecb5ab1d22?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-25T17:33:01.740994+00:00",
+      "url": "https://bestblogs.dev/article/4d2c7ee058?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-26T02:45:13.993531+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -350,29 +351,6 @@
       "source": "Cormack et al. RRF Paper & Pocket Memory 检索实践",
       "url": "https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf",
       "updatedAt": "2026-12-03T04:20:00Z",
-      "kindLabel": "核心原理"
-    },
-    {
-      "id": "eng-0541e6ae45",
-      "kind": "principle",
-      "stack": "Web 前端 / 浏览器工程",
-      "title": "攻击者利用 HTML 验证器高危漏洞入侵 W3C，窃取密码哈希等敏感数据",
-      "verdict": "攻击者利用 W3C HTML 验证器漏洞入侵其系统，窃取密码哈希并重置所有账号。",
-      "whyItMatters": [
-        "文章报道 W3C 在 2026 年 12 月 19 日至 20 日因 HTML 验证器高危漏洞被黑客入侵，攻击者利用漏洞在内部服务器上执行命令，窃取密码哈希并访问敏感记录，随后 W3C 重置所有密码、暂停服务并实施凭证更换与网络隔离。"
-      ],
-      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
-      "codeLang": "yaml",
-      "code": "# 实战主题：攻击者利用 HTML 验证器高危漏洞入侵 W3C，窃取密码哈希等敏感数据\n# 参考出处：https://bestblogs.dev/article/322988dced?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"攻击者利用 W3C HTML 验证器漏洞入侵其系统，窃取密码哈希并重置所有账号。\"\n  verification_checks:\n  - \"HTML 验证器漏洞可导致远程命令执行 攻击者在请求中指定外部 schema，验证器通过内置 Saxon 组件自动拉取并执行脚本，造成命\"\n  - \"攻击者利用窃取的凭证横向移动并访问内部资源 利用被盗 SSH 密钥和系统密码，攻击者在内部网络中扩散，访问配置管理、备份服务器和源代码仓\"\n  - \"敏感数据包括密码哈希、内部邮件及源代码等被窃取 攻击者复制了账号凭证目录，窃取密码哈希并搜索财务、银行等关键词，可能导致后续钓鱼或其他牟\"",
-      "checklist": [
-        "HTML 验证器漏洞可导致远程命令执行 攻击者在请求中指定外部 schema，验证器通过内置 Saxon 组件自动拉取并执行脚本，造成命令执行风险。",
-        "攻击者利用窃取的凭证横向移动并访问内部资源 利用被盗 SSH 密钥和系统密码，攻击者在内部网络中扩散，访问配置管理、备份服务器和源代码仓库等关键系统。",
-        "敏感数据包括密码哈希、内部邮件及源代码等被窃取 攻击者复制了账号凭证目录，窃取密码哈希并搜索财务、银行等关键词，可能导致后续钓鱼或其他牟利活动，但未发现资金被盗。",
-        "修复措施包括移除 Saxon 依赖并限制 schema 请求 26.12.22 版本删除 Saxon、仅使用预加载 schema、禁用 Schematron，阻断不可信 schema 参数，同时重置凭证并暂停服务。"
-      ],
-      "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/322988dced?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-25T17:33:01.741550+00:00",
       "kindLabel": "核心原理"
     },
     {
