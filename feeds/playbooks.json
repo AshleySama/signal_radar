@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:00:12.123013+00:00",
+  "generatedAt": "2026-12-26T16:48:57.580807+00:00",
   "totalCount": 23,
   "kindCounts": {
     "pitfall": 3,
@@ -55,7 +55,7 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "gn-eng-29ddaec747",
+      "id": "gn-eng-4305d3ce39",
       "kind": "principle",
       "stack": "Agent 评估 / 路由与质量解耦",
       "title": "FlowKit Agent Skill 自动化流式细胞实验数据处理",
@@ -72,8 +72,8 @@
         "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
       ],
       "source": "弱智吧太守 · 实战提炼",
-      "url": "https://bestblogs.dev/status/2136612969366614366",
-      "updatedAt": "2026-12-26T13:59:09.167600+00:00",
+      "url": "https://www.bestblogs.dev/status/2136612969366614366",
+      "updatedAt": "2026-12-26T16:47:57.945858+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -123,7 +123,7 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-a1ba0e8f34",
+      "id": "eng-5653b1577a",
       "kind": "principle",
       "stack": "Python / 工程实战",
       "title": "德国马克斯·普朗克研究所高温超导领域取得突破",
@@ -133,7 +133,7 @@
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：德国马克斯·普朗克研究所高温超导领域取得突破\n# 参考出处：https://bestblogs.dev/article/9b3ca0d2be?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"马克斯·普朗克两研究所联合中科院物理所在镧-钪-氢三元氢化物中测得 258–267 K 超导起始转变温度与最高 243 K 零电阻，并以原位制备\"\n  verification_checks:\n  - \"镧-钪-氢三元体系在 240–260 吉帕下实现 258–267 K 超导起始转变温度与最高 243 K 零电阻。 典型样品在 246 \"\n  - \"真正的增量在制备与测量的可控性：用工程化流程替代手工装配，直接针对该体系此前的可复现性争议。 研究以聚焦离子束从镧钪合金薄层切出微米级十\"\n  - \"长期稳定性与多实验室复测构成了比单次高 Tc 更有说服力的证据链。 起始转变温度与晶体结构在超过 280 天内稳定；同一批样品在两个实验\"",
+      "code": "# 实战主题：德国马克斯·普朗克研究所高温超导领域取得突破\n# 参考出处：https://www.bestblogs.dev/article/9b3ca0d2be?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"马克斯·普朗克两研究所联合中科院物理所在镧-钪-氢三元氢化物中测得 258–267 K 超导起始转变温度与最高 243 K 零电阻，并以原位制备\"\n  verification_checks:\n  - \"镧-钪-氢三元体系在 240–260 吉帕下实现 258–267 K 超导起始转变温度与最高 243 K 零电阻。 典型样品在 246 \"\n  - \"真正的增量在制备与测量的可控性：用工程化流程替代手工装配，直接针对该体系此前的可复现性争议。 研究以聚焦离子束从镧钪合金薄层切出微米级十\"\n  - \"长期稳定性与多实验室复测构成了比单次高 Tc 更有说服力的证据链。 起始转变温度与晶体结构在超过 280 天内稳定；同一批样品在两个实验\"",
       "checklist": [
         "镧-钪-氢三元体系在 240–260 吉帕下实现 258–267 K 超导起始转变温度与最高 243 K 零电阻。 典型样品在 246 吉帕下起始转变温度约 264 K、零电阻温度约 237 K，降温与升温热滞后仅约 0.25 K；外场下转变向低温移动，起始温度以下出现磁阻滞后（磁通钉扎）与仅在超导区间出现的磁阻振荡，均为超导判据。相比硫化氢约 203 K、氢化镧约 250 K 的二元体系，三元组分自由度被认为有助于优化结构稳定性与超导性能。",
         "真正的增量在制备与测量的可控性：用工程化流程替代手工装配，直接针对该体系此前的可复现性争议。 研究以聚焦离子束从镧钪合金薄层切出微米级十字形结构并转移至金刚石压腔，用铂固定并建立电接触，全程在电镜下跟踪；最佳样品同时用两点与四点法测量，确认电阻下降来自样品本身而非接触假象。背景是高压氢化物领域既有结果相互矛盾，甚至出现过造假事件。",
@@ -141,8 +141,8 @@
         "同期《自然》三篇独立论文方向一致，是氢化物超导研究中少见的互证。 2026 年 12 月 16 日《自然》同期刊出三篇镧-钪-氢体系论文，除本工作外另两篇来自吉林大学团队，各自报告约 270 K 的转变，在相近压力区间对同类材料给出方向一致的结论。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/9b3ca0d2be?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-26T14:00:13.044314+00:00",
+      "url": "https://www.bestblogs.dev/article/9b3ca0d2be?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-26T16:48:58.416937+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -192,7 +192,7 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-db9c73dd1a",
+      "id": "eng-f8965ad26b",
       "kind": "principle",
       "stack": "Python / 工程实战",
       "title": "中国科学院软件研究所提出基于因果完备原因发现的多模态表征泛化方法",
@@ -202,7 +202,7 @@
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：中国科学院软件研究所提出基于因果完备原因发现的多模态表征泛化方法\n# 参考出处：https://bestblogs.dev/article/9320f024d8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"中国科学院软件研究所提出基于因果完备原因发现的多模态表征泛化学习方法，可提升多模态模型的准确性和鲁棒性，已在 IEEE TPAMI 录用。\"\n  verification_checks:\n  - \"提出基于因果完备原因发现的多模态表征泛化学习方法 该方法通过构建结构因果模型，确保表征同时满足因果充分性和必要性，从而避免因噪声或 sp\"\n  - \"设计即插即用的正则化模块，实现因果完备原因的可识别性与必要性评估 通过跨模态自注意力工具变量和孪生网络耦合约束，实现无需外生性与单调性假\"\n  - \"在多个真实基准上验证方法的提升稳定性与泛化改进 实验表明在准确率、鲁棒性和泛化误差方面均有显著提升，且对不同基线的收益较为均衡，证明方法\"",
+      "code": "# 实战主题：中国科学院软件研究所提出基于因果完备原因发现的多模态表征泛化方法\n# 参考出处：https://www.bestblogs.dev/article/9320f024d8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"中国科学院软件研究所提出基于因果完备原因发现的多模态表征泛化学习方法，可提升多模态模型的准确性和鲁棒性，已在 IEEE TPAMI 录用。\"\n  verification_checks:\n  - \"提出基于因果完备原因发现的多模态表征泛化学习方法 该方法通过构建结构因果模型，确保表征同时满足因果充分性和必要性，从而避免因噪声或 sp\"\n  - \"设计即插即用的正则化模块，实现因果完备原因的可识别性与必要性评估 通过跨模态自注意力工具变量和孪生网络耦合约束，实现无需外生性与单调性假\"\n  - \"在多个真实基准上验证方法的提升稳定性与泛化改进 实验表明在准确率、鲁棒性和泛化误差方面均有显著提升，且对不同基线的收益较为均衡，证明方法\"",
       "checklist": [
         "提出基于因果完备原因发现的多模态表征泛化学习方法 该方法通过构建结构因果模型，确保表征同时满足因果充分性和必要性，从而避免因噪声或 spurious correlations 导致的泛化失败。",
         "设计即插即用的正则化模块，实现因果完备原因的可识别性与必要性评估 通过跨模态自注意力工具变量和孪生网络耦合约束，实现无需外生性与单调性假设的因果完备风险度量，降低集成成本并提升模型通用性。",
@@ -210,8 +210,8 @@
         "提供理论分析与可视化，阐释因果充分性与必要性的判定机制 通过合成因果基准、特征空间可视化及计算开销分析，验证了方法在提取充要因果表征、抑制伪相关及保持计算效率方面的有效性。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/9320f024d8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-26T14:00:13.045017+00:00",
+      "url": "https://www.bestblogs.dev/article/9320f024d8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-26T16:48:58.417678+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -261,7 +261,7 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-b277bcee27",
+      "id": "eng-bd8bb06d7a",
       "kind": "principle",
       "stack": "Python / 工程实战",
       "title": "我国固态钍核光钟研究成果获国际学术界高度评价",
@@ -271,7 +271,7 @@
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：我国固态钍核光钟研究成果获国际学术界高度评价\n# 参考出处：https://bestblogs.dev/article/cfed9a3e35?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"量子科话梳理三支团队的钍核光钟闭环进展，其中中国科大与合肥国家实验室等团队实现了双谱线锁定和连续运行。\"\n  verification_checks:\n  - \"实现固态钍核光钟闭环运行 中国科大与合肥国家实验室等团队率先实现核光钟的闭环运行，证明核跃迁可在多频率上作为时钟参考，提升平台灵活性与稳\"\n  - \"获国际学术界高度评价 成果入选美国物理学会年度国际物理学重大进展、Science 年度科学突破，并获《科学美国人》评为年度最佳发明之一\"\n  - \"核光钟具备突破传统光钟性能的潜力 相较电子跃迁光钟，核光钟理论精度可达 10^-21^量级，更高灵敏度适用于暗物质探测和标准模型检验等前\"",
+      "code": "# 实战主题：我国固态钍核光钟研究成果获国际学术界高度评价\n# 参考出处：https://www.bestblogs.dev/article/cfed9a3e35?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"量子科话梳理三支团队的钍核光钟闭环进展，其中中国科大与合肥国家实验室等团队实现了双谱线锁定和连续运行。\"\n  verification_checks:\n  - \"实现固态钍核光钟闭环运行 中国科大与合肥国家实验室等团队率先实现核光钟的闭环运行，证明核跃迁可在多频率上作为时钟参考，提升平台灵活性与稳\"\n  - \"获国际学术界高度评价 成果入选美国物理学会年度国际物理学重大进展、Science 年度科学突破，并获《科学美国人》评为年度最佳发明之一\"\n  - \"核光钟具备突破传统光钟性能的潜力 相较电子跃迁光钟，核光钟理论精度可达 10^-21^量级，更高灵敏度适用于暗物质探测和标准模型检验等前\"",
       "checklist": [
         "实现固态钍核光钟闭环运行 中国科大与合肥国家实验室等团队率先实现核光钟的闭环运行，证明核跃迁可在多频率上作为时钟参考，提升平台灵活性与稳健性",
         "获国际学术界高度评价 成果入选美国物理学会年度国际物理学重大进展、Science 年度科学突破，并获《科学美国人》评为年度最佳发明之一",
@@ -279,8 +279,8 @@
         "该框架突破了串行全局神经网络解码的吞吐量瓶颈"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/cfed9a3e35?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-26T14:00:13.045890+00:00",
+      "url": "https://www.bestblogs.dev/article/cfed9a3e35?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-26T16:48:58.418593+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -307,7 +307,7 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-e2249b74ad",
+      "id": "eng-b5d05e4e88",
       "kind": "principle",
       "stack": "Python / 工程实战",
       "title": "AI+量子：双向赋能、现实瓶颈与混合架构",
@@ -317,7 +317,7 @@
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：AI+量子：双向赋能、现实瓶颈与混合架构\n# 参考出处：https://bestblogs.dev/article/f3c5d6d774?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章综述 AI 与量子计算双向赋能：AI 赋能量子在量子纠错与校准上率先落地，量子赋能 AI 仍受贫瘠高原与规模瓶颈制约，产业正收敛到混合量子-\"\n  verification_checks:\n  - \"QAI 由 AI for Quantum 与 Quantum for AI 两个方向构成，并在系统层依托混合量子-经典系统。 前者用 A\"\n  - \"AI for Quantum 中，量子纠错与校准进展最快，已出现真机验证和工程化模型。 AlphaQubit 提升解码精度但串行吞吐受限\"\n  - \"Quantum for AI 多数方向仍停留在原理验证，规划调度是少数有工程对照的方向。 量子退火在作业车间调度部分基准上更快，但仅在中\"",
+      "code": "# 实战主题：AI+量子：双向赋能、现实瓶颈与混合架构\n# 参考出处：https://www.bestblogs.dev/article/f3c5d6d774?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章综述 AI 与量子计算双向赋能：AI 赋能量子在量子纠错与校准上率先落地，量子赋能 AI 仍受贫瘠高原与规模瓶颈制约，产业正收敛到混合量子-\"\n  verification_checks:\n  - \"QAI 由 AI for Quantum 与 Quantum for AI 两个方向构成，并在系统层依托混合量子-经典系统。 前者用 A\"\n  - \"AI for Quantum 中，量子纠错与校准进展最快，已出现真机验证和工程化模型。 AlphaQubit 提升解码精度但串行吞吐受限\"\n  - \"Quantum for AI 多数方向仍停留在原理验证，规划调度是少数有工程对照的方向。 量子退火在作业车间调度部分基准上更快，但仅在中\"",
       "checklist": [
         "QAI 由 AI for Quantum 与 Quantum for AI 两个方向构成，并在系统层依托混合量子-经典系统。 前者用 AI 做量子控制、纠错与算法设计，后者用量子算力加速 AI 训练中的矩阵运算和算法搜索；目前整体处于早期探索阶段。",
         "AI for Quantum 中，量子纠错与校准进展最快，已出现真机验证和工程化模型。 AlphaQubit 提升解码精度但串行吞吐受限；清华团队提出并行神经网络解码，在“祖冲之 3.2”上以单颗 TPU v6e 每轮 1 微秒完成距离 25 表面码解码；NVIDIA Ising 将校准与解码做成开源 AI 模型。",
@@ -325,8 +325,8 @@
         "产业侧正把量子与经典算力整合进混合架构。 IBM 与 RIKEN 连接 IBM Quantum System Two 与“富岳”，NVQLink 压低 QPU 与 GPU 超算往返延迟，Quantinuum Nexus 协调量子任务与经典 HPC 调度；国内国家超算互联网把量子真机、国产超算和智算统一调度，量子与超算间以太网往返时延压到 2.13 微秒。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/f3c5d6d774?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-26T14:00:13.047069+00:00",
+      "url": "https://www.bestblogs.dev/article/f3c5d6d774?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-26T16:48:58.419848+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -353,7 +353,7 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "eng-fb0e93ad00",
+      "id": "eng-f709a49db3",
       "kind": "principle",
       "stack": "Python / 工程实战",
       "title": "Science 新突破！首个可扩展片上量子网络链路得到验证",
@@ -363,7 +363,7 @@
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：Science 新突破！首个可扩展片上量子网络链路得到验证\n# 参考出处：https://bestblogs.dev/article/770891280c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"代尔夫特理工大学和 QuTech 在金刚石上制备 8，336 条波导，波导结构良率为 99%，并在两个宽带波导之间验证锡空位自旋的预示式远程纠缠\"\n  verification_checks:\n  - \"通过金刚石锡空位色心与宽带单模波导的结合，摆脱了对光学微腔方案的依赖 传统微腔对刻蚀极其敏感且需要繁琐的微腔与发射体双共振调谐。本架构采\"\n  - \"芯片制备工艺具有高良率与极强的“可制造性” 团队在一块芯片上制备了 8336 条波导，结构良率高达 99%，随机抽样的 52 条中平均每\"\n  - \"成功在远距离独立节点间实现高质量的双光子干涉和预示式远程纠缠 在低温和磁场环境下，两色心实现频率共振，双光子不可区分性干涉可见度达 94\"",
+      "code": "# 实战主题：Science 新突破！首个可扩展片上量子网络链路得到验证\n# 参考出处：https://www.bestblogs.dev/article/770891280c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"代尔夫特理工大学和 QuTech 在金刚石上制备 8，336 条波导，波导结构良率为 99%，并在两个宽带波导之间验证锡空位自旋的预示式远程纠缠\"\n  verification_checks:\n  - \"通过金刚石锡空位色心与宽带单模波导的结合，摆脱了对光学微腔方案的依赖 传统微腔对刻蚀极其敏感且需要繁琐的微腔与发射体双共振调谐。本架构采\"\n  - \"芯片制备工艺具有高良率与极强的“可制造性” 团队在一块芯片上制备了 8336 条波导，结构良率高达 99%，随机抽样的 52 条中平均每\"\n  - \"成功在远距离独立节点间实现高质量的双光子干涉和预示式远程纠缠 在低温和磁场环境下，两色心实现频率共振，双光子不可区分性干涉可见度达 94\"",
       "checklist": [
         "通过金刚石锡空位色心与宽带单模波导的结合，摆脱了对光学微腔方案的依赖 传统微腔对刻蚀极其敏感且需要繁琐的微腔与发射体双共振调谐。本架构采用宽带波导消除了尖锐谐振峰，对制造误差容忍度极高，且结合锡空位（SnV）一阶不敏感的电荷噪声和高本征光子发射效率，成功保证了高效的光子输出。",
         "芯片制备工艺具有高良率与极强的“可制造性” 团队在一块芯片上制备了 8336 条波导，结构良率高达 99%，随机抽样的 52 条中平均每条都包含一个光学和相干性能出色的色心，证明单芯片集成数千级可用自旋量子节点是可行的。",
@@ -371,8 +371,8 @@
         "首次在不需要光学谐振腔增强的情况下，成功实现两个集成于独立宽带波导中的锡空位色心自旋量子比特之间的预示式远程纠缠。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/770891280c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-26T14:00:13.047833+00:00",
+      "url": "https://www.bestblogs.dev/article/770891280c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-26T16:48:58.420703+00:00",
       "kindLabel": "核心原理"
     },
     {
