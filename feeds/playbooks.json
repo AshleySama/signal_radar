@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26T02:45:12.374911+00:00",
-  "totalCount": 22,
+  "generatedAt": "2026-12-26T09:24:48.253501+00:00",
+  "totalCount": 23,
   "kindCounts": {
     "pitfall": 3,
     "template": 4,
-    "principle": 8,
+    "principle": 9,
     "recipe": 7
   },
   "items": [
@@ -55,26 +55,25 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-f59208095b",
+      "id": "gn-eng-29ddaec747",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "数据编织：让企业数据从孤岛走向协同",
-      "verdict": "数据编织通过元数据、数据虚拟化和语义层，在不改变数据物理位置的前提下，连接分散数据资源，构建可发现、可理解、可访问的数据服务网络。",
+      "stack": "Agent 评估 / 路由与质量解耦",
+      "title": "FlowKit Agent Skill 自动化流式细胞实验数据处理",
+      "verdict": "AI 代理通过 FlowKit 技能实现 FCS 文件批量读取、补偿、圈门分析及结果可视化，显著提升流式细胞实验效率。",
       "whyItMatters": [
-        "本文阐述数据编织（Data Fabric）作为一种数据管理架构理念，其核心在于通过元数据、数据虚拟化、语义层和统一治理策略，把分散在业务库、数据仓库、日志平台和外部合作系统中的数据资源逻辑连接起来，形成可发现、可理解、可访问的数据服务网络。文章指出，传统依赖抽取、清洗和集中存储的做法链路长、复制多，难以应对新数据源和快速变化的分析需求；而数据编织先建立统一的元数据视图和数据目录，再通过虚拟化按需访问，减少不必要的物理搬运。企业落地数据编织的关键环节包括盘点数据资产与元数据、建立业务语义层、设计统一访问控制与审计策略、评估虚拟化联邦查询和缓存策略、选择典型场景试点。文章还正视了挑战：元数据质量不足、跨源查询性能波动、权限模型不统一导致风险，以及涉及业务、数据、安全和平台团队的协作问题。最后指出，数据编织更像持续演进的基础能力，帮助企业从小范围连接开始，逐步沉淀元数据、语义和权限规则，最终实现数据供给更稳定、透明且贴近业务需要。"
+        "针对流式细胞实验中繁杂的样本处理问题，Claude Code 和 Codex 可通过 FlowKit Agent Skill 直接调用专业流式细胞术分析库。支持批量读取 FCS 文件、荧光溢出补偿、Logicle 转换、多层级细胞圈门分析、亚群比例统计、平均荧光强度(MFI)分析、绘制散点图与密度图，还能读取 FlowJo 10 工作空间。核心价值在于 AI 可保存已确认的圈门策略，对多样本执行统一分析流程，保留参数、代码与记录。不涉及细胞类型猜测，而是调用真实计算库，为免疫学、肿瘤学及细胞生物学研究提供实用工具。",
+        "AI 代理调用真实 bioinformatics 库完成分析"
       ],
-      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
-      "codeLang": "yaml",
-      "code": "# 实战主题：数据编织：让企业数据从孤岛走向协同\n# 参考出处：https://bestblogs.dev/article/d5992f5e70?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"数据编织通过元数据、数据虚拟化和语义层，在不改变数据物理位置的前提下，连接分散数据资源，构建可发现、可理解、可访问的数据服务网络。\"\n  verification_checks:\n  - \"数据编织通过元数据、数据虚拟化和语义层连接分散数据资源，构建逻辑数据服务网络 在不改变数据物理存放位置的前提下，实现数据可发现、可理解、\"\n  - \"传统数据抽取清洗集中存储方式链路冗长，难以应对快速变化的分析需求 数据编织先建立元数据视图和数据目录，再通过虚拟化按需访问，减少不必要的\"\n  - \"落地数据编织需先治理元数据、建立语义层、设计统一访问控制，再进行试点验证 从高频跨系统数据需求切入，确保数据质量、权限一致、过程可追溯，\"",
+      "codeTitle": "Agent Skill 路由召回率与执行质量双指标评估器",
+      "codeLang": "python",
+      "code": "def eval_agent_skills(cases: list[dict]) -> dict:\n    # 将「是否选对 Skill（Routing）」与「选对后输出是否达标（Execution）」拆开统计，精准定位短板\n    route_hits = [c for c in cases if c[\"predicted_skill\"] == c[\"expected_skill\"]]\n    exec_hits  = [c for c in route_hits if c[\"output_passed\"]]\n    return {\n        \"routing_recall\": round(len(route_hits) / max(1, len(cases)), 3),\n        \"conditional_exec_pass\": round(len(exec_hits) / max(1, len(route_hits)), 3),\n        \"end_to_end_pass\": round(len(exec_hits) / max(1, len(cases)), 3),\n    }",
       "checklist": [
-        "数据编织通过元数据、数据虚拟化和语义层连接分散数据资源，构建逻辑数据服务网络 在不改变数据物理存放位置的前提下，实现数据可发现、可理解、可访问，为企业提供统一的数据发现和访问入口",
-        "传统数据抽取清洗集中存储方式链路冗长，难以应对快速变化的分析需求 数据编织先建立元数据视图和数据目录，再通过虚拟化按需访问，减少不必要的物理搬运，提高响应速度",
-        "落地数据编织需先治理元数据、建立语义层、设计统一访问控制，再进行试点验证 从高频跨系统数据需求切入，确保数据质量、权限一致、过程可追溯，避免技术验证停留在表面",
-        "数据编织是持续演进的基础能力，需建立持续运营机制和数据产品化交付方式 通过小范围连接开始，逐步沉淀元数据、语义和权限规则，最终实现数据供给更稳定、透明且贴近业务需要"
+        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
+        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
       ],
-      "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/d5992f5e70?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-26T02:45:13.991175+00:00",
+      "source": "弱智吧太守 · 实战提炼",
+      "url": "https://bestblogs.dev/status/2136612969366614366",
+      "updatedAt": "2026-12-26T09:23:45.307680+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -143,7 +142,7 @@
       ],
       "source": "一线工程架构实录",
       "url": "https://bestblogs.dev/article/e3d50caa7d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-26T02:45:13.991749+00:00",
+      "updatedAt": "2026-12-26T09:24:49.736705+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -193,26 +192,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-b277bcee27",
+      "id": "eng-db9c73dd1a",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "我国固态钍核光钟研究成果获国际学术界高度评价",
-      "verdict": "我国固态钍核光钟研究成果获国际学术界高度评价，入选 APS 年度国际物理学重大进展、Science 年度科学突破及 SciAm 年度最佳发明",
+      "title": "中国科学院软件研究所提出基于因果完备原因发现的多模态表征泛化方法",
+      "verdict": "中国科学院软件研究所提出基于因果完备原因发现的多模态表征泛化学习方法，可提升多模态模型的准确性和鲁棒性，已在 IEEE TPAMI 录用。",
       "whyItMatters": [
-        "中国科大与合肥国家实验室团队实现固态钍核光钟闭环运行，突破性进展获美国物理学会、Science 杂志及《科学美国人》等国际机构高度评价。核光钟基于原子核跃迁，理论精度可达 10^-21^量级，相较电子跃迁光钟具备更高灵敏度，具有在暗物质探测、标准模型检验等基础物理研究中展现重要潜力。"
+        "文章系统阐述了中国科学院软件研究所天基实验室在多模态表征泛化方面的创新方法，即通过因果完备原因发现来构建满足充分性与必要性的表征，并提出可插拔的正则化模块，使其能够嵌入任意多模态架构而无需改动核心结构。实验在多个公开基准上表明该方法能够稳定提升预测精度、提高鲁棒性并降低泛化误差，同时通过理论分析、可视化和计算开销分析验证了其可识别性和因果维持性。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：我国固态钍核光钟研究成果获国际学术界高度评价\n# 参考出处：https://bestblogs.dev/article/cfed9a3e35?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"我国固态钍核光钟研究成果获国际学术界高度评价，入选 APS 年度国际物理学重大进展、Science 年度科学突破及 SciAm 年度最佳发明\"\n  verification_checks:\n  - \"实现固态钍核光钟闭环运行 中国科大与合肥国家实验室等团队率先实现核光钟的闭环运行，证明核跃迁可在多频率上作为时钟参考，提升平台灵活性与稳\"\n  - \"获国际学术界高度评价 成果入选美国物理学会年度国际物理学重大进展、Science 年度科学突破，并获《科学美国人》评为年度最佳发明之一\"\n  - \"核光钟具备突破传统光钟性能的潜力 相较电子跃迁光钟，核光钟理论精度可达 10^-21^量级，更高灵敏度适用于暗物质探测和标准模型检验等前\"",
+      "code": "# 实战主题：中国科学院软件研究所提出基于因果完备原因发现的多模态表征泛化方法\n# 参考出处：https://bestblogs.dev/article/9320f024d8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"中国科学院软件研究所提出基于因果完备原因发现的多模态表征泛化学习方法，可提升多模态模型的准确性和鲁棒性，已在 IEEE TPAMI 录用。\"\n  verification_checks:\n  - \"提出基于因果完备原因发现的多模态表征泛化学习方法 该方法通过构建结构因果模型，确保表征同时满足因果充分性和必要性，从而避免因噪声或 sp\"\n  - \"设计即插即用的正则化模块，实现因果完备原因的可识别性与必要性评估 通过跨模态自注意力工具变量和孪生网络耦合约束，实现无需外生性与单调性假\"\n  - \"在多个真实基准上验证方法的提升稳定性与泛化改进 实验表明在准确率、鲁棒性和泛化误差方面均有显著提升，且对不同基线的收益较为均衡，证明方法\"",
       "checklist": [
-        "实现固态钍核光钟闭环运行 中国科大与合肥国家实验室等团队率先实现核光钟的闭环运行，证明核跃迁可在多频率上作为时钟参考，提升平台灵活性与稳健性",
-        "获国际学术界高度评价 成果入选美国物理学会年度国际物理学重大进展、Science 年度科学突破，并获《科学美国人》评为年度最佳发明之一",
-        "核光钟具备突破传统光钟性能的潜力 相较电子跃迁光钟，核光钟理论精度可达 10^-21^量级，更高灵敏度适用于暗物质探测和标准模型检验等前沿物理研究",
-        "该框架突破了串行全局神经网络解码的吞吐量瓶颈"
+        "提出基于因果完备原因发现的多模态表征泛化学习方法 该方法通过构建结构因果模型，确保表征同时满足因果充分性和必要性，从而避免因噪声或 spurious correlations 导致的泛化失败。",
+        "设计即插即用的正则化模块，实现因果完备原因的可识别性与必要性评估 通过跨模态自注意力工具变量和孪生网络耦合约束，实现无需外生性与单调性假设的因果完备风险度量，降低集成成本并提升模型通用性。",
+        "在多个真实基准上验证方法的提升稳定性与泛化改进 实验表明在准确率、鲁棒性和泛化误差方面均有显著提升，且对不同基线的收益较为均衡，证明方法的实用性与可推广性。",
+        "提供理论分析与可视化，阐释因果充分性与必要性的判定机制 通过合成因果基准、特征空间可视化及计算开销分析，验证了方法在提取充要因果表征、抑制伪相关及保持计算效率方面的有效性。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/cfed9a3e35?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-26T02:45:13.992222+00:00",
+      "url": "https://bestblogs.dev/article/9320f024d8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-26T09:24:49.737656+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -262,26 +261,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-09f11eb124",
+      "id": "eng-b277bcee27",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
-      "verdict": "快手电商导购 Agent 通过 Harness Loop 实现跨业务域协同、上下文压缩与持续自进化，显著提升用户对话效率与购物完成率。",
+      "stack": "Python / 工程实战",
+      "title": "我国固态钍核光钟研究成果获国际学术界高度评价",
+      "verdict": "量子科话梳理三支团队的钍核光钟闭环进展，其中中国科大与合肥国家实验室等团队实现了双谱线锁定和连续运行。",
       "whyItMatters": [
-        "文章系统阐述快手电商导购 Agent 在复杂多业务域协同、长对话上下文漂移、强依赖用户记忆的挑战，提出将业务域拆分为独立 SubAgent、使用结构化上下文契约与 Memory 混合检索+知识图谱的方案，并通过关键信息保护、上下文压缩及自动化 Bad Case 发现、归因、受控修复流程实现持续进化，为 To C 导购场景的 Agent 架构提供可复用的实践路径。"
+        "中国科大与合肥国家实验室团队实现固态钍核光钟闭环运行，突破性进展获美国物理学会、Science 杂志及《科学美国人》等国际机构高度评价。核光钟基于原子核跃迁，理论精度可达 10^-21^量级，相较电子跃迁光钟具备更高灵敏度，具有在暗物质探测、标准模型检验等基础物理研究中展现重要潜力。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践\n# 参考出处：https://bestblogs.dev/article/0473901347?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"快手电商导购 Agent 通过 Harness Loop 实现跨业务域协同、上下文压缩与持续自进化，显著提升用户对话效率与购物完成率。\"\n  verification_checks:\n  - \"电商导购 Agent 必须跨多业务域协同并处理长对话上下文漂移 用户需求在对话中不断变更，导致上下文膨胀，影响模型表现和任务完成度\"\n  - \"通过拆分复杂业务域为独立 SubAgent 并使用结构化上下文契约实现模块化 子 Agent 负责特定业务域的策略和 Memory，主 \"\n  - \"Memory 通过混合检索和知识图谱实现多维度数据生产与结构化检索 离线、近线、在线三条链路提取用户偏好，知识图谱关联实体关系，提升检索\"",
+      "code": "# 实战主题：我国固态钍核光钟研究成果获国际学术界高度评价\n# 参考出处：https://bestblogs.dev/article/cfed9a3e35?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"量子科话梳理三支团队的钍核光钟闭环进展，其中中国科大与合肥国家实验室等团队实现了双谱线锁定和连续运行。\"\n  verification_checks:\n  - \"实现固态钍核光钟闭环运行 中国科大与合肥国家实验室等团队率先实现核光钟的闭环运行，证明核跃迁可在多频率上作为时钟参考，提升平台灵活性与稳\"\n  - \"获国际学术界高度评价 成果入选美国物理学会年度国际物理学重大进展、Science 年度科学突破，并获《科学美国人》评为年度最佳发明之一\"\n  - \"核光钟具备突破传统光钟性能的潜力 相较电子跃迁光钟，核光钟理论精度可达 10^-21^量级，更高灵敏度适用于暗物质探测和标准模型检验等前\"",
       "checklist": [
-        "电商导购 Agent 必须跨多业务域协同并处理长对话上下文漂移 用户需求在对话中不断变更，导致上下文膨胀，影响模型表现和任务完成度",
-        "通过拆分复杂业务域为独立 SubAgent 并使用结构化上下文契约实现模块化 子 Agent 负责特定业务域的策略和 Memory，主 Agent 只负责需求理解和跨域整合，降低上下文膨胀和能力边界模糊",
-        "Memory 通过混合检索和知识图谱实现多维度数据生产与结构化检索 离线、近线、在线三条链路提取用户偏好，知识图谱关联实体关系，提升检索准确性与时效性",
-        "通过关键信息保护机制（不可压缩指令、结构化上下文、二次校验、Checkpoint）保障上下文压缩后关键信息完整 这些措施在压缩过程中防止重要业务约束和状态丢失，提升 Agent 可靠性"
+        "实现固态钍核光钟闭环运行 中国科大与合肥国家实验室等团队率先实现核光钟的闭环运行，证明核跃迁可在多频率上作为时钟参考，提升平台灵活性与稳健性",
+        "获国际学术界高度评价 成果入选美国物理学会年度国际物理学重大进展、Science 年度科学突破，并获《科学美国人》评为年度最佳发明之一",
+        "核光钟具备突破传统光钟性能的潜力 相较电子跃迁光钟，核光钟理论精度可达 10^-21^量级，更高灵敏度适用于暗物质探测和标准模型检验等前沿物理研究",
+        "该框架突破了串行全局神经网络解码的吞吐量瓶颈"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/0473901347?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-26T02:45:13.992950+00:00",
+      "url": "https://bestblogs.dev/article/cfed9a3e35?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-26T09:24:49.738193+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -308,26 +307,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-9246a26a77",
+      "id": "eng-e2249b74ad",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "37 万人每天用 Quick，亚马逊真的变快了吗？",
-      "verdict": "亚马逊 37 万人每日使用 Quick，显示个人提效必须通过共享技巧与协作才能转化为团队生产力。",
+      "title": "AI+量子：双向赋能、现实瓶颈与混合架构",
+      "verdict": "文章综述 AI 与量子计算双向赋能：AI 赋能量子在量子纠错与校准上率先落地，量子赋能 AI 仍受贫瘠高原与规模瓶颈制约，产业正收敛到混合量子-经典架构。",
       "whyItMatters": [
-        "文章探讨亚马逊内部 37 万人每日使用 Quick 工具后，个人提效如何转化为团队生产力。通过多岗位访谈和真实数据，阐述 AI 工具的局限、团队协作与知识共享的必要性，并介绍组织成熟度阶段（AI Enhanced、AI Native、AI Frontier）以及 Skill 复用、Space 共享等实践方法，为企业 AI 转型提供可操作的路径。"
+        "文章系统梳理 AI 与量子计算双向赋能的“量智融合”图景。其一，AI for Quantum 将 AI 用于量子控制、校准、纠错与算法设计，是当前进展更快的一半：AlphaQubit 提升解码精度但受串行吞吐限制，清华团队提出并行神经网络解码并在“祖冲之 3.2”真机验证，NVIDIA Ising 将校准与解码模型化。其二，Quantum for AI 在机器学习、计算机视觉、自然语言处理等方向多停留原理验证，受贫瘠高原和量子核制约；规划调度有速度优势但规模、质量有限，多智能体仍待规模验证。产业侧正收敛到混合量子-经典架构，IBM 与 RIKEN、NVQLink、Quantinuum Nexus 及国内国家超算互联网等推动量子与经典算力协同。文章判断终局不是取代，而是 AI 作为量子控制层、量子在受限子任务反哺 AI 的融合架构。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：37 万人每天用 Quick，亚马逊真的变快了吗？\n# 参考出处：https://bestblogs.dev/article/4d2c7ee058?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"亚马逊 37 万人每日使用 Quick，显示个人提效必须通过共享技巧与协作才能转化为团队生产力。\"\n  verification_checks:\n  - \"个人提效不必然提升团队生产力 AI 工具如 Quick 让单人任务更快，但增加了沟通与审核工作量，若缺乏共享技巧和协作流程，个人节省的时\"\n  - \"团队协作需要共享技巧与上下文 Quick 的 Space 和 Skill 共享功能让团队成员使用同一套上下文、步骤和工具，使个人创造的价\"\n  - \"组织成熟度框架指引 AI 落地 HR 与管理者通过 AI Enhanced、AI Native、AI Frontier 三阶段评估，明确\"",
+      "code": "# 实战主题：AI+量子：双向赋能、现实瓶颈与混合架构\n# 参考出处：https://bestblogs.dev/article/f3c5d6d774?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章综述 AI 与量子计算双向赋能：AI 赋能量子在量子纠错与校准上率先落地，量子赋能 AI 仍受贫瘠高原与规模瓶颈制约，产业正收敛到混合量子-\"\n  verification_checks:\n  - \"QAI 由 AI for Quantum 与 Quantum for AI 两个方向构成，并在系统层依托混合量子-经典系统。 前者用 A\"\n  - \"AI for Quantum 中，量子纠错与校准进展最快，已出现真机验证和工程化模型。 AlphaQubit 提升解码精度但串行吞吐受限\"\n  - \"Quantum for AI 多数方向仍停留在原理验证，规划调度是少数有工程对照的方向。 量子退火在作业车间调度部分基准上更快，但仅在中\"",
       "checklist": [
-        "个人提效不必然提升团队生产力 AI 工具如 Quick 让单人任务更快，但增加了沟通与审核工作量，若缺乏共享技巧和协作流程，个人节省的时间会被同事消耗，难以转化为团队效率。",
-        "团队协作需要共享技巧与上下文 Quick 的 Space 和 Skill 共享功能让团队成员使用同一套上下文、步骤和工具，使个人创造的价值得以复用，从而提升整体产出。",
-        "组织成熟度框架指引 AI 落地 HR 与管理者通过 AI Enhanced、AI Native、AI Frontier 三阶段评估，明确团队当前位置并制定 90 天行动计划，确保 AI 应用推动流程再设计而非仅个人加速。",
-        "业务部门自主搭建 AI 应用 财务、运营、HR 等部门利用 Quick 快速搭建专属应用，缩短开发周期，展示长尾需求可被实现，提升组织敏捷性。"
+        "QAI 由 AI for Quantum 与 Quantum for AI 两个方向构成，并在系统层依托混合量子-经典系统。 前者用 AI 做量子控制、纠错与算法设计，后者用量子算力加速 AI 训练中的矩阵运算和算法搜索；目前整体处于早期探索阶段。",
+        "AI for Quantum 中，量子纠错与校准进展最快，已出现真机验证和工程化模型。 AlphaQubit 提升解码精度但串行吞吐受限；清华团队提出并行神经网络解码，在“祖冲之 3.2”上以单颗 TPU v6e 每轮 1 微秒完成距离 25 表面码解码；NVIDIA Ising 将校准与解码做成开源 AI 模型。",
+        "Quantum for AI 多数方向仍停留在原理验证，规划调度是少数有工程对照的方向。 量子退火在作业车间调度部分基准上更快，但仅在中小规模成立且解质量未普遍超越经典；机器学习、计算机视觉和自然语言处理受贫瘠高原与量子核制约；多智能体 eQMARL 报告收敛提升，但联合状态-动作空间指数增长。",
+        "产业侧正把量子与经典算力整合进混合架构。 IBM 与 RIKEN 连接 IBM Quantum System Two 与“富岳”，NVQLink 压低 QPU 与 GPU 超算往返延迟，Quantinuum Nexus 协调量子任务与经典 HPC 调度；国内国家超算互联网把量子真机、国产超算和智算统一调度，量子与超算间以太网往返时延压到 2.13 微秒。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://bestblogs.dev/article/4d2c7ee058?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-26T02:45:13.993531+00:00",
+      "url": "https://bestblogs.dev/article/f3c5d6d774?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-26T09:24:49.739258+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -351,6 +350,29 @@
       "source": "Cormack et al. RRF Paper & Pocket Memory 检索实践",
       "url": "https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf",
       "updatedAt": "2026-12-03T04:20:00Z",
+      "kindLabel": "核心原理"
+    },
+    {
+      "id": "eng-fb0e93ad00",
+      "kind": "principle",
+      "stack": "Python / 工程实战",
+      "title": "Science 新突破！首个可扩展片上量子网络链路得到验证",
+      "verdict": "荷兰代尔夫特理工大学和 QuTech 团队在《Science》发表突破性研究，通过将金刚石锡空位自旋量子比特集成于宽带波导中，实现了首个具备 99%制造良率、无需光学微腔的片上可扩展量子网络链路远程纠缠。",
+      "whyItMatters": [
+        "代尔夫特理工大学与 QuTech 的研究团队通过底层架构“减法”，将金刚石锡空位（SnV）色心自旋量子比特直接集成于宽带单模波导中，从而避免了传统微腔方案良率低、需要双共振精密调谐的问题。该方案在单片金刚石上制备了 8336 条光波导，结构良率高达 99%。在 1K 低温及 117mT 磁场下，团队实现了 94.8%的双光子干涉可见度以及 73%的远程纠缠态保真度，为高多路复用的片上量子网络及分布式计算奠定了可扩展、可制造的技术通路。"
+      ],
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：Science 新突破！首个可扩展片上量子网络链路得到验证\n# 参考出处：https://bestblogs.dev/article/770891280c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"荷兰代尔夫特理工大学和 QuTech 团队在《Science》发表突破性研究，通过将金刚石锡空位自旋量子比特集成于宽带波导中，实现了首个具备 9\"\n  verification_checks:\n  - \"通过金刚石锡空位色心与宽带单模波导的结合，摆脱了对光学微腔方案的依赖 传统微腔对刻蚀极其敏感且需要繁琐的微腔与发射体双共振调谐。本架构采\"\n  - \"芯片制备工艺具有高良率与极强的“可制造性” 团队在一块芯片上制备了 8336 条波导，结构良率高达 99%，随机抽样的 52 条中平均每\"\n  - \"成功在远距离独立节点间实现高质量的双光子干涉和预示式远程纠缠 在低温和磁场环境下，两色心实现频率共振，双光子不可区分性干涉可见度达 94\"",
+      "checklist": [
+        "通过金刚石锡空位色心与宽带单模波导的结合，摆脱了对光学微腔方案的依赖 传统微腔对刻蚀极其敏感且需要繁琐的微腔与发射体双共振调谐。本架构采用宽带波导消除了尖锐谐振峰，对制造误差容忍度极高，且结合锡空位（SnV）一阶不敏感的电荷噪声和高本征光子发射效率，成功保证了高效的光子输出。",
+        "芯片制备工艺具有高良率与极强的“可制造性” 团队在一块芯片上制备了 8336 条波导，结构良率高达 99%，随机抽样的 52 条中平均每条都包含一个光学和相干性能出色的色心，证明单芯片集成数千级可用自旋量子节点是可行的。",
+        "成功在远距离独立节点间实现高质量的双光子干涉和预示式远程纠缠 在低温和磁场环境下，两色心实现频率共振，双光子不可区分性干涉可见度达 94.8%（1 纳秒窗口），追平微腔固态最高纪录；最终通过动态解耦及实时前馈控制制备出保真度为 73%的纠缠态，远高于经典阈值。",
+        "首次在不需要光学谐振腔增强的情况下，成功实现两个集成于独立宽带波导中的锡空位色心自旋量子比特之间的预示式远程纠缠。"
+      ],
+      "source": "一线工程架构实录",
+      "url": "https://bestblogs.dev/article/770891280c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-26T09:24:49.739939+00:00",
       "kindLabel": "核心原理"
     },
     {
