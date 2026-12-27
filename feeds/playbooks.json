@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T14:17:05.501305+00:00",
+  "generatedAt": "2026-12-27T17:20:08.037239+00:00",
   "totalCount": 23,
   "kindCounts": {
     "pitfall": 3,
@@ -73,7 +73,7 @@
       ],
       "source": "弱智吧太守 · 实战提炼",
       "url": "https://www.bestblogs.dev/status/2136612969366614366",
-      "updatedAt": "2026-12-27T14:16:08.788482+00:00",
+      "updatedAt": "2026-12-27T17:18:54.509225+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -123,26 +123,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-649d40baab",
+      "id": "eng-54d21d21ba",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
-      "verdict": "腾讯元宝搜索通过优化检索效用、引入 FineGist 等压缩技术，在保持高检索质量的同时降低了 Agent 的运行成本，并提供了多种便捷的接入方式。",
+      "title": "一次讲清楚本地大模型的引擎是什么、怎么用、怎么选，附实测对比｜Strata / Splash / oMLX / llama.cpp",
+      "verdict": "马克在 64 GB 的 M5 Max Mac Studio 和 32 GB 的 M1 Pro MacBook Pro 上比较五种本地推理引擎，展示同一模型版本更换引擎后的吞吐增益，以及内存吃紧时的任务失败。",
       "whyItMatters": [
-        "文章分析了 AI Agent 时代对搜索基础设施的新要求，并以腾讯元宝搜索为例，探讨了如何通过从“相关性”向“效用”转型来提升搜索质量。元宝搜索通过 Rubric 评价准则优化召回与排序，并引入 FineGist 和 Gist Selector 技术压缩文档表示，有效平衡了检索质量、延迟与 Token 成本。文中通过旅行规划与个人知识库更新两个实测案例，展示了其在处理长尾事实和垂直领域信息时的表现，并详细介绍了通过 Skill、MCP 和 API 直连三种方式接入该搜索服务的路径。"
+        "马克用 OpenCode 向本地运行的 Qwen4-35B-A3B 发出四个生成任务，比较 llama.cpp、LM Studio MLX、Splash、oMLX 和 Strata。他先区分模型文件、推理引擎与调用工具，再演示如何安装与切换引擎，并用草稿模型预先生成候选、主模型批量验证来解释 Splash 的提速原理。在 64 GB 的 M5 Max Mac Studio 上，同一 MLX 版本搭配 Splash 的四任务平均输出吞吐为 283 token/s，默认 MLX 引擎为 62 token/s。在 32 GB 的 M1 Pro MacBook Pro 上，默认 MLX 引擎因内存不足无法运行，未测有芯片限制的 Splash；oMLX 四项中三项中途退出，llama.cpp 搭配 GGUF 与 Strata Compact 均约 31 token/s。这组测量适用于所用设备、模型版本和设置，输出吞吐还需与任务是否完成、生成量及总用时一起看。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：AI 搜索的基础设施之争，元宝搜索做到了什么水平？\n# 参考出处：https://www.bestblogs.dev/article/8615f53ade?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"腾讯元宝搜索通过优化检索效用、引入 FineGist 等压缩技术，在保持高检索质量的同时降低了 Agent 的运行成本，并提供了多种便捷的接入方\"\n  verification_checks:\n  - \"搜索优化目标从相关性转向效用 Agent 需求不仅是找到相关文档，更需要权威、时效且能相互补充的证据。元宝搜索通过 Rubric 准则评\"\n  - \"通过底层计算优化平衡质量与成本 引入 FineGist 将长文档压缩为可复用表示，减少 KV 存储开销；Gist Selector 进一\"\n  - \"支持多种接入方式以适配不同 Agent 架构 开发者可根据需求选择 Skill（简单安装）、MCP（标准化连接）或 HTTP API（灵\"",
+      "code": "# 实战主题：一次讲清楚本地大模型的引擎是什么、怎么用、怎么选，附实测对比｜Strata / Splash / oMLX / llama.cpp\n# 参考出处：https://www.bestblogs.dev/video/ca76d6529?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"马克在 64 GB 的 M5 Max Mac Studio 和 32 GB 的 M1 Pro MacBook Pro 上比较五种本地推理引擎，展\"\n  verification_checks:\n  - \"先根据模型格式和硬件筛选引擎 LM Studio 默认用 llama.cpp 加载 GGUF、用 LM Studio MLX 加载 ML\"\n  - \"Splash 用小模型起草，主模型验证 演示为 Qwen4-35B-A3B 下载对应的 DFlash2 草稿模型。小模型先快速预测多个候\"\n  - \"同一硬件、同一模型版本能更直接地比较 在 64 GB M5 Max Mac Studio 上，同一 MLX 版本的平均吞吐从默认引擎的 \"",
       "checklist": [
-        "搜索优化目标从相关性转向效用 Agent 需求不仅是找到相关文档，更需要权威、时效且能相互补充的证据。元宝搜索通过 Rubric 准则评估信息覆盖度、权威性与质量，优化召回与文档选择。",
-        "通过底层计算优化平衡质量与成本 引入 FineGist 将长文档压缩为可复用表示，减少 KV 存储开销；Gist Selector 进一步压缩候选文档，使轻量模型能进行联合筛选，降低 Token 消耗。",
-        "支持多种接入方式以适配不同 Agent 架构 开发者可根据需求选择 Skill（简单安装）、MCP（标准化连接）或 HTTP API（灵活控制）三种方式，并可通过 Agent 辅助编写调用脚本。",
-        "将搜索的优化目标从相关性（Relevance）延伸至效用（Utility），即信息对模型完成任务的实际价值。"
+        "先根据模型格式和硬件筛选引擎 LM Studio 默认用 llama.cpp 加载 GGUF、用 LM Studio MLX 加载 MLX；oMLX 只加载 MLX，Splash 在教程中支持两种格式，官方要求至少 M3。Strata 有自己的桌面应用和模型格式，也支持部分 GGUF。",
+        "Splash 用小模型起草，主模型验证 演示为 Qwen4-35B-A3B 下载对应的 DFlash2 草稿模型。小模型先快速预测多个候选 token，主模型一起验证，减少逐个计算的步骤。",
+        "同一硬件、同一模型版本能更直接地比较 在 64 GB M5 Max Mac Studio 上，同一 MLX 版本的平均吞吐从默认引擎的 62 token/s 升到 Splash 的 283 token/s。同一 GGUF 版本用 llama.cpp 与 Splash 分别是 89 和 216 token/s。Strata 测的是自己的 Ultra 版本。",
+        "内存紧张时还要比较任务完成情况 32 GB M1 Pro 上，默认 MLX 引擎无法载入测试版本，oMLX 虽然录得 44 token/s，却在四个任务中退出三次。llama.cpp 的 GGUF 版本和 Strata Compact 都录得约 31 token/s。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/8615f53ade?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-27T14:17:06.036634+00:00",
+      "url": "https://www.bestblogs.dev/video/ca76d6529?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-27T17:20:08.835100+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -192,26 +192,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-5653b1577a",
+      "id": "eng-a05ee45d01",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "德国马克斯·普朗克研究所高温超导领域取得突破",
-      "verdict": "马克斯·普朗克两研究所联合中科院物理所在镧-钪-氢三元氢化物中测得 258–267 K 超导起始转变温度与最高 243 K 零电阻，并以原位制备和跨实验室复测回应此前的可复现性争议。",
+      "title": "百灵 Ling-3.3-flash 正式开源",
+      "verdict": "百灵大模型发布并开源 Ling-3.3-flash 多模态语言模型，支持原生 1M Token 上下文，在智效比上实现显著提升，性能在多个智能体任务上均超越上一代。",
       "whyItMatters": [
-        "德国马克斯·普朗克化学研究所、物质结构与动力学研究所联合中国科学院物理研究所，在 240–260 吉帕高压下合成的镧-钪-氢三元氢化物中，观测到 258–267 K 的超导起始转变温度，最高零电阻温度达 243 K，零电阻一直维持到 2 K 的测量极限。研究采用聚焦离子束原位制备与转移工艺，整套流程在电子显微镜下跟踪，以减少人工装配带来的差异；样品的转变温度与晶体结构在超过 280 天内保持稳定，两个实验室用不同低温恒温器完成逾九个月复测，同步辐射三次跟踪结构，数据亦已公开。同期《自然》另有两篇来自吉林大学团队的论文各自报告约 270 K 转变，形成三家独立印证。文章同时强调边界：该状态离开金刚石对顶砧即不复存在，起始转变温度不等于零电阻温度，磁阻振荡与约瑟夫森干涉的对应关系仍待澄清。"
+        "本文宣布百灵大模型正式发布并开源 Ling-3.3-flash 多模态语言模型，该模型支持原生 1M Token 上下文，在智效比方面实现显著提升。文章详细介绍了模型的性能提升情况，从智能指数提升 11 分到幻觉率降低 40%，并在多个任务上的完成度提升。同时阐述了模型架构与推理引擎的协同优化，以及在开发、设计与办公中的能力升级应用场景。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：德国马克斯·普朗克研究所高温超导领域取得突破\n# 参考出处：https://www.bestblogs.dev/article/9b3ca0d2be?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"马克斯·普朗克两研究所联合中科院物理所在镧-钪-氢三元氢化物中测得 258–267 K 超导起始转变温度与最高 243 K 零电阻，并以原位制备\"\n  verification_checks:\n  - \"镧-钪-氢三元体系在 240–260 吉帕下实现 258–267 K 超导起始转变温度与最高 243 K 零电阻。 典型样品在 246 \"\n  - \"真正的增量在制备与测量的可控性：用工程化流程替代手工装配，直接针对该体系此前的可复现性争议。 研究以聚焦离子束从镧钪合金薄层切出微米级十\"\n  - \"长期稳定性与多实验室复测构成了比单次高 Tc 更有说服力的证据链。 起始转变温度与晶体结构在超过 280 天内稳定；同一批样品在两个实验\"",
+      "code": "# 实战主题：百灵 Ling-3.3-flash 正式开源\n# 参考出处：https://www.bestblogs.dev/article/595714c916?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"百灵大模型发布并开源 Ling-3.3-flash 多模态语言模型，支持原生 1M Token 上下文，在智效比上实现显著提升，性能在多个智能体\"\n  verification_checks:\n  - \"Ling-3.3-flash 在智效比上实现显著提升 从人工智能指数从 30 分提升至 41 分，单任务平均输出 Token 数从 26\"\n  - \"模型在多个智能体任务上性能显著提升 在 AA-Omniscience v1.1 中幻觉率从 34.7% 降至 20.8%，在 Autom\"\n  - \"模型架构与推理引擎协同优化提升推理效率 将 MLA 升级为压缩稀疏注意力（CSA），采用 7∶1 的混合注意力架构，引入 4∶1 的序列\"",
       "checklist": [
-        "镧-钪-氢三元体系在 240–260 吉帕下实现 258–267 K 超导起始转变温度与最高 243 K 零电阻。 典型样品在 246 吉帕下起始转变温度约 264 K、零电阻温度约 237 K，降温与升温热滞后仅约 0.25 K；外场下转变向低温移动，起始温度以下出现磁阻滞后（磁通钉扎）与仅在超导区间出现的磁阻振荡，均为超导判据。相比硫化氢约 203 K、氢化镧约 250 K 的二元体系，三元组分自由度被认为有助于优化结构稳定性与超导性能。",
-        "真正的增量在制备与测量的可控性：用工程化流程替代手工装配，直接针对该体系此前的可复现性争议。 研究以聚焦离子束从镧钪合金薄层切出微米级十字形结构并转移至金刚石压腔，用铂固定并建立电接触，全程在电镜下跟踪；最佳样品同时用两点与四点法测量，确认电阻下降来自样品本身而非接触假象。背景是高压氢化物领域既有结果相互矛盾，甚至出现过造假事件。",
-        "长期稳定性与多实验室复测构成了比单次高 Tc 更有说服力的证据链。 起始转变温度与晶体结构在超过 280 天内稳定；同一批样品在两个实验室、用不同低温恒温器与测量电子学完成逾九个月重复测量；并在两座同步辐射装置上三次跟踪结构，相关数据已公开供同行核对。",
-        "同期《自然》三篇独立论文方向一致，是氢化物超导研究中少见的互证。 2026 年 12 月 16 日《自然》同期刊出三篇镧-钪-氢体系论文，除本工作外另两篇来自吉林大学团队，各自报告约 270 K 的转变，在相近压力区间对同类材料给出方向一致的结论。"
+        "Ling-3.3-flash 在智效比上实现显著提升 从人工智能指数从 30 分提升至 41 分，单任务平均输出 Token 数从 26.7 万降至 19.5 万，减少约 27%。",
+        "模型在多个智能体任务上性能显著提升 在 AA-Omniscience v1.1 中幻觉率从 34.7% 降至 20.8%，在 AutomationBench-AA v1.5 中目标完成度从 54.5% 提升至 78.7%，在 HLE-Diamond 中正确率从 18.5% 提升至 37.1%。",
+        "模型架构与推理引擎协同优化提升推理效率 将 MLA 升级为压缩稀疏注意力（CSA），采用 7∶1 的混合注意力架构，引入 4∶1 的序列压缩机制，单请求平均生成速度均超过 250 tokens/s。",
+        "模型在开发、设计与办公中的能力显著提升 支持 3D 建模、视觉参考编程、Code2Video 能力升级，以及跨应用协作、平面设计和合规初审等实际工作场景。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/9b3ca0d2be?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-27T14:17:06.037415+00:00",
+      "url": "https://www.bestblogs.dev/article/595714c916?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-27T17:20:08.836043+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -261,26 +261,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-f8965ad26b",
+      "id": "eng-649d40baab",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "中国科学院软件研究所提出基于因果完备原因发现的多模态表征泛化方法",
-      "verdict": "中国科学院软件研究所提出基于因果完备原因发现的多模态表征泛化学习方法，可提升多模态模型的准确性和鲁棒性，已在 IEEE TPAMI 录用。",
+      "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+      "verdict": "腾讯元宝搜索通过优化检索效用、引入 FineGist 等压缩技术，在保持高检索质量的同时降低了 Agent 的运行成本，并提供了多种便捷的接入方式。",
       "whyItMatters": [
-        "文章系统阐述了中国科学院软件研究所天基实验室在多模态表征泛化方面的创新方法，即通过因果完备原因发现来构建满足充分性与必要性的表征，并提出可插拔的正则化模块，使其能够嵌入任意多模态架构而无需改动核心结构。实验在多个公开基准上表明该方法能够稳定提升预测精度、提高鲁棒性并降低泛化误差，同时通过理论分析、可视化和计算开销分析验证了其可识别性和因果维持性。"
+        "文章分析了 AI Agent 时代对搜索基础设施的新要求，并以腾讯元宝搜索为例，探讨了如何通过从“相关性”向“效用”转型来提升搜索质量。元宝搜索通过 Rubric 评价准则优化召回与排序，并引入 FineGist 和 Gist Selector 技术压缩文档表示，有效平衡了检索质量、延迟与 Token 成本。文中通过旅行规划与个人知识库更新两个实测案例，展示了其在处理长尾事实和垂直领域信息时的表现，并详细介绍了通过 Skill、MCP 和 API 直连三种方式接入该搜索服务的路径。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：中国科学院软件研究所提出基于因果完备原因发现的多模态表征泛化方法\n# 参考出处：https://www.bestblogs.dev/article/9320f024d8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"中国科学院软件研究所提出基于因果完备原因发现的多模态表征泛化学习方法，可提升多模态模型的准确性和鲁棒性，已在 IEEE TPAMI 录用。\"\n  verification_checks:\n  - \"提出基于因果完备原因发现的多模态表征泛化学习方法 该方法通过构建结构因果模型，确保表征同时满足因果充分性和必要性，从而避免因噪声或 sp\"\n  - \"设计即插即用的正则化模块，实现因果完备原因的可识别性与必要性评估 通过跨模态自注意力工具变量和孪生网络耦合约束，实现无需外生性与单调性假\"\n  - \"在多个真实基准上验证方法的提升稳定性与泛化改进 实验表明在准确率、鲁棒性和泛化误差方面均有显著提升，且对不同基线的收益较为均衡，证明方法\"",
+      "code": "# 实战主题：AI 搜索的基础设施之争，元宝搜索做到了什么水平？\n# 参考出处：https://www.bestblogs.dev/article/8615f53ade?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"腾讯元宝搜索通过优化检索效用、引入 FineGist 等压缩技术，在保持高检索质量的同时降低了 Agent 的运行成本，并提供了多种便捷的接入方\"\n  verification_checks:\n  - \"搜索优化目标从相关性转向效用 Agent 需求不仅是找到相关文档，更需要权威、时效且能相互补充的证据。元宝搜索通过 Rubric 准则评\"\n  - \"通过底层计算优化平衡质量与成本 引入 FineGist 将长文档压缩为可复用表示，减少 KV 存储开销；Gist Selector 进一\"\n  - \"支持多种接入方式以适配不同 Agent 架构 开发者可根据需求选择 Skill（简单安装）、MCP（标准化连接）或 HTTP API（灵\"",
       "checklist": [
-        "提出基于因果完备原因发现的多模态表征泛化学习方法 该方法通过构建结构因果模型，确保表征同时满足因果充分性和必要性，从而避免因噪声或 spurious correlations 导致的泛化失败。",
-        "设计即插即用的正则化模块，实现因果完备原因的可识别性与必要性评估 通过跨模态自注意力工具变量和孪生网络耦合约束，实现无需外生性与单调性假设的因果完备风险度量，降低集成成本并提升模型通用性。",
-        "在多个真实基准上验证方法的提升稳定性与泛化改进 实验表明在准确率、鲁棒性和泛化误差方面均有显著提升，且对不同基线的收益较为均衡，证明方法的实用性与可推广性。",
-        "提供理论分析与可视化，阐释因果充分性与必要性的判定机制 通过合成因果基准、特征空间可视化及计算开销分析，验证了方法在提取充要因果表征、抑制伪相关及保持计算效率方面的有效性。"
+        "搜索优化目标从相关性转向效用 Agent 需求不仅是找到相关文档，更需要权威、时效且能相互补充的证据。元宝搜索通过 Rubric 准则评估信息覆盖度、权威性与质量，优化召回与文档选择。",
+        "通过底层计算优化平衡质量与成本 引入 FineGist 将长文档压缩为可复用表示，减少 KV 存储开销；Gist Selector 进一步压缩候选文档，使轻量模型能进行联合筛选，降低 Token 消耗。",
+        "支持多种接入方式以适配不同 Agent 架构 开发者可根据需求选择 Skill（简单安装）、MCP（标准化连接）或 HTTP API（灵活控制）三种方式，并可通过 Agent 辅助编写调用脚本。",
+        "将搜索的优化目标从相关性（Relevance）延伸至效用（Utility），即信息对模型完成任务的实际价值。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/9320f024d8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-27T14:17:06.037781+00:00",
+      "url": "https://www.bestblogs.dev/article/8615f53ade?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-27T17:20:08.837031+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -307,26 +307,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-bd8bb06d7a",
+      "id": "eng-9b31d805d6",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "我国固态钍核光钟研究成果获国际学术界高度评价",
-      "verdict": "量子科话梳理三支团队的钍核光钟闭环进展，其中中国科大与合肥国家实验室等团队实现了双谱线锁定和连续运行。",
+      "stack": "LLM / Agent 实战",
+      "title": "“最该拿十倍 Token 的人，可能一行代码都不写！”蒋涛对 2027 AI Agent 的 9 大预判",
+      "verdict": "文章由 CSDN 创始人蒋涛预测，AI Agent 将重塑软件开发、渠道选择与收益分配，提出硅基时间概念，围绕谁做选择、谁能交付、谁拿收益三个核心问题，展开对智能体时代技术生态、成本结构及商业模式的九大判断。",
       "whyItMatters": [
-        "中国科大与合肥国家实验室团队实现固态钍核光钟闭环运行，突破性进展获美国物理学会、Science 杂志及《科学美国人》等国际机构高度评价。核光钟基于原子核跃迁，理论精度可达 10^-21^量级，相较电子跃迁光钟具备更高灵敏度，具有在暗物质探测、标准模型检验等基础物理研究中展现重要潜力。"
+        "蒋涛从数据库 Neon 的增长案例切入，说明智能体正在成为软件的第二类用户，平台默认配置和模型调用占据关键控制权。文章系统阐释了硅基时间概念，指出 AI 不是提效工具，而是重新造时空的手段。围绕“谁做选择、谁能交付、谁拿收益”三个核心问题，作者从技术选型、执行并行、Token 计价、验证权、本地化应用等维度，提出九大具体判断：智能体取代人工完成数据库建库、Vercel 部署由智能体发起、模型按任务成本而非 Token 计费、开源社区对 AI 贡献设限、最该拿十倍 Token 的可能是架构师而非编码者、客户可能用验收标准换走服务商、AI 应用的大部分 Token 将由本地主机生产、专用小模型足以满足日常任务、智能跟随数据流动。文章结合国内外案例、成本测算与行业动向，深刻揭示了 AI Agent 时代的产业重构逻辑。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：我国固态钍核光钟研究成果获国际学术界高度评价\n# 参考出处：https://www.bestblogs.dev/article/cfed9a3e35?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"量子科话梳理三支团队的钍核光钟闭环进展，其中中国科大与合肥国家实验室等团队实现了双谱线锁定和连续运行。\"\n  verification_checks:\n  - \"实现固态钍核光钟闭环运行 中国科大与合肥国家实验室等团队率先实现核光钟的闭环运行，证明核跃迁可在多频率上作为时钟参考，提升平台灵活性与稳\"\n  - \"获国际学术界高度评价 成果入选美国物理学会年度国际物理学重大进展、Science 年度科学突破，并获《科学美国人》评为年度最佳发明之一\"\n  - \"核光钟具备突破传统光钟性能的潜力 相较电子跃迁光钟，核光钟理论精度可达 10^-21^量级，更高灵敏度适用于暗物质探测和标准模型检验等前\"",
+      "code": "# 实战主题：“最该拿十倍 Token 的人，可能一行代码都不写！”蒋涛对 2027 AI Agent 的 9 大预判\n# 参考出处：https://www.bestblogs.dev/article/ef503f110c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章由 CSDN 创始人蒋涛预测，AI Agent 将重塑软件开发、渠道选择与收益分配，提出硅基时间概念，围绕谁做选择、谁能交付、谁拿收益三个核\"\n  verification_checks:\n  - \"智能体正在成为软件的第二类用户，平台默认配置决定技术选型 Replit Agent 建库激增至 1.3 万次，Vercel 显示超过半数\"\n  - \"Token 价值应按产出而非消耗计费，任务完成成本才是关键指标 Anthropic 的 Claude Opus 5.5 在同类任务中实现\"\n  - \"验证权成为新的商业护城河，客户出题决定供应商竞争格局 Uber 基于自家代码库建的内部基准让供应商必须通过真实任务考核，定义验收标准、掌\"",
       "checklist": [
-        "实现固态钍核光钟闭环运行 中国科大与合肥国家实验室等团队率先实现核光钟的闭环运行，证明核跃迁可在多频率上作为时钟参考，提升平台灵活性与稳健性",
-        "获国际学术界高度评价 成果入选美国物理学会年度国际物理学重大进展、Science 年度科学突破，并获《科学美国人》评为年度最佳发明之一",
-        "核光钟具备突破传统光钟性能的潜力 相较电子跃迁光钟，核光钟理论精度可达 10^-21^量级，更高灵敏度适用于暗物质探测和标准模型检验等前沿物理研究",
-        "该框架突破了串行全局神经网络解码的吞吐量瓶颈"
+        "智能体正在成为软件的第二类用户，平台默认配置决定技术选型 Replit Agent 建库激增至 1.3 万次，Vercel 显示超过半数部署由智能体发起，说明平台选你一次就能带来上万次交付，真正做选择的可能只有一次。",
+        "Token 价值应按产出而非消耗计费，任务完成成本才是关键指标 Anthropic 的 Claude Opus 5.5 在同类任务中实现成本降低约 40%，中国模型需争夺最低的任务完成成本并用真实任务数据验证。",
+        "验证权成为新的商业护城河，客户出题决定供应商竞争格局 Uber 基于自家代码库建的内部基准让供应商必须通过真实任务考核，定义验收标准、掌握证据的能力被称为验证权。",
+        "AI 应用的大部分 Token 将由本地主机生产，形成持续性应用 按情景测算，本地主机新增的用量主要来自过去不会运行的任务，家用主机一天约 1，200 万 Token，占全网调用量约 80%。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/cfed9a3e35?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-27T14:17:06.038246+00:00",
+      "url": "https://www.bestblogs.dev/article/ef503f110c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-27T17:20:08.838024+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -353,26 +353,26 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "eng-b5d05e4e88",
+      "id": "eng-6f6495b1cb",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "AI+量子：双向赋能、现实瓶颈与混合架构",
-      "verdict": "文章综述 AI 与量子计算双向赋能：AI 赋能量子在量子纠错与校准上率先落地，量子赋能 AI 仍受贫瘠高原与规模瓶颈制约，产业正收敛到混合量子-经典架构。",
+      "stack": "LLM / Agent 实战",
+      "title": "这个 AI Agent 开源仅 2 天猛涨 3.6K Star！一个人、244 万行代码、全栈开源！",
+      "verdict": "Alma 是一个由独立开发者 yetone 打造的全栈 AI Agent 平台，支持多模型接入、本地记忆、远程屏控等功能，244 万行代码实现从桌面到移动端的完整闭环，刚开源即获得 3.6K+ Star。",
       "whyItMatters": [
-        "文章系统梳理 AI 与量子计算双向赋能的“量智融合”图景。其一，AI for Quantum 将 AI 用于量子控制、校准、纠错与算法设计，是当前进展更快的一半：AlphaQubit 提升解码精度但受串行吞吐限制，清华团队提出并行神经网络解码并在“祖冲之 3.2”真机验证，NVIDIA Ising 将校准与解码模型化。其二，Quantum for AI 在机器学习、计算机视觉、自然语言处理等方向多停留原理验证，受贫瘠高原和量子核制约；规划调度有速度优势但规模、质量有限，多智能体仍待规模验证。产业侧正收敛到混合量子-经典架构，IBM 与 RIKEN、NVQLink、Quantinuum Nexus 及国内国家超算互联网等推动量子与经典算力协同。文章判断终局不是取代，而是 AI 作为量子控制层、量子在受限子任务反哺 AI 的融合架构。"
+        "Alma 是一个由国内独立开发者 yetone 打造的全栈 AI Agent 平台，核心定位是将终端中的 AI Agent（如 Claude Code、Codex）包装成干净的聊天窗口，并支持手机远程控制。它集成了多模型接入（OpenAI、Anthropic、Gemini、DeepSeek 等）、Skills 与 MCP 扩展、内置浏览器、Artifacts 产出、本地长期记忆、定时任务及多 Agent 群聊等功能。技术架构方面，桌面端采用 Go+Mygo，移动端分别为 Swift6+SwiftUI 和 Kotlin+Jetpack Compose，后端正在从 Node.js 迁移至 Go，中继服务支持端到端加密。项目代码量达 244 万行，历经 2025 年 8 月至今近一年半的打磨，刚开源即斩获 3.6K+ Star，获宝玉等人点赞。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：AI+量子：双向赋能、现实瓶颈与混合架构\n# 参考出处：https://www.bestblogs.dev/article/f3c5d6d774?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章综述 AI 与量子计算双向赋能：AI 赋能量子在量子纠错与校准上率先落地，量子赋能 AI 仍受贫瘠高原与规模瓶颈制约，产业正收敛到混合量子-\"\n  verification_checks:\n  - \"QAI 由 AI for Quantum 与 Quantum for AI 两个方向构成，并在系统层依托混合量子-经典系统。 前者用 A\"\n  - \"AI for Quantum 中，量子纠错与校准进展最快，已出现真机验证和工程化模型。 AlphaQubit 提升解码精度但串行吞吐受限\"\n  - \"Quantum for AI 多数方向仍停留在原理验证，规划调度是少数有工程对照的方向。 量子退火在作业车间调度部分基准上更快，但仅在中\"",
+      "code": "# 实战主题：这个 AI Agent 开源仅 2 天猛涨 3.6K Star！一个人、244 万行代码、全栈开源！\n# 参考出处：https://www.bestblogs.dev/article/5f5bc4bd48?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Alma 是一个由独立开发者 yetone 打造的全栈 AI Agent 平台，支持多模型接入、本地记忆、远程屏控等功能，244 万行代码实现从\"\n  verification_checks:\n  - \"Alma 将 AI Agent 包装成聊天窗口，支持手机远程控制 当 Agent 需要用户确认时，Alma 会推送手机通知，用户可在手机\"\n  - \"全平台原生实现，从 244 万行代码构建跨端体验 桌面端 Go+Mygo，iOS Swift6+SwiftUI，Android Kotl\"\n  - \"本地优先设计，数据安全可靠 所有聊天记录和 Agent 线程存储在本地数据库，API Key 直连模型厂商，不经过第三方服务器，符合当下\"",
       "checklist": [
-        "QAI 由 AI for Quantum 与 Quantum for AI 两个方向构成，并在系统层依托混合量子-经典系统。 前者用 AI 做量子控制、纠错与算法设计，后者用量子算力加速 AI 训练中的矩阵运算和算法搜索；目前整体处于早期探索阶段。",
-        "AI for Quantum 中，量子纠错与校准进展最快，已出现真机验证和工程化模型。 AlphaQubit 提升解码精度但串行吞吐受限；清华团队提出并行神经网络解码，在“祖冲之 3.2”上以单颗 TPU v6e 每轮 1 微秒完成距离 25 表面码解码；NVIDIA Ising 将校准与解码做成开源 AI 模型。",
-        "Quantum for AI 多数方向仍停留在原理验证，规划调度是少数有工程对照的方向。 量子退火在作业车间调度部分基准上更快，但仅在中小规模成立且解质量未普遍超越经典；机器学习、计算机视觉和自然语言处理受贫瘠高原与量子核制约；多智能体 eQMARL 报告收敛提升，但联合状态-动作空间指数增长。",
-        "产业侧正把量子与经典算力整合进混合架构。 IBM 与 RIKEN 连接 IBM Quantum System Two 与“富岳”，NVQLink 压低 QPU 与 GPU 超算往返延迟，Quantinuum Nexus 协调量子任务与经典 HPC 调度；国内国家超算互联网把量子真机、国产超算和智算统一调度，量子与超算间以太网往返时延压到 2.13 微秒。"
+        "Alma 将 AI Agent 包装成聊天窗口，支持手机远程控制 当 Agent 需要用户确认时，Alma 会推送手机通知，用户可在手机端点几下就完成操作，实现从终端日志到聊天交互的无缝切换。",
+        "全平台原生实现，从 244 万行代码构建跨端体验 桌面端 Go+Mygo，iOS Swift6+SwiftUI，Android Kotlin+Jetpack Compose，每个端都是原生实现，避免了 Electron 等跨平台框架的性能损耗。",
+        "本地优先设计，数据安全可靠 所有聊天记录和 Agent 线程存储在本地数据库，API Key 直连模型厂商，不经过第三方服务器，符合当下云端产品的差异化需求。",
+        "集成 herdr 客户端，自动发现并接入本地运行的 Agent 用户无需额外配置，Alma 即可自动发现本机运行的 herdr server（如 Claude Code、Codex），把每个 pane 变成可读可答的聊天窗口。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/f3c5d6d774?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-27T14:17:06.038880+00:00",
+      "url": "https://www.bestblogs.dev/article/5f5bc4bd48?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-27T17:20:08.839099+00:00",
       "kindLabel": "核心原理"
     },
     {
