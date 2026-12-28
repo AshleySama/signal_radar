@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T17:32:25.249932+00:00",
+  "generatedAt": "2026-12-28T21:26:05.148159+00:00",
   "totalCount": 23,
   "kindCounts": {
     "pitfall": 3,
@@ -73,7 +73,7 @@
       ],
       "source": "弱智吧太守 · 实战提炼",
       "url": "https://www.bestblogs.dev/status/2136612969366614366",
-      "updatedAt": "2026-12-28T17:30:51.864598+00:00",
+      "updatedAt": "2026-12-28T21:25:02.466122+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -123,26 +123,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-03205cb47a",
+      "id": "eng-86e8bbbc23",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "造了个比较冷门的轮子：用 Rust 写了套施工进度横道图 + 国标双代号时标网络图工具，支持直读 Project (.mpp) 和 Excel 公式导 CAD",
-      "verdict": "作者用纯 Rust 开源了 OpenZebra，可直接解析 .mpp 二进制与 Excel 公式，生成符合国标 JGJ/T 121 的双代号时标网络图并导出 300 DPI 图纸与分图层 DXF。",
+      "title": "AI 编程时代的降熵方法与工程实践",
+      "verdict": "文章指出 AI 编码导致代码熵增，全量审码不可行，文档驱动失效，主张架构驱动开发并通过共享架构图实现人机对齐。",
       "whyItMatters": [
-        "作者在帮工地总工做施工方案自动化时发现，国内土木、水电工程报审所需的《双代号时标网络图》（国标 JGJ/T 121）没有开源实现，于是用纯 Rust 写了 OpenZebra 并开源，提供 GitHub Pages 在线体验与隧洞、深基坑、主体结构等模板。工具在 Rust 内按 MS-CFB（OLE2 复合文档）规范实现 FAT / MiniFAT 扇区读取，解析 `TBkndTask`、`TBkndCons` 流并过滤幽灵删除槽位，从而免去 JVM 依赖直接读 `.mpp`，作者用 28 份真实工程文件验证大纲层级与 FS/SS/FF/SF 搭接可还原。导入 `.xlsx` 时用 `zip + quick-xml` 解析单元格 ` ` 公式标签，把 `=F4+1` 这类静态工期表反推成可联动顺延的逻辑网。输出侧集成 `resvg + tiny-skia` 在内存渲染 300 DPI PNG（数百道工序约 45ms），并按 AC1009 规范直出带 SOLID 填充和分图层的 `.dxf`，另内置 `open-zebra mcp` 子命令供 Claude Code、Cursor 调用。仓库还附带无依赖的单文件 HTML 工作台，可离线打开并高亮单道工序的上下游关键链路。目前版本为 v2.0.0，作者自述仍有边界情况未覆盖。"
+        "文章从信息论和《人月神话》出发，指出 AI 编码产生大量偶发复杂度，使全量人工审码不可行，而文档驱动开发同样难以降熵。作者提出架构驱动开发（ADD），通过两层分离、四条设计原则和共享活体架构图实现人与 AI、AI 与 AI 的对齐，并展示 arch-model 工具的落地实践，帮助读者系统性降低信息熵、提升工程质量。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：造了个比较冷门的轮子：用 Rust 写了套施工进度横道图 + 国标双代号时标网络图工具，支持直读 Project (.mpp) 和 Excel 公式导 CAD\n# 参考出处：https://www.bestblogs.dev/article/c2b4ce7468?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者用纯 Rust 开源了 OpenZebra，可直接解析 .mpp 二进制与 Excel 公式，生成符合国标 JGJ/T 121 的双代号时标\"\n  verification_checks:\n  - \"OpenZebra 用纯 Rust 实现了施工进度横道图与国标 JGJ/T 121 双代号时标网络图，填补了该细分场景的开源空白 作者指\"\n  - \"在 Rust 内直接解析微软 Project 的 .mpp 二进制，避免引入 JVM 依赖 对照 MS-CFB（OLE2 复合文档）规范\"\n  - \"通过解析 Excel 单元格底层 ` ` 公式标签，把静态工期表反推为可自动顺延的逻辑网 针对工程人习惯写 `=F4+1`、`=E3+3\"",
+      "code": "# 实战主题：AI 编程时代的降熵方法与工程实践\n# 参考出处：https://www.bestblogs.dev/article/42238490d2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章指出 AI 编码导致代码熵增，全量审码不可行，文档驱动失效，主张架构驱动开发并通过共享架构图实现人机对齐。\"\n  verification_checks:\n  - \"AI 编码导致代码熵增，全量人工审码不可行 代码生成速度提升 1～2 个数量级，但人类工作记忆和阅读带宽是生理常数，逐行审码会产生注意力\"\n  - \"架构驱动开发（ADD）通过概念完整性和两层分离降低信息熵 将业务意图与实现约束分层，只在必要时绘制低熵架构图，保持概念完整性，使代码变更\"\n  - \"共享架构图是人机对齐的最佳载体 通过统一的活体架构图谱，所有人和 AI 角色都基于同一低熵视图工作，避免传话失真和隐含假设漂移。\"",
       "checklist": [
-        "OpenZebra 用纯 Rust 实现了施工进度横道图与国标 JGJ/T 121 双代号时标网络图，填补了该细分场景的开源空白 作者指出通用甘特图库很多，但报审要求的节点编号 i",
-        "在 Rust 内直接解析微软 Project 的 .mpp 二进制，避免引入 JVM 依赖 对照 MS-CFB（OLE2 复合文档）规范实现 FAT / MiniFAT 扇区读取，解析 `TBkndTask` 与 `TBkndCons` 定长/变长流，并过滤 Project 反复编辑留下的幽灵删除槽位；作者用 28 份真实工程文件验证大纲层级与 FS/SS/FF/SF 搭接可原样还原。",
-        "通过解析 Excel 单元格底层 ` ` 公式标签，把静态工期表反推为可自动顺延的逻辑网 针对工程人习惯写 `=F4+1`、`=E3+3` 的做法，导入器用 `zip + quick-xml` 读取 `.xlsx` 并跳过隐藏草稿列，使导入后的工序关系能联动更新，而不是死表。",
-        "单文件二进制即可输出 300 DPI 图纸与 AutoCAD DXF，并内置 MCP 子命令供 AI 调用 用 `resvg + tiny-skia` 加载系统宋体在内存渲染高清 PNG（数百道工序约 45ms），按 AC1009 规范直出带 SOLID 实心填充和分图层的 `.dxf`，避免服务端装无头 Chrome 截图；`open-zebra mcp` 可接入 Claude Code 或 Cursor 排工期出图。"
+        "AI 编码导致代码熵增，全量人工审码不可行 代码生成速度提升 1～2 个数量级，但人类工作记忆和阅读带宽是生理常数，逐行审码会产生注意力衰减和人工瓶颈，无法保证系统质量。",
+        "架构驱动开发（ADD）通过概念完整性和两层分离降低信息熵 将业务意图与实现约束分层，只在必要时绘制低熵架构图，保持概念完整性，使代码变更受限于明确边界，提高可维护性。",
+        "共享架构图是人机对齐的最佳载体 通过统一的活体架构图谱，所有人和 AI 角色都基于同一低熵视图工作，避免传话失真和隐含假设漂移。",
+        "arch-model 工具实现 ADD 的两阶段门禁和协作流程 使用单一 .arch/*.mmd 文件作为真源，提供批注、两阶段审查、多 Agent 协作与演进沙盘，实现架构演进与代码落地的闭环。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/c2b4ce7468?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-28T17:32:25.984266+00:00",
+      "url": "https://www.bestblogs.dev/article/42238490d2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-28T21:26:06.023351+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -192,26 +192,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-84d59a5e95",
+      "id": "eng-03205cb47a",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "新手入门阿里云千问大模型，网页端免费试用、API 免费额度领取与调试",
-      "verdict": "文章系统阐述了千问大模型的网页端免费使用和 API 新人免费额度获取、使用及额度监控与风险规避的完整流程，帮助零基础用户低成本快速体验大模型能力。",
+      "title": "造了个比较冷门的轮子：用 Rust 写了套施工进度横道图 + 国标双代号时标网络图工具，支持直读 Project (.mpp) 和 Excel 公式导 CAD",
+      "verdict": "作者用纯 Rust 开源了 OpenZebra，可直接解析 .mpp 二进制与 Excel 公式，生成符合国标 JGJ/T 121 的双代号时标网络图并导出 300 DPI 图纸与分图层 DXF。",
       "whyItMatters": [
-        "本文介绍了千问大模型的两种免费使用渠道——网页端对话和 API 新人额度，详细描述了注册、登录、模型选择、上传文档、代码调用示例以及额度监控和防止意外扣费的关键步骤，适合新手快速上手并规避费用风险。"
+        "作者在帮工地总工做施工方案自动化时发现，国内土木、水电工程报审所需的《双代号时标网络图》（国标 JGJ/T 121）没有开源实现，于是用纯 Rust 写了 OpenZebra 并开源，提供 GitHub Pages 在线体验与隧洞、深基坑、主体结构等模板。工具在 Rust 内按 MS-CFB（OLE2 复合文档）规范实现 FAT / MiniFAT 扇区读取，解析 `TBkndTask`、`TBkndCons` 流并过滤幽灵删除槽位，从而免去 JVM 依赖直接读 `.mpp`，作者用 28 份真实工程文件验证大纲层级与 FS/SS/FF/SF 搭接可还原。导入 `.xlsx` 时用 `zip + quick-xml` 解析单元格 ` ` 公式标签，把 `=F4+1` 这类静态工期表反推成可联动顺延的逻辑网。输出侧集成 `resvg + tiny-skia` 在内存渲染 300 DPI PNG（数百道工序约 45ms），并按 AC1009 规范直出带 SOLID 填充和分图层的 `.dxf`，另内置 `open-zebra mcp` 子命令供 Claude Code、Cursor 调用。仓库还附带无依赖的单文件 HTML 工作台，可离线打开并高亮单道工序的上下游关键链路。目前版本为 v2.0.0，作者自述仍有边界情况未覆盖。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：新手入门阿里云千问大模型，网页端免费试用、API 免费额度领取与调试\n# 参考出处：https://www.bestblogs.dev/article/fdf3b3283a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章系统阐述了千问大模型的网页端免费使用和 API 新人免费额度获取、使用及额度监控与风险规避的完整流程，帮助零基础用户低成本快速体验大模型能力\"\n  verification_checks:\n  - \"千问大模型提供网页端和 API 两种免费使用渠道，适配普通用户和开发者 文章指出网页端无需代码即可直接使用，API 则提供 Token \"\n  - \"必须开启额度用尽即停以防止免费额度耗尽后产生计费 文中强调实名认证账号默认关闭该开关，需要手动开启，以避免超额扣费\"\n  - \"建议优先使用 Flash 模型进行调试，Max 模型仅用于复杂任务以降低额度消耗 不同模型消耗速率不同，Flash 消耗更低，Max 适\"",
+      "code": "# 实战主题：造了个比较冷门的轮子：用 Rust 写了套施工进度横道图 + 国标双代号时标网络图工具，支持直读 Project (.mpp) 和 Excel 公式导 CAD\n# 参考出处：https://www.bestblogs.dev/article/c2b4ce7468?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者用纯 Rust 开源了 OpenZebra，可直接解析 .mpp 二进制与 Excel 公式，生成符合国标 JGJ/T 121 的双代号时标\"\n  verification_checks:\n  - \"OpenZebra 用纯 Rust 实现了施工进度横道图与国标 JGJ/T 121 双代号时标网络图，填补了该细分场景的开源空白 作者指\"\n  - \"在 Rust 内直接解析微软 Project 的 .mpp 二进制，避免引入 JVM 依赖 对照 MS-CFB（OLE2 复合文档）规范\"\n  - \"通过解析 Excel 单元格底层 ` ` 公式标签，把静态工期表反推为可自动顺延的逻辑网 针对工程人习惯写 `=F4+1`、`=E3+3\"",
       "checklist": [
-        "千问大模型提供网页端和 API 两种免费使用渠道，适配普通用户和开发者 文章指出网页端无需代码即可直接使用，API 则提供 Token 额度供编程调用，两者额度独立且互不影响",
-        "必须开启额度用尽即停以防止免费额度耗尽后产生计费 文中强调实名认证账号默认关闭该开关，需要手动开启，以避免超额扣费",
-        "建议优先使用 Flash 模型进行调试，Max 模型仅用于复杂任务以降低额度消耗 不同模型消耗速率不同，Flash 消耗更低，Max 适合复杂推理，合理选择可节省免费额度",
-        "提供 curl 和 Python 代码示例，并附带额度监控脚本 文章给出具体的 curl 和 Python 调用示例以及 shell 脚本用于定时采集 Token 使用量，帮助开发者快速上手并监控"
+        "OpenZebra 用纯 Rust 实现了施工进度横道图与国标 JGJ/T 121 双代号时标网络图，填补了该细分场景的开源空白 作者指出通用甘特图库很多，但报审要求的节点编号 i",
+        "在 Rust 内直接解析微软 Project 的 .mpp 二进制，避免引入 JVM 依赖 对照 MS-CFB（OLE2 复合文档）规范实现 FAT / MiniFAT 扇区读取，解析 `TBkndTask` 与 `TBkndCons` 定长/变长流，并过滤 Project 反复编辑留下的幽灵删除槽位；作者用 28 份真实工程文件验证大纲层级与 FS/SS/FF/SF 搭接可原样还原。",
+        "通过解析 Excel 单元格底层 ` ` 公式标签，把静态工期表反推为可自动顺延的逻辑网 针对工程人习惯写 `=F4+1`、`=E3+3` 的做法，导入器用 `zip + quick-xml` 读取 `.xlsx` 并跳过隐藏草稿列，使导入后的工序关系能联动更新，而不是死表。",
+        "单文件二进制即可输出 300 DPI 图纸与 AutoCAD DXF，并内置 MCP 子命令供 AI 调用 用 `resvg + tiny-skia` 加载系统宋体在内存渲染高清 PNG（数百道工序约 45ms），按 AC1009 规范直出带 SOLID 实心填充和分图层的 `.dxf`，避免服务端装无头 Chrome 截图；`open-zebra mcp` 可接入 Claude Code 或 Cursor 排工期出图。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/fdf3b3283a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-28T17:32:25.985018+00:00",
+      "url": "https://www.bestblogs.dev/article/c2b4ce7468?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-28T21:26:06.024787+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -261,26 +261,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-4cee79820a",
+      "id": "eng-84d59a5e95",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "AI 写的代码没错，测试也全过了，上线为什么还会出事？",
-      "verdict": "AI 代码语法无误且测试全过，但因未确认业务规则导致上线后仍可能出现数据错误。",
+      "title": "新手入门阿里云千问大模型，网页端免费试用、API 免费额度领取与调试",
+      "verdict": "文章系统阐述了千问大模型的网页端免费使用和 API 新人免费额度获取、使用及额度监控与风险规避的完整流程，帮助零基础用户低成本快速体验大模型能力。",
       "whyItMatters": [
-        "文章描述了一次 AI 生成的 CSV 导出提速 PR，性能从 3.2 秒降至约 40 毫秒且所有测试通过，但隐含的业务规则（如同名同分钟合并、空单元格处理、全行更新）可能导致上线后数据不一致或丢失。作者强调审查时应检查关键业务决定、使用最小输入数据进行反例验证、明确不应改动的字段以及避免混淆边界的做法，以防止看似安全的改动产生隐藏风险。"
+        "本文介绍了千问大模型的两种免费使用渠道——网页端对话和 API 新人额度，详细描述了注册、登录、模型选择、上传文档、代码调用示例以及额度监控和防止意外扣费的关键步骤，适合新手快速上手并规避费用风险。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：AI 写的代码没错，测试也全过了，上线为什么还会出事？\n# 参考出处：https://www.bestblogs.dev/article/db460fdf6a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"AI 代码语法无误且测试全过，但因未确认业务规则导致上线后仍可能出现数据错误。\"\n  verification_checks:\n  - \"AI 代码在性能提升后仍可能因隐含业务规则导致数据错误 虽然测试全部通过且耗时从 3.2 秒降至约 40 毫秒，但去重逻辑基于站名和时间\"\n  - \"PR 审查需检查业务规则和数据完整性，而非仅依赖测试结果 文章指出仅有三项测试不足以保证上线质量，应通过交叉验证、不同数据集和顺序调换等\"\n  - \"对空白单元格和全行更新的处理需明确政策并加入专门测试 空单元格是否清空或保留以及是否仅更新部分字段会导致数据丢失，建议使用显式策略和针对\"",
+      "code": "# 实战主题：新手入门阿里云千问大模型，网页端免费试用、API 免费额度领取与调试\n# 参考出处：https://www.bestblogs.dev/article/fdf3b3283a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章系统阐述了千问大模型的网页端免费使用和 API 新人免费额度获取、使用及额度监控与风险规避的完整流程，帮助零基础用户低成本快速体验大模型能力\"\n  verification_checks:\n  - \"千问大模型提供网页端和 API 两种免费使用渠道，适配普通用户和开发者 文章指出网页端无需代码即可直接使用，API 则提供 Token \"\n  - \"必须开启额度用尽即停以防止免费额度耗尽后产生计费 文中强调实名认证账号默认关闭该开关，需要手动开启，以避免超额扣费\"\n  - \"建议优先使用 Flash 模型进行调试，Max 模型仅用于复杂任务以降低额度消耗 不同模型消耗速率不同，Flash 消耗更低，Max 适\"",
       "checklist": [
-        "AI 代码在性能提升后仍可能因隐含业务规则导致数据错误 虽然测试全部通过且耗时从 3.2 秒降至约 40 毫秒，但去重逻辑基于站名和时间，若同名同分钟的读数顺序改变则会保留不同的数值，这在实际业务中可能导致报表不一致。",
-        "PR 审查需检查业务规则和数据完整性，而非仅依赖测试结果 文章指出仅有三项测试不足以保证上线质量，应通过交叉验证、不同数据集和顺序调换等方式确认关键业务决定是否被保留。",
-        "对空白单元格和全行更新的处理需明确政策并加入专门测试 空单元格是否清空或保留以及是否仅更新部分字段会导致数据丢失，建议使用显式策略和针对性测试防止意外覆盖。",
-        "把两条读数换个顺序，报表里的数字却变了。"
+        "千问大模型提供网页端和 API 两种免费使用渠道，适配普通用户和开发者 文章指出网页端无需代码即可直接使用，API 则提供 Token 额度供编程调用，两者额度独立且互不影响",
+        "必须开启额度用尽即停以防止免费额度耗尽后产生计费 文中强调实名认证账号默认关闭该开关，需要手动开启，以避免超额扣费",
+        "建议优先使用 Flash 模型进行调试，Max 模型仅用于复杂任务以降低额度消耗 不同模型消耗速率不同，Flash 消耗更低，Max 适合复杂推理，合理选择可节省免费额度",
+        "提供 curl 和 Python 代码示例，并附带额度监控脚本 文章给出具体的 curl 和 Python 调用示例以及 shell 脚本用于定时采集 Token 使用量，帮助开发者快速上手并监控"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/db460fdf6a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-28T17:32:25.986146+00:00",
+      "url": "https://www.bestblogs.dev/article/fdf3b3283a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-28T21:26:06.025502+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -307,26 +307,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-f5e158658d",
+      "id": "eng-4cee79820a",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "蚂蚁开源 Ling-3.3-flash：智能指数涨 11 分，省 token 近三成",
-      "verdict": "蚂蚁开源 Ling-3.3-flash 智能指数从 30 涨至 41，每任务省约 27% token，长上下文吞吐提升 2.75 倍",
+      "title": "AI 写的代码没错，测试也全过了，上线为什么还会出事？",
+      "verdict": "AI 代码语法无误且测试全过，但因未确认业务规则导致上线后仍可能出现数据错误。",
       "whyItMatters": [
-        "蚂蚁的 Ant Ling 团队在 MIT 协议下开源 Ling-3.3-flash，模型参数 560B、激活 25B，架构与 Ling-3.2 完全相同，但智能指数从 30 涨至 41，每任务平均省约 27% 的输出 token，长上下文峰值吞吐提升至上一代的 2.75 倍。第三方 Artificial Analysis 给出 41 分，比 Ling-3.2 的 30 分高 11 分，Terminal-Bench 4.1 通过率 61.1% 与 GPT 6.2 Sol 60.1% 相近，FrontierCode-AA 2.0 从 17.4% 涨至 23.9%。文档理解方面，GDP.pdf 任务成功率从 24.8% 提升至 38.0%，AA-Omniscience 幻觉率从 34.7% 降至 20.8%，准确率从 31.8% 升至 34.0%。模型提供输入 2.2 元/百万 token、输出 8.8 元/百万 token、缓存 0.22 元/百万 token，MIT 协议，可在 HuggingFace 与 ModelScope 下载，支持 SGLang 与 vLLM 快速上手，并提供 Ling-Harness 用于小时级任务的编码 agent。"
+        "文章描述了一次 AI 生成的 CSV 导出提速 PR，性能从 3.2 秒降至约 40 毫秒且所有测试通过，但隐含的业务规则（如同名同分钟合并、空单元格处理、全行更新）可能导致上线后数据不一致或丢失。作者强调审查时应检查关键业务决定、使用最小输入数据进行反例验证、明确不应改动的字段以及避免混淆边界的做法，以防止看似安全的改动产生隐藏风险。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：蚂蚁开源 Ling-3.3-flash：智能指数涨 11 分，省 token 近三成\n# 参考出处：https://www.bestblogs.dev/article/e3c040cb32?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"蚂蚁开源 Ling-3.3-flash 智能指数从 30 涨至 41，每任务省约 27% token，长上下文吞吐提升 2.75 倍\"\n  verification_checks:\n  - \"Ling-3.3-flash 智能指数从 30 涨至 41，每任务省约 27% token，长上下文吞吐提升 2.75 倍 模型参数 5\"\n  - \"基准测试显示性能显著提升，如 Terminal-Bench 4.1 通过率 61.1% 与 GPT 6.2 Sol 60.1% 相比，F\"\n  - \"文档理解指标改善，GDP.pdf 任务成功率从 24.8% 提升至 38.0%，幻觉率从 34.7% 降至 20.8%，准确率从 31.\"",
+      "code": "# 实战主题：AI 写的代码没错，测试也全过了，上线为什么还会出事？\n# 参考出处：https://www.bestblogs.dev/article/db460fdf6a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"AI 代码语法无误且测试全过，但因未确认业务规则导致上线后仍可能出现数据错误。\"\n  verification_checks:\n  - \"AI 代码在性能提升后仍可能因隐含业务规则导致数据错误 虽然测试全部通过且耗时从 3.2 秒降至约 40 毫秒，但去重逻辑基于站名和时间\"\n  - \"PR 审查需检查业务规则和数据完整性，而非仅依赖测试结果 文章指出仅有三项测试不足以保证上线质量，应通过交叉验证、不同数据集和顺序调换等\"\n  - \"对空白单元格和全行更新的处理需明确政策并加入专门测试 空单元格是否清空或保留以及是否仅更新部分字段会导致数据丢失，建议使用显式策略和针对\"",
       "checklist": [
-        "Ling-3.3-flash 智能指数从 30 涨至 41，每任务省约 27% token，长上下文吞吐提升 2.75 倍 模型参数 560B、激活 25B，架构与 Ling-3.2 相同，通过智能指数提升和后训练（W4A8 精度、CSA 注意力）实现 token 节省 27% 与吞吐 2.75 倍，如文中所述“每个任务平均少输出 27% 的 token” 与“长上下文吞吐达到上一代的 2.75 倍”。",
-        "基准测试显示性能显著提升，如 Terminal-Bench 4.1 通过率 61.1% 与 GPT 6.2 Sol 60.1% 相比，FrontierCode-AA 2.0 从 17.4% 涨至 23.9% 第三方 Artificial Analysis 给出 41 分，比 Ling-3.2 的 30 分高 11 分，实际任务基准 Terminal-Bench 4.1 通过率 61.1% 与 GPT 6.2 Sol 60.1% 相近，FrontierCode-AA 2.0 从 17.4% 提升至 23.9%，表明在真实开发任务上有实质改进。",
-        "文档理解指标改善，GDP.pdf 任务成功率从 24.8% 提升至 38.0%，幻觉率从 34.7% 降至 20.8%，准确率从 31.8% 升至 34.0% 文中指出文档理解进步更实在，GDP.pdf 上任务满足比例从 24.8% 涨到 38.0%，AA-Omniscience 幻觉率从 34.7% 降到 20.8%，准确率从 31.8% 升到 34.0%，显示模型在长文档阅读与理解方面的提升。",
-        "模型可免费下载、MIT 协议，支持 SGLang 与 vLLM 快速上手，提供 Ling-Harness 用于小时级任务编码 agent 模型卡在 HuggingFace 与 ModelScope 可下载，MIT 协议，SGLang 与 vLLM 的快速上手指南已提供，Ling-Harness 为小时级任务的终端编码 agent 提供并行分工、上下文压缩与工具调用自修复功能，如文中“权重已经可以下载，API 标好了价” 与“Ling-Harness 发布卡片，列出并行分工、上下文压缩、工具调用自修复三件事”。"
+        "AI 代码在性能提升后仍可能因隐含业务规则导致数据错误 虽然测试全部通过且耗时从 3.2 秒降至约 40 毫秒，但去重逻辑基于站名和时间，若同名同分钟的读数顺序改变则会保留不同的数值，这在实际业务中可能导致报表不一致。",
+        "PR 审查需检查业务规则和数据完整性，而非仅依赖测试结果 文章指出仅有三项测试不足以保证上线质量，应通过交叉验证、不同数据集和顺序调换等方式确认关键业务决定是否被保留。",
+        "对空白单元格和全行更新的处理需明确政策并加入专门测试 空单元格是否清空或保留以及是否仅更新部分字段会导致数据丢失，建议使用显式策略和针对性测试防止意外覆盖。",
+        "把两条读数换个顺序，报表里的数字却变了。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/e3c040cb32?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-28T17:32:25.987819+00:00",
+      "url": "https://www.bestblogs.dev/article/db460fdf6a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-28T21:26:06.026424+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -353,26 +353,26 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "eng-54d21d21ba",
+      "id": "eng-f5e158658d",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "一次讲清楚本地大模型的引擎是什么、怎么用、怎么选，附实测对比｜Strata / Splash / oMLX / llama.cpp",
-      "verdict": "马克在 64 GB 的 M5 Max Mac Studio 和 32 GB 的 M1 Pro MacBook Pro 上比较五种本地推理引擎，展示同一模型版本更换引擎后的吞吐增益，以及内存吃紧时的任务失败。",
+      "title": "蚂蚁开源 Ling-3.3-flash：智能指数涨 11 分，省 token 近三成",
+      "verdict": "蚂蚁开源 Ling-3.3-flash 智能指数从 30 涨至 41，每任务省约 27% token，长上下文吞吐提升 2.75 倍",
       "whyItMatters": [
-        "马克用 OpenCode 向本地运行的 Qwen4-35B-A3B 发出四个生成任务，比较 llama.cpp、LM Studio MLX、Splash、oMLX 和 Strata。他先区分模型文件、推理引擎与调用工具，再演示如何安装与切换引擎，并用草稿模型预先生成候选、主模型批量验证来解释 Splash 的提速原理。在 64 GB 的 M5 Max Mac Studio 上，同一 MLX 版本搭配 Splash 的四任务平均输出吞吐为 283 token/s，默认 MLX 引擎为 62 token/s。在 32 GB 的 M1 Pro MacBook Pro 上，默认 MLX 引擎因内存不足无法运行，未测有芯片限制的 Splash；oMLX 四项中三项中途退出，llama.cpp 搭配 GGUF 与 Strata Compact 均约 31 token/s。这组测量适用于所用设备、模型版本和设置，输出吞吐还需与任务是否完成、生成量及总用时一起看。"
+        "蚂蚁的 Ant Ling 团队在 MIT 协议下开源 Ling-3.3-flash，模型参数 560B、激活 25B，架构与 Ling-3.2 完全相同，但智能指数从 30 涨至 41，每任务平均省约 27% 的输出 token，长上下文峰值吞吐提升至上一代的 2.75 倍。第三方 Artificial Analysis 给出 41 分，比 Ling-3.2 的 30 分高 11 分，Terminal-Bench 4.1 通过率 61.1% 与 GPT 6.2 Sol 60.1% 相近，FrontierCode-AA 2.0 从 17.4% 涨至 23.9%。文档理解方面，GDP.pdf 任务成功率从 24.8% 提升至 38.0%，AA-Omniscience 幻觉率从 34.7% 降至 20.8%，准确率从 31.8% 升至 34.0%。模型提供输入 2.2 元/百万 token、输出 8.8 元/百万 token、缓存 0.22 元/百万 token，MIT 协议，可在 HuggingFace 与 ModelScope 下载，支持 SGLang 与 vLLM 快速上手，并提供 Ling-Harness 用于小时级任务的编码 agent。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：一次讲清楚本地大模型的引擎是什么、怎么用、怎么选，附实测对比｜Strata / Splash / oMLX / llama.cpp\n# 参考出处：https://www.bestblogs.dev/video/ca76d6529?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"马克在 64 GB 的 M5 Max Mac Studio 和 32 GB 的 M1 Pro MacBook Pro 上比较五种本地推理引擎，展\"\n  verification_checks:\n  - \"先根据模型格式和硬件筛选引擎 LM Studio 默认用 llama.cpp 加载 GGUF、用 LM Studio MLX 加载 ML\"\n  - \"Splash 用小模型起草，主模型验证 演示为 Qwen4-35B-A3B 下载对应的 DFlash2 草稿模型。小模型先快速预测多个候\"\n  - \"同一硬件、同一模型版本能更直接地比较 在 64 GB M5 Max Mac Studio 上，同一 MLX 版本的平均吞吐从默认引擎的 \"",
+      "code": "# 实战主题：蚂蚁开源 Ling-3.3-flash：智能指数涨 11 分，省 token 近三成\n# 参考出处：https://www.bestblogs.dev/article/e3c040cb32?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"蚂蚁开源 Ling-3.3-flash 智能指数从 30 涨至 41，每任务省约 27% token，长上下文吞吐提升 2.75 倍\"\n  verification_checks:\n  - \"Ling-3.3-flash 智能指数从 30 涨至 41，每任务省约 27% token，长上下文吞吐提升 2.75 倍 模型参数 5\"\n  - \"基准测试显示性能显著提升，如 Terminal-Bench 4.1 通过率 61.1% 与 GPT 6.2 Sol 60.1% 相比，F\"\n  - \"文档理解指标改善，GDP.pdf 任务成功率从 24.8% 提升至 38.0%，幻觉率从 34.7% 降至 20.8%，准确率从 31.\"",
       "checklist": [
-        "先根据模型格式和硬件筛选引擎 LM Studio 默认用 llama.cpp 加载 GGUF、用 LM Studio MLX 加载 MLX；oMLX 只加载 MLX，Splash 在教程中支持两种格式，官方要求至少 M3。Strata 有自己的桌面应用和模型格式，也支持部分 GGUF。",
-        "Splash 用小模型起草，主模型验证 演示为 Qwen4-35B-A3B 下载对应的 DFlash2 草稿模型。小模型先快速预测多个候选 token，主模型一起验证，减少逐个计算的步骤。",
-        "同一硬件、同一模型版本能更直接地比较 在 64 GB M5 Max Mac Studio 上，同一 MLX 版本的平均吞吐从默认引擎的 62 token/s 升到 Splash 的 283 token/s。同一 GGUF 版本用 llama.cpp 与 Splash 分别是 89 和 216 token/s。Strata 测的是自己的 Ultra 版本。",
-        "内存紧张时还要比较任务完成情况 32 GB M1 Pro 上，默认 MLX 引擎无法载入测试版本，oMLX 虽然录得 44 token/s，却在四个任务中退出三次。llama.cpp 的 GGUF 版本和 Strata Compact 都录得约 31 token/s。"
+        "Ling-3.3-flash 智能指数从 30 涨至 41，每任务省约 27% token，长上下文吞吐提升 2.75 倍 模型参数 560B、激活 25B，架构与 Ling-3.2 相同，通过智能指数提升和后训练（W4A8 精度、CSA 注意力）实现 token 节省 27% 与吞吐 2.75 倍，如文中所述“每个任务平均少输出 27% 的 token” 与“长上下文吞吐达到上一代的 2.75 倍”。",
+        "基准测试显示性能显著提升，如 Terminal-Bench 4.1 通过率 61.1% 与 GPT 6.2 Sol 60.1% 相比，FrontierCode-AA 2.0 从 17.4% 涨至 23.9% 第三方 Artificial Analysis 给出 41 分，比 Ling-3.2 的 30 分高 11 分，实际任务基准 Terminal-Bench 4.1 通过率 61.1% 与 GPT 6.2 Sol 60.1% 相近，FrontierCode-AA 2.0 从 17.4% 提升至 23.9%，表明在真实开发任务上有实质改进。",
+        "文档理解指标改善，GDP.pdf 任务成功率从 24.8% 提升至 38.0%，幻觉率从 34.7% 降至 20.8%，准确率从 31.8% 升至 34.0% 文中指出文档理解进步更实在，GDP.pdf 上任务满足比例从 24.8% 涨到 38.0%，AA-Omniscience 幻觉率从 34.7% 降到 20.8%，准确率从 31.8% 升到 34.0%，显示模型在长文档阅读与理解方面的提升。",
+        "模型可免费下载、MIT 协议，支持 SGLang 与 vLLM 快速上手，提供 Ling-Harness 用于小时级任务编码 agent 模型卡在 HuggingFace 与 ModelScope 可下载，MIT 协议，SGLang 与 vLLM 的快速上手指南已提供，Ling-Harness 为小时级任务的终端编码 agent 提供并行分工、上下文压缩与工具调用自修复功能，如文中“权重已经可以下载，API 标好了价” 与“Ling-Harness 发布卡片，列出并行分工、上下文压缩、工具调用自修复三件事”。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/video/ca76d6529?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-28T17:32:25.989066+00:00",
+      "url": "https://www.bestblogs.dev/article/e3c040cb32?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-28T21:26:06.028238+00:00",
       "kindLabel": "核心原理"
     },
     {
