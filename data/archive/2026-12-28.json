@@ -1,0 +1,171 @@
+{
+  "updatedAt": "2026-12-28T04:32:58.732285Z",
+  "items": [
+    {
+      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+      "summary": "终极目标是亲手下架Claude Code",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519770.html",
+      "publishedAt": "2026-12-27T10:20:08Z",
+      "score": 25.09,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/eec11bb0c75d8785.json"
+    },
+    {
+      "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+      "summary": "Cloudsmith 发布 AI 技能注册表，将智能体技能与 Claude 插件作为带版本的包类型进行托管、缓存和治理。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4",
+      "publishedAt": "2026-12-27T00:00:00Z",
+      "score": 24.57,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/34beb2046f3c59f3.json"
+    },
+    {
+      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+      "summary": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519715.html",
+      "publishedAt": "2026-12-26T19:41:30Z",
+      "score": 24.36,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/fbff73d1e5b7c8dc.json"
+    },
+    {
+      "title": "亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
+      "summary": "亚马逊云科技于 re:Invent 大会发布合规服务 AWS Assurance，现已正式上线。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "score": 23.77,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/2cc760495cc5130a.json"
+    },
+    {
+      "title": "海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+      "summary": "99% 的智能手机运行在 Arm 架构之上，Arm 架构占据近半数出货到头部云服务提供商的算力，Arm 架构芯片累计出货量已逾 3,500 亿颗。Arm 架构已成为开发者日常面向平台的重要基础。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/E31vw6hU1RLvEwPOGBQP",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "score": 23.77,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/1da5982298996788.json"
+    },
+    {
+      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519889.html",
+      "publishedAt": "2026-12-28T10:58:09Z",
+      "score": 22.0,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/a7d52a2cc04321f2.json"
+    },
+    {
+      "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+      "summary": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519893.html",
+      "publishedAt": "2026-12-28T11:59:39Z",
+      "score": 22.0,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/ece71b278dbd7290.json"
+    },
+    {
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "summary": "Claude此前就被质疑故意搞砸AI研究",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519593.html",
+      "publishedAt": "2026-12-26T09:57:19Z",
+      "score": 21.87,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/091d0a2c504d2ab8.json"
+    },
+    {
+      "title": "为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
+      "summary": "本文结合一个真实的 ORM 迁移案例，阐述如何借助抽象语法树解析器、自动化测试关卡、熔断机制以及逐文件回滚流程，让 AI 智能体的行为保持可预期。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/0Kmu6KXktcZZIVoP1p9E",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "score": 21.77,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/61e6d8fc4be03343.json"
+    },
+    {
+      "title": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
+      "summary": "7款在研，1款上市，搭建肾病新药矩阵",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519838.html",
+      "publishedAt": "2026-12-27T19:05:09Z",
+      "score": 21.53,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/ac82062408721f3a.json"
+    },
+    {
+      "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
+      "summary": "据了解，Ling-3.3-flash 已完成对平头哥真武系列 AI 芯片的适配。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te",
+      "publishedAt": "2026-12-26T00:00:00Z",
+      "score": 21.37,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/2b6c1c7a4c083849.json"
+    },
+    {
+      "title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
+      "summary": "",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq",
+      "publishedAt": "2026-12-27T00:00:00Z",
+      "score": 20.57,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/dca2b5877b2809ef.json"
+    },
+    {
+      "title": "OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告",
+      "summary": "",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb",
+      "publishedAt": "2026-12-27T00:00:00Z",
+      "score": 20.57,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/8d1ee24252883c34.json"
+    },
+    {
+      "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+      "summary": "AI的数据供给，也要拼工业化",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519693.html",
+      "publishedAt": "2026-12-26T14:40:41Z",
+      "score": 20.11,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/44c6bc0caa0bf5b4.json"
+    },
+    {
+      "title": "AI is becoming a second brain at the expense of your first one",
+      "summary": "The risk isn’t just that we’ll get lazy and become lousy at critical thinking; the risk is that we’ll outsource our judgement and lose the ability to make qualitative, moral, and interpersonal judgments altogether.",
+      "source": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
+      "publishedAt": "2026-12-25T15:00:00Z",
+      "score": 14.92,
+      "language": "en",
+      "track": "developer",
+      "readerFile": "./data/readers/c37cc4f4a42c9c75.json"
+    }
+  ],
+  "background": "./assets/backgrounds/scientific-archive.png"
+}
