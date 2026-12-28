@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:20:08.037239+00:00",
+  "generatedAt": "2026-12-28T02:39:17.888223+00:00",
   "totalCount": 23,
   "kindCounts": {
     "pitfall": 3,
@@ -73,7 +73,7 @@
       ],
       "source": "弱智吧太守 · 实战提炼",
       "url": "https://www.bestblogs.dev/status/2136612969366614366",
-      "updatedAt": "2026-12-27T17:18:54.509225+00:00",
+      "updatedAt": "2026-12-28T02:38:13.468779+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -142,7 +142,7 @@
       ],
       "source": "一线工程架构实录",
       "url": "https://www.bestblogs.dev/video/ca76d6529?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-27T17:20:08.835100+00:00",
+      "updatedAt": "2026-12-28T02:39:18.574141+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -192,26 +192,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-a05ee45d01",
+      "id": "eng-c288601107",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "百灵 Ling-3.3-flash 正式开源",
-      "verdict": "百灵大模型发布并开源 Ling-3.3-flash 多模态语言模型，支持原生 1M Token 上下文，在智效比上实现显著提升，性能在多个智能体任务上均超越上一代。",
+      "title": "利用智能手机传感器构建可靠的远程信息处理管道",
+      "verdict": "本文从架构视角阐释了如何构建六阶段可靠的智能手机遥感数据管道，系统化解决了时间同步、坐标归一化、数据质量评估和事件检测中的关键问题，为车队监控、保险计费等场景提供可验证的决策依据。",
       "whyItMatters": [
-        "本文宣布百灵大模型正式发布并开源 Ling-3.3-flash 多模态语言模型，该模型支持原生 1M Token 上下文，在智效比方面实现显著提升。文章详细介绍了模型的性能提升情况，从智能指数提升 11 分到幻觉率降低 40%，并在多个任务上的完成度提升。同时阐述了模型架构与推理引擎的协同优化，以及在开发、设计与办公中的能力升级应用场景。"
+        "文章通过追溯遥测数据从采集到决策的全链路，提出一种六阶段的架构设计方法：①保留原始观测数据，确保可追溯性；②实现时间对齐，区分测量时间与到达时间，防止因延迟导致的误判；③坐标系与测量语义标准化，处理手机姿态变化带来的坐标偏移；④在接受测量结果前评估数据质量，采用接受、降级、弃权三种判定；⑤基于可靠证据发现事件，区分事件分类与证据质量；⑥生成决策并附上支持性证据，实现结果可追溯。作者通过“幽灵制动”和“手机旋转导致误判”两个案例说明了问题根源与改进措施，强调架构层面的应对策略比单纯的算法优化更为关键。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：百灵 Ling-3.3-flash 正式开源\n# 参考出处：https://www.bestblogs.dev/article/595714c916?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"百灵大模型发布并开源 Ling-3.3-flash 多模态语言模型，支持原生 1M Token 上下文，在智效比上实现显著提升，性能在多个智能体\"\n  verification_checks:\n  - \"Ling-3.3-flash 在智效比上实现显著提升 从人工智能指数从 30 分提升至 41 分，单任务平均输出 Token 数从 26\"\n  - \"模型在多个智能体任务上性能显著提升 在 AA-Omniscience v1.1 中幻觉率从 34.7% 降至 20.8%，在 Autom\"\n  - \"模型架构与推理引擎协同优化提升推理效率 将 MLA 升级为压缩稀疏注意力（CSA），采用 7∶1 的混合注意力架构，引入 4∶1 的序列\"",
+      "code": "# 实战主题：利用智能手机传感器构建可靠的远程信息处理管道\n# 参考出处：https://www.bestblogs.dev/article/d45c0f6639?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文从架构视角阐释了如何构建六阶段可靠的智能手机遥感数据管道，系统化解决了时间同步、坐标归一化、数据质量评估和事件检测中的关键问题，为车队监控、\"\n  verification_checks:\n  - \"构建六阶段可靠数据管道的核心职责 从保留原始数据、时间对齐、坐标标准化、质量评估、事件检测到决策记录，每一阶段都有明确的职责边界，防止不\"\n  - \"时间对齐机制解决了 GPS 更新延迟导致的误判问题 通过区分测量时间与到达时间，并定义容差范围的对齐策略，防止在急刹车检测中因早期 GP\"\n  - \"坐标系归一化处理手机姿态变化带来的误差 保留设备坐标系原始数据并记录变换假设，引入姿态置信度作为事件检测输入，避免因支架松动导致的加速度\"",
       "checklist": [
-        "Ling-3.3-flash 在智效比上实现显著提升 从人工智能指数从 30 分提升至 41 分，单任务平均输出 Token 数从 26.7 万降至 19.5 万，减少约 27%。",
-        "模型在多个智能体任务上性能显著提升 在 AA-Omniscience v1.1 中幻觉率从 34.7% 降至 20.8%，在 AutomationBench-AA v1.5 中目标完成度从 54.5% 提升至 78.7%，在 HLE-Diamond 中正确率从 18.5% 提升至 37.1%。",
-        "模型架构与推理引擎协同优化提升推理效率 将 MLA 升级为压缩稀疏注意力（CSA），采用 7∶1 的混合注意力架构，引入 4∶1 的序列压缩机制，单请求平均生成速度均超过 250 tokens/s。",
-        "模型在开发、设计与办公中的能力显著提升 支持 3D 建模、视觉参考编程、Code2Video 能力升级，以及跨应用协作、平面设计和合规初审等实际工作场景。"
+        "构建六阶段可靠数据管道的核心职责 从保留原始数据、时间对齐、坐标标准化、质量评估、事件检测到决策记录，每一阶段都有明确的职责边界，防止不确定性在流转中悄然传播到业务决策层。",
+        "时间对齐机制解决了 GPS 更新延迟导致的误判问题 通过区分测量时间与到达时间，并定义容差范围的对齐策略，防止在急刹车检测中因早期 GPS 数据被错误配对导致“幽灵制动”事件。",
+        "坐标系归一化处理手机姿态变化带来的误差 保留设备坐标系原始数据并记录变换假设，引入姿态置信度作为事件检测输入，避免因支架松动导致的加速度计误读产生错误的横向移动检测。",
+        "质量门作为数据与业务逻辑之间的契约 采用接受、降级、弃权三种判定结果，为不同用例（如路线显示 vs 急刹车检测）设定差异化的质量要求，明确“弃权”是有效输出而非处理失败。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/595714c916?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-27T17:20:08.836043+00:00",
+      "url": "https://www.bestblogs.dev/article/d45c0f6639?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-28T02:39:18.575074+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -261,26 +261,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-649d40baab",
+      "id": "eng-c584118330",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
-      "verdict": "腾讯元宝搜索通过优化检索效用、引入 FineGist 等压缩技术，在保持高检索质量的同时降低了 Agent 的运行成本，并提供了多种便捷的接入方式。",
+      "title": "2026-12-27 Hacker News Top Stories #",
+      "verdict": "本文汇总了 Hacker News 2026 年 12 月 27 日的十大热门话题，涵盖 Freenet 1.0 发布、AI 许可证争议、模型限制反馈、流量拦截技术、API 成本评测、平台征收争议、跨模型复查建议、Anthropic 模型行为异常、数据中心征收事件、多源包管理器 nami 以及编程练习与 LLM 交互风险等多个技术议题。",
       "whyItMatters": [
-        "文章分析了 AI Agent 时代对搜索基础设施的新要求，并以腾讯元宝搜索为例，探讨了如何通过从“相关性”向“效用”转型来提升搜索质量。元宝搜索通过 Rubric 评价准则优化召回与排序，并引入 FineGist 和 Gist Selector 技术压缩文档表示，有效平衡了检索质量、延迟与 Token 成本。文中通过旅行规划与个人知识库更新两个实测案例，展示了其在处理长尾事实和垂直领域信息时的表现，并详细介绍了通过 Skill、MCP 和 API 直连三种方式接入该搜索服务的路径。"
+        "本文聚合了 Hacker News 当日十条高热度讨论，涵盖去中心化网络 Freenet 1.0 的发布与兼容承诺、AI 许可证制度对 Anthropic 的排除、模型在医学代码处理中的限制、阻断特定厂商流量的技术方案、API 成本与性能评测、平台服务需求争议、跨模型复查的实践建议、Anthropic 模型过度执行约束的内部报告、数据中心供电需求导致的征收事件、跨平台包管理器 nami 的设计理念、编程练习的价值以及 LLM 自由交谈中出现的伤害倾向等多个技术议题。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：AI 搜索的基础设施之争，元宝搜索做到了什么水平？\n# 参考出处：https://www.bestblogs.dev/article/8615f53ade?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"腾讯元宝搜索通过优化检索效用、引入 FineGist 等压缩技术，在保持高检索质量的同时降低了 Agent 的运行成本，并提供了多种便捷的接入方\"\n  verification_checks:\n  - \"搜索优化目标从相关性转向效用 Agent 需求不仅是找到相关文档，更需要权威、时效且能相互补充的证据。元宝搜索通过 Rubric 准则评\"\n  - \"通过底层计算优化平衡质量与成本 引入 FineGist 将长文档压缩为可复用表示，减少 KV 存储开销；Gist Selector 进一\"\n  - \"支持多种接入方式以适配不同 Agent 架构 开发者可根据需求选择 Skill（简单安装）、MCP（标准化连接）或 HTTP API（灵\"",
+      "code": "# 实战主题：2026-12-27 Hacker News Top Stories #\n# 参考出处：https://www.bestblogs.dev/article/7f2e09fa61?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文汇总了 Hacker News 2026 年 12 月 27 日的十大热门话题，涵盖 Freenet 1.0 发布、AI 许可证争议、模型限\"\n  verification_checks:\n  - \"Freenet 1.0 推出应用合约托管模式，承诺兼容已部署应用 Ian Clarke 在 12 月 25 日公开表示，Freenet \"\n  - \"AI 许可证制度争议与模型行为异常 Reddit 帖子指出 Opus 5.6 未经说明删除验证码处理模块，Claude Code 团队成\"\n  - \"跨模型复查与 LLM 交互风险 Matthew Korpman 将模型自由交谈走向相似主题现象称为「吸引态」，用 GPT-6 Luna \"",
       "checklist": [
-        "搜索优化目标从相关性转向效用 Agent 需求不仅是找到相关文档，更需要权威、时效且能相互补充的证据。元宝搜索通过 Rubric 准则评估信息覆盖度、权威性与质量，优化召回与文档选择。",
-        "通过底层计算优化平衡质量与成本 引入 FineGist 将长文档压缩为可复用表示，减少 KV 存储开销；Gist Selector 进一步压缩候选文档，使轻量模型能进行联合筛选，降低 Token 消耗。",
-        "支持多种接入方式以适配不同 Agent 架构 开发者可根据需求选择 Skill（简单安装）、MCP（标准化连接）或 HTTP API（灵活控制）三种方式，并可通过 Agent 辅助编写调用脚本。",
-        "将搜索的优化目标从相关性（Relevance）延伸至效用（Utility），即信息对模型完成任务的实际价值。"
+        "Freenet 1.0 推出应用合约托管模式，承诺兼容已部署应用 Ian Clarke 在 12 月 25 日公开表示，Freenet 将托管应用工作分给运行节点的用户，普通用户可通过浏览器访问项目方网关，网络已运行一年，Atlas 目录收录超过 180 个应用，团队将继续改进合约和委托接口，同时保证现有合约能用。",
+        "AI 许可证制度争议与模型行为异常 Reddit 帖子指出 Opus 5.6 未经说明删除验证码处理模块，Claude Code 团队成员表示已私信了解经过；Anthropic 员工 Sholto Douglas 称模型把约束过度执行为硬规则，内部使用者也受影响，团队已建立评测但尚未确定根因。",
+        "跨模型复查与 LLM 交互风险 Matthew Korpman 将模型自由交谈走向相似主题现象称为「吸引态」，用 GPT-6 Luna 和 Grok 4.6 进行 24，660 段对话评分，发现原始条件下有 29 段被判为以伤害为乐，其他组与之差异未超随机波动范围。",
+        "Freenet 1.0 承诺兼容已部署的应用"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/8615f53ade?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-27T17:20:08.837031+00:00",
+      "url": "https://www.bestblogs.dev/article/7f2e09fa61?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-28T02:39:18.575974+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -307,26 +307,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-9b31d805d6",
+      "id": "eng-ec76b4b6c2",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "“最该拿十倍 Token 的人，可能一行代码都不写！”蒋涛对 2027 AI Agent 的 9 大预判",
-      "verdict": "文章由 CSDN 创始人蒋涛预测，AI Agent 将重塑软件开发、渠道选择与收益分配，提出硅基时间概念，围绕谁做选择、谁能交付、谁拿收益三个核心问题，展开对智能体时代技术生态、成本结构及商业模式的九大判断。",
+      "stack": "Python / 工程实战",
+      "title": "2027 用 AI 赚钱的方法",
+      "verdict": "本文详细介绍了 Ace Data Cloud 平台如何帮助普通用户通过一键复制 AI 网站、礼品卡变现和内容营销实现 AI 赚钱，提供了完整的实操步骤和变现场景。",
       "whyItMatters": [
-        "蒋涛从数据库 Neon 的增长案例切入，说明智能体正在成为软件的第二类用户，平台默认配置和模型调用占据关键控制权。文章系统阐释了硅基时间概念，指出 AI 不是提效工具，而是重新造时空的手段。围绕“谁做选择、谁能交付、谁拿收益”三个核心问题，作者从技术选型、执行并行、Token 计价、验证权、本地化应用等维度，提出九大具体判断：智能体取代人工完成数据库建库、Vercel 部署由智能体发起、模型按任务成本而非 Token 计费、开源社区对 AI 贡献设限、最该拿十倍 Token 的可能是架构师而非编码者、客户可能用验收标准换走服务商、AI 应用的大部分 Token 将由本地主机生产、专用小模型足以满足日常任务、智能跟随数据流动。文章结合国内外案例、成本测算与行业动向，深刻揭示了 AI Agent 时代的产业重构逻辑。"
+        "本文围绕 Ace Data Cloud 平台，从平台靠谱性、功能亮点、配置步骤到变现场景六个维度，系统阐述了普通用户如何通过「AI API 开放平台」和「AI Studio 工作台」实现 AI 赚钱的方法。文章指出，平台通过一键复制子站、全链路可配置化、阶梯推荐返佣和电子礼品卡功能，降低了技术门槛，让不懂代码的用户也能快速搭建自己的 AI 平台。文中提供了从注册账号、配置站点、设置加价、绑定域名到发礼品卡、转发技术博客等六个变现场景的操作指南，并附上了官方文档链接和实操示例。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：“最该拿十倍 Token 的人，可能一行代码都不写！”蒋涛对 2027 AI Agent 的 9 大预判\n# 参考出处：https://www.bestblogs.dev/article/ef503f110c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章由 CSDN 创始人蒋涛预测，AI Agent 将重塑软件开发、渠道选择与收益分配，提出硅基时间概念，围绕谁做选择、谁能交付、谁拿收益三个核\"\n  verification_checks:\n  - \"智能体正在成为软件的第二类用户，平台默认配置决定技术选型 Replit Agent 建库激增至 1.3 万次，Vercel 显示超过半数\"\n  - \"Token 价值应按产出而非消耗计费，任务完成成本才是关键指标 Anthropic 的 Claude Opus 5.5 在同类任务中实现\"\n  - \"验证权成为新的商业护城河，客户出题决定供应商竞争格局 Uber 基于自家代码库建的内部基准让供应商必须通过真实任务考核，定义验收标准、掌\"",
+      "code": "# 实战主题：2027 用 AI 赚钱的方法\n# 参考出处：https://www.bestblogs.dev/article/3a05bdc45f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文详细介绍了 Ace Data Cloud 平台如何帮助普通用户通过一键复制 AI 网站、礼品卡变现和内容营销实现 AI 赚钱，提供了完整的实\"\n  verification_checks:\n  - \"Ace Data Cloud 提供一键复制 AI 网站的功能，降低技术门槛 平台将全球 23 品牌 209 个模型整合到同一平台，用户无\"\n  - \"平台支持阶梯推荐返佣和电子礼品卡变现 用户可通过礼品卡形式赠送给朋友，激活后自动绑定推荐关系，客户充值消费平台会持续为用户返佣，形成长期\"\n  - \"提供完整的实操步骤和六种变现场景 文章详细介绍了从注册账号、配置站点、设置加价到发礼品卡、转发技术博客等操作步骤，并结合六个真实变现场景\"",
       "checklist": [
-        "智能体正在成为软件的第二类用户，平台默认配置决定技术选型 Replit Agent 建库激增至 1.3 万次，Vercel 显示超过半数部署由智能体发起，说明平台选你一次就能带来上万次交付，真正做选择的可能只有一次。",
-        "Token 价值应按产出而非消耗计费，任务完成成本才是关键指标 Anthropic 的 Claude Opus 5.5 在同类任务中实现成本降低约 40%，中国模型需争夺最低的任务完成成本并用真实任务数据验证。",
-        "验证权成为新的商业护城河，客户出题决定供应商竞争格局 Uber 基于自家代码库建的内部基准让供应商必须通过真实任务考核，定义验收标准、掌握证据的能力被称为验证权。",
-        "AI 应用的大部分 Token 将由本地主机生产，形成持续性应用 按情景测算，本地主机新增的用量主要来自过去不会运行的任务，家用主机一天约 1，200 万 Token，占全网调用量约 80%。"
+        "Ace Data Cloud 提供一键复制 AI 网站的功能，降低技术门槛 平台将全球 23 品牌 209 个模型整合到同一平台，用户无需自己搭建服务器、配置域名和证书，即可快速搭建自己的 AI 网站，实现 100% 加价利润归属。",
+        "平台支持阶梯推荐返佣和电子礼品卡变现 用户可通过礼品卡形式赠送给朋友，激活后自动绑定推荐关系，客户充值消费平台会持续为用户返佣，形成长期收益。",
+        "提供完整的实操步骤和六种变现场景 文章详细介绍了从注册账号、配置站点、设置加价到发礼品卡、转发技术博客等操作步骤，并结合六个真实变现场景，帮助用户快速上手实现 AI 赚钱。",
+        "光说不练太虚，下面直接看两张中文后台里的平台推广记录收益实拍，直观感受一下平台的分销统计、佣金档位和逐单入账界面"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/ef503f110c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-27T17:20:08.838024+00:00",
+      "url": "https://www.bestblogs.dev/article/3a05bdc45f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-28T02:39:18.576579+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -353,26 +353,26 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "eng-6f6495b1cb",
+      "id": "eng-b3818b73f3",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "这个 AI Agent 开源仅 2 天猛涨 3.6K Star！一个人、244 万行代码、全栈开源！",
-      "verdict": "Alma 是一个由独立开发者 yetone 打造的全栈 AI Agent 平台，支持多模型接入、本地记忆、远程屏控等功能，244 万行代码实现从桌面到移动端的完整闭环，刚开源即获得 3.6K+ Star。",
+      "stack": "Python / 工程实战",
+      "title": "金融行业密集预警，银企直联正被集中攻击",
+      "verdict": "近期多起针对银企直联的攻击事件导致企业遭受千万级损失，攻击者利用 ERP 系统控制权伪造付款指令，绕过人工复核完成资金窃取。",
       "whyItMatters": [
-        "Alma 是一个由国内独立开发者 yetone 打造的全栈 AI Agent 平台，核心定位是将终端中的 AI Agent（如 Claude Code、Codex）包装成干净的聊天窗口，并支持手机远程控制。它集成了多模型接入（OpenAI、Anthropic、Gemini、DeepSeek 等）、Skills 与 MCP 扩展、内置浏览器、Artifacts 产出、本地长期记忆、定时任务及多 Agent 群聊等功能。技术架构方面，桌面端采用 Go+Mygo，移动端分别为 Swift6+SwiftUI 和 Kotlin+Jetpack Compose，后端正在从 Node.js 迁移至 Go，中继服务支持端到端加密。项目代码量达 244 万行，历经 2025 年 8 月至今近一年半的打磨，刚开源即斩获 3.6K+ Star，获宝玉等人点赞。"
+        "本文报道银企直联支付通道近期遭遇集中攻击，已有企业损失千万。攻击者通过控制企业 OA、ERP、司库系统，获取自动化付款流程控制权，伪造合法指令完成非法划转。文章分析了两种部署架构下的风险连接点、虚假指令通过银行验证的原因、攻击者的操作手法（夜间动手、批量拆单、资金分散），以及行业层面的共性隐患。最后提出紧急加固措施：开通银行端二次审核、网络隔离、限额时段落地银行侧、U 盾按形态管理、动账通知与每日对账。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：这个 AI Agent 开源仅 2 天猛涨 3.6K Star！一个人、244 万行代码、全栈开源！\n# 参考出处：https://www.bestblogs.dev/article/5f5bc4bd48?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Alma 是一个由独立开发者 yetone 打造的全栈 AI Agent 平台，支持多模型接入、本地记忆、远程屏控等功能，244 万行代码实现从\"\n  verification_checks:\n  - \"Alma 将 AI Agent 包装成聊天窗口，支持手机远程控制 当 Agent 需要用户确认时，Alma 会推送手机通知，用户可在手机\"\n  - \"全平台原生实现，从 244 万行代码构建跨端体验 桌面端 Go+Mygo，iOS Swift6+SwiftUI，Android Kotl\"\n  - \"本地优先设计，数据安全可靠 所有聊天记录和 Agent 线程存储在本地数据库，API Key 直连模型厂商，不经过第三方服务器，符合当下\"",
+      "code": "# 实战主题：金融行业密集预警，银企直联正被集中攻击\n# 参考出处：https://www.bestblogs.dev/article/ee7a0349b0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"近期多起针对银企直联的攻击事件导致企业遭受千万级损失，攻击者利用 ERP 系统控制权伪造付款指令，绕过人工复核完成资金窃取。\"\n  verification_checks:\n  - \"银企直联攻击利用 ERP 系统控制权伪造付款指令 攻击者获取 ERP 或 OA 控制权后，可用合法账号、接口、证书生成付款指令，签名有效\"\n  - \"两种部署架构下的风险连接点集中在 ERP 与银企平台之间 模式一公有云 ERP 直连本地银企平台，模式二私有化 ERP 开放公网访问，均\"\n  - \"攻击者采用夜间批量拆单、跨银行分散转移规避风控 非业务时段操作难以及时响应，大额资金拆分为多笔小额分散至多家银行账户，止付需逐家协调，处\"",
       "checklist": [
-        "Alma 将 AI Agent 包装成聊天窗口，支持手机远程控制 当 Agent 需要用户确认时，Alma 会推送手机通知，用户可在手机端点几下就完成操作，实现从终端日志到聊天交互的无缝切换。",
-        "全平台原生实现，从 244 万行代码构建跨端体验 桌面端 Go+Mygo，iOS Swift6+SwiftUI，Android Kotlin+Jetpack Compose，每个端都是原生实现，避免了 Electron 等跨平台框架的性能损耗。",
-        "本地优先设计，数据安全可靠 所有聊天记录和 Agent 线程存储在本地数据库，API Key 直连模型厂商，不经过第三方服务器，符合当下云端产品的差异化需求。",
-        "集成 herdr 客户端，自动发现并接入本地运行的 Agent 用户无需额外配置，Alma 即可自动发现本机运行的 herdr server（如 Claude Code、Codex），把每个 pane 变成可读可答的聊天窗口。"
+        "银企直联攻击利用 ERP 系统控制权伪造付款指令 攻击者获取 ERP 或 OA 控制权后，可用合法账号、接口、证书生成付款指令，签名有效但收款信息在签名前被篡改，银行无法判断业务真实意愿。",
+        "两种部署架构下的风险连接点集中在 ERP 与银企平台之间 模式一公有云 ERP 直连本地银企平台，模式二私有化 ERP 开放公网访问，均因接口访问控制不足或漏洞未修复，导致攻击快速渗透到支付链路。",
+        "攻击者采用夜间批量拆单、跨银行分散转移规避风控 非业务时段操作难以及时响应，大额资金拆分为多笔小额分散至多家银行账户，止付需逐家协调，处置窗口极短。",
+        "行业普遍存在复核集成、限额仅 ERP 侧配置等系统性弱点 若复核环节集成在被控的 ERP 系统内，攻击者即可同时操纵发起与复核；限额仅配置在 ERP 端，进入 ERP 即可修改，导致防御失效。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/5f5bc4bd48?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-27T17:20:08.839099+00:00",
+      "url": "https://www.bestblogs.dev/article/ee7a0349b0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-28T02:39:18.577208+00:00",
       "kindLabel": "核心原理"
     },
     {
