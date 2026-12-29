@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:39:13.483062+00:00",
+  "generatedAt": "2026-12-29T18:39:34.725412+00:00",
   "totalCount": 22,
   "kindCounts": {
     "pitfall": 3,
@@ -74,7 +74,7 @@
       ],
       "source": "一线工程架构实录",
       "url": "https://www.bestblogs.dev/status/2137851140930941209?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-29T15:39:15.342856+00:00",
+      "updatedAt": "2026-12-29T18:39:37.191802+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -143,7 +143,7 @@
       ],
       "source": "一线工程架构实录",
       "url": "https://www.bestblogs.dev/article/8d57e27fb4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-29T15:39:15.344171+00:00",
+      "updatedAt": "2026-12-29T18:39:37.193206+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -212,7 +212,7 @@
       ],
       "source": "一线工程架构实录",
       "url": "https://www.bestblogs.dev/article/42238490d2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-29T15:39:15.344971+00:00",
+      "updatedAt": "2026-12-29T18:39:37.193933+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -262,26 +262,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-58840deeda",
+      "id": "eng-38964d9a7d",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "我做了个大疆 Pocket 头追软件 - V2EX",
-      "verdict": "作者用 AI 技术开发了一款大疆 OSMO Pocket 头追软件，解决了延迟、刹车、角度、换手及边走边拍等五大问题，支持 AirPods 系列耳机和 iOS 18+ 设备，售价 19 元。",
+      "title": "后端 Boy 看过来，让你的 ai 无脑搞 E2E - V2EX",
+      "verdict": "作者开发了 postman-g 工具，通过 MCP 协议暴露 schema/check/run 三个工具，让 AI 能自动生成 E2E 测试流程，支持 HTTP 请求与只读数据库断言，并可集成到 CI 中拦截潜在的金额差 1 分的 Bug。",
       "whyItMatters": [
-        "本文介绍了作者基于 AI 训练数据开发的大疆 OSMO Pocket 头追软件，核心功能是通过 AirPods 耳机的头部姿态数据控制云台镜头转动和俯仰，实现「你看哪儿，镜头就拍哪儿」的效果。作者系统性地解决了延迟（镜头跟随头部 0.5 秒，选稳而非快）、刹车（头停时镜头同步停止）、角度换算（将人类自然转头幅度映射为云台可用范围）、换手无缝跟随以及边走边拍的复杂场景问题。经过数千条角度数据训练，软件现支持走路、换手、身体转动、手机息屏及手机同步拍摄等场景，要求为大疆 Pocket 4/4 Pro、AirPods 3/4/5 代/Pro 1/2/3 代/Max 及 iPhone iOS 18+。应用不收集个人数据，售价 19 元。"
+        "文章介绍了 postman-g，这是一个基于 Rust 开发的纯后端 E2E 测试工具，支持原生 MCP 协议。它通过暴露 schema、check、run 三个工具，让 AI（如 Codex、Claude Code）能够读取数据库 Schema，生成纯文本的 .flow.yaml 配置文件，进行离线校验，然后串联 HTTP 请求与参数化的数据库断言（支持 SQLite、MySQL、PostgreSQL，默认只读），最终生成的配置文件可直接提交到 Git 和 CI 进行回归测试。文章附有 23 秒的演示视频，展示了 AI 如何完成从校验到运行 HTTP → SQL → HTTP 的全流程，并演示了 CI 如何拦截因金额差 1 分而导致的数据库写入 Bug。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：我做了个大疆 Pocket 头追软件 - V2EX\n# 参考出处：https://www.bestblogs.dev/article/e26e981401?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者用 AI 技术开发了一款大疆 OSMO Pocket 头追软件，解决了延迟、刹车、角度、换手及边走边拍等五大问题，支持 AirPods 系列\"\n  verification_checks:\n  - \"软件通过 AI 训练数据将头部姿态映射为云台控制指令，实现头追功能 作者收集数千条角度数据，让 AI 学习头部与镜头的对应关系，解决了自\"\n  - \"解决了延迟、刹车、角度、换手及边走边拍五大技术难题 延迟控制在 0.5 秒以内，选稳而非快；刹车问题通过算法同步停止；换手后系统能无缝恢\"\n  - \"支持 AirPods 系列耳机和 iOS 18+ 设备，应用不收集个人数据 硬件要求明确，数据隐私承诺提升用户信任度，售价 19 元，降\"",
+      "code": "# 实战主题：后端 Boy 看过来，让你的 ai 无脑搞 E2E - V2EX\n# 参考出处：https://www.bestblogs.dev/article/dfc656a336?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者开发了 postman-g 工具，通过 MCP 协议暴露 schema/check/run 三个工具，让 AI 能自动生成 E2E 测试流程\"\n  verification_checks:\n  - \"postman-g 采用纯 Rust 单二进制 + 原生 MCP 实现，仅暴露 schema / check / run 三个工具给 A\"\n  - \"AI 通过读取 Schema 编写纯文本 .flow.yaml 配置文件，实现离线校验后串联 HTTP 请求与只读数据库断言 这种方式既\"\n  - \"生成的 .flow.yaml 可直接集成到 Git 和 CI 中运行回归测试，演示中成功拦截了金额差 1 分的 Bug 这表明该方案不仅\"",
       "checklist": [
-        "软件通过 AI 训练数据将头部姿态映射为云台控制指令，实现头追功能 作者收集数千条角度数据，让 AI 学习头部与镜头的对应关系，解决了自然转头幅度换算为云台可用范围的问题。",
-        "解决了延迟、刹车、角度、换手及边走边拍五大技术难题 延迟控制在 0.5 秒以内，选稳而非快；刹车问题通过算法同步停止；换手后系统能无缝恢复跟随；边走边拍通过复杂场景数据训练实现。",
-        "支持 AirPods 系列耳机和 iOS 18+ 设备，应用不收集个人数据 硬件要求明确，数据隐私承诺提升用户信任度，售价 19 元，降低使用门槛。",
-        "我用 AI 开发了一款大疆 OSMO Pocket 头追软件。"
+        "postman-g 采用纯 Rust 单二进制 + 原生 MCP 实现，仅暴露 schema / check / run 三个工具给 AI 这种极简的工具设计降低了 AI 的认知负担，同时通过 MCP 协议实现了与 AI 助手（如 Codex、Claude Code）的无缝集成。",
+        "AI 通过读取 Schema 编写纯文本 .flow.yaml 配置文件，实现离线校验后串联 HTTP 请求与只读数据库断言 这种方式既能验证接口返回的 HTTP 状态码，又能通过参数化 SQL 断言检查数据库写入的数据准确性，有效避免了仅依赖 HTTP 200 的测试漏洞。",
+        "生成的 .flow.yaml 可直接集成到 Git 和 CI 中运行回归测试，演示中成功拦截了金额差 1 分的 Bug 这表明该方案不仅适用于本地开发，也能在持续集成流程中发挥作用，提升了 E2E 测试的可靠性和自动化水平。",
+        "后端写完接口，让 AI 补 E2E 测试最怕两件事："
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/e26e981401?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-29T15:39:15.345880+00:00",
+      "url": "https://www.bestblogs.dev/article/dfc656a336?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-29T18:39:37.195057+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -308,26 +308,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-703c5bfcec",
+      "id": "eng-58840deeda",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "恩熙数字人的云端运行架构与稳定性实践",
-      "verdict": "恩熙数字人通过钉钉消息处理流程展示云端运行架构、身份权限与全链路稳定性实践，并利用 AI Agent 进行线上问题排查与研发迭代。",
+      "title": "我做了个大疆 Pocket 头追软件 - V2EX",
+      "verdict": "作者用 AI 技术开发了一款大疆 OSMO Pocket 头追软件，解决了延迟、刹车、角度、换手及边走边拍等五大问题，支持 AirPods 系列耳机和 iOS 18+ 设备，售价 19 元。",
       "whyItMatters": [
-        "本文以钉钉消息处理为主线，系统阐述恩熙数字人的云端架构、沙箱环境、权限分离、消息路由、图片文件引用、存储演进、工作区挂载、身份恢复、CLI 使用及 AI Agent 集成等工程实践，提供实际案例供研发人员参考。"
+        "本文介绍了作者基于 AI 训练数据开发的大疆 OSMO Pocket 头追软件，核心功能是通过 AirPods 耳机的头部姿态数据控制云台镜头转动和俯仰，实现「你看哪儿，镜头就拍哪儿」的效果。作者系统性地解决了延迟（镜头跟随头部 0.5 秒，选稳而非快）、刹车（头停时镜头同步停止）、角度换算（将人类自然转头幅度映射为云台可用范围）、换手无缝跟随以及边走边拍的复杂场景问题。经过数千条角度数据训练，软件现支持走路、换手、身体转动、手机息屏及手机同步拍摄等场景，要求为大疆 Pocket 4/4 Pro、AirPods 3/4/5 代/Pro 1/2/3 代/Max 及 iPhone iOS 18+。应用不收集个人数据，售价 19 元。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：恩熙数字人的云端运行架构与稳定性实践\n# 参考出处：https://www.bestblogs.dev/article/6ac888de34?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"恩熙数字人通过钉钉消息处理流程展示云端运行架构、身份权限与全链路稳定性实践，并利用 AI Agent 进行线上问题排查与研发迭代。\"\n  verification_checks:\n  - \"沙箱与 Runtime 提供隔离的计算环境，支持按需挂载工作区和版本热更新，保证多用户协作时互不影响。 根据文中 4.1-4.5 章节，\"\n  - \"消息处理采用 routeId 关联多阶段回传，使平台能够在不占用连接的情况下分段回复，提升资源利用效率。 3.1-3.2 节描述了消息进\"\n  - \"权限架构实现群沙箱与个人沙箱的身份分离，确保提交代码或推送分支时使用正确的用户授权。 5.1-5.3 节详细阐述了首次授权、换箱后身份恢\"",
+      "code": "# 实战主题：我做了个大疆 Pocket 头追软件 - V2EX\n# 参考出处：https://www.bestblogs.dev/article/e26e981401?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者用 AI 技术开发了一款大疆 OSMO Pocket 头追软件，解决了延迟、刹车、角度、换手及边走边拍等五大问题，支持 AirPods 系列\"\n  verification_checks:\n  - \"软件通过 AI 训练数据将头部姿态映射为云台控制指令，实现头追功能 作者收集数千条角度数据，让 AI 学习头部与镜头的对应关系，解决了自\"\n  - \"解决了延迟、刹车、角度、换手及边走边拍五大技术难题 延迟控制在 0.5 秒以内，选稳而非快；刹车问题通过算法同步停止；换手后系统能无缝恢\"\n  - \"支持 AirPods 系列耳机和 iOS 18+ 设备，应用不收集个人数据 硬件要求明确，数据隐私承诺提升用户信任度，售价 19 元，降\"",
       "checklist": [
-        "沙箱与 Runtime 提供隔离的计算环境，支持按需挂载工作区和版本热更新，保证多用户协作时互不影响。 根据文中 4.1-4.5 章节，沙箱生命周期、NAS 存储、热池管理以及热更新流程说明了如何在不影响用户工作区的前提下实现隔离与升级。",
-        "消息处理采用 routeId 关联多阶段回传，使平台能够在不占用连接的情况下分段回复，提升资源利用效率。 3.1-3.2 节描述了消息进入群沙箱、Runtime 投递、分段写回卡片的完整流程，说明了 routeId 的作用与分段回传的优势。",
-        "权限架构实现群沙箱与个人沙箱的身份分离，确保提交代码或推送分支时使用正确的用户授权。 5.1-5.3 节详细阐述了首次授权、换箱后身份恢复以及以本人身份提交的机制，确保了权限与身份的精准匹配。",
-        "存储方案从 Checkpoint 到 NAS，支持跨沙箱共享且保持文件持久性，满足‘接着改’的协作需求。 4.4 节对比了三种存储方案，指出 NAS 的按需挂载和共享目录的优势，解决了更换箱不丢工作的问题。"
+        "软件通过 AI 训练数据将头部姿态映射为云台控制指令，实现头追功能 作者收集数千条角度数据，让 AI 学习头部与镜头的对应关系，解决了自然转头幅度换算为云台可用范围的问题。",
+        "解决了延迟、刹车、角度、换手及边走边拍五大技术难题 延迟控制在 0.5 秒以内，选稳而非快；刹车问题通过算法同步停止；换手后系统能无缝恢复跟随；边走边拍通过复杂场景数据训练实现。",
+        "支持 AirPods 系列耳机和 iOS 18+ 设备，应用不收集个人数据 硬件要求明确，数据隐私承诺提升用户信任度，售价 19 元，降低使用门槛。",
+        "我用 AI 开发了一款大疆 OSMO Pocket 头追软件。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/6ac888de34?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-29T15:39:15.346753+00:00",
+      "url": "https://www.bestblogs.dev/article/e26e981401?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-29T18:39:37.195918+00:00",
       "kindLabel": "核心原理"
     },
     {
