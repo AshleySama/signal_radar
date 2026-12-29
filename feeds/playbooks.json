@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:25:04.998233+00:00",
+  "generatedAt": "2026-12-29T15:39:13.483062+00:00",
   "totalCount": 22,
   "kindCounts": {
     "pitfall": 3,
@@ -55,26 +55,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-d6cfd32fa6",
+      "id": "eng-b0cac7ba32",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "回测买地球、实盘亏成狗？我做了个 A 股模拟券商 TickSim：交易所规则撮合，开放 API，可以自部署 - V2EX",
-      "verdict": "作者开发了 A 股模拟券商 TickSim，支持 Python SDK 和 REST 接口，按交易所规则撮合实时行情，提供自部署和云端版本，帮助量化交易者降低回测与实盘验证的成本。",
+      "title": "Synthadoc：自托管的开源大模型知识库引擎",
+      "verdict": "作者推出 Synthadoc，一款自托管开源知识库引擎，将 PDF、PPT、表格、图片、音视频和网页编译成可链接的本地 Markdown 维基，支持行号引用、冲突标注和对抗审查。",
       "whyItMatters": [
-        "TickSim 是一个面向 A 股的模拟券商，用户的 Python 程序可通过 SDK 或 REST 接口下单，系统以实时行情按交易所规则（整手、涨跌停、T+1、盘口逐档成交等）进行撮合、结算和记账，支持多账户并行验证策略。平台提供 Cloud 版（注册即用）和自部署版，前者由平台提供实时行情，后者需用户自行接入行情源。用户可将脚本交由平台定时或常驻运行，账户支持生成只读分享链接，展示收益、回撤、夏普等指标，并通过哈希链验证历史数据不可篡改。演示账户显示 ETF 网格策略在真实行情下运行结果，验证了撮合引擎的准确性。"
+        "本推文介绍 Synthadoc——一款自托管开源大模型知识库引擎。它在入库时将 PDF、PPT、表格、图片、音视频和网页编译成互相链接的本地 Markdown 维基，每条结论附带原文件行号引用，冲突自动标出。支持双模型对抗审查，筛选夸大其词的内容。实测显示小模型入库 17 页文档约 0.04 美元，2000 页关键词检索约 20 毫秒，5000 页知识图谱 6 秒打开。内置 9 条维护流程和 12 个 MCP 工具，支持免费在线模型和本地 Ollama，提供 4 种团队角色权限、HTTPS 和 Docker 部署。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：回测买地球、实盘亏成狗？我做了个 A 股模拟券商 TickSim：交易所规则撮合，开放 API，可以自部署 - V2EX\n# 参考出处：https://www.bestblogs.dev/article/8d57e27fb4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者开发了 A 股模拟券商 TickSim，支持 Python SDK 和 REST 接口，按交易所规则撮合实时行情，提供自部署和云端版本，帮助\"\n  verification_checks:\n  - \"TickSim 提供完整的 A 股模拟交易平台，支持 Python SDK 和 REST 接口 用户无需自行编写撮合逻辑，直接通过标准接\"\n  - \"撮合规则严格遵循交易所规范，包括整手、涨跌停、T+1、盘口逐档成交等 这种设计确保了模拟交易的真实性，用户在回测后可放心将策略迁移到实盘\"\n  - \"提供 Cloud 版和自部署版两种部署方式，满足不同用户的需求 Cloud 版免维护，适合快速验证；自部署版数据完全由用户掌控，适合对数\"",
+      "code": "# 实战主题：Synthadoc：自托管的开源大模型知识库引擎\n# 参考出处：https://www.bestblogs.dev/status/2137851140930941209?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者推出 Synthadoc，一款自托管开源知识库引擎，将 PDF、PPT、表格、图片、音视频和网页编译成可链接的本地 Markdown 维基，\"\n  verification_checks:\n  - \"入库即编译为可链接的本地 Markdown 维基 将 PDF、PPT、表格、图片、音视频和网页在入库时处理成互相链接的 Markdown\"\n  - \"行号引用和冲突自动标注 每条结论都附带原文件行号，帮助溯源；新旧说法冲突时自动标记待复核，提升信息可靠性。\"\n  - \"支持双模型对抗审查 可让第二个模型进行对抗审查，筛选夸大其词和缺依据的说法，提高知识库内容的准确性。\"",
       "checklist": [
-        "TickSim 提供完整的 A 股模拟交易平台，支持 Python SDK 和 REST 接口 用户无需自行编写撮合逻辑，直接通过标准接口下单，系统自动按交易所规则处理，降低了量化策略开发的技术门槛。",
-        "撮合规则严格遵循交易所规范，包括整手、涨跌停、T+1、盘口逐档成交等 这种设计确保了模拟交易的真实性，用户在回测后可放心将策略迁移到实盘，减少因规则差异导致的盈亏偏差。",
-        "提供 Cloud 版和自部署版两种部署方式，满足不同用户的需求 Cloud 版免维护，适合快速验证；自部署版数据完全由用户掌控，适合对数据安全和隐私有高要求的机构或专业个人。",
-        "支持多账户并行、策略包模板丰富、运行可靠性高 用户可同时测试多个策略，避免资金和委扗叠带；模板化的策略结构降低了重复开发成本。"
+        "入库即编译为可链接的本地 Markdown 维基 将 PDF、PPT、表格、图片、音视频和网页在入库时处理成互相链接的 Markdown，支持在 Obsidian 中直接浏览，避免内容被锁在黑盒里。",
+        "行号引用和冲突自动标注 每条结论都附带原文件行号，帮助溯源；新旧说法冲突时自动标记待复核，提升信息可靠性。",
+        "支持双模型对抗审查 可让第二个模型进行对抗审查，筛选夸大其词和缺依据的说法，提高知识库内容的准确性。",
+        "高效的检索性能 实测 2000 页文档关键词检索约 20 毫秒，5000 页知识图谱 6 秒打开，适合中小规模的个人或团队研究库。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/8d57e27fb4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-29T10:25:07.324200+00:00",
+      "url": "https://www.bestblogs.dev/status/2137851140930941209?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-29T15:39:15.342856+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -124,26 +124,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-86e8bbbc23",
+      "id": "eng-d6cfd32fa6",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "AI 编程时代的降熵方法与工程实践",
-      "verdict": "文章指出 AI 编码导致代码熵增，全量审码不可行，文档驱动失效，主张架构驱动开发并通过共享架构图实现人机对齐。",
+      "title": "回测买地球、实盘亏成狗？我做了个 A 股模拟券商 TickSim：交易所规则撮合，开放 API，可以自部署 - V2EX",
+      "verdict": "作者开发了 A 股模拟券商 TickSim，支持 Python SDK 和 REST 接口，按交易所规则撮合实时行情，提供自部署和云端版本，帮助量化交易者降低回测与实盘验证的成本。",
       "whyItMatters": [
-        "文章从信息论和《人月神话》出发，指出 AI 编码产生大量偶发复杂度，使全量人工审码不可行，而文档驱动开发同样难以降熵。作者提出架构驱动开发（ADD），通过两层分离、四条设计原则和共享活体架构图实现人与 AI、AI 与 AI 的对齐，并展示 arch-model 工具的落地实践，帮助读者系统性降低信息熵、提升工程质量。"
+        "TickSim 是一个面向 A 股的模拟券商，用户的 Python 程序可通过 SDK 或 REST 接口下单，系统以实时行情按交易所规则（整手、涨跌停、T+1、盘口逐档成交等）进行撮合、结算和记账，支持多账户并行验证策略。平台提供 Cloud 版（注册即用）和自部署版，前者由平台提供实时行情，后者需用户自行接入行情源。用户可将脚本交由平台定时或常驻运行，账户支持生成只读分享链接，展示收益、回撤、夏普等指标，并通过哈希链验证历史数据不可篡改。演示账户显示 ETF 网格策略在真实行情下运行结果，验证了撮合引擎的准确性。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：AI 编程时代的降熵方法与工程实践\n# 参考出处：https://www.bestblogs.dev/article/42238490d2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章指出 AI 编码导致代码熵增，全量审码不可行，文档驱动失效，主张架构驱动开发并通过共享架构图实现人机对齐。\"\n  verification_checks:\n  - \"AI 编码导致代码熵增，全量人工审码不可行 代码生成速度提升 1～2 个数量级，但人类工作记忆和阅读带宽是生理常数，逐行审码会产生注意力\"\n  - \"架构驱动开发（ADD）通过概念完整性和两层分离降低信息熵 将业务意图与实现约束分层，只在必要时绘制低熵架构图，保持概念完整性，使代码变更\"\n  - \"共享架构图是人机对齐的最佳载体 通过统一的活体架构图谱，所有人和 AI 角色都基于同一低熵视图工作，避免传话失真和隐含假设漂移。\"",
+      "code": "# 实战主题：回测买地球、实盘亏成狗？我做了个 A 股模拟券商 TickSim：交易所规则撮合，开放 API，可以自部署 - V2EX\n# 参考出处：https://www.bestblogs.dev/article/8d57e27fb4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者开发了 A 股模拟券商 TickSim，支持 Python SDK 和 REST 接口，按交易所规则撮合实时行情，提供自部署和云端版本，帮助\"\n  verification_checks:\n  - \"TickSim 提供完整的 A 股模拟交易平台，支持 Python SDK 和 REST 接口 用户无需自行编写撮合逻辑，直接通过标准接\"\n  - \"撮合规则严格遵循交易所规范，包括整手、涨跌停、T+1、盘口逐档成交等 这种设计确保了模拟交易的真实性，用户在回测后可放心将策略迁移到实盘\"\n  - \"提供 Cloud 版和自部署版两种部署方式，满足不同用户的需求 Cloud 版免维护，适合快速验证；自部署版数据完全由用户掌控，适合对数\"",
       "checklist": [
-        "AI 编码导致代码熵增，全量人工审码不可行 代码生成速度提升 1～2 个数量级，但人类工作记忆和阅读带宽是生理常数，逐行审码会产生注意力衰减和人工瓶颈，无法保证系统质量。",
-        "架构驱动开发（ADD）通过概念完整性和两层分离降低信息熵 将业务意图与实现约束分层，只在必要时绘制低熵架构图，保持概念完整性，使代码变更受限于明确边界，提高可维护性。",
-        "共享架构图是人机对齐的最佳载体 通过统一的活体架构图谱，所有人和 AI 角色都基于同一低熵视图工作，避免传话失真和隐含假设漂移。",
-        "arch-model 工具实现 ADD 的两阶段门禁和协作流程 使用单一 .arch/*.mmd 文件作为真源，提供批注、两阶段审查、多 Agent 协作与演进沙盘，实现架构演进与代码落地的闭环。"
+        "TickSim 提供完整的 A 股模拟交易平台，支持 Python SDK 和 REST 接口 用户无需自行编写撮合逻辑，直接通过标准接口下单，系统自动按交易所规则处理，降低了量化策略开发的技术门槛。",
+        "撮合规则严格遵循交易所规范，包括整手、涨跌停、T+1、盘口逐档成交等 这种设计确保了模拟交易的真实性，用户在回测后可放心将策略迁移到实盘，减少因规则差异导致的盈亏偏差。",
+        "提供 Cloud 版和自部署版两种部署方式，满足不同用户的需求 Cloud 版免维护，适合快速验证；自部署版数据完全由用户掌控，适合对数据安全和隐私有高要求的机构或专业个人。",
+        "支持多账户并行、策略包模板丰富、运行可靠性高 用户可同时测试多个策略，避免资金和委扗叠带；模板化的策略结构降低了重复开发成本。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/42238490d2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-29T10:25:07.324989+00:00",
+      "url": "https://www.bestblogs.dev/article/8d57e27fb4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-29T15:39:15.344171+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -193,26 +193,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-58840deeda",
+      "id": "eng-86e8bbbc23",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "我做了个大疆 Pocket 头追软件 - V2EX",
-      "verdict": "作者用 AI 技术开发了一款大疆 OSMO Pocket 头追软件，解决了延迟、刹车、角度、换手及边走边拍等五大问题，支持 AirPods 系列耳机和 iOS 18+ 设备，售价 19 元。",
+      "title": "AI 编程时代的降熵方法与工程实践",
+      "verdict": "文章指出 AI 编码导致代码熵增，全量审码不可行，文档驱动失效，主张架构驱动开发并通过共享架构图实现人机对齐。",
       "whyItMatters": [
-        "本文介绍了作者基于 AI 训练数据开发的大疆 OSMO Pocket 头追软件，核心功能是通过 AirPods 耳机的头部姿态数据控制云台镜头转动和俯仰，实现「你看哪儿，镜头就拍哪儿」的效果。作者系统性地解决了延迟（镜头跟随头部 0.5 秒，选稳而非快）、刹车（头停时镜头同步停止）、角度换算（将人类自然转头幅度映射为云台可用范围）、换手无缝跟随以及边走边拍的复杂场景问题。经过数千条角度数据训练，软件现支持走路、换手、身体转动、手机息屏及手机同步拍摄等场景，要求为大疆 Pocket 4/4 Pro、AirPods 3/4/5 代/Pro 1/2/3 代/Max 及 iPhone iOS 18+。应用不收集个人数据，售价 19 元。"
+        "文章从信息论和《人月神话》出发，指出 AI 编码产生大量偶发复杂度，使全量人工审码不可行，而文档驱动开发同样难以降熵。作者提出架构驱动开发（ADD），通过两层分离、四条设计原则和共享活体架构图实现人与 AI、AI 与 AI 的对齐，并展示 arch-model 工具的落地实践，帮助读者系统性降低信息熵、提升工程质量。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：我做了个大疆 Pocket 头追软件 - V2EX\n# 参考出处：https://www.bestblogs.dev/article/e26e981401?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者用 AI 技术开发了一款大疆 OSMO Pocket 头追软件，解决了延迟、刹车、角度、换手及边走边拍等五大问题，支持 AirPods 系列\"\n  verification_checks:\n  - \"软件通过 AI 训练数据将头部姿态映射为云台控制指令，实现头追功能 作者收集数千条角度数据，让 AI 学习头部与镜头的对应关系，解决了自\"\n  - \"解决了延迟、刹车、角度、换手及边走边拍五大技术难题 延迟控制在 0.5 秒以内，选稳而非快；刹车问题通过算法同步停止；换手后系统能无缝恢\"\n  - \"支持 AirPods 系列耳机和 iOS 18+ 设备，应用不收集个人数据 硬件要求明确，数据隐私承诺提升用户信任度，售价 19 元，降\"",
+      "code": "# 实战主题：AI 编程时代的降熵方法与工程实践\n# 参考出处：https://www.bestblogs.dev/article/42238490d2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章指出 AI 编码导致代码熵增，全量审码不可行，文档驱动失效，主张架构驱动开发并通过共享架构图实现人机对齐。\"\n  verification_checks:\n  - \"AI 编码导致代码熵增，全量人工审码不可行 代码生成速度提升 1～2 个数量级，但人类工作记忆和阅读带宽是生理常数，逐行审码会产生注意力\"\n  - \"架构驱动开发（ADD）通过概念完整性和两层分离降低信息熵 将业务意图与实现约束分层，只在必要时绘制低熵架构图，保持概念完整性，使代码变更\"\n  - \"共享架构图是人机对齐的最佳载体 通过统一的活体架构图谱，所有人和 AI 角色都基于同一低熵视图工作，避免传话失真和隐含假设漂移。\"",
       "checklist": [
-        "软件通过 AI 训练数据将头部姿态映射为云台控制指令，实现头追功能 作者收集数千条角度数据，让 AI 学习头部与镜头的对应关系，解决了自然转头幅度换算为云台可用范围的问题。",
-        "解决了延迟、刹车、角度、换手及边走边拍五大技术难题 延迟控制在 0.5 秒以内，选稳而非快；刹车问题通过算法同步停止；换手后系统能无缝恢复跟随；边走边拍通过复杂场景数据训练实现。",
-        "支持 AirPods 系列耳机和 iOS 18+ 设备，应用不收集个人数据 硬件要求明确，数据隐私承诺提升用户信任度，售价 19 元，降低使用门槛。",
-        "我用 AI 开发了一款大疆 OSMO Pocket 头追软件。"
+        "AI 编码导致代码熵增，全量人工审码不可行 代码生成速度提升 1～2 个数量级，但人类工作记忆和阅读带宽是生理常数，逐行审码会产生注意力衰减和人工瓶颈，无法保证系统质量。",
+        "架构驱动开发（ADD）通过概念完整性和两层分离降低信息熵 将业务意图与实现约束分层，只在必要时绘制低熵架构图，保持概念完整性，使代码变更受限于明确边界，提高可维护性。",
+        "共享架构图是人机对齐的最佳载体 通过统一的活体架构图谱，所有人和 AI 角色都基于同一低熵视图工作，避免传话失真和隐含假设漂移。",
+        "arch-model 工具实现 ADD 的两阶段门禁和协作流程 使用单一 .arch/*.mmd 文件作为真源，提供批注、两阶段审查、多 Agent 协作与演进沙盘，实现架构演进与代码落地的闭环。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/e26e981401?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-29T10:25:07.325840+00:00",
+      "url": "https://www.bestblogs.dev/article/42238490d2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-29T15:39:15.344971+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -262,26 +262,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-703c5bfcec",
+      "id": "eng-58840deeda",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "恩熙数字人的云端运行架构与稳定性实践",
-      "verdict": "恩熙数字人通过钉钉消息处理流程展示云端运行架构、身份权限与全链路稳定性实践，并利用 AI Agent 进行线上问题排查与研发迭代。",
+      "title": "我做了个大疆 Pocket 头追软件 - V2EX",
+      "verdict": "作者用 AI 技术开发了一款大疆 OSMO Pocket 头追软件，解决了延迟、刹车、角度、换手及边走边拍等五大问题，支持 AirPods 系列耳机和 iOS 18+ 设备，售价 19 元。",
       "whyItMatters": [
-        "本文以钉钉消息处理为主线，系统阐述恩熙数字人的云端架构、沙箱环境、权限分离、消息路由、图片文件引用、存储演进、工作区挂载、身份恢复、CLI 使用及 AI Agent 集成等工程实践，提供实际案例供研发人员参考。"
+        "本文介绍了作者基于 AI 训练数据开发的大疆 OSMO Pocket 头追软件，核心功能是通过 AirPods 耳机的头部姿态数据控制云台镜头转动和俯仰，实现「你看哪儿，镜头就拍哪儿」的效果。作者系统性地解决了延迟（镜头跟随头部 0.5 秒，选稳而非快）、刹车（头停时镜头同步停止）、角度换算（将人类自然转头幅度映射为云台可用范围）、换手无缝跟随以及边走边拍的复杂场景问题。经过数千条角度数据训练，软件现支持走路、换手、身体转动、手机息屏及手机同步拍摄等场景，要求为大疆 Pocket 4/4 Pro、AirPods 3/4/5 代/Pro 1/2/3 代/Max 及 iPhone iOS 18+。应用不收集个人数据，售价 19 元。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：恩熙数字人的云端运行架构与稳定性实践\n# 参考出处：https://www.bestblogs.dev/article/6ac888de34?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"恩熙数字人通过钉钉消息处理流程展示云端运行架构、身份权限与全链路稳定性实践，并利用 AI Agent 进行线上问题排查与研发迭代。\"\n  verification_checks:\n  - \"沙箱与 Runtime 提供隔离的计算环境，支持按需挂载工作区和版本热更新，保证多用户协作时互不影响。 根据文中 4.1-4.5 章节，\"\n  - \"消息处理采用 routeId 关联多阶段回传，使平台能够在不占用连接的情况下分段回复，提升资源利用效率。 3.1-3.2 节描述了消息进\"\n  - \"权限架构实现群沙箱与个人沙箱的身份分离，确保提交代码或推送分支时使用正确的用户授权。 5.1-5.3 节详细阐述了首次授权、换箱后身份恢\"",
+      "code": "# 实战主题：我做了个大疆 Pocket 头追软件 - V2EX\n# 参考出处：https://www.bestblogs.dev/article/e26e981401?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者用 AI 技术开发了一款大疆 OSMO Pocket 头追软件，解决了延迟、刹车、角度、换手及边走边拍等五大问题，支持 AirPods 系列\"\n  verification_checks:\n  - \"软件通过 AI 训练数据将头部姿态映射为云台控制指令，实现头追功能 作者收集数千条角度数据，让 AI 学习头部与镜头的对应关系，解决了自\"\n  - \"解决了延迟、刹车、角度、换手及边走边拍五大技术难题 延迟控制在 0.5 秒以内，选稳而非快；刹车问题通过算法同步停止；换手后系统能无缝恢\"\n  - \"支持 AirPods 系列耳机和 iOS 18+ 设备，应用不收集个人数据 硬件要求明确，数据隐私承诺提升用户信任度，售价 19 元，降\"",
       "checklist": [
-        "沙箱与 Runtime 提供隔离的计算环境，支持按需挂载工作区和版本热更新，保证多用户协作时互不影响。 根据文中 4.1-4.5 章节，沙箱生命周期、NAS 存储、热池管理以及热更新流程说明了如何在不影响用户工作区的前提下实现隔离与升级。",
-        "消息处理采用 routeId 关联多阶段回传，使平台能够在不占用连接的情况下分段回复，提升资源利用效率。 3.1-3.2 节描述了消息进入群沙箱、Runtime 投递、分段写回卡片的完整流程，说明了 routeId 的作用与分段回传的优势。",
-        "权限架构实现群沙箱与个人沙箱的身份分离，确保提交代码或推送分支时使用正确的用户授权。 5.1-5.3 节详细阐述了首次授权、换箱后身份恢复以及以本人身份提交的机制，确保了权限与身份的精准匹配。",
-        "存储方案从 Checkpoint 到 NAS，支持跨沙箱共享且保持文件持久性，满足‘接着改’的协作需求。 4.4 节对比了三种存储方案，指出 NAS 的按需挂载和共享目录的优势，解决了更换箱不丢工作的问题。"
+        "软件通过 AI 训练数据将头部姿态映射为云台控制指令，实现头追功能 作者收集数千条角度数据，让 AI 学习头部与镜头的对应关系，解决了自然转头幅度换算为云台可用范围的问题。",
+        "解决了延迟、刹车、角度、换手及边走边拍五大技术难题 延迟控制在 0.5 秒以内，选稳而非快；刹车问题通过算法同步停止；换手后系统能无缝恢复跟随；边走边拍通过复杂场景数据训练实现。",
+        "支持 AirPods 系列耳机和 iOS 18+ 设备，应用不收集个人数据 硬件要求明确，数据隐私承诺提升用户信任度，售价 19 元，降低使用门槛。",
+        "我用 AI 开发了一款大疆 OSMO Pocket 头追软件。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/6ac888de34?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-29T10:25:07.326645+00:00",
+      "url": "https://www.bestblogs.dev/article/e26e981401?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-29T15:39:15.345880+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -308,26 +308,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-03205cb47a",
+      "id": "eng-703c5bfcec",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "造了个比较冷门的轮子：用 Rust 写了套施工进度横道图 + 国标双代号时标网络图工具，支持直读 Project (.mpp) 和 Excel 公式导 CAD",
-      "verdict": "作者用纯 Rust 开源了 OpenZebra，可直接解析 .mpp 二进制与 Excel 公式，生成符合国标 JGJ/T 121 的双代号时标网络图并导出 300 DPI 图纸与分图层 DXF。",
+      "title": "恩熙数字人的云端运行架构与稳定性实践",
+      "verdict": "恩熙数字人通过钉钉消息处理流程展示云端运行架构、身份权限与全链路稳定性实践，并利用 AI Agent 进行线上问题排查与研发迭代。",
       "whyItMatters": [
-        "作者在帮工地总工做施工方案自动化时发现，国内土木、水电工程报审所需的《双代号时标网络图》（国标 JGJ/T 121）没有开源实现，于是用纯 Rust 写了 OpenZebra 并开源，提供 GitHub Pages 在线体验与隧洞、深基坑、主体结构等模板。工具在 Rust 内按 MS-CFB（OLE2 复合文档）规范实现 FAT / MiniFAT 扇区读取，解析 `TBkndTask`、`TBkndCons` 流并过滤幽灵删除槽位，从而免去 JVM 依赖直接读 `.mpp`，作者用 28 份真实工程文件验证大纲层级与 FS/SS/FF/SF 搭接可还原。导入 `.xlsx` 时用 `zip + quick-xml` 解析单元格 ` ` 公式标签，把 `=F4+1` 这类静态工期表反推成可联动顺延的逻辑网。输出侧集成 `resvg + tiny-skia` 在内存渲染 300 DPI PNG（数百道工序约 45ms），并按 AC1009 规范直出带 SOLID 填充和分图层的 `.dxf`，另内置 `open-zebra mcp` 子命令供 Claude Code、Cursor 调用。仓库还附带无依赖的单文件 HTML 工作台，可离线打开并高亮单道工序的上下游关键链路。目前版本为 v2.0.0，作者自述仍有边界情况未覆盖。"
+        "本文以钉钉消息处理为主线，系统阐述恩熙数字人的云端架构、沙箱环境、权限分离、消息路由、图片文件引用、存储演进、工作区挂载、身份恢复、CLI 使用及 AI Agent 集成等工程实践，提供实际案例供研发人员参考。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：造了个比较冷门的轮子：用 Rust 写了套施工进度横道图 + 国标双代号时标网络图工具，支持直读 Project (.mpp) 和 Excel 公式导 CAD\n# 参考出处：https://www.bestblogs.dev/article/c2b4ce7468?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者用纯 Rust 开源了 OpenZebra，可直接解析 .mpp 二进制与 Excel 公式，生成符合国标 JGJ/T 121 的双代号时标\"\n  verification_checks:\n  - \"OpenZebra 用纯 Rust 实现了施工进度横道图与国标 JGJ/T 121 双代号时标网络图，填补了该细分场景的开源空白 作者指\"\n  - \"在 Rust 内直接解析微软 Project 的 .mpp 二进制，避免引入 JVM 依赖 对照 MS-CFB（OLE2 复合文档）规范\"\n  - \"通过解析 Excel 单元格底层 ` ` 公式标签，把静态工期表反推为可自动顺延的逻辑网 针对工程人习惯写 `=F4+1`、`=E3+3\"",
+      "code": "# 实战主题：恩熙数字人的云端运行架构与稳定性实践\n# 参考出处：https://www.bestblogs.dev/article/6ac888de34?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"恩熙数字人通过钉钉消息处理流程展示云端运行架构、身份权限与全链路稳定性实践，并利用 AI Agent 进行线上问题排查与研发迭代。\"\n  verification_checks:\n  - \"沙箱与 Runtime 提供隔离的计算环境，支持按需挂载工作区和版本热更新，保证多用户协作时互不影响。 根据文中 4.1-4.5 章节，\"\n  - \"消息处理采用 routeId 关联多阶段回传，使平台能够在不占用连接的情况下分段回复，提升资源利用效率。 3.1-3.2 节描述了消息进\"\n  - \"权限架构实现群沙箱与个人沙箱的身份分离，确保提交代码或推送分支时使用正确的用户授权。 5.1-5.3 节详细阐述了首次授权、换箱后身份恢\"",
       "checklist": [
-        "OpenZebra 用纯 Rust 实现了施工进度横道图与国标 JGJ/T 121 双代号时标网络图，填补了该细分场景的开源空白 作者指出通用甘特图库很多，但报审要求的节点编号 i",
-        "在 Rust 内直接解析微软 Project 的 .mpp 二进制，避免引入 JVM 依赖 对照 MS-CFB（OLE2 复合文档）规范实现 FAT / MiniFAT 扇区读取，解析 `TBkndTask` 与 `TBkndCons` 定长/变长流，并过滤 Project 反复编辑留下的幽灵删除槽位；作者用 28 份真实工程文件验证大纲层级与 FS/SS/FF/SF 搭接可原样还原。",
-        "通过解析 Excel 单元格底层 ` ` 公式标签，把静态工期表反推为可自动顺延的逻辑网 针对工程人习惯写 `=F4+1`、`=E3+3` 的做法，导入器用 `zip + quick-xml` 读取 `.xlsx` 并跳过隐藏草稿列，使导入后的工序关系能联动更新，而不是死表。",
-        "单文件二进制即可输出 300 DPI 图纸与 AutoCAD DXF，并内置 MCP 子命令供 AI 调用 用 `resvg + tiny-skia` 加载系统宋体在内存渲染高清 PNG（数百道工序约 45ms），按 AC1009 规范直出带 SOLID 实心填充和分图层的 `.dxf`，避免服务端装无头 Chrome 截图；`open-zebra mcp` 可接入 Claude Code 或 Cursor 排工期出图。"
+        "沙箱与 Runtime 提供隔离的计算环境，支持按需挂载工作区和版本热更新，保证多用户协作时互不影响。 根据文中 4.1-4.5 章节，沙箱生命周期、NAS 存储、热池管理以及热更新流程说明了如何在不影响用户工作区的前提下实现隔离与升级。",
+        "消息处理采用 routeId 关联多阶段回传，使平台能够在不占用连接的情况下分段回复，提升资源利用效率。 3.1-3.2 节描述了消息进入群沙箱、Runtime 投递、分段写回卡片的完整流程，说明了 routeId 的作用与分段回传的优势。",
+        "权限架构实现群沙箱与个人沙箱的身份分离，确保提交代码或推送分支时使用正确的用户授权。 5.1-5.3 节详细阐述了首次授权、换箱后身份恢复以及以本人身份提交的机制，确保了权限与身份的精准匹配。",
+        "存储方案从 Checkpoint 到 NAS，支持跨沙箱共享且保持文件持久性，满足‘接着改’的协作需求。 4.4 节对比了三种存储方案，指出 NAS 的按需挂载和共享目录的优势，解决了更换箱不丢工作的问题。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/c2b4ce7468?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-29T10:25:07.327944+00:00",
+      "url": "https://www.bestblogs.dev/article/6ac888de34?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-29T15:39:15.346753+00:00",
       "kindLabel": "核心原理"
     },
     {
