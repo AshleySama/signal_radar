@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T21:26:05.148159+00:00",
+  "generatedAt": "2026-12-29T04:34:09.401872+00:00",
   "totalCount": 23,
   "kindCounts": {
     "pitfall": 3,
@@ -123,26 +123,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-86e8bbbc23",
+      "id": "eng-b4466f6289",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "AI 编程时代的降熵方法与工程实践",
-      "verdict": "文章指出 AI 编码导致代码熵增，全量审码不可行，文档驱动失效，主张架构驱动开发并通过共享架构图实现人机对齐。",
+      "title": "PassWall 与 KWall 固件分支对比",
+      "verdict": "作者详细对比说明 PassWall 传统固件与 KWall 分支的架构差异，阐述何时应选择 KWall 以节省资源。",
       "whyItMatters": [
-        "文章从信息论和《人月神话》出发，指出 AI 编码产生大量偶发复杂度，使全量人工审码不可行，而文档驱动开发同样难以降熵。作者提出架构驱动开发（ADD），通过两层分离、四条设计原则和共享活体架构图实现人与 AI、AI 与 AI 的对齐，并展示 arch-model 工具的落地实践，帮助读者系统性降低信息熵、提升工程质量。"
+        "作者原本常用 Kwrt 固件，后发现 PassWall 界面在更新后频繁变更。进一步发现中段时间使用的是 kiddin9 基于 PassWall 的分支 KWall，核心架构已重写。KWall 彻底移除 fw3/iptables 和多内核全家桶，收敛为纯 fw4 加单核 sing-box-extended，内置 kwall_slim 进行 25%–30% 的瘦身，显著提升对低内存、低闪存硬路由的友好性。作者总结：追求稳定、需原生 Xray 或多内核支持时继续使用 PassWall；若使用现代 fw4 或 Kwrt 固件、只需单核 sing-box、想省资源、追求零断流热门节点，则可试试 KWall。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：AI 编程时代的降熵方法与工程实践\n# 参考出处：https://www.bestblogs.dev/article/42238490d2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章指出 AI 编码导致代码熵增，全量审码不可行，文档驱动失效，主张架构驱动开发并通过共享架构图实现人机对齐。\"\n  verification_checks:\n  - \"AI 编码导致代码熵增，全量人工审码不可行 代码生成速度提升 1～2 个数量级，但人类工作记忆和阅读带宽是生理常数，逐行审码会产生注意力\"\n  - \"架构驱动开发（ADD）通过概念完整性和两层分离降低信息熵 将业务意图与实现约束分层，只在必要时绘制低熵架构图，保持概念完整性，使代码变更\"\n  - \"共享架构图是人机对齐的最佳载体 通过统一的活体架构图谱，所有人和 AI 角色都基于同一低熵视图工作，避免传话失真和隐含假设漂移。\"",
+      "code": "# 实战主题：PassWall 与 KWall 固件分支对比\n# 参考出处：https://www.bestblogs.dev/status/2137731805331816451?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者详细对比说明 PassWall 传统固件与 KWall 分支的架构差异，阐述何时应选择 KWall 以节省资源。\"\n  verification_checks:\n  - \"KWall 削减资源占用 移除旧版依赖，采用纯 fw4 + sing-box-extended，瘦身 25%–30%，对低配硬件更友好。\"\n  - \"PassWall 适合多场景需求 保留原生 Xray 与多内核支持，适合对稳定性和兼容性有高要求的用户。\"\n  - \"选择依据明确 根据固件版本、 sing-box 使用场景和资源需求，用户可做出合理选择。\"",
       "checklist": [
-        "AI 编码导致代码熵增，全量人工审码不可行 代码生成速度提升 1～2 个数量级，但人类工作记忆和阅读带宽是生理常数，逐行审码会产生注意力衰减和人工瓶颈，无法保证系统质量。",
-        "架构驱动开发（ADD）通过概念完整性和两层分离降低信息熵 将业务意图与实现约束分层，只在必要时绘制低熵架构图，保持概念完整性，使代码变更受限于明确边界，提高可维护性。",
-        "共享架构图是人机对齐的最佳载体 通过统一的活体架构图谱，所有人和 AI 角色都基于同一低熵视图工作，避免传话失真和隐含假设漂移。",
-        "arch-model 工具实现 ADD 的两阶段门禁和协作流程 使用单一 .arch/*.mmd 文件作为真源，提供批注、两阶段审查、多 Agent 协作与演进沙盘，实现架构演进与代码落地的闭环。"
+        "KWall 削减资源占用 移除旧版依赖，采用纯 fw4 + sing-box-extended，瘦身 25%–30%，对低配硬件更友好。",
+        "PassWall 适合多场景需求 保留原生 Xray 与多内核支持，适合对稳定性和兼容性有高要求的用户。",
+        "选择依据明确 根据固件版本、 sing-box 使用场景和资源需求，用户可做出合理选择。",
+        "KWall 砍掉了 fw3/iptables 和多内核全家桶，收敛成纯 fw4 加单核 sing-box-extended，内置的 kwall_slim 瘦身了 25%–30%，对小内存、小闪存的硬路由很友好。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/42238490d2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-28T21:26:06.023351+00:00",
+      "url": "https://www.bestblogs.dev/status/2137731805331816451?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-29T04:34:10.443873+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -192,26 +192,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-03205cb47a",
+      "id": "eng-d6cfd32fa6",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "造了个比较冷门的轮子：用 Rust 写了套施工进度横道图 + 国标双代号时标网络图工具，支持直读 Project (.mpp) 和 Excel 公式导 CAD",
-      "verdict": "作者用纯 Rust 开源了 OpenZebra，可直接解析 .mpp 二进制与 Excel 公式，生成符合国标 JGJ/T 121 的双代号时标网络图并导出 300 DPI 图纸与分图层 DXF。",
+      "title": "回测买地球、实盘亏成狗？我做了个 A 股模拟券商 TickSim：交易所规则撮合，开放 API，可以自部署 - V2EX",
+      "verdict": "作者开发了 A 股模拟券商 TickSim，支持 Python SDK 和 REST 接口，按交易所规则撮合实时行情，提供自部署和云端版本，帮助量化交易者降低回测与实盘验证的成本。",
       "whyItMatters": [
-        "作者在帮工地总工做施工方案自动化时发现，国内土木、水电工程报审所需的《双代号时标网络图》（国标 JGJ/T 121）没有开源实现，于是用纯 Rust 写了 OpenZebra 并开源，提供 GitHub Pages 在线体验与隧洞、深基坑、主体结构等模板。工具在 Rust 内按 MS-CFB（OLE2 复合文档）规范实现 FAT / MiniFAT 扇区读取，解析 `TBkndTask`、`TBkndCons` 流并过滤幽灵删除槽位，从而免去 JVM 依赖直接读 `.mpp`，作者用 28 份真实工程文件验证大纲层级与 FS/SS/FF/SF 搭接可还原。导入 `.xlsx` 时用 `zip + quick-xml` 解析单元格 ` ` 公式标签，把 `=F4+1` 这类静态工期表反推成可联动顺延的逻辑网。输出侧集成 `resvg + tiny-skia` 在内存渲染 300 DPI PNG（数百道工序约 45ms），并按 AC1009 规范直出带 SOLID 填充和分图层的 `.dxf`，另内置 `open-zebra mcp` 子命令供 Claude Code、Cursor 调用。仓库还附带无依赖的单文件 HTML 工作台，可离线打开并高亮单道工序的上下游关键链路。目前版本为 v2.0.0，作者自述仍有边界情况未覆盖。"
+        "TickSim 是一个面向 A 股的模拟券商，用户的 Python 程序可通过 SDK 或 REST 接口下单，系统以实时行情按交易所规则（整手、涨跌停、T+1、盘口逐档成交等）进行撮合、结算和记账，支持多账户并行验证策略。平台提供 Cloud 版（注册即用）和自部署版，前者由平台提供实时行情，后者需用户自行接入行情源。用户可将脚本交由平台定时或常驻运行，账户支持生成只读分享链接，展示收益、回撤、夏普等指标，并通过哈希链验证历史数据不可篡改。演示账户显示 ETF 网格策略在真实行情下运行结果，验证了撮合引擎的准确性。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：造了个比较冷门的轮子：用 Rust 写了套施工进度横道图 + 国标双代号时标网络图工具，支持直读 Project (.mpp) 和 Excel 公式导 CAD\n# 参考出处：https://www.bestblogs.dev/article/c2b4ce7468?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者用纯 Rust 开源了 OpenZebra，可直接解析 .mpp 二进制与 Excel 公式，生成符合国标 JGJ/T 121 的双代号时标\"\n  verification_checks:\n  - \"OpenZebra 用纯 Rust 实现了施工进度横道图与国标 JGJ/T 121 双代号时标网络图，填补了该细分场景的开源空白 作者指\"\n  - \"在 Rust 内直接解析微软 Project 的 .mpp 二进制，避免引入 JVM 依赖 对照 MS-CFB（OLE2 复合文档）规范\"\n  - \"通过解析 Excel 单元格底层 ` ` 公式标签，把静态工期表反推为可自动顺延的逻辑网 针对工程人习惯写 `=F4+1`、`=E3+3\"",
+      "code": "# 实战主题：回测买地球、实盘亏成狗？我做了个 A 股模拟券商 TickSim：交易所规则撮合，开放 API，可以自部署 - V2EX\n# 参考出处：https://www.bestblogs.dev/article/8d57e27fb4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者开发了 A 股模拟券商 TickSim，支持 Python SDK 和 REST 接口，按交易所规则撮合实时行情，提供自部署和云端版本，帮助\"\n  verification_checks:\n  - \"TickSim 提供完整的 A 股模拟交易平台，支持 Python SDK 和 REST 接口 用户无需自行编写撮合逻辑，直接通过标准接\"\n  - \"撮合规则严格遵循交易所规范，包括整手、涨跌停、T+1、盘口逐档成交等 这种设计确保了模拟交易的真实性，用户在回测后可放心将策略迁移到实盘\"\n  - \"提供 Cloud 版和自部署版两种部署方式，满足不同用户的需求 Cloud 版免维护，适合快速验证；自部署版数据完全由用户掌控，适合对数\"",
       "checklist": [
-        "OpenZebra 用纯 Rust 实现了施工进度横道图与国标 JGJ/T 121 双代号时标网络图，填补了该细分场景的开源空白 作者指出通用甘特图库很多，但报审要求的节点编号 i",
-        "在 Rust 内直接解析微软 Project 的 .mpp 二进制，避免引入 JVM 依赖 对照 MS-CFB（OLE2 复合文档）规范实现 FAT / MiniFAT 扇区读取，解析 `TBkndTask` 与 `TBkndCons` 定长/变长流，并过滤 Project 反复编辑留下的幽灵删除槽位；作者用 28 份真实工程文件验证大纲层级与 FS/SS/FF/SF 搭接可原样还原。",
-        "通过解析 Excel 单元格底层 ` ` 公式标签，把静态工期表反推为可自动顺延的逻辑网 针对工程人习惯写 `=F4+1`、`=E3+3` 的做法，导入器用 `zip + quick-xml` 读取 `.xlsx` 并跳过隐藏草稿列，使导入后的工序关系能联动更新，而不是死表。",
-        "单文件二进制即可输出 300 DPI 图纸与 AutoCAD DXF，并内置 MCP 子命令供 AI 调用 用 `resvg + tiny-skia` 加载系统宋体在内存渲染高清 PNG（数百道工序约 45ms），按 AC1009 规范直出带 SOLID 实心填充和分图层的 `.dxf`，避免服务端装无头 Chrome 截图；`open-zebra mcp` 可接入 Claude Code 或 Cursor 排工期出图。"
+        "TickSim 提供完整的 A 股模拟交易平台，支持 Python SDK 和 REST 接口 用户无需自行编写撮合逻辑，直接通过标准接口下单，系统自动按交易所规则处理，降低了量化策略开发的技术门槛。",
+        "撮合规则严格遵循交易所规范，包括整手、涨跌停、T+1、盘口逐档成交等 这种设计确保了模拟交易的真实性，用户在回测后可放心将策略迁移到实盘，减少因规则差异导致的盈亏偏差。",
+        "提供 Cloud 版和自部署版两种部署方式，满足不同用户的需求 Cloud 版免维护，适合快速验证；自部署版数据完全由用户掌控，适合对数据安全和隐私有高要求的机构或专业个人。",
+        "支持多账户并行、策略包模板丰富、运行可靠性高 用户可同时测试多个策略，避免资金和委扗叠带；模板化的策略结构降低了重复开发成本。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/c2b4ce7468?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-28T21:26:06.024787+00:00",
+      "url": "https://www.bestblogs.dev/article/8d57e27fb4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-29T04:34:10.444928+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -261,26 +261,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-84d59a5e95",
+      "id": "eng-86e8bbbc23",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "新手入门阿里云千问大模型，网页端免费试用、API 免费额度领取与调试",
-      "verdict": "文章系统阐述了千问大模型的网页端免费使用和 API 新人免费额度获取、使用及额度监控与风险规避的完整流程，帮助零基础用户低成本快速体验大模型能力。",
+      "title": "AI 编程时代的降熵方法与工程实践",
+      "verdict": "文章指出 AI 编码导致代码熵增，全量审码不可行，文档驱动失效，主张架构驱动开发并通过共享架构图实现人机对齐。",
       "whyItMatters": [
-        "本文介绍了千问大模型的两种免费使用渠道——网页端对话和 API 新人额度，详细描述了注册、登录、模型选择、上传文档、代码调用示例以及额度监控和防止意外扣费的关键步骤，适合新手快速上手并规避费用风险。"
+        "文章从信息论和《人月神话》出发，指出 AI 编码产生大量偶发复杂度，使全量人工审码不可行，而文档驱动开发同样难以降熵。作者提出架构驱动开发（ADD），通过两层分离、四条设计原则和共享活体架构图实现人与 AI、AI 与 AI 的对齐，并展示 arch-model 工具的落地实践，帮助读者系统性降低信息熵、提升工程质量。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：新手入门阿里云千问大模型，网页端免费试用、API 免费额度领取与调试\n# 参考出处：https://www.bestblogs.dev/article/fdf3b3283a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章系统阐述了千问大模型的网页端免费使用和 API 新人免费额度获取、使用及额度监控与风险规避的完整流程，帮助零基础用户低成本快速体验大模型能力\"\n  verification_checks:\n  - \"千问大模型提供网页端和 API 两种免费使用渠道，适配普通用户和开发者 文章指出网页端无需代码即可直接使用，API 则提供 Token \"\n  - \"必须开启额度用尽即停以防止免费额度耗尽后产生计费 文中强调实名认证账号默认关闭该开关，需要手动开启，以避免超额扣费\"\n  - \"建议优先使用 Flash 模型进行调试，Max 模型仅用于复杂任务以降低额度消耗 不同模型消耗速率不同，Flash 消耗更低，Max 适\"",
+      "code": "# 实战主题：AI 编程时代的降熵方法与工程实践\n# 参考出处：https://www.bestblogs.dev/article/42238490d2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章指出 AI 编码导致代码熵增，全量审码不可行，文档驱动失效，主张架构驱动开发并通过共享架构图实现人机对齐。\"\n  verification_checks:\n  - \"AI 编码导致代码熵增，全量人工审码不可行 代码生成速度提升 1～2 个数量级，但人类工作记忆和阅读带宽是生理常数，逐行审码会产生注意力\"\n  - \"架构驱动开发（ADD）通过概念完整性和两层分离降低信息熵 将业务意图与实现约束分层，只在必要时绘制低熵架构图，保持概念完整性，使代码变更\"\n  - \"共享架构图是人机对齐的最佳载体 通过统一的活体架构图谱，所有人和 AI 角色都基于同一低熵视图工作，避免传话失真和隐含假设漂移。\"",
       "checklist": [
-        "千问大模型提供网页端和 API 两种免费使用渠道，适配普通用户和开发者 文章指出网页端无需代码即可直接使用，API 则提供 Token 额度供编程调用，两者额度独立且互不影响",
-        "必须开启额度用尽即停以防止免费额度耗尽后产生计费 文中强调实名认证账号默认关闭该开关，需要手动开启，以避免超额扣费",
-        "建议优先使用 Flash 模型进行调试，Max 模型仅用于复杂任务以降低额度消耗 不同模型消耗速率不同，Flash 消耗更低，Max 适合复杂推理，合理选择可节省免费额度",
-        "提供 curl 和 Python 代码示例，并附带额度监控脚本 文章给出具体的 curl 和 Python 调用示例以及 shell 脚本用于定时采集 Token 使用量，帮助开发者快速上手并监控"
+        "AI 编码导致代码熵增，全量人工审码不可行 代码生成速度提升 1～2 个数量级，但人类工作记忆和阅读带宽是生理常数，逐行审码会产生注意力衰减和人工瓶颈，无法保证系统质量。",
+        "架构驱动开发（ADD）通过概念完整性和两层分离降低信息熵 将业务意图与实现约束分层，只在必要时绘制低熵架构图，保持概念完整性，使代码变更受限于明确边界，提高可维护性。",
+        "共享架构图是人机对齐的最佳载体 通过统一的活体架构图谱，所有人和 AI 角色都基于同一低熵视图工作，避免传话失真和隐含假设漂移。",
+        "arch-model 工具实现 ADD 的两阶段门禁和协作流程 使用单一 .arch/*.mmd 文件作为真源，提供批注、两阶段审查、多 Agent 协作与演进沙盘，实现架构演进与代码落地的闭环。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/fdf3b3283a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-28T21:26:06.025502+00:00",
+      "url": "https://www.bestblogs.dev/article/42238490d2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-29T04:34:10.445588+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -307,26 +307,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-4cee79820a",
+      "id": "eng-554031d315",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "AI 写的代码没错，测试也全过了，上线为什么还会出事？",
-      "verdict": "AI 代码语法无误且测试全过，但因未确认业务规则导致上线后仍可能出现数据错误。",
+      "stack": "SQLite / 数据库工程",
+      "title": "用 Rust + PostgreSQL 17 写了个跨机器团队与 AI Agent 协作空间 OwlSpace，适配 Cloudflare Serverless 缩容到零与单机自托管 - V2EX",
+      "verdict": "作者用 Rust + PostgreSQL 17 构建了 OwlSpace 协作平台，支持跨机器团队与 AI Agent 协作，兼容 Cloudflare Serverless 可缩容至零，同时支持单机 Docker 自托管。",
       "whyItMatters": [
-        "文章描述了一次 AI 生成的 CSV 导出提速 PR，性能从 3.2 秒降至约 40 毫秒且所有测试通过，但隐含的业务规则（如同名同分钟合并、空单元格处理、全行更新）可能导致上线后数据不一致或丢失。作者强调审查时应检查关键业务决定、使用最小输入数据进行反例验证、明确不应改动的字段以及避免混淆边界的做法，以防止看似安全的改动产生隐藏风险。"
+        "文章介绍了作者基于 Rust + PostgreSQL 17 开发的开源协作控制面 OwlSpace，旨在解决多人协作及 AI Agent 任务分工时的上下文碎片化问题。系统采用 Thin WS Gateway + 无状态 Rust Core 架构，支持 Cloudflare Serverless 缩容至零；全状态落 PostgreSQL 17，避免 Redis 和 LISTEN/NOTIFY；Hosted Pages 边缘直读 R2，实现零数据库查询；支持 BYOA 和无状态 Remote MCP。平台免费版提供 1 个编辑席位、无限只读 Viewers、10 个工作空间、最多 50 台设备。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：AI 写的代码没错，测试也全过了，上线为什么还会出事？\n# 参考出处：https://www.bestblogs.dev/article/db460fdf6a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"AI 代码语法无误且测试全过，但因未确认业务规则导致上线后仍可能出现数据错误。\"\n  verification_checks:\n  - \"AI 代码在性能提升后仍可能因隐含业务规则导致数据错误 虽然测试全部通过且耗时从 3.2 秒降至约 40 毫秒，但去重逻辑基于站名和时间\"\n  - \"PR 审查需检查业务规则和数据完整性，而非仅依赖测试结果 文章指出仅有三项测试不足以保证上线质量，应通过交叉验证、不同数据集和顺序调换等\"\n  - \"对空白单元格和全行更新的处理需明确政策并加入专门测试 空单元格是否清空或保留以及是否仅更新部分字段会导致数据丢失，建议使用显式策略和针对\"",
+      "code": "# 实战主题：用 Rust + PostgreSQL 17 写了个跨机器团队与 AI Agent 协作空间 OwlSpace，适配 Cloudflare Serverless 缩容到零与单机自托管 - V2EX\n# 参考出处：https://www.bestblogs.dev/article/458f1e6fcc?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者用 Rust + PostgreSQL 17 构建了 OwlSpace 协作平台，支持跨机器团队与 AI Agent 协作，兼容 Cloud\"\n  verification_checks:\n  - \"构建了面向跨机器团队与 AI Agent 协作的控制面 OwlSpace 解决多人协作时上下文碎片化问题，支持任务分工、进度同步和人工决\"\n  - \"采用 Thin WS Gateway + 无状态 Rust Core 架构，支持 Cloudflare Serverless 缩容至零 \"\n  - \"全状态落 PostgreSQL 17，放弃 Redis 和 LISTEN/NOTIFY 原生兼容 Neon/PgBouncer，使用纯 \"",
       "checklist": [
-        "AI 代码在性能提升后仍可能因隐含业务规则导致数据错误 虽然测试全部通过且耗时从 3.2 秒降至约 40 毫秒，但去重逻辑基于站名和时间，若同名同分钟的读数顺序改变则会保留不同的数值，这在实际业务中可能导致报表不一致。",
-        "PR 审查需检查业务规则和数据完整性，而非仅依赖测试结果 文章指出仅有三项测试不足以保证上线质量，应通过交叉验证、不同数据集和顺序调换等方式确认关键业务决定是否被保留。",
-        "对空白单元格和全行更新的处理需明确政策并加入专门测试 空单元格是否清空或保留以及是否仅更新部分字段会导致数据丢失，建议使用显式策略和针对性测试防止意外覆盖。",
-        "把两条读数换个顺序，报表里的数字却变了。"
+        "构建了面向跨机器团队与 AI Agent 协作的控制面 OwlSpace 解决多人协作时上下文碎片化问题，支持任务分工、进度同步和人工决策，提升协作效率。",
+        "采用 Thin WS Gateway + 无状态 Rust Core 架构，支持 Cloudflare Serverless 缩容至零 通过按工作区休眠的 Durable Object 实现 WebSocket 网关，Core 容器空闲可 scale-to-zero，降低资源消耗。",
+        "全状态落 PostgreSQL 17，放弃 Redis 和 LISTEN/NOTIFY 原生兼容 Neon/PgBouncer，使用纯 PG 事务实现在线载体表、事件流、投递租约和并发围栏，防止跨网络 I/O。",
+        "Hosted Pages 边缘直读 R2，零数据库查询、零 Core 唤醒 版本化文件可发布为独立页面，读路径由边缘 Worker 直读 R2，私有访问通过 URL Fragment 和 WebCrypto 实现。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/db460fdf6a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-28T21:26:06.026424+00:00",
+      "url": "https://www.bestblogs.dev/article/458f1e6fcc?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-29T04:34:10.446683+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -353,26 +353,26 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "eng-f5e158658d",
+      "id": "eng-58840deeda",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "蚂蚁开源 Ling-3.3-flash：智能指数涨 11 分，省 token 近三成",
-      "verdict": "蚂蚁开源 Ling-3.3-flash 智能指数从 30 涨至 41，每任务省约 27% token，长上下文吞吐提升 2.75 倍",
+      "title": "我做了个大疆 Pocket 头追软件 - V2EX",
+      "verdict": "作者用 AI 技术开发了一款大疆 OSMO Pocket 头追软件，解决了延迟、刹车、角度、换手及边走边拍等五大问题，支持 AirPods 系列耳机和 iOS 18+ 设备，售价 19 元。",
       "whyItMatters": [
-        "蚂蚁的 Ant Ling 团队在 MIT 协议下开源 Ling-3.3-flash，模型参数 560B、激活 25B，架构与 Ling-3.2 完全相同，但智能指数从 30 涨至 41，每任务平均省约 27% 的输出 token，长上下文峰值吞吐提升至上一代的 2.75 倍。第三方 Artificial Analysis 给出 41 分，比 Ling-3.2 的 30 分高 11 分，Terminal-Bench 4.1 通过率 61.1% 与 GPT 6.2 Sol 60.1% 相近，FrontierCode-AA 2.0 从 17.4% 涨至 23.9%。文档理解方面，GDP.pdf 任务成功率从 24.8% 提升至 38.0%，AA-Omniscience 幻觉率从 34.7% 降至 20.8%，准确率从 31.8% 升至 34.0%。模型提供输入 2.2 元/百万 token、输出 8.8 元/百万 token、缓存 0.22 元/百万 token，MIT 协议，可在 HuggingFace 与 ModelScope 下载，支持 SGLang 与 vLLM 快速上手，并提供 Ling-Harness 用于小时级任务的编码 agent。"
+        "本文介绍了作者基于 AI 训练数据开发的大疆 OSMO Pocket 头追软件，核心功能是通过 AirPods 耳机的头部姿态数据控制云台镜头转动和俯仰，实现「你看哪儿，镜头就拍哪儿」的效果。作者系统性地解决了延迟（镜头跟随头部 0.5 秒，选稳而非快）、刹车（头停时镜头同步停止）、角度换算（将人类自然转头幅度映射为云台可用范围）、换手无缝跟随以及边走边拍的复杂场景问题。经过数千条角度数据训练，软件现支持走路、换手、身体转动、手机息屏及手机同步拍摄等场景，要求为大疆 Pocket 4/4 Pro、AirPods 3/4/5 代/Pro 1/2/3 代/Max 及 iPhone iOS 18+。应用不收集个人数据，售价 19 元。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：蚂蚁开源 Ling-3.3-flash：智能指数涨 11 分，省 token 近三成\n# 参考出处：https://www.bestblogs.dev/article/e3c040cb32?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"蚂蚁开源 Ling-3.3-flash 智能指数从 30 涨至 41，每任务省约 27% token，长上下文吞吐提升 2.75 倍\"\n  verification_checks:\n  - \"Ling-3.3-flash 智能指数从 30 涨至 41，每任务省约 27% token，长上下文吞吐提升 2.75 倍 模型参数 5\"\n  - \"基准测试显示性能显著提升，如 Terminal-Bench 4.1 通过率 61.1% 与 GPT 6.2 Sol 60.1% 相比，F\"\n  - \"文档理解指标改善，GDP.pdf 任务成功率从 24.8% 提升至 38.0%，幻觉率从 34.7% 降至 20.8%，准确率从 31.\"",
+      "code": "# 实战主题：我做了个大疆 Pocket 头追软件 - V2EX\n# 参考出处：https://www.bestblogs.dev/article/e26e981401?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者用 AI 技术开发了一款大疆 OSMO Pocket 头追软件，解决了延迟、刹车、角度、换手及边走边拍等五大问题，支持 AirPods 系列\"\n  verification_checks:\n  - \"软件通过 AI 训练数据将头部姿态映射为云台控制指令，实现头追功能 作者收集数千条角度数据，让 AI 学习头部与镜头的对应关系，解决了自\"\n  - \"解决了延迟、刹车、角度、换手及边走边拍五大技术难题 延迟控制在 0.5 秒以内，选稳而非快；刹车问题通过算法同步停止；换手后系统能无缝恢\"\n  - \"支持 AirPods 系列耳机和 iOS 18+ 设备，应用不收集个人数据 硬件要求明确，数据隐私承诺提升用户信任度，售价 19 元，降\"",
       "checklist": [
-        "Ling-3.3-flash 智能指数从 30 涨至 41，每任务省约 27% token，长上下文吞吐提升 2.75 倍 模型参数 560B、激活 25B，架构与 Ling-3.2 相同，通过智能指数提升和后训练（W4A8 精度、CSA 注意力）实现 token 节省 27% 与吞吐 2.75 倍，如文中所述“每个任务平均少输出 27% 的 token” 与“长上下文吞吐达到上一代的 2.75 倍”。",
-        "基准测试显示性能显著提升，如 Terminal-Bench 4.1 通过率 61.1% 与 GPT 6.2 Sol 60.1% 相比，FrontierCode-AA 2.0 从 17.4% 涨至 23.9% 第三方 Artificial Analysis 给出 41 分，比 Ling-3.2 的 30 分高 11 分，实际任务基准 Terminal-Bench 4.1 通过率 61.1% 与 GPT 6.2 Sol 60.1% 相近，FrontierCode-AA 2.0 从 17.4% 提升至 23.9%，表明在真实开发任务上有实质改进。",
-        "文档理解指标改善，GDP.pdf 任务成功率从 24.8% 提升至 38.0%，幻觉率从 34.7% 降至 20.8%，准确率从 31.8% 升至 34.0% 文中指出文档理解进步更实在，GDP.pdf 上任务满足比例从 24.8% 涨到 38.0%，AA-Omniscience 幻觉率从 34.7% 降到 20.8%，准确率从 31.8% 升到 34.0%，显示模型在长文档阅读与理解方面的提升。",
-        "模型可免费下载、MIT 协议，支持 SGLang 与 vLLM 快速上手，提供 Ling-Harness 用于小时级任务编码 agent 模型卡在 HuggingFace 与 ModelScope 可下载，MIT 协议，SGLang 与 vLLM 的快速上手指南已提供，Ling-Harness 为小时级任务的终端编码 agent 提供并行分工、上下文压缩与工具调用自修复功能，如文中“权重已经可以下载，API 标好了价” 与“Ling-Harness 发布卡片，列出并行分工、上下文压缩、工具调用自修复三件事”。"
+        "软件通过 AI 训练数据将头部姿态映射为云台控制指令，实现头追功能 作者收集数千条角度数据，让 AI 学习头部与镜头的对应关系，解决了自然转头幅度换算为云台可用范围的问题。",
+        "解决了延迟、刹车、角度、换手及边走边拍五大技术难题 延迟控制在 0.5 秒以内，选稳而非快；刹车问题通过算法同步停止；换手后系统能无缝恢复跟随；边走边拍通过复杂场景数据训练实现。",
+        "支持 AirPods 系列耳机和 iOS 18+ 设备，应用不收集个人数据 硬件要求明确，数据隐私承诺提升用户信任度，售价 19 元，降低使用门槛。",
+        "我用 AI 开发了一款大疆 OSMO Pocket 头追软件。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/e3c040cb32?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-28T21:26:06.028238+00:00",
+      "url": "https://www.bestblogs.dev/article/e26e981401?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-29T04:34:10.447429+00:00",
       "kindLabel": "核心原理"
     },
     {
