@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T18:39:34.725412+00:00",
+  "generatedAt": "2026-12-30T03:15:14.083023+00:00",
   "totalCount": 22,
   "kindCounts": {
-    "pitfall": 3,
+    "pitfall": 4,
     "template": 4,
-    "principle": 8,
+    "principle": 7,
     "recipe": 7
   },
   "items": [
@@ -74,7 +74,7 @@
       ],
       "source": "一线工程架构实录",
       "url": "https://www.bestblogs.dev/status/2137851140930941209?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-29T18:39:37.191802+00:00",
+      "updatedAt": "2026-12-30T03:15:14.745369+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -124,26 +124,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-d6cfd32fa6",
+      "id": "eng-24853b6a70",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "回测买地球、实盘亏成狗？我做了个 A 股模拟券商 TickSim：交易所规则撮合，开放 API，可以自部署 - V2EX",
-      "verdict": "作者开发了 A 股模拟券商 TickSim，支持 Python SDK 和 REST 接口，按交易所规则撮合实时行情，提供自部署和云端版本，帮助量化交易者降低回测与实盘验证的成本。",
+      "title": "从本地存储到弹性存储：火山引擎消息队列 Kafka 版的存储演进",
+      "verdict": "火山引擎 Kafka 用云盘处理写入、复制和实时消费，将历史日志段异步转存对象存储 TOS，使长期保留、节点扩缩容和顺序回溯少受本地磁盘约束。",
       "whyItMatters": [
-        "TickSim 是一个面向 A 股的模拟券商，用户的 Python 程序可通过 SDK 或 REST 接口下单，系统以实时行情按交易所规则（整手、涨跌停、T+1、盘口逐档成交等）进行撮合、结算和记账，支持多账户并行验证策略。平台提供 Cloud 版（注册即用）和自部署版，前者由平台提供实时行情，后者需用户自行接入行情源。用户可将脚本交由平台定时或常驻运行，账户支持生成只读分享链接，展示收益、回撤、夏普等指标，并通过哈希链验证历史数据不可篡改。演示账户显示 ETF 网格策略在真实行情下运行结果，验证了撮合引擎的准确性。"
+        "火山引擎 Kafka 基于 Apache Kafka 3.9 的 KIP-405 分层存储方案，自研 TOS 插件。云盘保存活跃日志段和近期数据，写入确认沿用原复制链路。日志段滚动且全部提交后，由 Leader 异步上传数据与索引，远端元数据标记上传完成后才允许清理本地副本。新增或替换 Broker 时，新副本从 TOS 重建状态，再同步 Leader 的近期数据。远端读使用独立线程池、分块缓存和顺序预读，适合批量回溯。首块读取仍有对象存储延迟，旧数据的低延迟随机读取并非其适用场景。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：回测买地球、实盘亏成狗？我做了个 A 股模拟券商 TickSim：交易所规则撮合，开放 API，可以自部署 - V2EX\n# 参考出处：https://www.bestblogs.dev/article/8d57e27fb4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者开发了 A 股模拟券商 TickSim，支持 Python SDK 和 REST 接口，按交易所规则撮合实时行情，提供自部署和云端版本，帮助\"\n  verification_checks:\n  - \"TickSim 提供完整的 A 股模拟交易平台，支持 Python SDK 和 REST 接口 用户无需自行编写撮合逻辑，直接通过标准接\"\n  - \"撮合规则严格遵循交易所规范，包括整手、涨跌停、T+1、盘口逐档成交等 这种设计确保了模拟交易的真实性，用户在回测后可放心将策略迁移到实盘\"\n  - \"提供 Cloud 版和自部署版两种部署方式，满足不同用户的需求 Cloud 版免维护，适合快速验证；自部署版数据完全由用户掌控，适合对数\"",
+      "code": "# 实战主题：从本地存储到弹性存储：火山引擎消息队列 Kafka 版的存储演进\n# 参考出处：https://www.bestblogs.dev/article/91e1236211?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"火山引擎 Kafka 用云盘处理写入、复制和实时消费，将历史日志段异步转存对象存储 TOS，使长期保留、节点扩缩容和顺序回溯少受本地磁盘约束。\"\n  verification_checks:\n  - \"总保留时长与云盘用量解耦 文章按 100 MB/s 写入、3 副本、保留 3 天估算，本地模式共需约 78 TB，另需预留余量。弹性存储\"\n  - \"写入确认沿用本地复制，远端上传独立进行 Leader 根据 acks 与 min.insync.replicas 在本地复制链路确认写入\"\n  - \"新增副本只需同步近期段 新副本从 TOS 获取 Leader Epoch 记录和 Producer 状态快照，随后从 Leader 同步\"",
       "checklist": [
-        "TickSim 提供完整的 A 股模拟交易平台，支持 Python SDK 和 REST 接口 用户无需自行编写撮合逻辑，直接通过标准接口下单，系统自动按交易所规则处理，降低了量化策略开发的技术门槛。",
-        "撮合规则严格遵循交易所规范，包括整手、涨跌停、T+1、盘口逐档成交等 这种设计确保了模拟交易的真实性，用户在回测后可放心将策略迁移到实盘，减少因规则差异导致的盈亏偏差。",
-        "提供 Cloud 版和自部署版两种部署方式，满足不同用户的需求 Cloud 版免维护，适合快速验证；自部署版数据完全由用户掌控，适合对数据安全和隐私有高要求的机构或专业个人。",
-        "支持多账户并行、策略包模板丰富、运行可靠性高 用户可同时测试多个策略，避免资金和委扗叠带；模板化的策略结构降低了重复开发成本。"
+        "总保留时长与云盘用量解耦 文章按 100 MB/s 写入、3 副本、保留 3 天估算，本地模式共需约 78 TB，另需预留余量。弹性存储只在盘上保留近期数据，历史段转入 TOS，总保留期延到 30 天时云盘数据量基本不变。",
+        "写入确认沿用本地复制，远端上传独立进行 Leader 根据 acks 与 min.insync.replicas 在本地复制链路确认写入。日志段滚动并全部提交后，Leader 后台上传数据与索引。远端元数据记录完成后才允许清理本地段，上传失败会保留本地数据。",
+        "新增副本只需同步近期段 新副本从 TOS 获取 Leader Epoch 记录和 Producer 状态快照，随后从 Leader 同步云盘上的近期数据。分区再均衡和流量迁移仍影响总耗时。",
+        "冷读隔离优先服务顺序回放 旧 Offset 由独立线程池处理，远端日志按固定块读取并共享缓存，后台预读下一块。首次远端读取仍有延迟，低延迟随机读旧数据的场景并不适合。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/8d57e27fb4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-29T18:39:37.193206+00:00",
+      "url": "https://www.bestblogs.dev/article/91e1236211?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-30T03:15:14.746142+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -193,26 +193,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-86e8bbbc23",
+      "id": "eng-1909237d3d",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "AI 编程时代的降熵方法与工程实践",
-      "verdict": "文章指出 AI 编码导致代码熵增，全量审码不可行，文档驱动失效，主张架构驱动开发并通过共享架构图实现人机对齐。",
+      "title": "UltraCache：高性能 KV Cache 架构实践",
+      "verdict": "UltraCache 将共享 KV 缓存部署在推理机上，按网络域自动组池，在并发 4、输入 32K 且目标复用 31K 的问答测试中，内存组请求吞吐达到无缓存复用基线的 4.45 倍。",
       "whyItMatters": [
-        "文章从信息论和《人月神话》出发，指出 AI 编码产生大量偶发复杂度，使全量人工审码不可行，而文档驱动开发同样难以降熵。作者提出架构驱动开发（ADD），通过两层分离、四条设计原则和共享活体架构图实现人与 AI、AI 与 AI 的对齐，并展示 arch-model 工具的落地实践，帮助读者系统性降低信息熵、提升工程质量。"
+        "UltraCache 为 SGLang HiCache 和 vLLM 提供随推理实例扩缩容的共享 KV 缓存。Master 管理成员，客户端按一致性哈希定位对象，直接访问维护本地索引的节点。内存承接常用 KV，本地 SSD 可在原机恢复，WFS 冷备可跨节点读取已备份且仍有效的数据。HiCache 的单机聚合接口读写吞吐分别达到 122.89 和 157.78 GiB/s。GLM-5.3 长文档问答测试在并发 4、输入 32K、目标复用 31K 时，内存组的端到端时延中位数从 19.471 秒降至 4.096 秒。线上 WFS 前后对照的整体命中率增加 24.04 个百分点，其中 UltraCache 各层的复用占比增加 2.58 个百分点。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：AI 编程时代的降熵方法与工程实践\n# 参考出处：https://www.bestblogs.dev/article/42238490d2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章指出 AI 编码导致代码熵增，全量审码不可行，文档驱动失效，主张架构驱动开发并通过共享架构图实现人机对齐。\"\n  verification_checks:\n  - \"AI 编码导致代码熵增，全量人工审码不可行 代码生成速度提升 1～2 个数量级，但人类工作记忆和阅读带宽是生理常数，逐行审码会产生注意力\"\n  - \"架构驱动开发（ADD）通过概念完整性和两层分离降低信息熵 将业务意图与实现约束分层，只在必要时绘制低熵架构图，保持概念完整性，使代码变更\"\n  - \"共享架构图是人机对齐的最佳载体 通过统一的活体架构图谱，所有人和 AI 角色都基于同一低熵视图工作，避免传话失真和隐含假设漂移。\"",
+      "code": "# 实战主题：UltraCache：高性能 KV Cache 架构实践\n# 参考出处：https://www.bestblogs.dev/article/67f9d2cb3b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"UltraCache 将共享 KV 缓存部署在推理机上，按网络域自动组池，在并发 4、输入 32K 且目标复用 31K 的问答测试中，内存组请求\"\n  verification_checks:\n  - \"共享缓存随推理实例部署并按 RDMA 网络域分池 同一 App ID 可按平台集群和资源标签自动分成多个池。Master 管成员，客户端\"\n  - \"读路径只取可连续复用的前缀，并可减少 RDMA 读中的复制 客户端按节点批量探测，从首个缺失页开始重算。满足注册句柄和传输条件时，服务端\"\n  - \"接口吞吐和端到端问答收益来自两类测试 HiCache 的 8 进程、每进程 8 线程、每批 256 页配置中，聚合读写达到 122.89\"",
       "checklist": [
-        "AI 编码导致代码熵增，全量人工审码不可行 代码生成速度提升 1～2 个数量级，但人类工作记忆和阅读带宽是生理常数，逐行审码会产生注意力衰减和人工瓶颈，无法保证系统质量。",
-        "架构驱动开发（ADD）通过概念完整性和两层分离降低信息熵 将业务意图与实现约束分层，只在必要时绘制低熵架构图，保持概念完整性，使代码变更受限于明确边界，提高可维护性。",
-        "共享架构图是人机对齐的最佳载体 通过统一的活体架构图谱，所有人和 AI 角色都基于同一低熵视图工作，避免传话失真和隐含假设漂移。",
-        "arch-model 工具实现 ADD 的两阶段门禁和协作流程 使用单一 .arch/*.mmd 文件作为真源，提供批注、两阶段审查、多 Agent 协作与演进沙盘，实现架构演进与代码落地的闭环。"
+        "共享缓存随推理实例部署并按 RDMA 网络域分池 同一 App ID 可按平台集群和资源标签自动分成多个池。Master 管成员，客户端用一致性哈希直接定位维护本地索引的节点，KV 数据不经 Master。模型和布局兼容性由命名空间隔离。",
+        "读路径只取可连续复用的前缀，并可减少 RDMA 读中的复制 客户端按节点批量探测，从首个缺失页开始重算。满足注册句柄和传输条件时，服务端可分段发送，客户端直接接收至引擎指定的内存页。",
+        "接口吞吐和端到端问答收益来自两类测试 HiCache 的 8 进程、每进程 8 线程、每批 256 页配置中，聚合读写达到 122.89 和 157.78 GiB/s，批写 P99 为 1.18 秒。GLM-5.3 的单并发 32K 输入测试中，内存组复用 16K 与 31K 时的首 Token 加速比分别为 1.34 和 8.58 倍。",
+        "按故障类型选择冷备回读、旧路由回读或重算 暂时断连只在本地隔离；节点退出后，接手节点可从 WFS 取回兼容且仍有效的副本。纯扩容时，已有客户端仅在新节点明确未命中且旧环和请求仍有效时回读原节点。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/42238490d2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-29T18:39:37.193933+00:00",
+      "url": "https://www.bestblogs.dev/article/67f9d2cb3b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-30T03:15:14.747118+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -262,27 +262,27 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-38964d9a7d",
-      "kind": "principle",
+      "id": "eng-908a054cc1",
+      "kind": "pitfall",
       "stack": "Python / 工程实战",
-      "title": "后端 Boy 看过来，让你的 ai 无脑搞 E2E - V2EX",
-      "verdict": "作者开发了 postman-g 工具，通过 MCP 协议暴露 schema/check/run 三个工具，让 AI 能自动生成 E2E 测试流程，支持 HTTP 请求与只读数据库断言，并可集成到 CI 中拦截潜在的金额差 1 分的 Bug。",
+      "title": "LinkedIn 使用 Database Pin 在不停机数据库迁移过程中保障数据一致性",
+      "verdict": "LinkedIn 在 Oracle 迁往 MySQL 时用会在写入时刷新的实体 Pin 固定读写路由，让后续读取在复制延迟窗口内仍能看到刚写入的数据。",
       "whyItMatters": [
-        "文章介绍了 postman-g，这是一个基于 Rust 开发的纯后端 E2E 测试工具，支持原生 MCP 协议。它通过暴露 schema、check、run 三个工具，让 AI（如 Codex、Claude Code）能够读取数据库 Schema，生成纯文本的 .flow.yaml 配置文件，进行离线校验，然后串联 HTTP 请求与参数化的数据库断言（支持 SQLite、MySQL、PostgreSQL，默认只读），最终生成的配置文件可直接提交到 Git 和 CI 进行回归测试。文章附有 23 秒的演示视频，展示了 AI 如何完成从校验到运行 HTTP → SQL → HTTP 的全流程，并演示了 CI 如何拦截因金额差 1 分而导致的数据库写入 Bug。"
+        "LinkedIn 在不停机迁移支付、计费和订单等系统时，用短生命周期的 Database Pin 把同一实体的读写固定到一个数据库。活跃 Pin 优先于迁移开关，写入会刷新 Pin，有效期用于覆盖异步复制延迟。严格模式要求先持久化 Pin 再写入，宽松模式可在 Pin 存储故障时回退到开关路由，但刚迁移的实体可能读到旧数据。团队通过双向复制、影子读写和逐步放量验证迁移。LinkedIn 报告称，使用 Couchbase 时 Pin 存储增加的 p90 延迟不超过 10 毫秒。该方案适合实体标识稳定、复制延迟有界且写入路径能接受额外依赖的系统。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：后端 Boy 看过来，让你的 ai 无脑搞 E2E - V2EX\n# 参考出处：https://www.bestblogs.dev/article/dfc656a336?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者开发了 postman-g 工具，通过 MCP 协议暴露 schema/check/run 三个工具，让 AI 能自动生成 E2E 测试流程\"\n  verification_checks:\n  - \"postman-g 采用纯 Rust 单二进制 + 原生 MCP 实现，仅暴露 schema / check / run 三个工具给 A\"\n  - \"AI 通过读取 Schema 编写纯文本 .flow.yaml 配置文件，实现离线校验后串联 HTTP 请求与只读数据库断言 这种方式既\"\n  - \"生成的 .flow.yaml 可直接集成到 Git 和 CI 中运行回归测试，演示中成功拦截了金额差 1 分的 Bug 这表明该方案不仅\"",
+      "code": "# 实战主题：LinkedIn 使用 Database Pin 在不停机数据库迁移过程中保障数据一致性\n# 参考出处：https://www.bestblogs.dev/article/a986397f82?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"LinkedIn 在 Oracle 迁往 MySQL 时用会在写入时刷新的实体 Pin 固定读写路由，让后续读取在复制延迟窗口内仍能看到刚写入的\"\n  verification_checks:\n  - \"活跃 Pin 让同一实体在复制延迟期间继续读写同一个库 异步复制下，读写切往不同库可能返回旧数据。路由库优先检查 Pin，每次写入刷新有\"\n  - \"Pin 存储的故障处理决定写入可用性和一致性的取舍 严格模式在无法持久化 Pin 时拒绝写入。LinkedIn 默认在 Pin 存储故障\"\n  - \"切流完成还需等待旧库的活跃 Pin 全部消失 团队先做源库快照和双向复制，再启用 Pin 和影子读写，监控复制延迟、时延及读不一致后逐步\"",
       "checklist": [
-        "postman-g 采用纯 Rust 单二进制 + 原生 MCP 实现，仅暴露 schema / check / run 三个工具给 AI 这种极简的工具设计降低了 AI 的认知负担，同时通过 MCP 协议实现了与 AI 助手（如 Codex、Claude Code）的无缝集成。",
-        "AI 通过读取 Schema 编写纯文本 .flow.yaml 配置文件，实现离线校验后串联 HTTP 请求与只读数据库断言 这种方式既能验证接口返回的 HTTP 状态码，又能通过参数化 SQL 断言检查数据库写入的数据准确性，有效避免了仅依赖 HTTP 200 的测试漏洞。",
-        "生成的 .flow.yaml 可直接集成到 Git 和 CI 中运行回归测试，演示中成功拦截了金额差 1 分的 Bug 这表明该方案不仅适用于本地开发，也能在持续集成流程中发挥作用，提升了 E2E 测试的可靠性和自动化水平。",
-        "后端写完接口，让 AI 补 E2E 测试最怕两件事："
+        "活跃 Pin 让同一实体在复制延迟期间继续读写同一个库 异步复制下，读写切往不同库可能返回旧数据。路由库优先检查 Pin，每次写入刷新有效期，Pin 过期后才按迁移开关选库。",
+        "Pin 存储的故障处理决定写入可用性和一致性的取舍 严格模式在无法持久化 Pin 时拒绝写入。LinkedIn 默认在 Pin 存储故障时回退到开关路由，刚迁移的实体可能因此读到旧数据。",
+        "切流完成还需等待旧库的活跃 Pin 全部消失 团队先做源库快照和双向复制，再启用 Pin 和影子读写，监控复制延迟、时延及读不一致后逐步放量。开关全量开启且没有 Pin 指向 Oracle 时，迁移才结束。",
+        "方案依赖稳定的实体标识和有界的复制延迟 多数据中心部署还要求 Pin 可见性一致，单数据中心部署不依赖实体路由服务。LinkedIn 报告 Couchbase 存储增加的 p90 延迟不超过 10 毫秒。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/dfc656a336?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-29T18:39:37.195057+00:00",
-      "kindLabel": "核心原理"
+      "url": "https://www.bestblogs.dev/article/a986397f82?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-30T03:15:14.747833+00:00",
+      "kindLabel": "避坑速查"
     },
     {
       "id": "nginx-fastapi-sse-buffering-pitfall",
@@ -308,26 +308,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-58840deeda",
+      "id": "eng-0e4de1ff0e",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "我做了个大疆 Pocket 头追软件 - V2EX",
-      "verdict": "作者用 AI 技术开发了一款大疆 OSMO Pocket 头追软件，解决了延迟、刹车、角度、换手及边走边拍等五大问题，支持 AirPods 系列耳机和 iOS 18+ 设备，售价 19 元。",
+      "title": "MLOps：机器学习中的持续交付和自动化流水线",
+      "verdict": "预测模型上线后，团队可先把数据验证、再训练和模型发布接成持续训练流水线，再用 CI/CD 自动测试和交付流水线本身。",
       "whyItMatters": [
-        "本文介绍了作者基于 AI 训练数据开发的大疆 OSMO Pocket 头追软件，核心功能是通过 AirPods 耳机的头部姿态数据控制云台镜头转动和俯仰，实现「你看哪儿，镜头就拍哪儿」的效果。作者系统性地解决了延迟（镜头跟随头部 0.5 秒，选稳而非快）、刹车（头停时镜头同步停止）、角度换算（将人类自然转头幅度映射为云台可用范围）、换手无缝跟随以及边走边拍的复杂场景问题。经过数千条角度数据训练，软件现支持走路、换手、身体转动、手机息屏及手机同步拍摄等场景，要求为大疆 Pocket 4/4 Pro、AirPods 3/4/5 代/Pro 1/2/3 代/Max 及 iPhone iOS 18+。应用不收集个人数据，售价 19 元。"
+        "Google Cloud 将预测性 AI 的 MLOps 划为三个成熟度级别。级别 0 由数据科学家手动实验、训练并移交模型。级别 1 部署可重复运行的训练流水线，按新数据、性能下降等条件触发再训练，在训练前验证数据、发布前验证模型，并记录版本、参数与产物。级别 2 进一步用 CI/CD 自动构建、测试和交付训练流水线的新实现，把代码变更与在线监控接入迭代。指南同时说明了特征存储、模型注册和逐步提升自动化程度的做法。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：我做了个大疆 Pocket 头追软件 - V2EX\n# 参考出处：https://www.bestblogs.dev/article/e26e981401?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者用 AI 技术开发了一款大疆 OSMO Pocket 头追软件，解决了延迟、刹车、角度、换手及边走边拍等五大问题，支持 AirPods 系列\"\n  verification_checks:\n  - \"软件通过 AI 训练数据将头部姿态映射为云台控制指令，实现头追功能 作者收集数千条角度数据，让 AI 学习头部与镜头的对应关系，解决了自\"\n  - \"解决了延迟、刹车、角度、换手及边走边拍五大技术难题 延迟控制在 0.5 秒以内，选稳而非快；刹车问题通过算法同步停止；换手后系统能无缝恢\"\n  - \"支持 AirPods 系列耳机和 iOS 18+ 设备，应用不收集个人数据 硬件要求明确，数据隐私承诺提升用户信任度，售价 19 元，降\"",
+      "code": "# 实战主题：MLOps：机器学习中的持续交付和自动化流水线\n# 参考出处：https://www.bestblogs.dev/article/c26420cd78?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"预测模型上线后，团队可先把数据验证、再训练和模型发布接成持续训练流水线，再用 CI/CD 自动测试和交付流水线本身。\"\n  verification_checks:\n  - \"预测模型会随数据变化而退化，测试范围需要扩展 CI 除了验证代码，还须覆盖数据、数据架构和模型。线上跟踪数据统计和预测表现，为告警和回滚\"\n  - \"级别 1 把同一套训练流程从实验环境带入生产 模块化训练组件可复用。生产流水线可按计划、新数据、性能下降或特征分布变化触发再训练，也可按\"\n  - \"再训练和模型上线需要两道验证 训练前遇到数据架构异常应暂停调查。训练后将新模型与基准比较，核对各数据细分的表现及部署兼容性，再用金丝雀部\"",
       "checklist": [
-        "软件通过 AI 训练数据将头部姿态映射为云台控制指令，实现头追功能 作者收集数千条角度数据，让 AI 学习头部与镜头的对应关系，解决了自然转头幅度换算为云台可用范围的问题。",
-        "解决了延迟、刹车、角度、换手及边走边拍五大技术难题 延迟控制在 0.5 秒以内，选稳而非快；刹车问题通过算法同步停止；换手后系统能无缝恢复跟随；边走边拍通过复杂场景数据训练实现。",
-        "支持 AirPods 系列耳机和 iOS 18+ 设备，应用不收集个人数据 硬件要求明确，数据隐私承诺提升用户信任度，售价 19 元，降低使用门槛。",
-        "我用 AI 开发了一款大疆 OSMO Pocket 头追软件。"
+        "预测模型会随数据变化而退化，测试范围需要扩展 CI 除了验证代码，还须覆盖数据、数据架构和模型。线上跟踪数据统计和预测表现，为告警和回滚提供依据。",
+        "级别 1 把同一套训练流程从实验环境带入生产 模块化训练组件可复用。生产流水线可按计划、新数据、性能下降或特征分布变化触发再训练，也可按需运行。",
+        "再训练和模型上线需要两道验证 训练前遇到数据架构异常应暂停调查。训练后将新模型与基准比较，核对各数据细分的表现及部署兼容性，再用金丝雀部署或 A/B 测试验证线上表现。",
+        "保存特征定义与运行记录有助于复现和排障 可选的特征存储向实验、训练和在线预测提供一致的特征。元数据记录组件版本、参数、产物和评估指标，便于比较新旧模型、恢复流水线或回滚。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/e26e981401?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-29T18:39:37.195918+00:00",
+      "url": "https://www.bestblogs.dev/article/c26420cd78?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-30T03:15:14.748656+00:00",
       "kindLabel": "核心原理"
     },
     {
