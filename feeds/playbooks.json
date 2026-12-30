@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-30T03:15:14.083023+00:00",
+  "generatedAt": "2026-12-30T10:17:12.318420+00:00",
   "totalCount": 22,
   "kindCounts": {
-    "pitfall": 4,
+    "pitfall": 3,
     "template": 4,
-    "principle": 7,
+    "principle": 8,
     "recipe": 7
   },
   "items": [
@@ -55,26 +55,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-b0cac7ba32",
+      "id": "eng-b0e95baf8c",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "Synthadoc：自托管的开源大模型知识库引擎",
-      "verdict": "作者推出 Synthadoc，一款自托管开源知识库引擎，将 PDF、PPT、表格、图片、音视频和网页编译成可链接的本地 Markdown 维基，支持行号引用、冲突标注和对抗审查。",
+      "title": "NAAG Studio 用 AI 批量产出 846 套角色动画，单条动作成本不到 10 日元",
+      "verdict": "NAAG Studio 硬是把 AI 生成角色动画的雷（吉他反着抱、长矛粘手心等）扫掉，3 小时成本约 7，500 日元，产出 846 套动画，并免费公开动作库与技能。",
       "whyItMatters": [
-        "本推文介绍 Synthadoc——一款自托管开源大模型知识库引擎。它在入库时将 PDF、PPT、表格、图片、音视频和网页编译成互相链接的本地 Markdown 维基，每条结论附带原文件行号引用，冲突自动标出。支持双模型对抗审查，筛选夸大其词的内容。实测显示小模型入库 17 页文档约 0.04 美元，2000 页关键词检索约 20 毫秒，5000 页知识图谱 6 秒打开。内置 9 条维护流程和 12 个 MCP 工具，支持免费在线模型和本地 Ollama，提供 4 种团队角色权限、HTTPS 和 Docker 部署。"
+        "本推文介绍了 NAAG Studio 使用 AI 批量生成角色动画的实践，最终产出 846 套覆盖格斗、日常生活、四足动物的低多边形 3D 角色动画。总成本约 7，500 日元（约 3 小时），单条动作成本不到 10 日元。作者指出 AI 动画在脚底滑步与道具交互上容易出错，需人工后处理。对于低多边形社交游戏，846 套足够覆盖大量基础动画；但对于主角战斗动作，仍需人工调校 Socket 挂载点与 Root Motion 位移。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：Synthadoc：自托管的开源大模型知识库引擎\n# 参考出处：https://www.bestblogs.dev/status/2137851140930941209?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者推出 Synthadoc，一款自托管开源知识库引擎，将 PDF、PPT、表格、图片、音视频和网页编译成可链接的本地 Markdown 维基，\"\n  verification_checks:\n  - \"入库即编译为可链接的本地 Markdown 维基 将 PDF、PPT、表格、图片、音视频和网页在入库时处理成互相链接的 Markdown\"\n  - \"行号引用和冲突自动标注 每条结论都附带原文件行号，帮助溯源；新旧说法冲突时自动标记待复核，提升信息可靠性。\"\n  - \"支持双模型对抗审查 可让第二个模型进行对抗审查，筛选夸大其词和缺依据的说法，提高知识库内容的准确性。\"",
+      "code": "# 实战主题：NAAG Studio 用 AI 批量产出 846 套角色动画，单条动作成本不到 10 日元\n# 参考出处：https://www.bestblogs.dev/status/2138130460261896213?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"NAAG Studio 硬是把 AI 生成角色动画的雷（吉他反着抱、长矛粘手心等）扫掉，3 小时成本约 7，500 日元，产出 846 套动画，\"\n  verification_checks:\n  - \"AI 批量产出 846 套动画成本极低 3 小时成本约 7，500 日元，单条动作不到 10 日元，覆盖格斗、生活、动物等场景，提供免费\"\n  - \"脚底滑步与道具交互仍需人工处理 AI 生成动画在脚底滑步、长武器挂载、冲刺变向等环节容易出错，需动画师重烘 Root Motion 并解\"\n  - \"分层策略降低人工成本 846 套铺满场景氛围，主角 15 套招牌技能保留人工精修，实现成本与质量平衡。\"",
       "checklist": [
-        "入库即编译为可链接的本地 Markdown 维基 将 PDF、PPT、表格、图片、音视频和网页在入库时处理成互相链接的 Markdown，支持在 Obsidian 中直接浏览，避免内容被锁在黑盒里。",
-        "行号引用和冲突自动标注 每条结论都附带原文件行号，帮助溯源；新旧说法冲突时自动标记待复核，提升信息可靠性。",
-        "支持双模型对抗审查 可让第二个模型进行对抗审查，筛选夸大其词和缺依据的说法，提高知识库内容的准确性。",
-        "高效的检索性能 实测 2000 页文档关键词检索约 20 毫秒，5000 页知识图谱 6 秒打开，适合中小规模的个人或团队研究库。"
+        "AI 批量产出 846 套动画成本极低 3 小时成本约 7，500 日元，单条动作不到 10 日元，覆盖格斗、生活、动物等场景，提供免费资源。",
+        "脚底滑步与道具交互仍需人工处理 AI 生成动画在脚底滑步、长武器挂载、冲刺变向等环节容易出错，需动画师重烘 Root Motion 并解绑道具。",
+        "分层策略降低人工成本 846 套铺满场景氛围，主角 15 套招牌技能保留人工精修，实现成本与质量平衡。",
+        "只花了 3 小时、总成本约 7，500 日元（折合每条动作不到 10 日元），批量产出 846 套覆盖格斗、日常生活、甚至棕熊与灰狼等四足动物的低多边形 3D 角色动画"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2137851140930941209?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-30T03:15:14.745369+00:00",
+      "url": "https://www.bestblogs.dev/status/2138130460261896213?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-30T10:17:14.263537+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -124,26 +124,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-24853b6a70",
+      "id": "eng-28db1d2aa1",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "从本地存储到弹性存储：火山引擎消息队列 Kafka 版的存储演进",
-      "verdict": "火山引擎 Kafka 用云盘处理写入、复制和实时消费，将历史日志段异步转存对象存储 TOS，使长期保留、节点扩缩容和顺序回溯少受本地磁盘约束。",
+      "title": "MIT Intertidal 实现 WebGPU 实时流体模拟，拆解真海质感的三条核心规则",
+      "verdict": "MIT 开源项目 Intertidal 在浏览器中实现 300 万水体粒子的 PIC/APIC 求解，拆解出生成触发、消散梯度、分层透色三条游戏海浪渲染规则。",
       "whyItMatters": [
-        "火山引擎 Kafka 基于 Apache Kafka 3.9 的 KIP-405 分层存储方案，自研 TOS 插件。云盘保存活跃日志段和近期数据，写入确认沿用原复制链路。日志段滚动且全部提交后，由 Leader 异步上传数据与索引，远端元数据标记上传完成后才允许清理本地副本。新增或替换 Broker 时，新副本从 TOS 重建状态，再同步 Leader 的近期数据。远端读使用独立线程池、分块缓存和顺序预读，适合批量回溯。首块读取仍有对象存储延迟，旧数据的低延迟随机读取并非其适用场景。"
+        "本推文介绍了 MIT 开源项目 Intertidal，使用 WebGPU 在浏览器中实时模拟 230-300 万水体粒子，支持泡沫、气泡和水花。项目将海浪拆解为三条可复用的游戏渲染规则：1）生成触发——平缓水面不出泡，碰撞礁石或破碎时爆发白浪；2）消散梯度——稀疏泡沫更快消失，形成网格感；3）分层透色——厚浪峰纯白，薄泡透出海水本色。作者指出移动端需压低粒子密度，但这些规则可转化为片元着色器实现中端手机稳 60 帧。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：从本地存储到弹性存储：火山引擎消息队列 Kafka 版的存储演进\n# 参考出处：https://www.bestblogs.dev/article/91e1236211?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"火山引擎 Kafka 用云盘处理写入、复制和实时消费，将历史日志段异步转存对象存储 TOS，使长期保留、节点扩缩容和顺序回溯少受本地磁盘约束。\"\n  verification_checks:\n  - \"总保留时长与云盘用量解耦 文章按 100 MB/s 写入、3 副本、保留 3 天估算，本地模式共需约 78 TB，另需预留余量。弹性存储\"\n  - \"写入确认沿用本地复制，远端上传独立进行 Leader 根据 acks 与 min.insync.replicas 在本地复制链路确认写入\"\n  - \"新增副本只需同步近期段 新副本从 TOS 获取 Leader Epoch 记录和 Producer 状态快照，随后从 Leader 同步\"",
+      "code": "# 实战主题：MIT Intertidal 实现 WebGPU 实时流体模拟，拆解真海质感的三条核心规则\n# 参考出处：https://www.bestblogs.dev/status/2138122910539935968?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"MIT 开源项目 Intertidal 在浏览器中实现 300 万水体粒子的 PIC/APIC 求解，拆解出生成触发、消散梯度、分层透色三条游戏\"\n  verification_checks:\n  - \"WebGPU 实现大规模实时流体模拟 300 万粒子加泡沫、气泡和水花，GPU 完成 PIC/APIC 粒子网格混合压力求解，支持暗红涌\"\n  - \"海浪质感的三条核心渲染规则 生成触发按速度阈值，消散梯度按稀疏度，分层透色按厚度，这三条规则直接可抄进普通游戏实现真实海感。\"\n  - \"移动端性能权衡方案 300 万粒子过于密集，需将深水区 4 粒合 1 并 lite 降档，或仅在近岸用高度场网格+片元着色器规则实现。\"",
       "checklist": [
-        "总保留时长与云盘用量解耦 文章按 100 MB/s 写入、3 副本、保留 3 天估算，本地模式共需约 78 TB，另需预留余量。弹性存储只在盘上保留近期数据，历史段转入 TOS，总保留期延到 30 天时云盘数据量基本不变。",
-        "写入确认沿用本地复制，远端上传独立进行 Leader 根据 acks 与 min.insync.replicas 在本地复制链路确认写入。日志段滚动并全部提交后，Leader 后台上传数据与索引。远端元数据记录完成后才允许清理本地段，上传失败会保留本地数据。",
-        "新增副本只需同步近期段 新副本从 TOS 获取 Leader Epoch 记录和 Producer 状态快照，随后从 Leader 同步云盘上的近期数据。分区再均衡和流量迁移仍影响总耗时。",
-        "冷读隔离优先服务顺序回放 旧 Offset 由独立线程池处理，远端日志按固定块读取并共享缓存，后台预读下一块。首次远端读取仍有延迟，低延迟随机读旧数据的场景并不适合。"
+        "WebGPU 实现大规模实时流体模拟 300 万粒子加泡沫、气泡和水花，GPU 完成 PIC/APIC 粒子网格混合压力求解，支持暗红涌浪等调色。",
+        "海浪质感的三条核心渲染规则 生成触发按速度阈值，消散梯度按稀疏度，分层透色按厚度，这三条规则直接可抄进普通游戏实现真实海感。",
+        "移动端性能权衡方案 300 万粒子过于密集，需将深水区 4 粒合 1 并 lite 降档，或仅在近岸用高度场网格+片元着色器规则实现。",
+        "生成触发：平缓晃动的水面（约 0.2 m/s）绝不出泡，只在撞击礁石受挤压或浪头高速卷曲破碎（1 到 2.6 m/s）的区域爆发白浪"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/91e1236211?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-30T03:15:14.746142+00:00",
+      "url": "https://www.bestblogs.dev/status/2138122910539935968?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-30T10:17:14.264354+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -193,26 +193,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-1909237d3d",
+      "id": "eng-b7aa5fbcb5",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "UltraCache：高性能 KV Cache 架构实践",
-      "verdict": "UltraCache 将共享 KV 缓存部署在推理机上，按网络域自动组池，在并发 4、输入 32K 且目标复用 31K 的问答测试中，内存组请求吞吐达到无缓存复用基线的 4.45 倍。",
+      "title": "GroundsJS 实现 Web 3D 游戏实时交互地表与压痕效果",
+      "verdict": "作者 @maxliebscher 开源的 GroundsJS 库提供 58 种程序化地面材质，支持实时滚痕和脚印，并详解 WebGL2/WebGPU 下的性能降级策略。",
       "whyItMatters": [
-        "UltraCache 为 SGLang HiCache 和 vLLM 提供随推理实例扩缩容的共享 KV 缓存。Master 管理成员，客户端按一致性哈希定位对象，直接访问维护本地索引的节点。内存承接常用 KV，本地 SSD 可在原机恢复，WFS 冷备可跨节点读取已备份且仍有效的数据。HiCache 的单机聚合接口读写吞吐分别达到 122.89 和 157.78 GiB/s。GLM-5.3 长文档问答测试在并发 4、输入 32K、目标复用 31K 时，内存组的端到端时延中位数从 19.471 秒降至 4.096 秒。线上 WFS 前后对照的整体命中率增加 24.04 个百分点，其中 UltraCache 各层的复用占比增加 2.58 个百分点。"
+        "本推文介绍了开源程序化交互地表库 GroundsJS，包含 58 种程序化地面材质（雪地、泥泞、青苔、沙地、湿润石板路），全部支持实时压出滚痕和脚印。视频演示了黄球滚过积雪留下带阴影凹槽的车辙，网格线框模式显示局部形变。作者进一步探讨浏览器中运行大面积顶点形变地表的挑战：建议使用局部跟随环（Clipmap）控制 15-30 米范围内的高密网格，并按设备分级降档——桌面/WebGPU 用顶点置换，中低端手机退化为位移图扰动法线贴图。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：UltraCache：高性能 KV Cache 架构实践\n# 参考出处：https://www.bestblogs.dev/article/67f9d2cb3b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"UltraCache 将共享 KV 缓存部署在推理机上，按网络域自动组池，在并发 4、输入 32K 且目标复用 31K 的问答测试中，内存组请求\"\n  verification_checks:\n  - \"共享缓存随推理实例部署并按 RDMA 网络域分池 同一 App ID 可按平台集群和资源标签自动分成多个池。Master 管成员，客户端\"\n  - \"读路径只取可连续复用的前缀，并可减少 RDMA 读中的复制 客户端按节点批量探测，从首个缺失页开始重算。满足注册句柄和传输条件时，服务端\"\n  - \"接口吞吐和端到端问答收益来自两类测试 HiCache 的 8 进程、每进程 8 线程、每批 256 页配置中，聚合读写达到 122.89\"",
+      "code": "# 实战主题：GroundsJS 实现 Web 3D 游戏实时交互地表与压痕效果\n# 参考出处：https://www.bestblogs.dev/status/2138100260283265212?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者 @maxliebscher 开源的 GroundsJS 库提供 58 种程序化地面材质，支持实时滚痕和脚印，并详解 WebGL2/WebG\"\n  verification_checks:\n  - \"58 种程序化地面材质支持实时压痕 雪地、泥泞、青苔等材质可实时生成滚痕和脚印，视频演示了黄球滚雪留下清晰凹槽效果。\"\n  - \"浏览器地表仿真的性能瓶颈与解决方案 整张大地图高密网格会拖垮移动端，需采用局部跟随环控制细分范围，再按设备分级使用顶点置换或位移图降级。\"\n  - \"设备分级降档策略 桌面/WebGPU 采用顶点置换+真凹槽投影，中低端手机使用位移图扰动法线贴图，零额外顶点数提升兼容性。\"",
       "checklist": [
-        "共享缓存随推理实例部署并按 RDMA 网络域分池 同一 App ID 可按平台集群和资源标签自动分成多个池。Master 管成员，客户端用一致性哈希直接定位维护本地索引的节点，KV 数据不经 Master。模型和布局兼容性由命名空间隔离。",
-        "读路径只取可连续复用的前缀，并可减少 RDMA 读中的复制 客户端按节点批量探测，从首个缺失页开始重算。满足注册句柄和传输条件时，服务端可分段发送，客户端直接接收至引擎指定的内存页。",
-        "接口吞吐和端到端问答收益来自两类测试 HiCache 的 8 进程、每进程 8 线程、每批 256 页配置中，聚合读写达到 122.89 和 157.78 GiB/s，批写 P99 为 1.18 秒。GLM-5.3 的单并发 32K 输入测试中，内存组复用 16K 与 31K 时的首 Token 加速比分别为 1.34 和 8.58 倍。",
-        "按故障类型选择冷备回读、旧路由回读或重算 暂时断连只在本地隔离；节点退出后，接手节点可从 WFS 取回兼容且仍有效的副本。纯扩容时，已有客户端仅在新节点明确未命中且旧环和请求仍有效时回读原节点。"
+        "58 种程序化地面材质支持实时压痕 雪地、泥泞、青苔等材质可实时生成滚痕和脚印，视频演示了黄球滚雪留下清晰凹槽效果。",
+        "浏览器地表仿真的性能瓶颈与解决方案 整张大地图高密网格会拖垮移动端，需采用局部跟随环控制细分范围，再按设备分级使用顶点置换或位移图降级。",
+        "设备分级降档策略 桌面/WebGPU 采用顶点置换+真凹槽投影，中低端手机使用位移图扰动法线贴图，零额外顶点数提升兼容性。",
+        "千万别把整张大地图都铺满高密细分网格，手机端核显一秒就能被几十万动态顶点拖垮"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/67f9d2cb3b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-30T03:15:14.747118+00:00",
+      "url": "https://www.bestblogs.dev/status/2138100260283265212?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-30T10:17:14.265261+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -262,27 +262,27 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-908a054cc1",
-      "kind": "pitfall",
+      "id": "eng-d88fb1448c",
+      "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "LinkedIn 使用 Database Pin 在不停机数据库迁移过程中保障数据一致性",
-      "verdict": "LinkedIn 在 Oracle 迁往 MySQL 时用会在写入时刷新的实体 Pin 固定读写路由，让后续读取在复制延迟窗口内仍能看到刚写入的数据。",
+      "title": "AI 视频生成特效塞进 UE5 实战管线：从 3D 高斯泼溅到 Flipbook 性能优化四倍提升",
+      "verdict": "特效师用 Claude Opus 5.6 把 Kling 4.5 生成的火焰视频转为 3D 高斯泼溅，再烘成 Flipbook 序列帧，实现 4 倍性能提升，为实时特效工业化提供可落地方案。",
       "whyItMatters": [
-        "LinkedIn 在不停机迁移支付、计费和订单等系统时，用短生命周期的 Database Pin 把同一实体的读写固定到一个数据库。活跃 Pin 优先于迁移开关，写入会刷新 Pin，有效期用于覆盖异步复制延迟。严格模式要求先持久化 Pin 再写入，宽松模式可在 Pin 存储故障时回退到开关路由，但刚迁移的实体可能读到旧数据。团队通过双向复制、影子读写和逐步放量验证迁移。LinkedIn 报告称，使用 Couchbase 时 Pin 存储增加的 p90 延迟不超过 10 毫秒。该方案适合实体标识稳定、复制延迟有界且写入路径能接受额外依赖的系统。"
+        "本推文介绍了特效师 @BigdreamVFX 使用 Claude Opus 5.6 配合 Kling 4.5 生成火焰连击视频，先将其转为 3D 高斯泼溅（每帧 9，500 个，全段 81 万个 Splat），再烘成 Flipbook 序列帧用于 Niagara。实测数据显示：直接渲染 Splat 平均 2.2 ms，峰值 6.8 ms；烘成 Flipbook 后平均 0.5 ms，峰值 1.7 ms，性能提升约 4 倍。该方案兼顾参数可调和实时性能，为动作游戏多人特效提供可行解。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：LinkedIn 使用 Database Pin 在不停机数据库迁移过程中保障数据一致性\n# 参考出处：https://www.bestblogs.dev/article/a986397f82?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"LinkedIn 在 Oracle 迁往 MySQL 时用会在写入时刷新的实体 Pin 固定读写路由，让后续读取在复制延迟窗口内仍能看到刚写入的\"\n  verification_checks:\n  - \"活跃 Pin 让同一实体在复制延迟期间继续读写同一个库 异步复制下，读写切往不同库可能返回旧数据。路由库优先检查 Pin，每次写入刷新有\"\n  - \"Pin 存储的故障处理决定写入可用性和一致性的取舍 严格模式在无法持久化 Pin 时拒绝写入。LinkedIn 默认在 Pin 存储故障\"\n  - \"切流完成还需等待旧库的活跃 Pin 全部消失 团队先做源库快照和双向复制，再启用 Pin 和影子读写，监控复制延迟、时延及读不一致后逐步\"",
+      "code": "# 实战主题：AI 视频生成特效塞进 UE5 实战管线：从 3D 高斯泼溅到 Flipbook 性能优化四倍提升\n# 参考出处：https://www.bestblogs.dev/status/2138085161812083110?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"特效师用 Claude Opus 5.6 把 Kling 4.5 生成的火焰视频转为 3D 高斯泼溅，再烘成 Flipbook 序列帧，实现 4\"\n  verification_checks:\n  - \"3D 高斯泼溅转 Flipbook 实现性能提升 将视频帧转为 3D GS 后再烘成 Flipbook，平均渲染时间从 2.2 ms 降\"\n  - \"保留参数可调的特效设计 灯笼用模型加拖尾、火星拆成独立粒子，大小、颜色和连击时长均可调，满足实时游戏需求。\"\n  - \"多人特效场景的性能优化策略 同屏四人特效时，半透明过绘是帧率头号杀手，Flipbook 方案在保持视觉质感的同时控制渲染开销。\"",
       "checklist": [
-        "活跃 Pin 让同一实体在复制延迟期间继续读写同一个库 异步复制下，读写切往不同库可能返回旧数据。路由库优先检查 Pin，每次写入刷新有效期，Pin 过期后才按迁移开关选库。",
-        "Pin 存储的故障处理决定写入可用性和一致性的取舍 严格模式在无法持久化 Pin 时拒绝写入。LinkedIn 默认在 Pin 存储故障时回退到开关路由，刚迁移的实体可能因此读到旧数据。",
-        "切流完成还需等待旧库的活跃 Pin 全部消失 团队先做源库快照和双向复制，再启用 Pin 和影子读写，监控复制延迟、时延及读不一致后逐步放量。开关全量开启且没有 Pin 指向 Oracle 时，迁移才结束。",
-        "方案依赖稳定的实体标识和有界的复制延迟 多数据中心部署还要求 Pin 可见性一致，单数据中心部署不依赖实体路由服务。LinkedIn 报告 Couchbase 存储增加的 p90 延迟不超过 10 毫秒。"
+        "3D 高斯泼溅转 Flipbook 实现性能提升 将视频帧转为 3D GS 后再烘成 Flipbook，平均渲染时间从 2.2 ms 降至 0.5 ms，峰值同样收敛，显著提升帧率。",
+        "保留参数可调的特效设计 灯笼用模型加拖尾、火星拆成独立粒子，大小、颜色和连击时长均可调，满足实时游戏需求。",
+        "多人特效场景的性能优化策略 同屏四人特效时，半透明过绘是帧率头号杀手，Flipbook 方案在保持视觉质感的同时控制渲染开销。",
+        "直接画 Splat，半透明通道平均 2.2 ms、峰值干到 6.8 ms；烘成 Flipbook 后，平均直接压到 0.5 ms，峰值才 1.7 ms，整整省出四倍性能"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/a986397f82?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-30T03:15:14.747833+00:00",
-      "kindLabel": "避坑速查"
+      "url": "https://www.bestblogs.dev/status/2138085161812083110?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-30T10:17:14.266128+00:00",
+      "kindLabel": "核心原理"
     },
     {
       "id": "nginx-fastapi-sse-buffering-pitfall",
@@ -308,26 +308,25 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-0e4de1ff0e",
+      "id": "eng-f633ebff96",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "MLOps：机器学习中的持续交付和自动化流水线",
-      "verdict": "预测模型上线后，团队可先把数据验证、再训练和模型发布接成持续训练流水线，再用 CI/CD 自动测试和交付流水线本身。",
+      "title": "Whetstone：纯原生 WebGPU + JS 104 文件，AI 可自己搭关卡自跑验图",
+      "verdict": "作者展示纯原生 WebGPU + JS 写成的 MIT 开源游戏引擎 Whetstone，包含浏览器编辑器、地形笔刷、布料绳索等功能，AI 可配齐工具箱自行搭建场景。",
       "whyItMatters": [
-        "Google Cloud 将预测性 AI 的 MLOps 划为三个成熟度级别。级别 0 由数据科学家手动实验、训练并移交模型。级别 1 部署可重复运行的训练流水线，按新数据、性能下降等条件触发再训练，在训练前验证数据、发布前验证模型，并记录版本、参数与产物。级别 2 进一步用 CI/CD 自动构建、测试和交付训练流水线的新实现，把代码变更与在线监控接入迭代。指南同时说明了特征存储、模型注册和逐步提升自动化程度的做法。"
+        "MIT 开源游戏引擎 Whetstone 用纯原生 WebGPU + JS 编写 104 个文件，自带浏览器可视化编辑器、地形笔刷、布料绳索、体积雾等功能。同时配备 MCP 工具，AI 可读文档、搭场景、验图。作者指出其局限：仅支持 WebGPU、无自定义 Shader、无联机，内存吃 1.5 GB，高画质渲染仅能 60 FPS。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：MLOps：机器学习中的持续交付和自动化流水线\n# 参考出处：https://www.bestblogs.dev/article/c26420cd78?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"预测模型上线后，团队可先把数据验证、再训练和模型发布接成持续训练流水线，再用 CI/CD 自动测试和交付流水线本身。\"\n  verification_checks:\n  - \"预测模型会随数据变化而退化，测试范围需要扩展 CI 除了验证代码，还须覆盖数据、数据架构和模型。线上跟踪数据统计和预测表现，为告警和回滚\"\n  - \"级别 1 把同一套训练流程从实验环境带入生产 模块化训练组件可复用。生产流水线可按计划、新数据、性能下降或特征分布变化触发再训练，也可按\"\n  - \"再训练和模型上线需要两道验证 训练前遇到数据架构异常应暂停调查。训练后将新模型与基准比较，核对各数据细分的表现及部署兼容性，再用金丝雀部\"",
+      "code": "# 实战主题：Whetstone：纯原生 WebGPU + JS 104 文件，AI 可自己搭关卡自跑验图\n# 参考出处：https://www.bestblogs.dev/status/2138062511425409173?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者展示纯原生 WebGPU + JS 写成的 MIT 开源游戏引擎 Whetstone，包含浏览器编辑器、地形笔刷、布料绳索等功能，AI 可配\"\n  verification_checks:\n  - \"Whetstone 以「给 AI 造引擎」的样板打出来了独特价值 自带 MCP 工具和白话校验，让 AI 能自行搭建关卡、检查错误，这在\"\n  - \"当前定位为技术演示，非商业级引擎 仅在单台笔记本上测试，功能受限，不能替代 Three.js 等成熟引擎。\"\n  - \"有一说一，拿它替代 Three.js 干活还早着呢，但它把「给 AI 造引擎」的样板打出来了——以后引擎卷的可能不只是界面好不好看，而是\"",
       "checklist": [
-        "预测模型会随数据变化而退化，测试范围需要扩展 CI 除了验证代码，还须覆盖数据、数据架构和模型。线上跟踪数据统计和预测表现，为告警和回滚提供依据。",
-        "级别 1 把同一套训练流程从实验环境带入生产 模块化训练组件可复用。生产流水线可按计划、新数据、性能下降或特征分布变化触发再训练，也可按需运行。",
-        "再训练和模型上线需要两道验证 训练前遇到数据架构异常应暂停调查。训练后将新模型与基准比较，核对各数据细分的表现及部署兼容性，再用金丝雀部署或 A/B 测试验证线上表现。",
-        "保存特征定义与运行记录有助于复现和排障 可选的特征存储向实验、训练和在线预测提供一致的特征。元数据记录组件版本、参数、产物和评估指标，便于比较新旧模型、恢复流水线或回滚。"
+        "Whetstone 以「给 AI 造引擎」的样板打出来了独特价值 自带 MCP 工具和白话校验，让 AI 能自行搭建关卡、检查错误，这在引擎开发中具有启发性。",
+        "当前定位为技术演示，非商业级引擎 仅在单台笔记本上测试，功能受限，不能替代 Three.js 等成熟引擎。",
+        "有一说一，拿它替代 Three.js 干活还早着呢，但它把「给 AI 造引擎」的样板打出来了——以后引擎卷的可能不只是界面好不好看，而是有没有原生 MCP 和白话校验工具让 AI 自己搭关卡、自己跑验图。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/c26420cd78?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-30T03:15:14.748656+00:00",
+      "url": "https://www.bestblogs.dev/status/2138062511425409173?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-30T10:17:14.266833+00:00",
       "kindLabel": "核心原理"
     },
     {
