@@ -1,0 +1,23 @@
+{
+  "title": "TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升",
+  "source": "AI 前线 / InfoQ 中文",
+  "publishedAt": "2026-12-30T00:00:00Z",
+  "url": "https://www.infoq.cn/article/YrjlVQZS8Esh5rDwIa7b",
+  "paragraphs": [
+    "全栈 React 和 Solid 框架 TanStack Start 已通过 1.0 稳定版正式锁定其 API。该项目创建者 Tanner Linsley 于 2026 年 10 月 13 日宣布了这个版本。",
+    "TanStack Start 正式发布 1.0 稳定版，API 锁定，核心构建依赖 Vite 8 或 Rsbuild；RSC 支持仍为实验性且默认关闭。",
+    "移除 nitro-v2-vite-plugin，改用 nitro/vite 官方插件；弃用 useSession，转向 iron-session；.inputValidator() 统一重命名为 .validator()。",
+    "RSC 在 tanstack.com 生产环境已被弃用，主因是显著增加代码理解复杂度，影响团队与 AI 协作效率。",
+    "全栈 React 和 Solid 框架 TanStack Start 已通过 1.0 稳定版正式锁定其 API。该项目创建者 Tanner Linsley 于 2026 年 10 月 13 日 宣布 了这个版本。",
+    "首个稳定版本以 @tanstack/react-start 1.169 的形式发布，使用 Vite 构建时需要 Vite 8，同时也支持 Rsbuild。从候选版本（RC）迁移的团队应该遵循 官方迁移指南 ，其中列出了以下破坏性变更：移除了 @tanstack/nitro-v2-vite-plugin 包，转而使用来自 nitro/vite 的 nitro()；停用 useSession，转而使用 iron-session 等专用库；服务器函数和中间件中的 .inputValidator() 重命名为 .validator()。",
+    "值得注意的是，标题中并未提及 React 服务器组件（RSC）。Start 对 RSC 的支持仍然 处于实验阶段且需要主动启用 。在公告中，Linsley 对支持 RSC 是这样描述的：“为了让 Start 作为 React 框架被认真对待，我们不得不勾选了这一项”。他补充道， tanstack.com 本身已经停止使用 RSC，因为我发现，它使得代码库“比我预期的更难理解，无论对我们团队还是对我们的 AI 模型而言都是如此”。",
+    "依然明确的是其“显式 API”立场。Start 并不依赖文件命名或编译时“魔法”来决定代码的运行位置，而是要求开发者明确指定。例如，createIsomorphicFn 辅助函数允许通过单次调用并行处理独立的服务器端和客户端实现，并将不匹配的分支从每个打包文件中剔除。",
+    "在该团队于 3 月发布的 自有“links-100”压力测试基准 中，吞吐量从每秒 427 次请求跃升至 2357 次，增幅达 5.5 倍，平均延迟则从 424 毫秒降至 43 毫秒。 Platformatic 的独立基准测试 显示，Start 在吞吐量上比 React Router 高出了 25%，延迟降低了 35%，而 Next.js 则在每秒 1000 次请求时表现吃力。该测试还赞扬了 TanStack 和 Next.js 两个团队，称他们通过共享火焰图（flamegraphs）找到了基准测试中暴露出的瓶颈并加以修复。",
+    "不知道是不是只有我这么觉得，但这基本上感觉就是在浪费时间？如今前端代码几乎总是自动生成的。没有人会在意框架的细节。",
+    "看到我们这个行业中的好奇心和创造力逐渐消亡，实在令人感慨。如果不关心框架的细节，又如何能有效地审查生成的代码呢？在我看来，似乎有相当一部分开发者乐于限制自己的选择、压缩视野，并将技术栈固化在某个特定的时期，因为这对他们的代理来说是阻力最小的路径。",
+    "该项目自身的 对比页面 （基于 Next.js 16.3 版本进行验证）指出，Start 适合希望实现类型化导航、搜索参数和加载器的团队，并且可以通过选择性服务器端渲染（SSR）针对每条路由调整渲染方式；而凭借其服务器组件模型以及内置的图像、字体和元数据工具，Next.js 仍然是更合适的选择。相比于依赖路由操作和 fetcher 的 React Router 框架模式，Start 提供了带验证器 API 和类型推断的 类型化服务器函数 。对于仍然在使用测试版或候选发布版（RC）的团队而言，迁移指南是切实可行的起点。",
+    "TanStack Start 是一个基于 TanStack Router 构建的、采用 MIT 许可的开源 React 和 Solid 全栈框架。该项目由 Tanner Linsley 创建，是更广泛的 TanStack 库家族的一部分（该家族还包括 TanStack Query 和 TanStack Table），目前由 Linsley 与 Manuel Schiller、Florian Pellet 和 Christopher Horobin 等核心贡献者共同维护，并且可以通过其 Vite 和 Rsbuild 构建包部署到各种托管提供商和运行时环境中。",
+    "原文链接： https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/"
+  ],
+  "isExcerpt": true
+}

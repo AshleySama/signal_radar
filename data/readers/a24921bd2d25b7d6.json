@@ -1,0 +1,21 @@
+{
+  "title": "Devframe：一个适用于可插拔开发工具的、框架无关的基础架构",
+  "source": "AI 前线 / InfoQ 中文",
+  "publishedAt": "2026-12-30T00:00:00Z",
+  "url": "https://www.infoq.cn/article/eUWaqIfApBLcBNB44exF",
+  "paragraphs": [
+    "Anthony Fu（其开发工具项目包括 Nuxt DevTools、Vite Plugin Inspect 和 Vitest UI）推出了 Devframe。",
+    "Devframe 是 Anthony Fu 提出的框架无关开发工具基础架构，支持一次定义、多端部署，Vite DevTools 已成为首个旗舰宿主，Nuxt DevTools v4 和 Vue DevTools 均正基于其重构。",
+    "定义即能力：devframe 通过 defineDevframe() 声明功能、RPC、状态、SPA、诊断与代理接口，与渲染层解耦。",
+    "Anthony Fu（其开发工具项目包括 Nuxt DevTools 、 Vite Plugin Inspect 和 Vitest UI ）推出了 Devframe 。他将其描述为一个与框架无关的基础架构，用于一次性地定义开发工具，并在随后将其部署到不同的宿主框架、独立适配器和编码代理中。在 2026 年 9 月 16 日发布于 devfra.me 的一篇博文中，Fu 写道：Vite DevTools 是首个以此为基础构建的旗舰级 DevTools 宿主。他补充道：全新的 Nuxt DevTools v4 基于 Devframe 和 Vite DevTools。他还写道：Vue DevTools 也正在迁移至 Vite DevTools 基础架构。",
+    "根据该帖子所述，一个 devframe 定义描述了一种工具：它的功能、RPC 函数、共享状态、SPA、诊断以及编码代理接口。每个 devframe 都从 defineDevframe() 开始，Fu 写道：“该定义与其呈现形式相互独立。”更高层次的适配器会对其进行封装，使得同一个定义可以成为独立的 CLI、专用开发服务器、Vite DevTools 插件、MCP 服务器或静态报告。",
+    "initDevframe() 将该定义转换为一个带有 Web Standard 请求处理程序的运行实例。文章指出，Hono 和 Nitro 直接处理 Web Standard 请求；Next.js 和 SvelteKit 则暴露路由处理程序；Vite 和 Rsbuild 支持 Connect 风格的中间件，由同一个实例提供 nodeMiddleware。一个独立的组合层 @devframes/hub 允许多个 devframes 贡献 dock、命令、消息、终端和共享状态，而 initHub() 将 hub 及其所有已挂载的 devframes 整合到一个 Web Standard 处理程序之下。",
+    "该博文介绍了有意采用不同 UI 框架构建的内置开发框架（devframes）。“数据检查器（Data Inspector）”基于 Vue 构建，允许工具通过 Jora 探索和查询节点端的实时对象。“终端（Terminals）” devframe 基于 Svelte 构建，提供了一个基于浏览器的终端面板，支持只读进程输出和交互式 PTY 会话。",
+    "“无障碍检查器（Accessibility Inspector）”基于 Solid 构建，使用 axe-core 扫描应用，还能将检测结果转化为面向编码代理的修复提示。关于代理访问权限，Fu 写道：在 Devframe 中，RPC 函数默认为私有的，必须显式地向编码代理公开。MCP 适配器会添加描述、模式和安全元数据，以帮助代理理解何时以及如何使用每项功能。",
+    "在路线图中，Fu 写道：Devframe v1.0 稳定了接口，以便社区可以在此基础上进行开发和实验。Vite DevTools 随后将发布稳定版，而 Nuxt DevTools v4 和 Vue DevTools 的迁移工作则将继续在框架层面测试这个模型。他补充道，Nuxt DevTools v4 预计将随 Nuxt v5 一起发布，同时 Nuxt 4 用户也可以手动选择启用该版本。 Nuxt DevTools v4.2.0 已于 2026 年 11 月 15 日发布。",
+    "对于 Nuxt 模块作者而言， 官方模块迁移指南 指出，Nuxt DevTools v4 是 Vite DevTools 的集成。指南还补充说，DevTools v4 可以在 Nuxt 4.5 及以上版本和 Nuxt 5 上运行，而且 @nuxt/devtools 需要 Vite ^8.1.5。这份指南还指出，v3 版本的钩子和辅助函数已经被单入口点 onDevtoolsReady() 所取代，将 addCustomTab() 映射为 ctx.docks.register()，并将 client.devtools.popup（画中画）列为已移除的 API 之一。关于 Next.js，Fu 写道：在内部，我们已经有一个可运行的原型，可以在不修改已安装的 devframe 插件的情况下，让 Devframes Hub 在 Next.js DevTools 中运行。他指出，该功能尚未发布，也不代表最终状态。",
+    "Devframe 采用 MIT 许可开源 ，并在 npm 上以 devframe 为名发布。相关文档、适配器指南及 内置的 devframes 均可以在 devfra.me 上获取。",
+    "原文链接： https://www.infoq.com/news/2026/12/devframe-dev-tools/"
+  ],
+  "isExcerpt": true
+}

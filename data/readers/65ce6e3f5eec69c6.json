@@ -1,0 +1,16 @@
+{
+  "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+  "source": "量子位",
+  "publishedAt": "2026-12-29T12:56:02Z",
+  "url": "https://www.qbitai.com/2026/12/520014.html",
+  "paragraphs": [
+    "翻了下官方文档才发现，如果账号有默认云端环境 （Default environment） ，连代码仓库都不用选。",
+    "到了9月底，随着新版Codex Cloud上线，连电脑都可以关了，Codex照样能在云端干活，掏出手机就能随时接手。",
+    "就在本月初，OpenAI又给Codex Cloud配上了自己的浏览器和桌面环境，支持直接预览和测试Web应用。",
+    "但对于iOS应用开发，即便AI已经在云端帮你把Swift代码写得七七八八了，按照传统开发流程，往往还得回到Mac上，借助苹果官方开发工具Xcode和iPhone模拟器，把应用跑起来。",
+    "按照OpenAI官方文档，目前这项功能面向拥有Codex Cloud访问权限的ChatGPT Plus、Pro和Business用户开放，支持iPhone和iPad应用预览，安卓和Apple Watch暂时无缘。",
+    "更重要的是，虽然现在能在手机上预览吧，但想要完成原生应用的编译、代码签名和真机安装，按照官方给出的流程，依然离不开一台装有Xcode的Mac。",
+    "另外，如果想给自己的项目单独配一套云环境，头一回还是得在桌面端或网页端创建并发布，以及云端虚拟机的状态默认最长保留7天。"
+  ],
+  "isExcerpt": true
+}
