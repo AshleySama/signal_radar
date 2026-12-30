@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-30T10:17:12.318420+00:00",
-  "totalCount": 22,
+  "generatedAt": "2026-12-30T14:55:30.308024+00:00",
+  "totalCount": 23,
   "kindCounts": {
     "pitfall": 3,
     "template": 4,
-    "principle": 8,
+    "principle": 9,
     "recipe": 7
   },
   "items": [
@@ -55,26 +55,25 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-b0e95baf8c",
+      "id": "gn-eng-7f1c786056",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "NAAG Studio 用 AI 批量产出 846 套角色动画，单条动作成本不到 10 日元",
-      "verdict": "NAAG Studio 硬是把 AI 生成角色动画的雷（吉他反着抱、长矛粘手心等）扫掉，3 小时成本约 7，500 日元，产出 846 套动画，并免费公开动作库与技能。",
+      "stack": "Agent 评估 / 路由与质量解耦",
+      "title": "Research Agent Skills：250 项学术研究代理技能汇集",
+      "verdict": "汇集 250 个面向学术研究的 Agent 技能，支持引用核查、文献综述等，能显著降低 AI 写作中的虚假参考文献问题。",
       "whyItMatters": [
-        "本推文介绍了 NAAG Studio 使用 AI 批量生成角色动画的实践，最终产出 846 套覆盖格斗、日常生活、四足动物的低多边形 3D 角色动画。总成本约 7，500 日元（约 3 小时），单条动作成本不到 10 日元。作者指出 AI 动画在脚底滑步与道具交互上容易出错，需人工后处理。对于低多边形社交游戏，846 套足够覆盖大量基础动画；但对于主角战斗动作，仍需人工调校 Socket 挂载点与 Root Motion 位移。"
+        "本推文介绍 Research Agent Skills，收集了 250 个面向学术研究的 Agent 技能，覆盖引用核查、文献综述、基金申请、伦理材料、实验设计、统计复算和顶刊排版等。核查引用时可通过脚本直连 Crossref、DataCite、OpenAlex 和 arXiv 逐条比对，测试中 11 条正确通过，4 条篡改、4 条编造和 2 条撤稿均被揪出。相比仅依赖大模型记忆，靠脚本查询 DOI 更可靠，23 项科研评测中带技能赢了 21 项，均分从 4.3 提升到 7.4。涵盖生物信息、化学、临床医学、物理、社科、机器学习和数学等 21 个方向，适配 Nature、Science、Cell、IEEE、ACM、NeurIPS 和 ICML 等期刊格式。遵循开放的 Agent Skills 规范，支持 Claude Code、Codex、Cursor、Antigravity 和 Gemini CLI 等工具一键安装。",
+        "从引用核查、文献综述到基金申请、伦理材料、实验设计、统计复算等，涵盖科研全链路需求。"
       ],
-      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
-      "codeLang": "yaml",
-      "code": "# 实战主题：NAAG Studio 用 AI 批量产出 846 套角色动画，单条动作成本不到 10 日元\n# 参考出处：https://www.bestblogs.dev/status/2138130460261896213?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"NAAG Studio 硬是把 AI 生成角色动画的雷（吉他反着抱、长矛粘手心等）扫掉，3 小时成本约 7，500 日元，产出 846 套动画，\"\n  verification_checks:\n  - \"AI 批量产出 846 套动画成本极低 3 小时成本约 7，500 日元，单条动作不到 10 日元，覆盖格斗、生活、动物等场景，提供免费\"\n  - \"脚底滑步与道具交互仍需人工处理 AI 生成动画在脚底滑步、长武器挂载、冲刺变向等环节容易出错，需动画师重烘 Root Motion 并解\"\n  - \"分层策略降低人工成本 846 套铺满场景氛围，主角 15 套招牌技能保留人工精修，实现成本与质量平衡。\"",
+      "codeTitle": "Agent Skill 路由召回率与执行质量双指标评估器",
+      "codeLang": "python",
+      "code": "def eval_agent_skills(cases: list[dict]) -> dict:\n    # 将「是否选对 Skill（Routing）」与「选对后输出是否达标（Execution）」拆开统计，精准定位短板\n    route_hits = [c for c in cases if c[\"predicted_skill\"] == c[\"expected_skill\"]]\n    exec_hits  = [c for c in route_hits if c[\"output_passed\"]]\n    return {\n        \"routing_recall\": round(len(route_hits) / max(1, len(cases)), 3),\n        \"conditional_exec_pass\": round(len(exec_hits) / max(1, len(route_hits)), 3),\n        \"end_to_end_pass\": round(len(exec_hits) / max(1, len(cases)), 3),\n    }",
       "checklist": [
-        "AI 批量产出 846 套动画成本极低 3 小时成本约 7，500 日元，单条动作不到 10 日元，覆盖格斗、生活、动物等场景，提供免费资源。",
-        "脚底滑步与道具交互仍需人工处理 AI 生成动画在脚底滑步、长武器挂载、冲刺变向等环节容易出错，需动画师重烘 Root Motion 并解绑道具。",
-        "分层策略降低人工成本 846 套铺满场景氛围，主角 15 套招牌技能保留人工精修，实现成本与质量平衡。",
-        "只花了 3 小时、总成本约 7，500 日元（折合每条动作不到 10 日元），批量产出 846 套覆盖格斗、日常生活、甚至棕熊与灰狼等四足动物的低多边形 3D 角色动画"
+        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
+        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
       ],
-      "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2138130460261896213?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-30T10:17:14.263537+00:00",
+      "source": "GitHubDaily · 实战提炼",
+      "url": "https://www.bestblogs.dev/status/2138213529291468971",
+      "updatedAt": "2026-12-30T14:54:13.050764+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -124,26 +123,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-28db1d2aa1",
+      "id": "eng-d8e1a11949",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "MIT Intertidal 实现 WebGPU 实时流体模拟，拆解真海质感的三条核心规则",
-      "verdict": "MIT 开源项目 Intertidal 在浏览器中实现 300 万水体粒子的 PIC/APIC 求解，拆解出生成触发、消散梯度、分层透色三条游戏海浪渲染规则。",
+      "stack": "LLM / Agent 实战",
+      "title": "Research Agent Skills：250 项学术研究代理技能汇集",
+      "verdict": "汇集 250 个面向学术研究的 Agent 技能，支持引用核查、文献综述等，能显著降低 AI 写作中的虚假参考文献问题。",
       "whyItMatters": [
-        "本推文介绍了 MIT 开源项目 Intertidal，使用 WebGPU 在浏览器中实时模拟 230-300 万水体粒子，支持泡沫、气泡和水花。项目将海浪拆解为三条可复用的游戏渲染规则：1）生成触发——平缓水面不出泡，碰撞礁石或破碎时爆发白浪；2）消散梯度——稀疏泡沫更快消失，形成网格感；3）分层透色——厚浪峰纯白，薄泡透出海水本色。作者指出移动端需压低粒子密度，但这些规则可转化为片元着色器实现中端手机稳 60 帧。"
+        "本推文介绍 Research Agent Skills，收集了 250 个面向学术研究的 Agent 技能，覆盖引用核查、文献综述、基金申请、伦理材料、实验设计、统计复算和顶刊排版等。核查引用时可通过脚本直连 Crossref、DataCite、OpenAlex 和 arXiv 逐条比对，测试中 11 条正确通过，4 条篡改、4 条编造和 2 条撤稿均被揪出。相比仅依赖大模型记忆，靠脚本查询 DOI 更可靠，23 项科研评测中带技能赢了 21 项，均分从 4.3 提升到 7.4。涵盖生物信息、化学、临床医学、物理、社科、机器学习和数学等 21 个方向，适配 Nature、Science、Cell、IEEE、ACM、NeurIPS 和 ICML 等期刊格式。遵循开放的 Agent Skills 规范，支持 Claude Code、Codex、Cursor、Antigravity 和 Gemini CLI 等工具一键安装。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：MIT Intertidal 实现 WebGPU 实时流体模拟，拆解真海质感的三条核心规则\n# 参考出处：https://www.bestblogs.dev/status/2138122910539935968?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"MIT 开源项目 Intertidal 在浏览器中实现 300 万水体粒子的 PIC/APIC 求解，拆解出生成触发、消散梯度、分层透色三条游戏\"\n  verification_checks:\n  - \"WebGPU 实现大规模实时流体模拟 300 万粒子加泡沫、气泡和水花，GPU 完成 PIC/APIC 粒子网格混合压力求解，支持暗红涌\"\n  - \"海浪质感的三条核心渲染规则 生成触发按速度阈值，消散梯度按稀疏度，分层透色按厚度，这三条规则直接可抄进普通游戏实现真实海感。\"\n  - \"移动端性能权衡方案 300 万粒子过于密集，需将深水区 4 粒合 1 并 lite 降档，或仅在近岸用高度场网格+片元着色器规则实现。\"",
+      "code": "# 实战主题：Research Agent Skills：250 项学术研究代理技能汇集\n# 参考出处：https://www.bestblogs.dev/status/2138213529291468971?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"汇集 250 个面向学术研究的 Agent 技能，支持引用核查、文献综述等，能显著降低 AI 写作中的虚假参考文献问题。\"\n  verification_checks:\n  - \"250 项学术研究代理技能覆盖全流程 从引用核查、文献综述到基金申请、伦理材料、实验设计、统计复算等，涵盖科研全链路需求。\"\n  - \"脚本直连学术数据库实现精准核查 通过脚本访问 Crossref、DataCite、OpenAlex、arXiv 逐条比对，21 条标注测\"\n  - \"显著提升科研评测表现 23 项科研评测中带技能赢得 21 项，均分从 4.3 提升至 7.4，验证其对学术写作可靠性的提升作用。\"",
       "checklist": [
-        "WebGPU 实现大规模实时流体模拟 300 万粒子加泡沫、气泡和水花，GPU 完成 PIC/APIC 粒子网格混合压力求解，支持暗红涌浪等调色。",
-        "海浪质感的三条核心渲染规则 生成触发按速度阈值，消散梯度按稀疏度，分层透色按厚度，这三条规则直接可抄进普通游戏实现真实海感。",
-        "移动端性能权衡方案 300 万粒子过于密集，需将深水区 4 粒合 1 并 lite 降档，或仅在近岸用高度场网格+片元着色器规则实现。",
-        "生成触发：平缓晃动的水面（约 0.2 m/s）绝不出泡，只在撞击礁石受挤压或浪头高速卷曲破碎（1 到 2.6 m/s）的区域爆发白浪"
+        "250 项学术研究代理技能覆盖全流程 从引用核查、文献综述到基金申请、伦理材料、实验设计、统计复算等，涵盖科研全链路需求。",
+        "脚本直连学术数据库实现精准核查 通过脚本访问 Crossref、DataCite、OpenAlex、arXiv 逐条比对，21 条标注测试中 11 条全通过，4 条编造和 2 条撤稿全部揪出，有效降低虚假参考文献风险。",
+        "显著提升科研评测表现 23 项科研评测中带技能赢得 21 项，均分从 4.3 提升至 7.4，验证其对学术写作可靠性的提升作用。",
+        "多期刊格式自适应支持 适配 Nature、Science、Cell、IEEE、ACM、NeurIPS、ICML 等常见期刊会议格式，提升稿件提交效率。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2138122910539935968?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-30T10:17:14.264354+00:00",
+      "url": "https://www.bestblogs.dev/status/2138213529291468971?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-30T14:55:32.258498+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -193,26 +192,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-b7aa5fbcb5",
+      "id": "eng-b0e95baf8c",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "GroundsJS 实现 Web 3D 游戏实时交互地表与压痕效果",
-      "verdict": "作者 @maxliebscher 开源的 GroundsJS 库提供 58 种程序化地面材质，支持实时滚痕和脚印，并详解 WebGL2/WebGPU 下的性能降级策略。",
+      "title": "NAAG Studio 用 AI 批量产出 846 套角色动画，单条动作成本不到 10 日元",
+      "verdict": "NAAG Studio 硬是把 AI 生成角色动画的雷（吉他反着抱、长矛粘手心等）扫掉，3 小时成本约 7，500 日元，产出 846 套动画，并免费公开动作库与技能。",
       "whyItMatters": [
-        "本推文介绍了开源程序化交互地表库 GroundsJS，包含 58 种程序化地面材质（雪地、泥泞、青苔、沙地、湿润石板路），全部支持实时压出滚痕和脚印。视频演示了黄球滚过积雪留下带阴影凹槽的车辙，网格线框模式显示局部形变。作者进一步探讨浏览器中运行大面积顶点形变地表的挑战：建议使用局部跟随环（Clipmap）控制 15-30 米范围内的高密网格，并按设备分级降档——桌面/WebGPU 用顶点置换，中低端手机退化为位移图扰动法线贴图。"
+        "本推文介绍了 NAAG Studio 使用 AI 批量生成角色动画的实践，最终产出 846 套覆盖格斗、日常生活、四足动物的低多边形 3D 角色动画。总成本约 7，500 日元（约 3 小时），单条动作成本不到 10 日元。作者指出 AI 动画在脚底滑步与道具交互上容易出错，需人工后处理。对于低多边形社交游戏，846 套足够覆盖大量基础动画；但对于主角战斗动作，仍需人工调校 Socket 挂载点与 Root Motion 位移。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：GroundsJS 实现 Web 3D 游戏实时交互地表与压痕效果\n# 参考出处：https://www.bestblogs.dev/status/2138100260283265212?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者 @maxliebscher 开源的 GroundsJS 库提供 58 种程序化地面材质，支持实时滚痕和脚印，并详解 WebGL2/WebG\"\n  verification_checks:\n  - \"58 种程序化地面材质支持实时压痕 雪地、泥泞、青苔等材质可实时生成滚痕和脚印，视频演示了黄球滚雪留下清晰凹槽效果。\"\n  - \"浏览器地表仿真的性能瓶颈与解决方案 整张大地图高密网格会拖垮移动端，需采用局部跟随环控制细分范围，再按设备分级使用顶点置换或位移图降级。\"\n  - \"设备分级降档策略 桌面/WebGPU 采用顶点置换+真凹槽投影，中低端手机使用位移图扰动法线贴图，零额外顶点数提升兼容性。\"",
+      "code": "# 实战主题：NAAG Studio 用 AI 批量产出 846 套角色动画，单条动作成本不到 10 日元\n# 参考出处：https://www.bestblogs.dev/status/2138130460261896213?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"NAAG Studio 硬是把 AI 生成角色动画的雷（吉他反着抱、长矛粘手心等）扫掉，3 小时成本约 7，500 日元，产出 846 套动画，\"\n  verification_checks:\n  - \"AI 批量产出 846 套动画成本极低 3 小时成本约 7，500 日元，单条动作不到 10 日元，覆盖格斗、生活、动物等场景，提供免费\"\n  - \"脚底滑步与道具交互仍需人工处理 AI 生成动画在脚底滑步、长武器挂载、冲刺变向等环节容易出错，需动画师重烘 Root Motion 并解\"\n  - \"分层策略降低人工成本 846 套铺满场景氛围，主角 15 套招牌技能保留人工精修，实现成本与质量平衡。\"",
       "checklist": [
-        "58 种程序化地面材质支持实时压痕 雪地、泥泞、青苔等材质可实时生成滚痕和脚印，视频演示了黄球滚雪留下清晰凹槽效果。",
-        "浏览器地表仿真的性能瓶颈与解决方案 整张大地图高密网格会拖垮移动端，需采用局部跟随环控制细分范围，再按设备分级使用顶点置换或位移图降级。",
-        "设备分级降档策略 桌面/WebGPU 采用顶点置换+真凹槽投影，中低端手机使用位移图扰动法线贴图，零额外顶点数提升兼容性。",
-        "千万别把整张大地图都铺满高密细分网格，手机端核显一秒就能被几十万动态顶点拖垮"
+        "AI 批量产出 846 套动画成本极低 3 小时成本约 7，500 日元，单条动作不到 10 日元，覆盖格斗、生活、动物等场景，提供免费资源。",
+        "脚底滑步与道具交互仍需人工处理 AI 生成动画在脚底滑步、长武器挂载、冲刺变向等环节容易出错，需动画师重烘 Root Motion 并解绑道具。",
+        "分层策略降低人工成本 846 套铺满场景氛围，主角 15 套招牌技能保留人工精修，实现成本与质量平衡。",
+        "只花了 3 小时、总成本约 7，500 日元（折合每条动作不到 10 日元），批量产出 846 套覆盖格斗、日常生活、甚至棕熊与灰狼等四足动物的低多边形 3D 角色动画"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2138100260283265212?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-30T10:17:14.265261+00:00",
+      "url": "https://www.bestblogs.dev/status/2138130460261896213?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-30T14:55:32.259342+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -262,26 +261,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-d88fb1448c",
+      "id": "eng-28db1d2aa1",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "AI 视频生成特效塞进 UE5 实战管线：从 3D 高斯泼溅到 Flipbook 性能优化四倍提升",
-      "verdict": "特效师用 Claude Opus 5.6 把 Kling 4.5 生成的火焰视频转为 3D 高斯泼溅，再烘成 Flipbook 序列帧，实现 4 倍性能提升，为实时特效工业化提供可落地方案。",
+      "title": "MIT Intertidal 实现 WebGPU 实时流体模拟，拆解真海质感的三条核心规则",
+      "verdict": "MIT 开源项目 Intertidal 在浏览器中实现 300 万水体粒子的 PIC/APIC 求解，拆解出生成触发、消散梯度、分层透色三条游戏海浪渲染规则。",
       "whyItMatters": [
-        "本推文介绍了特效师 @BigdreamVFX 使用 Claude Opus 5.6 配合 Kling 4.5 生成火焰连击视频，先将其转为 3D 高斯泼溅（每帧 9，500 个，全段 81 万个 Splat），再烘成 Flipbook 序列帧用于 Niagara。实测数据显示：直接渲染 Splat 平均 2.2 ms，峰值 6.8 ms；烘成 Flipbook 后平均 0.5 ms，峰值 1.7 ms，性能提升约 4 倍。该方案兼顾参数可调和实时性能，为动作游戏多人特效提供可行解。"
+        "本推文介绍了 MIT 开源项目 Intertidal，使用 WebGPU 在浏览器中实时模拟 230-300 万水体粒子，支持泡沫、气泡和水花。项目将海浪拆解为三条可复用的游戏渲染规则：1）生成触发——平缓水面不出泡，碰撞礁石或破碎时爆发白浪；2）消散梯度——稀疏泡沫更快消失，形成网格感；3）分层透色——厚浪峰纯白，薄泡透出海水本色。作者指出移动端需压低粒子密度，但这些规则可转化为片元着色器实现中端手机稳 60 帧。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：AI 视频生成特效塞进 UE5 实战管线：从 3D 高斯泼溅到 Flipbook 性能优化四倍提升\n# 参考出处：https://www.bestblogs.dev/status/2138085161812083110?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"特效师用 Claude Opus 5.6 把 Kling 4.5 生成的火焰视频转为 3D 高斯泼溅，再烘成 Flipbook 序列帧，实现 4\"\n  verification_checks:\n  - \"3D 高斯泼溅转 Flipbook 实现性能提升 将视频帧转为 3D GS 后再烘成 Flipbook，平均渲染时间从 2.2 ms 降\"\n  - \"保留参数可调的特效设计 灯笼用模型加拖尾、火星拆成独立粒子，大小、颜色和连击时长均可调，满足实时游戏需求。\"\n  - \"多人特效场景的性能优化策略 同屏四人特效时，半透明过绘是帧率头号杀手，Flipbook 方案在保持视觉质感的同时控制渲染开销。\"",
+      "code": "# 实战主题：MIT Intertidal 实现 WebGPU 实时流体模拟，拆解真海质感的三条核心规则\n# 参考出处：https://www.bestblogs.dev/status/2138122910539935968?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"MIT 开源项目 Intertidal 在浏览器中实现 300 万水体粒子的 PIC/APIC 求解，拆解出生成触发、消散梯度、分层透色三条游戏\"\n  verification_checks:\n  - \"WebGPU 实现大规模实时流体模拟 300 万粒子加泡沫、气泡和水花，GPU 完成 PIC/APIC 粒子网格混合压力求解，支持暗红涌\"\n  - \"海浪质感的三条核心渲染规则 生成触发按速度阈值，消散梯度按稀疏度，分层透色按厚度，这三条规则直接可抄进普通游戏实现真实海感。\"\n  - \"移动端性能权衡方案 300 万粒子过于密集，需将深水区 4 粒合 1 并 lite 降档，或仅在近岸用高度场网格+片元着色器规则实现。\"",
       "checklist": [
-        "3D 高斯泼溅转 Flipbook 实现性能提升 将视频帧转为 3D GS 后再烘成 Flipbook，平均渲染时间从 2.2 ms 降至 0.5 ms，峰值同样收敛，显著提升帧率。",
-        "保留参数可调的特效设计 灯笼用模型加拖尾、火星拆成独立粒子，大小、颜色和连击时长均可调，满足实时游戏需求。",
-        "多人特效场景的性能优化策略 同屏四人特效时，半透明过绘是帧率头号杀手，Flipbook 方案在保持视觉质感的同时控制渲染开销。",
-        "直接画 Splat，半透明通道平均 2.2 ms、峰值干到 6.8 ms；烘成 Flipbook 后，平均直接压到 0.5 ms，峰值才 1.7 ms，整整省出四倍性能"
+        "WebGPU 实现大规模实时流体模拟 300 万粒子加泡沫、气泡和水花，GPU 完成 PIC/APIC 粒子网格混合压力求解，支持暗红涌浪等调色。",
+        "海浪质感的三条核心渲染规则 生成触发按速度阈值，消散梯度按稀疏度，分层透色按厚度，这三条规则直接可抄进普通游戏实现真实海感。",
+        "移动端性能权衡方案 300 万粒子过于密集，需将深水区 4 粒合 1 并 lite 降档，或仅在近岸用高度场网格+片元着色器规则实现。",
+        "生成触发：平缓晃动的水面（约 0.2 m/s）绝不出泡，只在撞击礁石受挤压或浪头高速卷曲破碎（1 到 2.6 m/s）的区域爆发白浪"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2138085161812083110?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-30T10:17:14.266128+00:00",
+      "url": "https://www.bestblogs.dev/status/2138122910539935968?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-30T14:55:32.259927+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -308,25 +307,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-f633ebff96",
+      "id": "eng-b7aa5fbcb5",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "Whetstone：纯原生 WebGPU + JS 104 文件，AI 可自己搭关卡自跑验图",
-      "verdict": "作者展示纯原生 WebGPU + JS 写成的 MIT 开源游戏引擎 Whetstone，包含浏览器编辑器、地形笔刷、布料绳索等功能，AI 可配齐工具箱自行搭建场景。",
+      "title": "GroundsJS 实现 Web 3D 游戏实时交互地表与压痕效果",
+      "verdict": "作者 @maxliebscher 开源的 GroundsJS 库提供 58 种程序化地面材质，支持实时滚痕和脚印，并详解 WebGL2/WebGPU 下的性能降级策略。",
       "whyItMatters": [
-        "MIT 开源游戏引擎 Whetstone 用纯原生 WebGPU + JS 编写 104 个文件，自带浏览器可视化编辑器、地形笔刷、布料绳索、体积雾等功能。同时配备 MCP 工具，AI 可读文档、搭场景、验图。作者指出其局限：仅支持 WebGPU、无自定义 Shader、无联机，内存吃 1.5 GB，高画质渲染仅能 60 FPS。"
+        "本推文介绍了开源程序化交互地表库 GroundsJS，包含 58 种程序化地面材质（雪地、泥泞、青苔、沙地、湿润石板路），全部支持实时压出滚痕和脚印。视频演示了黄球滚过积雪留下带阴影凹槽的车辙，网格线框模式显示局部形变。作者进一步探讨浏览器中运行大面积顶点形变地表的挑战：建议使用局部跟随环（Clipmap）控制 15-30 米范围内的高密网格，并按设备分级降档——桌面/WebGPU 用顶点置换，中低端手机退化为位移图扰动法线贴图。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：Whetstone：纯原生 WebGPU + JS 104 文件，AI 可自己搭关卡自跑验图\n# 参考出处：https://www.bestblogs.dev/status/2138062511425409173?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者展示纯原生 WebGPU + JS 写成的 MIT 开源游戏引擎 Whetstone，包含浏览器编辑器、地形笔刷、布料绳索等功能，AI 可配\"\n  verification_checks:\n  - \"Whetstone 以「给 AI 造引擎」的样板打出来了独特价值 自带 MCP 工具和白话校验，让 AI 能自行搭建关卡、检查错误，这在\"\n  - \"当前定位为技术演示，非商业级引擎 仅在单台笔记本上测试，功能受限，不能替代 Three.js 等成熟引擎。\"\n  - \"有一说一，拿它替代 Three.js 干活还早着呢，但它把「给 AI 造引擎」的样板打出来了——以后引擎卷的可能不只是界面好不好看，而是\"",
+      "code": "# 实战主题：GroundsJS 实现 Web 3D 游戏实时交互地表与压痕效果\n# 参考出处：https://www.bestblogs.dev/status/2138100260283265212?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者 @maxliebscher 开源的 GroundsJS 库提供 58 种程序化地面材质，支持实时滚痕和脚印，并详解 WebGL2/WebG\"\n  verification_checks:\n  - \"58 种程序化地面材质支持实时压痕 雪地、泥泞、青苔等材质可实时生成滚痕和脚印，视频演示了黄球滚雪留下清晰凹槽效果。\"\n  - \"浏览器地表仿真的性能瓶颈与解决方案 整张大地图高密网格会拖垮移动端，需采用局部跟随环控制细分范围，再按设备分级使用顶点置换或位移图降级。\"\n  - \"设备分级降档策略 桌面/WebGPU 采用顶点置换+真凹槽投影，中低端手机使用位移图扰动法线贴图，零额外顶点数提升兼容性。\"",
       "checklist": [
-        "Whetstone 以「给 AI 造引擎」的样板打出来了独特价值 自带 MCP 工具和白话校验，让 AI 能自行搭建关卡、检查错误，这在引擎开发中具有启发性。",
-        "当前定位为技术演示，非商业级引擎 仅在单台笔记本上测试，功能受限，不能替代 Three.js 等成熟引擎。",
-        "有一说一，拿它替代 Three.js 干活还早着呢，但它把「给 AI 造引擎」的样板打出来了——以后引擎卷的可能不只是界面好不好看，而是有没有原生 MCP 和白话校验工具让 AI 自己搭关卡、自己跑验图。"
+        "58 种程序化地面材质支持实时压痕 雪地、泥泞、青苔等材质可实时生成滚痕和脚印，视频演示了黄球滚雪留下清晰凹槽效果。",
+        "浏览器地表仿真的性能瓶颈与解决方案 整张大地图高密网格会拖垮移动端，需采用局部跟随环控制细分范围，再按设备分级使用顶点置换或位移图降级。",
+        "设备分级降档策略 桌面/WebGPU 采用顶点置换+真凹槽投影，中低端手机使用位移图扰动法线贴图，零额外顶点数提升兼容性。",
+        "千万别把整张大地图都铺满高密细分网格，手机端核显一秒就能被几十万动态顶点拖垮"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2138062511425409173?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-30T10:17:14.266833+00:00",
+      "url": "https://www.bestblogs.dev/status/2138100260283265212?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-30T14:55:32.260606+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -350,6 +350,29 @@
       "source": "Cormack et al. RRF Paper & Pocket Memory 检索实践",
       "url": "https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf",
       "updatedAt": "2026-12-03T04:20:00Z",
+      "kindLabel": "核心原理"
+    },
+    {
+      "id": "eng-d88fb1448c",
+      "kind": "principle",
+      "stack": "Python / 工程实战",
+      "title": "AI 视频生成特效塞进 UE5 实战管线：从 3D 高斯泼溅到 Flipbook 性能优化四倍提升",
+      "verdict": "特效师用 Claude Opus 5.6 把 Kling 4.5 生成的火焰视频转为 3D 高斯泼溅，再烘成 Flipbook 序列帧，实现 4 倍性能提升，为实时特效工业化提供可落地方案。",
+      "whyItMatters": [
+        "本推文介绍了特效师 @BigdreamVFX 使用 Claude Opus 5.6 配合 Kling 4.5 生成火焰连击视频，先将其转为 3D 高斯泼溅（每帧 9，500 个，全段 81 万个 Splat），再烘成 Flipbook 序列帧用于 Niagara。实测数据显示：直接渲染 Splat 平均 2.2 ms，峰值 6.8 ms；烘成 Flipbook 后平均 0.5 ms，峰值 1.7 ms，性能提升约 4 倍。该方案兼顾参数可调和实时性能，为动作游戏多人特效提供可行解。"
+      ],
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：AI 视频生成特效塞进 UE5 实战管线：从 3D 高斯泼溅到 Flipbook 性能优化四倍提升\n# 参考出处：https://www.bestblogs.dev/status/2138085161812083110?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"特效师用 Claude Opus 5.6 把 Kling 4.5 生成的火焰视频转为 3D 高斯泼溅，再烘成 Flipbook 序列帧，实现 4\"\n  verification_checks:\n  - \"3D 高斯泼溅转 Flipbook 实现性能提升 将视频帧转为 3D GS 后再烘成 Flipbook，平均渲染时间从 2.2 ms 降\"\n  - \"保留参数可调的特效设计 灯笼用模型加拖尾、火星拆成独立粒子，大小、颜色和连击时长均可调，满足实时游戏需求。\"\n  - \"多人特效场景的性能优化策略 同屏四人特效时，半透明过绘是帧率头号杀手，Flipbook 方案在保持视觉质感的同时控制渲染开销。\"",
+      "checklist": [
+        "3D 高斯泼溅转 Flipbook 实现性能提升 将视频帧转为 3D GS 后再烘成 Flipbook，平均渲染时间从 2.2 ms 降至 0.5 ms，峰值同样收敛，显著提升帧率。",
+        "保留参数可调的特效设计 灯笼用模型加拖尾、火星拆成独立粒子，大小、颜色和连击时长均可调，满足实时游戏需求。",
+        "多人特效场景的性能优化策略 同屏四人特效时，半透明过绘是帧率头号杀手，Flipbook 方案在保持视觉质感的同时控制渲染开销。",
+        "直接画 Splat，半透明通道平均 2.2 ms、峰值干到 6.8 ms；烘成 Flipbook 后，平均直接压到 0.5 ms，峰值才 1.7 ms，整整省出四倍性能"
+      ],
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/status/2138085161812083110?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-30T14:55:32.261286+00:00",
       "kindLabel": "核心原理"
     },
     {
