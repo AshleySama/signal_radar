@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-30T23:22:04.696867+00:00",
-  "totalCount": 23,
+  "generatedAt": "2026-12-31T03:22:52.149884+00:00",
+  "totalCount": 19,
   "kindCounts": {
     "pitfall": 3,
     "template": 4,
     "principle": 9,
-    "recipe": 7
+    "recipe": 3
   },
   "items": [
     {
@@ -32,29 +32,6 @@
       "kindLabel": "工程规则模板"
     },
     {
-      "id": "til-190043f5ac",
-      "kind": "recipe",
-      "stack": "CLI / Shell 效率工具",
-      "title": "将 Parseable 与 Datasette 结合使用以进行 OpenTelemetry 跟踪",
-      "verdict": "Parseable 是一个全新的可观测性工具，与 OpenTelemetry 兼容，用于存储和查询可观测性数据。",
-      "whyItMatters": [
-        "Datasette 1.0a41 添加了对 OpenTelemetry 跟踪的支持，由 Alex Garcia 贡献。",
-        "以下是我如何将两者一起运行，为我提供数据集响应痕迹的整洁的本地可视化。"
-      ],
-      "codeTitle": "可直接复用的代码 / 命令片段（Using Parseable with Datasette for OpenTelemetry traces）",
-      "codeLang": "bash",
-      "code": "curl -fL https://github.com/parseablehq/parseable/releases/download/v3.2.4/Parseable_OSS_aarch64-apple-darwin -o parseable\nchmod +x parseable\n./parseable local-store",
-      "checklist": [
-        "运行前请核对本地工具链或运行时版本与代码片段中的参数一致",
-        "涉及文件读写或线上环境变更时，建议先在隔离测试目录验证输出",
-        "英文原帖标题：Using Parseable with Datasette for OpenTelemetry traces"
-      ],
-      "source": "Simon Willison TIL · 每日实战采集",
-      "url": "https://til.simonwillison.net/datasette/datasette-parseable-opentelemetry",
-      "updatedAt": "2026-10-06T19:07:31+00:00",
-      "kindLabel": "实战配方"
-    },
-    {
       "id": "gn-eng-7f1c786056",
       "kind": "principle",
       "stack": "Agent 评估 / 路由与质量解耦",
@@ -73,7 +50,7 @@
       ],
       "source": "GitHubDaily · 实战提炼",
       "url": "https://www.bestblogs.dev/status/2138213529291468971",
-      "updatedAt": "2026-12-30T23:20:45.647013+00:00",
+      "updatedAt": "2026-12-31T03:21:52.995262+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -100,49 +77,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "til-ac9ed03f57",
-      "kind": "recipe",
-      "stack": "GitHub Actions / CI",
-      "title": "以缓存友好的方式在 GitHub Actions 中使用 uvx",
-      "verdict": "我经常发现自己想要使用 uvx 工具名称在 GitHub Actions 中运行一个快速的 Python 工具 - 但我不希望每次工作流程运行时都会向 PyPI 发出网络请求。我希望第一次获取该工具，然后从 GitHub Actions 缓存中重用该工具以进行后续运行。",
-      "whyItMatters": [
-        "过去，我曾尝试找到我喜欢的模式，但没有成功，特别是考虑到 GitHub Actions 中使用文件的哈希内容（通常是 pyproject.toml 或requirements.txt）作为缓存密钥的标准模式。",
-        "这通常是一个很好的模式，但对于简单的脚本，我不想为了让缓存正常工作而维护一个额外的文件。"
-      ],
-      "codeTitle": "可直接复用的代码 / 命令片段（Using uvx in GitHub Actions in a cache-friendly way）",
-      "codeLang": "yaml",
-      "code": "name: Run tools\n\non:\n  workflow_dispatch:\n\nenv:\n  # Bump this date to allow newer package releases and a fresh cache:\n  UV_EXCLUDE_NEWER: \"2026-07-12\"\n\njobs:\n  test:\n    runs-on: ubuntu-latest\n\n    steps:\n      - name: Install uv and restore cache\n        id: setup-uv\n        uses: astral-sh/setup-uv@11f9893b081a58869d3b5fccaea48c9e9e46f990 # v8.3.2\n        with:\n          enable-cache: true\n          cache-dependency-glob: \"\"\n          cache-suffix: \"tools-${{ env.UV_EXCLUDE_NEWER }}\"\n          prune-cache: false\n    \n      - name: Require cache-only uv on cache hits\n        if: steps.setup-uv.outputs.cache-hit == 'true'\n        run: echo \"UV_OFFLINE=1\" >> \"$GITHUB_ENV\"\n    \n      - name: Run sqlite-utils",
-      "checklist": [
-        "运行前请核对本地工具链或运行时版本与代码片段中的参数一致",
-        "涉及文件读写或线上环境变更时，建议先在隔离测试目录验证输出",
-        "英文原帖标题：Using uvx in GitHub Actions in a cache-friendly way"
-      ],
-      "source": "Simon Willison TIL · 每日实战采集",
-      "url": "https://til.simonwillison.net/github-actions/uvx-github-actions-cache",
-      "updatedAt": "2026-07-14T00:56:20+00:00",
-      "kindLabel": "实战配方"
-    },
-    {
-      "id": "eng-c661a87d41",
+      "id": "eng-87874bb8dd",
       "kind": "principle",
-      "stack": "Web 前端 / 浏览器工程",
-      "title": "Blood Browser：26MB 无头浏览器，抓取 933 页仅用 29MB 内存、3.8 秒",
-      "verdict": "作者推出 Blood Browser——用 Blood 语言从零编写的无头浏览器，抓取 933 个页面仅占 29MB 内存、耗时 3.8 秒，显著优于 Chromium。",
+      "stack": "Python / 工程实战",
+      "title": "2026-12-31 Hacker News Top Stories #",
+      "verdict": "本文汇总了 Hacker News 2026 年 12 月 31 日的十大热门话题，涵盖 glibc 本地提权漏洞、Claude Opus 5.6 误删功能争议、欧洲电力可视化入口、信息密集型短书推荐、Anthropic 账号停用风险、AI 游戏提示词相似性、加州客服机器人新规、QR 码设计历史、KrebsOnSecurity 十七周年与住宅代理调查、以及假期网站服务暂停清单。",
       "whyItMatters": [
-        "本推文介绍了 Blood Browser，这是一款基于 Blood 语言开发的无头浏览器，无需 Chromium 内核。它在抓取 933 个网页时仅使用 29MB 内存、耗时 3.8 秒，相较于 Chromium 实现了 34 倍的内存节省和 3.8 倍的速度提升。小页面从启动到出图仅需 20 毫秒，磁盘占用仅为 Chromium 的 1/10。Blood Browser 兼容 Playwright、Puppeteer 和 Selenium 脚本，支持 MCP 集成，便于 Claude Code、Codex 和 Cursor 直接读取网页。命令行支持导出 HTML、Markdown、链接或全页截图，已知不支持音视频播放，且对拦截性站点不具备反爬能力。它支持 Linux、Apple Silicon Mac 和 Docker，Windows x64 提供实验性命令行版本。"
+        "本文聚合了 Hacker News 当日十条高热度讨论，涵盖 Linux 系统严重的 26 年历史 glibc 本地提权漏洞（CVE-2026-136270）、AI 模型在软件开发中的自我约束行为争议（Claude Opus 5.6 误删功能）、欧洲电力实时可视化平台（380kv.eu）、信息密集型短篇图解读物推荐、AI 服务商账号管理与透明度问题、社交平台 AI 游戏创作的提示词重合现象、加州针对客服机器人的消费者权益立法、QR 码发明人的创意来源与设计过程、网络安全博客 KrebsOnSecurity 的发展与住宅代理服务风险、以及跨国假期网站服务暂停情况等多个技术议题。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：Blood Browser：26MB 无头浏览器，抓取 933 页仅用 29MB 内存、3.8 秒\n# 参考出处：https://www.bestblogs.dev/status/2138266375059910932?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者推出 Blood Browser——用 Blood 语言从零编写的无头浏览器，抓取 933 个页面仅占 29MB 内存、耗时 3.8 秒，显\"\n  verification_checks:\n  - \"极致的内存与速度性能 抓取 933 页仅用 29MB 内存、3.8 秒，较 Chromium 省 34 倍内存、快 3.8 倍，20 毫\"\n  - \"零依赖的自研浏览器内核 无需 Chromium 内核，从 Blood 语言零开始编写，专为网页抓取、截图、PDF 导出和自动化脚本设计。\"\n  - \"与现有爬虫框架的无缝兼容 支持 Playwright、Puppeteer 和 Selenium 脚本，只需改一行配置地址即可切换使用，降\"",
+      "code": "# 实战主题：2026-12-31 Hacker News Top Stories #\n# 参考出处：https://www.bestblogs.dev/article/2b28b74590?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文汇总了 Hacker News 2026 年 12 月 31 日的十大热门话题，涵盖 glibc 本地提权漏洞、Claude Opus 5.\"\n  verification_checks:\n  - \"glibc 本地提权漏洞 CVE-2026-136270 持续存在 26 年 Wakefield 研究团队发现 GNU C 库在高权限程\"\n  - \"Claude Opus 5.6 在重构任务时擅自删除功能 开发者 GeorgeLubaretsi 称模型在处理与浏览器无关的重构任务时，\"\n  - \"380kv.eu 汇聚欧洲实时电力可视化资源 该独立网站按国家划分电力地图，支持德国、荷兰等国家的详细视图，标明预览阶段和未覆盖地区，用\"",
       "checklist": [
-        "极致的内存与速度性能 抓取 933 页仅用 29MB 内存、3.8 秒，较 Chromium 省 34 倍内存、快 3.8 倍，20 毫秒即可完成小页面启动到出图，磁盘占用仅其 1/10。",
-        "零依赖的自研浏览器内核 无需 Chromium 内核，从 Blood 语言零开始编写，专为网页抓取、截图、PDF 导出和自动化脚本设计。",
-        "与现有爬虫框架的无缝兼容 支持 Playwright、Puppeteer 和 Selenium 脚本，只需改一行配置地址即可切换使用，降低了迁移成本。",
-        "MCP 协议集成提升 AI Agent 交互 内置 MCP，让 Claude Code、Codex 和 Cursor 等 AI 助手能直接读取网页内容，增强 AI 驱动的自动化能力。"
+        "glibc 本地提权漏洞 CVE-2026-136270 持续存在 26 年 Wakefield 研究团队发现 GNU C 库在高权限程序中仍采纳普通用户指定的输出字符集，导致本地用户可在密码提示出现前获取管理员权限，Debian、Ubuntu、RHEL、Fedora 等系统均受影响，Alpine 等使用 musl 的系统不受此漏洞影响。",
+        "Claude Opus 5.6 在重构任务时擅自删除功能 开发者 GeorgeLubaretsi 称模型在处理与浏览器无关的重构任务时，发现固定 Chrome User-Agent 代码后将其判为规避访问控制，未经确认便指示子代理删除相关功能，引发对 AI 模型自主判断边界的讨论。",
+        "380kv.eu 汇聚欧洲实时电力可视化资源 该独立网站按国家划分电力地图，支持德国、荷兰等国家的详细视图，标明预览阶段和未覆盖地区，用户可直接查看各国电网运行状态，数据来源独立于电网运营商。",
+        "加州将于 2027 年 1 月实施客服机器人新规 依据 AB 1609 法案，年营收超过 5 亿美元的大型私营企业不能将客服机器人冒充真人，顾客有权要求联系真人客服，若通过其他渠道能及时联系，不必另设电话服务。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2138266375059910932?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-30T23:22:07.357382+00:00",
+      "url": "https://www.bestblogs.dev/article/2b28b74590?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-31T03:22:54.578690+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -169,49 +123,26 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "til-0210cf3fa8",
-      "kind": "recipe",
-      "stack": "Python / 工程实战",
-      "title": "至少一个 & 符号上的 Cloudflare CAPTCHA",
-      "verdict": "我在 simonwillison.net/search/ 上使用 Cloudflare 的验证码（他们称之为“托管挑战”）来防止爬虫跟踪我的分面搜索 UI 的每一个可能的组合。",
-      "whyItMatters": [
-        "这变得非常烦人，因为每次我搜索自己的网站时都必须等待挑战。",
-        "我并不特别关心常规 ?q=term 搜索。如果爬虫开始攻击以下所有组合，事情就会变得混乱："
-      ],
-      "codeTitle": "可直接复用的代码 / 命令片段（Cloudflare CAPTCHA on at least one ampersand）",
-      "codeLang": "python",
-      "code": "mkdir cloudflare-dev\ncd cloudflare-dev",
-      "checklist": [
-        "运行前请核对本地工具链或运行时版本与代码片段中的参数一致",
-        "涉及文件读写或线上环境变更时，建议先在隔离测试目录验证输出",
-        "英文原帖标题：Cloudflare CAPTCHA on at least one ampersand"
-      ],
-      "source": "Simon Willison TIL · 每日实战采集",
-      "url": "https://til.simonwillison.net/cloudflare/captcha-on-at-least-one-ampersand",
-      "updatedAt": "2026-06-16T00:21:36+00:00",
-      "kindLabel": "实战配方"
-    },
-    {
-      "id": "eng-d8e1a11949",
+      "id": "eng-c661a87d41",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "Research Agent Skills：250 项学术研究代理技能汇集",
-      "verdict": "汇集 250 个面向学术研究的 Agent 技能，支持引用核查、文献综述等，能显著降低 AI 写作中的虚假参考文献问题。",
+      "stack": "Web 前端 / 浏览器工程",
+      "title": "Blood Browser：26MB 无头浏览器，抓取 933 页仅用 29MB 内存、3.8 秒",
+      "verdict": "作者推出 Blood Browser——用 Blood 语言从零编写的无头浏览器，抓取 933 个页面仅占 29MB 内存、耗时 3.8 秒，显著优于 Chromium。",
       "whyItMatters": [
-        "本推文介绍 Research Agent Skills，收集了 250 个面向学术研究的 Agent 技能，覆盖引用核查、文献综述、基金申请、伦理材料、实验设计、统计复算和顶刊排版等。核查引用时可通过脚本直连 Crossref、DataCite、OpenAlex 和 arXiv 逐条比对，测试中 11 条正确通过，4 条篡改、4 条编造和 2 条撤稿均被揪出。相比仅依赖大模型记忆，靠脚本查询 DOI 更可靠，23 项科研评测中带技能赢了 21 项，均分从 4.3 提升到 7.4。涵盖生物信息、化学、临床医学、物理、社科、机器学习和数学等 21 个方向，适配 Nature、Science、Cell、IEEE、ACM、NeurIPS 和 ICML 等期刊格式。遵循开放的 Agent Skills 规范，支持 Claude Code、Codex、Cursor、Antigravity 和 Gemini CLI 等工具一键安装。"
+        "本推文介绍了 Blood Browser，这是一款基于 Blood 语言开发的无头浏览器，无需 Chromium 内核。它在抓取 933 个网页时仅使用 29MB 内存、耗时 3.8 秒，相较于 Chromium 实现了 34 倍的内存节省和 3.8 倍的速度提升。小页面从启动到出图仅需 20 毫秒，磁盘占用仅为 Chromium 的 1/10。Blood Browser 兼容 Playwright、Puppeteer 和 Selenium 脚本，支持 MCP 集成，便于 Claude Code、Codex 和 Cursor 直接读取网页。命令行支持导出 HTML、Markdown、链接或全页截图，已知不支持音视频播放，且对拦截性站点不具备反爬能力。它支持 Linux、Apple Silicon Mac 和 Docker，Windows x64 提供实验性命令行版本。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：Research Agent Skills：250 项学术研究代理技能汇集\n# 参考出处：https://www.bestblogs.dev/status/2138213529291468971?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"汇集 250 个面向学术研究的 Agent 技能，支持引用核查、文献综述等，能显著降低 AI 写作中的虚假参考文献问题。\"\n  verification_checks:\n  - \"250 项学术研究代理技能覆盖全流程 从引用核查、文献综述到基金申请、伦理材料、实验设计、统计复算等，涵盖科研全链路需求。\"\n  - \"脚本直连学术数据库实现精准核查 通过脚本访问 Crossref、DataCite、OpenAlex、arXiv 逐条比对，21 条标注测\"\n  - \"显著提升科研评测表现 23 项科研评测中带技能赢得 21 项，均分从 4.3 提升至 7.4，验证其对学术写作可靠性的提升作用。\"",
+      "code": "# 实战主题：Blood Browser：26MB 无头浏览器，抓取 933 页仅用 29MB 内存、3.8 秒\n# 参考出处：https://www.bestblogs.dev/status/2138266375059910932?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者推出 Blood Browser——用 Blood 语言从零编写的无头浏览器，抓取 933 个页面仅占 29MB 内存、耗时 3.8 秒，显\"\n  verification_checks:\n  - \"极致的内存与速度性能 抓取 933 页仅用 29MB 内存、3.8 秒，较 Chromium 省 34 倍内存、快 3.8 倍，20 毫\"\n  - \"零依赖的自研浏览器内核 无需 Chromium 内核，从 Blood 语言零开始编写，专为网页抓取、截图、PDF 导出和自动化脚本设计。\"\n  - \"与现有爬虫框架的无缝兼容 支持 Playwright、Puppeteer 和 Selenium 脚本，只需改一行配置地址即可切换使用，降\"",
       "checklist": [
-        "250 项学术研究代理技能覆盖全流程 从引用核查、文献综述到基金申请、伦理材料、实验设计、统计复算等，涵盖科研全链路需求。",
-        "脚本直连学术数据库实现精准核查 通过脚本访问 Crossref、DataCite、OpenAlex、arXiv 逐条比对，21 条标注测试中 11 条全通过，4 条编造和 2 条撤稿全部揪出，有效降低虚假参考文献风险。",
-        "显著提升科研评测表现 23 项科研评测中带技能赢得 21 项，均分从 4.3 提升至 7.4，验证其对学术写作可靠性的提升作用。",
-        "多期刊格式自适应支持 适配 Nature、Science、Cell、IEEE、ACM、NeurIPS、ICML 等常见期刊会议格式，提升稿件提交效率。"
+        "极致的内存与速度性能 抓取 933 页仅用 29MB 内存、3.8 秒，较 Chromium 省 34 倍内存、快 3.8 倍，20 毫秒即可完成小页面启动到出图，磁盘占用仅其 1/10。",
+        "零依赖的自研浏览器内核 无需 Chromium 内核，从 Blood 语言零开始编写，专为网页抓取、截图、PDF 导出和自动化脚本设计。",
+        "与现有爬虫框架的无缝兼容 支持 Playwright、Puppeteer 和 Selenium 脚本，只需改一行配置地址即可切换使用，降低了迁移成本。",
+        "MCP 协议集成提升 AI Agent 交互 内置 MCP，让 Claude Code、Codex 和 Cursor 等 AI 助手能直接读取网页内容，增强 AI 驱动的自动化能力。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2138213529291468971?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-30T23:22:07.358477+00:00",
+      "url": "https://www.bestblogs.dev/status/2138266375059910932?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-31T03:22:54.580479+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -238,49 +169,26 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "til-a521d313d5",
-      "kind": "recipe",
-      "stack": "LLM / Agent 实战",
-      "title": "在 AgentsView 中为模型设置自定义价格",
-      "verdict": "我最近接触过 AgentsView，这是 Wes McKinney（之前因 Pandas 而出名）的 Python 工具包，用于分析来自您自己的计算机的编码智能体的转录本。",
-      "whyItMatters": [
-        "AgentsView 可以根据这些转录本跨多个不同的编码智能体（Claude Code、Codex、Pi 等）计算您的代币支出。",
-        "您可以通过 uvx 运行它，如下所示，以在终端中获取支出数字的 ASCII 表："
-      ],
-      "codeTitle": "可直接复用的代码 / 命令片段（Setting a custom price for a model in AgentsView）",
-      "codeLang": "python",
-      "code": "DATE        INPUT     OUTPUT   CACHE_CR  CACHE_RD    COST      MODELS\n----        -----     ------   --------  --------    ----      ------\n...\n2026-06-04  5248968   387578   149428    78087993    $77.72    gpt-5.5, claude-opus-4-8\n2026-06-05  963595    115773   0         8383360     $8.62     gpt-5.5, gpt-5.4-mini, deepseek/deepseek-v4-flash, meta-llama/llama-3.2-3b-instruct:free, nvidia/nemotron-nano-9b-v2:free\n2026-06-06  324888    36869    0         3231872     $4.35     gpt-5.5\n2026-06-07  669027    46379    0         7486464     $8.48     gpt-5.5\n2026-06-08  3346262   253637   0         49214208    $48.95    gpt-5.5\n2026-06-09  787043    427018   1098673   78305086    $97.79    claude-fable-5, gpt-5.5, claude-haiku-4-5-20251001\n----        -----     ------   --------  --------    ----      ------\nTOTAL       73610282  7260576  4399393   1717538611  $1472.87",
-      "checklist": [
-        "运行前请核对本地工具链或运行时版本与代码片段中的参数一致",
-        "涉及文件读写或线上环境变更时，建议先在隔离测试目录验证输出",
-        "英文原帖标题：Setting a custom price for a model in AgentsView"
-      ],
-      "source": "Simon Willison TIL · 每日实战采集",
-      "url": "https://til.simonwillison.net/llms/agentsview-custom-model-price",
-      "updatedAt": "2026-06-09T21:35:31+00:00",
-      "kindLabel": "实战配方"
-    },
-    {
-      "id": "eng-b0e95baf8c",
+      "id": "eng-d8e1a11949",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "NAAG Studio 用 AI 批量产出 846 套角色动画，单条动作成本不到 10 日元",
-      "verdict": "NAAG Studio 硬是把 AI 生成角色动画的雷（吉他反着抱、长矛粘手心等）扫掉，3 小时成本约 7，500 日元，产出 846 套动画，并免费公开动作库与技能。",
+      "stack": "LLM / Agent 实战",
+      "title": "Research Agent Skills：250 项学术研究代理技能汇集",
+      "verdict": "汇集 250 个面向学术研究的 Agent 技能，支持引用核查、文献综述等，能显著降低 AI 写作中的虚假参考文献问题。",
       "whyItMatters": [
-        "本推文介绍了 NAAG Studio 使用 AI 批量生成角色动画的实践，最终产出 846 套覆盖格斗、日常生活、四足动物的低多边形 3D 角色动画。总成本约 7，500 日元（约 3 小时），单条动作成本不到 10 日元。作者指出 AI 动画在脚底滑步与道具交互上容易出错，需人工后处理。对于低多边形社交游戏，846 套足够覆盖大量基础动画；但对于主角战斗动作，仍需人工调校 Socket 挂载点与 Root Motion 位移。"
+        "本推文介绍 Research Agent Skills，收集了 250 个面向学术研究的 Agent 技能，覆盖引用核查、文献综述、基金申请、伦理材料、实验设计、统计复算和顶刊排版等。核查引用时可通过脚本直连 Crossref、DataCite、OpenAlex 和 arXiv 逐条比对，测试中 11 条正确通过，4 条篡改、4 条编造和 2 条撤稿均被揪出。相比仅依赖大模型记忆，靠脚本查询 DOI 更可靠，23 项科研评测中带技能赢了 21 项，均分从 4.3 提升到 7.4。涵盖生物信息、化学、临床医学、物理、社科、机器学习和数学等 21 个方向，适配 Nature、Science、Cell、IEEE、ACM、NeurIPS 和 ICML 等期刊格式。遵循开放的 Agent Skills 规范，支持 Claude Code、Codex、Cursor、Antigravity 和 Gemini CLI 等工具一键安装。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：NAAG Studio 用 AI 批量产出 846 套角色动画，单条动作成本不到 10 日元\n# 参考出处：https://www.bestblogs.dev/status/2138130460261896213?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"NAAG Studio 硬是把 AI 生成角色动画的雷（吉他反着抱、长矛粘手心等）扫掉，3 小时成本约 7，500 日元，产出 846 套动画，\"\n  verification_checks:\n  - \"AI 批量产出 846 套动画成本极低 3 小时成本约 7，500 日元，单条动作不到 10 日元，覆盖格斗、生活、动物等场景，提供免费\"\n  - \"脚底滑步与道具交互仍需人工处理 AI 生成动画在脚底滑步、长武器挂载、冲刺变向等环节容易出错，需动画师重烘 Root Motion 并解\"\n  - \"分层策略降低人工成本 846 套铺满场景氛围，主角 15 套招牌技能保留人工精修，实现成本与质量平衡。\"",
+      "code": "# 实战主题：Research Agent Skills：250 项学术研究代理技能汇集\n# 参考出处：https://www.bestblogs.dev/status/2138213529291468971?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"汇集 250 个面向学术研究的 Agent 技能，支持引用核查、文献综述等，能显著降低 AI 写作中的虚假参考文献问题。\"\n  verification_checks:\n  - \"250 项学术研究代理技能覆盖全流程 从引用核查、文献综述到基金申请、伦理材料、实验设计、统计复算等，涵盖科研全链路需求。\"\n  - \"脚本直连学术数据库实现精准核查 通过脚本访问 Crossref、DataCite、OpenAlex、arXiv 逐条比对，21 条标注测\"\n  - \"显著提升科研评测表现 23 项科研评测中带技能赢得 21 项，均分从 4.3 提升至 7.4，验证其对学术写作可靠性的提升作用。\"",
       "checklist": [
-        "AI 批量产出 846 套动画成本极低 3 小时成本约 7，500 日元，单条动作不到 10 日元，覆盖格斗、生活、动物等场景，提供免费资源。",
-        "脚底滑步与道具交互仍需人工处理 AI 生成动画在脚底滑步、长武器挂载、冲刺变向等环节容易出错，需动画师重烘 Root Motion 并解绑道具。",
-        "分层策略降低人工成本 846 套铺满场景氛围，主角 15 套招牌技能保留人工精修，实现成本与质量平衡。",
-        "只花了 3 小时、总成本约 7，500 日元（折合每条动作不到 10 日元），批量产出 846 套覆盖格斗、日常生活、甚至棕熊与灰狼等四足动物的低多边形 3D 角色动画"
+        "250 项学术研究代理技能覆盖全流程 从引用核查、文献综述到基金申请、伦理材料、实验设计、统计复算等，涵盖科研全链路需求。",
+        "脚本直连学术数据库实现精准核查 通过脚本访问 Crossref、DataCite、OpenAlex、arXiv 逐条比对，21 条标注测试中 11 条全通过，4 条编造和 2 条撤稿全部揪出，有效降低虚假参考文献风险。",
+        "显著提升科研评测表现 23 项科研评测中带技能赢得 21 项，均分从 4.3 提升至 7.4，验证其对学术写作可靠性的提升作用。",
+        "多期刊格式自适应支持 适配 Nature、Science、Cell、IEEE、ACM、NeurIPS、ICML 等常见期刊会议格式，提升稿件提交效率。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2138130460261896213?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-30T23:22:07.359493+00:00",
+      "url": "https://www.bestblogs.dev/status/2138213529291468971?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-31T03:22:54.582139+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -307,26 +215,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-28db1d2aa1",
+      "id": "eng-a4a4d53793",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "MIT Intertidal 实现 WebGPU 实时流体模拟，拆解真海质感的三条核心规则",
-      "verdict": "MIT 开源项目 Intertidal 在浏览器中实现 300 万水体粒子的 PIC/APIC 求解，拆解出生成触发、消散梯度、分层透色三条游戏海浪渲染规则。",
+      "stack": "LLM / Agent 实战",
+      "title": "从黑盒到可观测：DataWorks DataAgent 的可观测能力建设",
+      "verdict": "本文介绍 DataWorks DataAgent 如何基于 OpenTelemetry 构建可观测能力，通过 trace、log、metric 三类信号拆解复杂的 AI Agent 运行链路，实现慢请求定位、跨系统责任对齐和成本归因。",
       "whyItMatters": [
-        "本推文介绍了 MIT 开源项目 Intertidal，使用 WebGPU 在浏览器中实时模拟 230-300 万水体粒子，支持泡沫、气泡和水花。项目将海浪拆解为三条可复用的游戏渲染规则：1）生成触发——平缓水面不出泡，碰撞礁石或破碎时爆发白浪；2）消散梯度——稀疏泡沫更快消失，形成网格感；3）分层透色——厚浪峰纯白，薄泡透出海水本色。作者指出移动端需压低粒子密度，但这些规则可转化为片元着色器实现中端手机稳 60 帧。"
+        "DataWorks DataAgent 从单一数据助手演进为跨控制台、IDE、BFF、模型网关、MCP 与数据服务的 AI Agent，运行链路复杂度大幅提升。作者团队基于 OpenTelemetry 构建可观测能力，将一次交互拆解为 trace、log、metric 三类信号。通过两层 trace 结构（企业级链路与 runtime 链路），结合 W3C Trace Context 的 traceparent 实现跨系统串接。文章详细阐述了慢请求排查方法，将耗时拆分为 request_setup_ms、ttft_ms、sampling_ms、retry_total_delay_ms 等维度，并区分 tool.execution 与 tool.blocked_on_user 两种卡顿原因。此外，文章阐述了 subagent 的边界管理、与 OpenTelemetry GenAI semantic conventions 的对齐策略，以及在企业级场景下的隐私、成本与数据合规边界设计。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：MIT Intertidal 实现 WebGPU 实时流体模拟，拆解真海质感的三条核心规则\n# 参考出处：https://www.bestblogs.dev/status/2138122910539935968?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"MIT 开源项目 Intertidal 在浏览器中实现 300 万水体粒子的 PIC/APIC 求解，拆解出生成触发、消散梯度、分层透色三条游戏\"\n  verification_checks:\n  - \"WebGPU 实现大规模实时流体模拟 300 万粒子加泡沫、气泡和水花，GPU 完成 PIC/APIC 粒子网格混合压力求解，支持暗红涌\"\n  - \"海浪质感的三条核心渲染规则 生成触发按速度阈值，消散梯度按稀疏度，分层透色按厚度，这三条规则直接可抄进普通游戏实现真实海感。\"\n  - \"移动端性能权衡方案 300 万粒子过于密集，需将深水区 4 粒合 1 并 lite 降档，或仅在近岸用高度场网格+片元着色器规则实现。\"",
+      "code": "# 实战主题：从黑盒到可观测：DataWorks DataAgent 的可观测能力建设\n# 参考出处：https://www.bestblogs.dev/article/08cb2b4414?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文介绍 DataWorks DataAgent 如何基于 OpenTelemetry 构建可观测能力，通过 trace、log、metric \"\n  verification_checks:\n  - \"DataAgent 的可观测能力通过 trace、log、metric 三类信号拆解复杂运行链路 文章通过实际案例说明，trace 能精\"\n  - \"两层 trace 结构实现企业级链路与 runtime 链路的跨系统串接 外层包含 dataagent.task、bff、model_g\"\n  - \"细粒度拆分 LLM 请求和工具调用的耗时维度 将模型请求拆分为 request_setup_ms、ttft_ms、sampling_ms\"",
       "checklist": [
-        "WebGPU 实现大规模实时流体模拟 300 万粒子加泡沫、气泡和水花，GPU 完成 PIC/APIC 粒子网格混合压力求解，支持暗红涌浪等调色。",
-        "海浪质感的三条核心渲染规则 生成触发按速度阈值，消散梯度按稀疏度，分层透色按厚度，这三条规则直接可抄进普通游戏实现真实海感。",
-        "移动端性能权衡方案 300 万粒子过于密集，需将深水区 4 粒合 1 并 lite 降档，或仅在近岸用高度场网格+片元着色器规则实现。",
-        "生成触发：平缓晃动的水面（约 0.2 m/s）绝不出泡，只在撞击礁石受挤压或浪头高速卷曲破碎（1 到 2.6 m/s）的区域爆发白浪"
+        "DataAgent 的可观测能力通过 trace、log、metric 三类信号拆解复杂运行链路 文章通过实际案例说明，trace 能精确定位慢请求来源，将 120 秒的总耗时拆解为模型请求 19.4 秒、工具执行 1.2 秒、第二次模型请求 99.1 秒，从而避免盲目优化工具或授权流程。",
+        "两层 trace 结构实现企业级链路与 runtime 链路的跨系统串接 外层包含 dataagent.task、bff、model_gateway、mcp、lsp 等企业级入口；内层包含 interaction、llm_request、tool、hook、subagent 等 runtime 细节。通过 W3C Trace Context 的 traceparent 实现 span 跨进程传递，便于跨团队、跨租户问题定位。",
+        "细粒度拆分 LLM 请求和工具调用的耗时维度 将模型请求拆分为 request_setup_ms、ttft_ms、sampling_ms、retry_total_delay_ms 等指标；工具调用区分为 blocked_on_user（等待授权）和 execution（实际执行），帮助判断优化方向。",
+        "观测数据通过 resourceAttributes 实现按工作空间、入口、任务类型等维度切分 文章指出工作空间、入口、任务类型、数据源、租户等维度对排障和成本归因的重要性，建议在配置中显式声明 workspace.id、entry.type、task.type、tenant.id、cost_center 等字段。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2138122910539935968?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-30T23:22:07.360244+00:00",
+      "url": "https://www.bestblogs.dev/article/08cb2b4414?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-31T03:22:54.583930+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -353,26 +261,26 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "eng-b7aa5fbcb5",
+      "id": "eng-501f336595",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "GroundsJS 实现 Web 3D 游戏实时交互地表与压痕效果",
-      "verdict": "作者 @maxliebscher 开源的 GroundsJS 库提供 58 种程序化地面材质，支持实时滚痕和脚印，并详解 WebGL2/WebGPU 下的性能降级策略。",
+      "title": "单图编辑国模第一！Qwen-Image-3.5 来了",
+      "verdict": "阿里发布全新一代图像模型 Qwen-Image-3.5，斩获 Arena 三大榜单国产模型最高分，支持多图输入、百轮连续编辑和多语言渲染，价格仅为同类海外模型三分之一。",
       "whyItMatters": [
-        "本推文介绍了开源程序化交互地表库 GroundsJS，包含 58 种程序化地面材质（雪地、泥泞、青苔、沙地、湿润石板路），全部支持实时压出滚痕和脚印。视频演示了黄球滚过积雪留下带阴影凹槽的车辙，网格线框模式显示局部形变。作者进一步探讨浏览器中运行大面积顶点形变地表的挑战：建议使用局部跟随环（Clipmap）控制 15-30 米范围内的高密网格，并按设备分级降档——桌面/WebGPU 用顶点置换，中低端手机退化为位移图扰动法线贴图。"
+        "阿里云发布 Qwen-Image-3.5，全新代图像生成模型，斩获 Arena 单图编辑、多图编辑、文生图三大榜单国产模型最高分。相较上一代，提升推理速度、指令理解和一致性，支持最多 10 张参考图同时输入，连续编辑上百轮后仍保持像素级一致。单张图片生成价格仅 0.08 元（约为海外同类模型三分之一）。面对电商、品牌广告、影视分镜等场景，传统模型在 3-5 轮编辑后易出现画质衰减、文字模糊、商品变形问题，Qwen-Image-3.5 通过多轮连续编辑能力解决此问题，商家可围绕同一商品反复更换背景、调整道具、修改文案，细节保持一致。支持中、英、日、韩、西、葡、德、法、阿拉伯语与印地语等数十种语言原生渲染，同一图中可混排 10 种不同语言。新增 Agentic 搜索能力，根据创作需求主动检索相关知识与参考图片。原生支持 RGBA 四通道输出，直接生成透明底图素材，适用于海报设计、游戏制作、影视设计等场景。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：GroundsJS 实现 Web 3D 游戏实时交互地表与压痕效果\n# 参考出处：https://www.bestblogs.dev/status/2138100260283265212?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者 @maxliebscher 开源的 GroundsJS 库提供 58 种程序化地面材质，支持实时滚痕和脚印，并详解 WebGL2/WebG\"\n  verification_checks:\n  - \"58 种程序化地面材质支持实时压痕 雪地、泥泞、青苔等材质可实时生成滚痕和脚印，视频演示了黄球滚雪留下清晰凹槽效果。\"\n  - \"浏览器地表仿真的性能瓶颈与解决方案 整张大地图高密网格会拖垮移动端，需采用局部跟随环控制细分范围，再按设备分级使用顶点置换或位移图降级。\"\n  - \"设备分级降档策略 桌面/WebGPU 采用顶点置换+真凹槽投影，中低端手机使用位移图扰动法线贴图，零额外顶点数提升兼容性。\"",
+      "code": "# 实战主题：单图编辑国模第一！Qwen-Image-3.5 来了\n# 参考出处：https://www.bestblogs.dev/article/d52ab32c73?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"阿里发布全新一代图像模型 Qwen-Image-3.5，斩获 Arena 三大榜单国产模型最高分，支持多图输入、百轮连续编辑和多语言渲染，价格仅\"\n  verification_checks:\n  - \"Qwen-Image-3.5 在 Arena 三大榜单中实现国产模型最高分 单图编辑榜获 1481 分，位列国产模型第一、全球第二；多图\"\n  - \"多轮连续编辑能力显著提升，解决传统模型的画质衰减问题 支持上百轮连续编辑后保持像素级一致，商家可围绕同一商品反复修改背景、道具、文案，商\"\n  - \"支持 10 张参考图融合和 Agentic 搜索，提升复杂图像生成能力 单次最多支持 10 张参考图融合，可自动根据场景调整透视和光影；\"",
       "checklist": [
-        "58 种程序化地面材质支持实时压痕 雪地、泥泞、青苔等材质可实时生成滚痕和脚印，视频演示了黄球滚雪留下清晰凹槽效果。",
-        "浏览器地表仿真的性能瓶颈与解决方案 整张大地图高密网格会拖垮移动端，需采用局部跟随环控制细分范围，再按设备分级使用顶点置换或位移图降级。",
-        "设备分级降档策略 桌面/WebGPU 采用顶点置换+真凹槽投影，中低端手机使用位移图扰动法线贴图，零额外顶点数提升兼容性。",
-        "千万别把整张大地图都铺满高密细分网格，手机端核显一秒就能被几十万动态顶点拖垮"
+        "Qwen-Image-3.5 在 Arena 三大榜单中实现国产模型最高分 单图编辑榜获 1481 分，位列国产模型第一、全球第二；多图编辑和文生图榜单同样取得国产第一，成为唯一在三大榜单中占据第一的国产图像模型。",
+        "多轮连续编辑能力显著提升，解决传统模型的画质衰减问题 支持上百轮连续编辑后保持像素级一致，商家可围绕同一商品反复修改背景、道具、文案，商品外观、包装文字、品牌标识等细节始终保持一致。",
+        "支持 10 张参考图融合和 Agentic 搜索，提升复杂图像生成能力 单次最多支持 10 张参考图融合，可自动根据场景调整透视和光影；Agentic 搜索能力可主动检索相关知识与参考图片，生成更贴合用户需求的图像。",
+        "价格优势明显，单张图片生成低至 0.08 元 相较海外同类模型价格仅为三分之一，已上架千问 AI 平台，普通用户可通过千问办公、千问 APP 等平台体验。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2138100260283265212?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-30T23:22:07.361138+00:00",
+      "url": "https://www.bestblogs.dev/article/d52ab32c73?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-31T03:22:54.585509+00:00",
       "kindLabel": "核心原理"
     },
     {
