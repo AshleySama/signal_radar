@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T15:06:51.091796+00:00",
-  "totalCount": 19,
+  "generatedAt": "2026-12-31T18:32:00.997560+00:00",
+  "totalCount": 23,
   "kindCounts": {
     "pitfall": 3,
     "template": 4,
     "principle": 9,
-    "recipe": 3
+    "recipe": 7
   },
   "items": [
     {
@@ -30,6 +30,29 @@
       "url": "https://docs.anthropic.com/en/docs/claude-code/memory",
       "updatedAt": "2026-12-03T06:30:00Z",
       "kindLabel": "工程规则模板"
+    },
+    {
+      "id": "til-190043f5ac",
+      "kind": "recipe",
+      "stack": "CLI / Shell 效率工具",
+      "title": "将 Parseable 与 Datasette 结合使用以进行 OpenTelemetry 跟踪",
+      "verdict": "Parseable 是一个全新的可观测性工具，与 OpenTelemetry 兼容，用于存储和查询可观测性数据。",
+      "whyItMatters": [
+        "Datasette 1.0a41 添加了对 OpenTelemetry 跟踪的支持，由 Alex Garcia 贡献。",
+        "以下是我如何将两者一起运行，为我提供数据集响应痕迹的整洁的本地可视化。"
+      ],
+      "codeTitle": "可直接复用的代码 / 命令片段（Using Parseable with Datasette for OpenTelemetry traces）",
+      "codeLang": "bash",
+      "code": "curl -fL https://github.com/parseablehq/parseable/releases/download/v3.2.4/Parseable_OSS_aarch64-apple-darwin -o parseable\nchmod +x parseable\n./parseable local-store",
+      "checklist": [
+        "运行前请核对本地工具链或运行时版本与代码片段中的参数一致",
+        "涉及文件读写或线上环境变更时，建议先在隔离测试目录验证输出",
+        "英文原帖标题：Using Parseable with Datasette for OpenTelemetry traces"
+      ],
+      "source": "Simon Willison TIL · 每日实战采集",
+      "url": "https://til.simonwillison.net/datasette/datasette-parseable-opentelemetry",
+      "updatedAt": "2026-10-06T19:07:31+00:00",
+      "kindLabel": "实战配方"
     },
     {
       "id": "gn-eng-7f1c786056",
@@ -77,26 +100,49 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-97ed49c39d",
-      "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "AI Agent 测试验证指南：Lean+Fast+Robust 三维方法",
-      "verdict": "作者推荐并解读了关于 AI Agent 测试验证的文章，提出 Lean（精简测试）、Fast（提高速度）、Robust（跑真实流程）三个维度的验证方法。",
+      "id": "til-ac9ed03f57",
+      "kind": "recipe",
+      "stack": "GitHub Actions / CI",
+      "title": "以缓存友好的方式在 GitHub Actions 中使用 uvx",
+      "verdict": "我经常发现自己想要使用 uvx 工具名称在 GitHub Actions 中运行一个快速的 Python 工具 - 但我不希望每次工作流程运行时都会向 PyPI 发出网络请求。我希望第一次获取该工具，然后从 GitHub Actions 缓存中重用该工具以进行后续运行。",
       "whyItMatters": [
-        "本推文分享了关于 AI Agent 测试验证的文章。文章提出三个验证维度：Lean（删除无用测试，保留核心）、Fast（提高测试速度，合理分片并行，替换 Jest 为 Vitest 等工具）、Robust（跑真实流程提供证据，结合属性测试和形式化验证）。吐槽了 AI 天然会写废物测试，以及为提升覆盖率写的奇葩 case。"
+        "过去，我曾尝试找到我喜欢的模式，但没有成功，特别是考虑到 GitHub Actions 中使用文件的哈希内容（通常是 pyproject.toml 或requirements.txt）作为缓存密钥的标准模式。",
+        "这通常是一个很好的模式，但对于简单的脚本，我不想为了让缓存正常工作而维护一个额外的文件。"
+      ],
+      "codeTitle": "可直接复用的代码 / 命令片段（Using uvx in GitHub Actions in a cache-friendly way）",
+      "codeLang": "yaml",
+      "code": "name: Run tools\n\non:\n  workflow_dispatch:\n\nenv:\n  # Bump this date to allow newer package releases and a fresh cache:\n  UV_EXCLUDE_NEWER: \"2026-07-12\"\n\njobs:\n  test:\n    runs-on: ubuntu-latest\n\n    steps:\n      - name: Install uv and restore cache\n        id: setup-uv\n        uses: astral-sh/setup-uv@11f9893b081a58869d3b5fccaea48c9e9e46f990 # v8.3.2\n        with:\n          enable-cache: true\n          cache-dependency-glob: \"\"\n          cache-suffix: \"tools-${{ env.UV_EXCLUDE_NEWER }}\"\n          prune-cache: false\n    \n      - name: Require cache-only uv on cache hits\n        if: steps.setup-uv.outputs.cache-hit == 'true'\n        run: echo \"UV_OFFLINE=1\" >> \"$GITHUB_ENV\"\n    \n      - name: Run sqlite-utils",
+      "checklist": [
+        "运行前请核对本地工具链或运行时版本与代码片段中的参数一致",
+        "涉及文件读写或线上环境变更时，建议先在隔离测试目录验证输出",
+        "英文原帖标题：Using uvx in GitHub Actions in a cache-friendly way"
+      ],
+      "source": "Simon Willison TIL · 每日实战采集",
+      "url": "https://til.simonwillison.net/github-actions/uvx-github-actions-cache",
+      "updatedAt": "2026-07-14T00:56:20+00:00",
+      "kindLabel": "实战配方"
+    },
+    {
+      "id": "eng-75dd8cfe8b",
+      "kind": "principle",
+      "stack": "Python / 工程实战",
+      "title": "像素穿云 3D 着色器重构：从 2D 遮罩到真实深度体积云",
+      "verdict": "作者详解了 3 个像素游戏穿云常见坑的解决方案，提出基于 3D 体积云墙、深度 Z_hull 切分、Beer-Lambert 着色和 Bayer 过渡的完整着色器实现方案。",
+      "whyItMatters": [
+        "本推文作者分享了 2D 像素飞艇穿云效果的 3 个核心问题及解决方案：1) 避免 2D 遮罩擦乌云，改用沿船身 Z 深度计算 z_hull，将云体严格分为前后两段实现真实遮挡；2) 使用 Beer-Lambert 自阴影加底图实采色板构建逼真质感；3) 480×270 画布配 3 阶 Bayer 边缘过渡防糊与满屏噪点。推文同时提供 Claude Code/Codex 可复用的提示词，支持 5 层实时 3D 深度穿云着色器。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：AI Agent 测试验证指南：Lean+Fast+Robust 三维方法\n# 参考出处：https://www.bestblogs.dev/status/2138625400339116194?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者推荐并解读了关于 AI Agent 测试验证的文章，提出 Lean（精简测试）、Fast（提高速度）、Robust（跑真实流程）三个维度的验\"\n  verification_checks:\n  - \"Lean 方法：精简测试用例 删除无用的测试案例，用 TDD 方法审查，保留核心测试内容，避免为提高覆盖率而编写冗余或无意义的测试\"\n  - \"Fast 方法：提高测试速度 在 CI 中合理分片并行测试，替代 Jest 为 Vitest，采用 Oxlint 或 Biome 等 R\"\n  - \"Robust 方法：跑真实流程验证 让 Agent 执行真实的关键业务流程，提供证据（录屏/截屏），实现自我验证；结合属性测试和形式化验\"",
+      "code": "# 实战主题：像素穿云 3D 着色器重构：从 2D 遮罩到真实深度体积云\n# 参考出处：https://www.bestblogs.dev/status/2138640244299718944?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者详解了 3 个像素游戏穿云常见坑的解决方案，提出基于 3D 体积云墙、深度 Z_hull 切分、Beer-Lambert 着色和 Bayer\"\n  verification_checks:\n  - \"用 3D 体积云墙+Z 深度切分取代 2D 遮罩擦乌云 沿飞行器艇首到尾翼计算每个像素的 z_hull 深度，将云体光线步进严格分为 z\"\n  - \"Beer-Lambert 透射步进构建逼真云质感 结合体积云边缘侵蚀公式、5 步定向 Beer-Lambert 自阴影和银金散射，将暗部\"\n  - \"3 阶 Bayer 矩阵防糊与噪点 480×270 原生画布严格 4 倍最近邻放大，云团边缘按 0/0.34/0.72/1.0 三阶透明\"",
       "checklist": [
-        "Lean 方法：精简测试用例 删除无用的测试案例，用 TDD 方法审查，保留核心测试内容，避免为提高覆盖率而编写冗余或无意义的测试",
-        "Fast 方法：提高测试速度 在 CI 中合理分片并行测试，替代 Jest 为 Vitest，采用 Oxlint 或 Biome 等 Rust 工具提升性能",
-        "Robust 方法：跑真实流程验证 让 Agent 执行真实的关键业务流程，提供证据（录屏/截屏），实现自我验证；结合属性测试和形式化验证方法",
-        "1 Lean 精简 AI 天生会写各种废物测试，还有为了测试覆盖率写出来各种奇葩 case，用 Matt Pocock 的 /tdd skill 做 reivew，把没用的测试都删除"
+        "用 3D 体积云墙+Z 深度切分取代 2D 遮罩擦乌云 沿飞行器艇首到尾翼计算每个像素的 z_hull 深度，将云体光线步进严格分为 z z_hull 两段，实现艇首逐寸刺破云壁的真实穿出效果。",
+        "Beer-Lambert 透射步进构建逼真云质感 结合体积云边缘侵蚀公式、5 步定向 Beer-Lambert 自阴影和银金散射，将暗部、紫灰云砧和暖金云海分别锁死到底图实采的 7 级 RGB 色板，使前后云层与立体明暗融合。",
+        "3 阶 Bayer 矩阵防糊与噪点 480×270 原生画布严格 4 倍最近邻放大，云团边缘按 0/0.34/0.72/1.0 三阶透明度配合 4×4 Bayer 过渡，既保持像素颗粒感，又避免满屏 0/1 粗噪点。",
+        "别拿 2D 遮罩擦乌云图，直接按船身 Z 深度把 3D 云步进切成前后两段"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2138625400339116194?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-31T15:06:52.952499+00:00",
+      "url": "https://www.bestblogs.dev/status/2138640244299718944?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-31T18:32:05.180900+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -123,26 +169,49 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "eng-647620081b",
+      "id": "til-0210cf3fa8",
+      "kind": "recipe",
+      "stack": "Python / 工程实战",
+      "title": "至少一个 & 符号上的 Cloudflare CAPTCHA",
+      "verdict": "我在 simonwillison.net/search/ 上使用 Cloudflare 的验证码（他们称之为“托管挑战”）来防止爬虫跟踪我的分面搜索 UI 的每一个可能的组合。",
+      "whyItMatters": [
+        "这变得非常烦人，因为每次我搜索自己的网站时都必须等待挑战。",
+        "我并不特别关心常规 ?q=term 搜索。如果爬虫开始攻击以下所有组合，事情就会变得混乱："
+      ],
+      "codeTitle": "可直接复用的代码 / 命令片段（Cloudflare CAPTCHA on at least one ampersand）",
+      "codeLang": "python",
+      "code": "mkdir cloudflare-dev\ncd cloudflare-dev",
+      "checklist": [
+        "运行前请核对本地工具链或运行时版本与代码片段中的参数一致",
+        "涉及文件读写或线上环境变更时，建议先在隔离测试目录验证输出",
+        "英文原帖标题：Cloudflare CAPTCHA on at least one ampersand"
+      ],
+      "source": "Simon Willison TIL · 每日实战采集",
+      "url": "https://til.simonwillison.net/cloudflare/captcha-on-at-least-one-ampersand",
+      "updatedAt": "2026-06-16T00:21:36+00:00",
+      "kindLabel": "实战配方"
+    },
+    {
+      "id": "eng-5355b9216f",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "apksim：在 Mac 上高效调试 Android 应用的轻量化解决方案",
-      "verdict": "作者介绍 apksim，一种无需虚拟机即可在 Mac 上运行未修改 APK 的工具，支持 Jetpack Compose、React Native、Flutter，热启动仅 0.2-0.5 秒，提升 Android 开发调试效率。",
+      "title": "持续交付落地实践：从构建流水线到发布节奏",
+      "verdict": "本文从构建流水线到发布节奏，系统阐述了持续交付的核心要义及落地实践，强调通过测试分层、灰度发布和协同机制实现代码随时处于可发布状态。",
       "whyItMatters": [
-        "本推文介绍 apksim — — 一款直接在 Apple 芯片 Mac 上运行未修改 APK 的工具，无需装虚拟机和模拟器。它支持 Jetpack Compose、React Native 及早期 Flutter 项目，热启动仅 0.2–0.5 秒，最高支持 120 帧渲染。窗口可自由拉伸，支持手机、折叠屏和手表多形态切换，亦可实时更改深浅主题、语言和字号。提供网页交互预览、点击录制及日志离线复现功能。M4 Pro 实测将 4134 组界面测试时长从 2 分 32 秒压至 59 秒。支持集成 Android Studio、adb 及 MCP 交由 Agent 操作，亦可放入 Linux 容器跑自动化测试。"
+        "文章阐明持续交付的核心在于让每一次代码变更经过可重复验证，使主干代码随时处于可发布状态，而非简单自动化部署。它指出流水线应像产品一样有明确维护者，具备构建环境统一、阶段划分清晰、失败快速反馈和制品复用的特征。通过并行任务、缓存依赖和按变更裁剪测试压缩反馈时间。文章强调测试分层决定能力上限，需建立单元、接口、端到端测试；发布环节要留出灰度空间，通过特性开关和快速回滚控制风险。最后指出协同机制和度量方式同样重要，需关注变更前置时间、部署频率、失败率和恢复时长等指标。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：apksim：在 Mac 上高效调试 Android 应用的轻量化解决方案\n# 参考出处：https://www.bestblogs.dev/status/2138575910148399604?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者介绍 apksim，一种无需虚拟机即可在 Mac 上运行未修改 APK 的工具，支持 Jetpack Compose、React Nativ\"\n  verification_checks:\n  - \"无需虚拟机，直连运行 APK 传统 Android 模拟器在 Mac 上性能差、耗资源，apksim 直接把 APK 以单进程形式运行在\"\n  - \"极快的热启动速度 热启动只需 0.2 到 0.5 秒，大幅缩短调试间歇，提高开发流畅度。\"\n  - \"支持多种跨端框架和形态 兼容 Jetpack Compose、React Native、早期 Flutter，并可随时切换手机、折叠屏或\"",
+      "code": "# 实战主题：持续交付落地实践：从构建流水线到发布节奏\n# 参考出处：https://www.bestblogs.dev/article/ae91bbc68a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文从构建流水线到发布节奏，系统阐述了持续交付的核心要义及落地实践，强调通过测试分层、灰度发布和协同机制实现代码随时处于可发布状态。\"\n  verification_checks:\n  - \"持续交付强调的是让代码随时处于可发布状态，而非随时上线 文章区分了持续交付与持续部署的概念，指出前者要求每次变更具备发布条件，是否推送到\"\n  - \"流水线应像产品一样被建设与维护 健康的流水线需要构建环境统一、依赖版本锁定、阶段划分清晰、失败快速反馈、制品一次构建多处复用，同时关注执\"\n  - \"测试分层是持续交付能力的关键 文章指出需建立单元测试覆盖核心逻辑、接口测试验证服务契约、端到端测试保留关键业务链路，测试用例要随需求演进\"",
       "checklist": [
-        "无需虚拟机，直连运行 APK 传统 Android 模拟器在 Mac 上性能差、耗资源，apksim 直接把 APK 以单进程形式运行在 Apple 芯片上，避免虚拟机和模拟器的开销。",
-        "极快的热启动速度 热启动只需 0.2 到 0.5 秒，大幅缩短调试间歇，提高开发流畅度。",
-        "支持多种跨端框架和形态 兼容 Jetpack Compose、React Native、早期 Flutter，并可随时切换手机、折叠屏或手表形态，提升跨端开发调试效率。",
-        "M4 Pro 实测显著提升测试效率 在 M4 Pro 上，4134 组界面测试从 2 分 32 秒降至 59 秒，提速约 75%。"
+        "持续交付强调的是让代码随时处于可发布状态，而非随时上线 文章区分了持续交付与持续部署的概念，指出前者要求每次变更具备发布条件，是否推送到生产环境由业务节奏决定，后者则自动执行发布动作。",
+        "流水线应像产品一样被建设与维护 健康的流水线需要构建环境统一、依赖版本锁定、阶段划分清晰、失败快速反馈、制品一次构建多处复用，同时关注执行时长通过并行、缓存和裁剪测试来压缩。",
+        "测试分层是持续交付能力的关键 文章指出需建立单元测试覆盖核心逻辑、接口测试验证服务契约、端到端测试保留关键业务链路，测试用例要随需求演进，偶发失败及时修复或下线。",
+        "发布环节需要灰度空间来兑现小步变更 通过特性开关、按比例引流和快速回滚方式，团队可在真实流量中观察新版本表现，控制故障影响，同时将监控指标、告警规则和回滚预案纳入版本管理。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2138575910148399604?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-31T15:06:52.953637+00:00",
+      "url": "https://www.bestblogs.dev/article/ae91bbc68a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-31T18:32:05.181693+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -169,26 +238,49 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "eng-0894f37ff9",
+      "id": "til-a521d313d5",
+      "kind": "recipe",
+      "stack": "LLM / Agent 实战",
+      "title": "在 AgentsView 中为模型设置自定义价格",
+      "verdict": "我最近接触过 AgentsView，这是 Wes McKinney（之前因 Pandas 而出名）的 Python 工具包，用于分析来自您自己的计算机的编码智能体的转录本。",
+      "whyItMatters": [
+        "AgentsView 可以根据这些转录本跨多个不同的编码智能体（Claude Code、Codex、Pi 等）计算您的代币支出。",
+        "您可以通过 uvx 运行它，如下所示，以在终端中获取支出数字的 ASCII 表："
+      ],
+      "codeTitle": "可直接复用的代码 / 命令片段（Setting a custom price for a model in AgentsView）",
+      "codeLang": "python",
+      "code": "DATE        INPUT     OUTPUT   CACHE_CR  CACHE_RD    COST      MODELS\n----        -----     ------   --------  --------    ----      ------\n...\n2026-06-04  5248968   387578   149428    78087993    $77.72    gpt-5.5, claude-opus-4-8\n2026-06-05  963595    115773   0         8383360     $8.62     gpt-5.5, gpt-5.4-mini, deepseek/deepseek-v4-flash, meta-llama/llama-3.2-3b-instruct:free, nvidia/nemotron-nano-9b-v2:free\n2026-06-06  324888    36869    0         3231872     $4.35     gpt-5.5\n2026-06-07  669027    46379    0         7486464     $8.48     gpt-5.5\n2026-06-08  3346262   253637   0         49214208    $48.95    gpt-5.5\n2026-06-09  787043    427018   1098673   78305086    $97.79    claude-fable-5, gpt-5.5, claude-haiku-4-5-20251001\n----        -----     ------   --------  --------    ----      ------\nTOTAL       73610282  7260576  4399393   1717538611  $1472.87",
+      "checklist": [
+        "运行前请核对本地工具链或运行时版本与代码片段中的参数一致",
+        "涉及文件读写或线上环境变更时，建议先在隔离测试目录验证输出",
+        "英文原帖标题：Setting a custom price for a model in AgentsView"
+      ],
+      "source": "Simon Willison TIL · 每日实战采集",
+      "url": "https://til.simonwillison.net/llms/agentsview-custom-model-price",
+      "updatedAt": "2026-06-09T21:35:31+00:00",
+      "kindLabel": "实战配方"
+    },
+    {
+      "id": "eng-70bc7443a3",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "阿里云通义千问 Qwen 大模型全解：模型矩阵、免费额度、API 实战与企业私有化落地完整指南",
-      "verdict": "本文系统介绍阿里云通义千问 Qwen 大模型的全链路能力，涵盖模型矩阵、计费体系、多渠道接入及企业私有化部署方案，为开发者和企业用户提供完整的选型与落地指南。",
+      "title": "传感器网络迈向融合应用：企业部署的五个关键点",
+      "verdict": "文章阐述了企业在工业互联网背景下部署传感器网络的五个关键点：明确场景边界、匹配网络选型、同步数据治理与安全设计、规划运维生命周期，帮助实现从单一采集到协同数据基础设施的转型。",
       "whyItMatters": [
-        "本文系统阐述了阿里云通义千问（Qwen）大模型的全栈能力，包括文本、代码、图像、音频、视频等多模态场景的覆盖，以及 Qwen3.7 系列的四大分支（Max、Plus、Flash、垂直模型）。文章详细介绍了平台的四层计费体系（免费试用、按量计费、订阅套餐、企业节省计划），并提供 Python、Java、cURL、Agent 框架等多种接入方式的完整代码示例。同时阐述了企业私有化部署、微调训练、RAG 知识库等定制化方案，以及选型策略和成本优化技巧，帮助用户从零基础上手到企业级落地，实现大模型业务的高效生产化应用。"
+        "随着工业互联网、智慧园区和设施管理需求增加，传感器网络正从单一采集链路演变为连接现场设备、边缘节点与业务系统的数据基础设施。文章指出，企业需从“能采集”走向“能协同”，先明确场景边界区分实时与批量上报业务，再匹配网络选型（现场总线、低功耗无线、IP 协议），同步在部署阶段进行数据治理与安全设计，最后建立设备台账、状态监测和故障响应流程，确保传感器网络从一次性项目转为可持续的企业基础设施。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：阿里云通义千问 Qwen 大模型全解：模型矩阵、免费额度、API 实战与企业私有化落地完整指南\n# 参考出处：https://www.bestblogs.dev/article/52f9a43953?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文系统介绍阿里云通义千问 Qwen 大模型的全链路能力，涵盖模型矩阵、计费体系、多渠道接入及企业私有化部署方案，为开发者和企业用户提供完整的选\"\n  verification_checks:\n  - \"全场景多模态能力覆盖 Qwen 系列模型支持文本、代码、图像、音频、视频等多种模态，涵盖个人日常写作、代码调试以及企业智能客服、合同解析\"\n  - \"四层阶梯计费灵活适配 平台提供免费试用、按量计费、Token Plan 订阅套餐、企业长期节省计划四种计费方式，满足个人学习调试、开发者\"\n  - \"多渠道接入降低集成门槛 支持零代码网页交互、低代码拖拽智能体搭建、高代码 API 调用以及 Agent 框架集成，兼容 OpenAI 接\"",
+      "code": "# 实战主题：传感器网络迈向融合应用：企业部署的五个关键点\n# 参考出处：https://www.bestblogs.dev/article/e60c8262ee?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章阐述了企业在工业互联网背景下部署传感器网络的五个关键点：明确场景边界、匹配网络选型、同步数据治理与安全设计、规划运维生命周期，帮助实现从单一\"\n  verification_checks:\n  - \"部署前先明确场景边界 传感器网络不是覆盖越广越好，企业应梳理监测对象、采集频率、时延要求和告警流程，区分必须实时与可批量上报的业务，有助\"\n  - \"网络选型要匹配业务节奏 现场总线适合确定性要求较高的设备连接，低功耗无线适合分散且上报频度不高的点位，IP 协议便于与上层平台集成，选型\"\n  - \"数据治理与安全同步设计 持续细粒度数据若缺乏治理易形成新数据孤岛，建议在部署阶段明确数据责任、保留周期和访问权限，对关键链路采取分段隔离\"",
       "checklist": [
-        "全场景多模态能力覆盖 Qwen 系列模型支持文本、代码、图像、音频、视频等多种模态，涵盖个人日常写作、代码调试以及企业智能客服、合同解析等业务场景。",
-        "四层阶梯计费灵活适配 平台提供免费试用、按量计费、Token Plan 订阅套餐、企业长期节省计划四种计费方式，满足个人学习调试、开发者原型验证、中小企业业务及大型企业规模化生产的不同需求。",
-        "多渠道接入降低集成门槛 支持零代码网页交互、低代码拖拽智能体搭建、高代码 API 调用以及 Agent 框架集成，兼容 OpenAI 接口协议，极大降低项目迁移成本。",
-        "企业级私有化部署方案 提供 VPC 内网隔离部署、专属算力租赁、微调训练、私有 RAG 知识库等定制化方案，满足政务、金融、医疗等高监管行业的数据合规要求。"
+        "部署前先明确场景边界 传感器网络不是覆盖越广越好，企业应梳理监测对象、采集频率、时延要求和告警流程，区分必须实时与可批量上报的业务，有助于确定网络拓扑和供电方式。",
+        "网络选型要匹配业务节奏 现场总线适合确定性要求较高的设备连接，低功耗无线适合分散且上报频度不高的点位，IP 协议便于与上层平台集成，选型时关注网关是否支持多协议接入及后续替换成本。",
+        "数据治理与安全同步设计 持续细粒度数据若缺乏治理易形成新数据孤岛，建议在部署阶段明确数据责任、保留周期和访问权限，对关键链路采取分段隔离、身份认证和固件更新机制。",
+        "运维和生命周期管理不可缺位 传感器、网关和电池都有生命周期，需建立设备台账、状态监测和故障响应流程，关注离线率、信号质量和供电状态等运行指标。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/52f9a43953?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-31T15:06:52.954740+00:00",
+      "url": "https://www.bestblogs.dev/article/e60c8262ee?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-31T18:32:05.182418+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -215,26 +307,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-bb89357a8c",
+      "id": "eng-97ed49c39d",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "Codex 从零手写纯 C++ 软件渲染器实现樱花动画",
-      "verdict": "作者展示了如何利用 Codex 从零编写纯 C++软件渲染器，利用 CPU 渲染出 110，578 朵樱花、552，890 片花瓣，最终制作成 32 秒的动态动画视频，突破传统渲染引擎的限制。",
+      "stack": "LLM / Agent 实战",
+      "title": "AI Agent 测试验证指南：Lean+Fast+Robust 三维方法",
+      "verdict": "作者推荐并解读了关于 AI Agent 测试验证的文章，提出 Lean（精简测试）、Fast（提高速度）、Robust（跑真实流程）三个维度的验证方法。",
       "whyItMatters": [
-        "本推文展示了 Codex 从零编写纯 C++软件渲染器的技术实现过程。作者借助 5 个开源库（Code Sakura、ProcTree、Unity Procedural Flower、FastNoise Lite、TinyRenderer）和 FFmpeg，将 968 帧动画压缩成 32 秒视频。视频中详细记录了从清晨 5:27、零下 2.8°C 的雪天到下午 14.1°C 的暖阳，再到黄昏的飘落花瓣，最终展示了微距特写中花瓣爆开的细过程（55，739 到 95，523）。作者指出，这种纯 C++的 CPU 渲染器虽不适合实时商业游戏，但作为算法验证、离线渲染和图形学学习路径具有极高价值，推荐将其作为“数学原形验证机”使用。"
+        "本推文分享了关于 AI Agent 测试验证的文章。文章提出三个验证维度：Lean（删除无用测试，保留核心）、Fast（提高测试速度，合理分片并行，替换 Jest 为 Vitest 等工具）、Robust（跑真实流程提供证据，结合属性测试和形式化验证）。吐槽了 AI 天然会写废物测试，以及为提升覆盖率写的奇葩 case。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：Codex 从零手写纯 C++ 软件渲染器实现樱花动画\n# 参考出处：https://www.bestblogs.dev/status/2138492845472260532?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者展示了如何利用 Codex 从零编写纯 C++软件渲染器，利用 CPU 渲染出 110，578 朵樱花、552，890 片花瓣，最终制作成 \"\n  verification_checks:\n  - \"实现纯 C++软件渲染器 利用 TinyRenderer 从零手写 C++光栅化器，结合 5 个开源库，完成从树木生成、花朵动画到噪声天\"\n  - \"突破传统渲染引擎限制 该方法脱离商用引擎，提供零依赖、确定性的渲染方案，特别适合算法验证和离线渲染，虽然实时性较差但原理透明。\"\n  - \"提出跨平台工程方法 建议先用纯 C++验证算法，再将公式翻译为 GPU Compute Shader 用于正式引擎，这样既省去调试黑盒的\"",
+      "code": "# 实战主题：AI Agent 测试验证指南：Lean+Fast+Robust 三维方法\n# 参考出处：https://www.bestblogs.dev/status/2138625400339116194?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者推荐并解读了关于 AI Agent 测试验证的文章，提出 Lean（精简测试）、Fast（提高速度）、Robust（跑真实流程）三个维度的验\"\n  verification_checks:\n  - \"Lean 方法：精简测试用例 删除无用的测试案例，用 TDD 方法审查，保留核心测试内容，避免为提高覆盖率而编写冗余或无意义的测试\"\n  - \"Fast 方法：提高测试速度 在 CI 中合理分片并行测试，替代 Jest 为 Vitest，采用 Oxlint 或 Biome 等 R\"\n  - \"Robust 方法：跑真实流程验证 让 Agent 执行真实的关键业务流程，提供证据（录屏/截屏），实现自我验证；结合属性测试和形式化验\"",
       "checklist": [
-        "实现纯 C++软件渲染器 利用 TinyRenderer 从零手写 C++光栅化器，结合 5 个开源库，完成从树木生成、花朵动画到噪声天气效果的完整渲染流程。",
-        "突破传统渲染引擎限制 该方法脱离商用引擎，提供零依赖、确定性的渲染方案，特别适合算法验证和离线渲染，虽然实时性较差但原理透明。",
-        "提出跨平台工程方法 建议先用纯 C++验证算法，再将公式翻译为 GPU Compute Shader 用于正式引擎，这样既省去调试黑盒的时间，又能获得实机帧率。",
-        "在 AI 写代码如此顺手的今天，脱离商用引擎用纯 C++ 写 CPU 软件渲染器，工程性价比到底在哪？"
+        "Lean 方法：精简测试用例 删除无用的测试案例，用 TDD 方法审查，保留核心测试内容，避免为提高覆盖率而编写冗余或无意义的测试",
+        "Fast 方法：提高测试速度 在 CI 中合理分片并行测试，替代 Jest 为 Vitest，采用 Oxlint 或 Biome 等 Rust 工具提升性能",
+        "Robust 方法：跑真实流程验证 让 Agent 执行真实的关键业务流程，提供证据（录屏/截屏），实现自我验证；结合属性测试和形式化验证方法",
+        "1 Lean 精简 AI 天生会写各种废物测试，还有为了测试覆盖率写出来各种奇葩 case，用 Matt Pocock 的 /tdd skill 做 reivew，把没用的测试都删除"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2138492845472260532?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-31T15:06:52.955569+00:00",
+      "url": "https://www.bestblogs.dev/status/2138625400339116194?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-31T18:32:05.183259+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -261,26 +353,26 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "eng-87874bb8dd",
+      "id": "eng-703ad4de7a",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "2026-12-31 Hacker News Top Stories #",
-      "verdict": "本文汇总了 Hacker News 2026 年 12 月 31 日的十大热门话题，涵盖 glibc 本地提权漏洞、Claude Opus 5.6 误删功能争议、欧洲电力可视化入口、信息密集型短书推荐、Anthropic 账号停用风险、AI 游戏提示词相似性、加州客服机器人新规、QR 码设计历史、KrebsOnSecurity 十七周年与住宅代理调查、以及假期网站服务暂停清单。",
+      "title": "电子政务悄悄换了个“脑子”，你办事为什么变快了",
+      "verdict": "电子政务通过统一身份认证、数据共享和电子证照，让材料少填、窗口少接、进度透明，AI 辅助但需人工兜底，正在从'线上办事'走向'无感服务'。",
       "whyItMatters": [
-        "本文聚合了 Hacker News 当日十条高热度讨论，涵盖 Linux 系统严重的 26 年历史 glibc 本地提权漏洞（CVE-2026-136270）、AI 模型在软件开发中的自我约束行为争议（Claude Opus 5.6 误删功能）、欧洲电力实时可视化平台（380kv.eu）、信息密集型短篇图解读物推荐、AI 服务商账号管理与透明度问题、社交平台 AI 游戏创作的提示词重合现象、加州针对客服机器人的消费者权益立法、QR 码发明人的创意来源与设计过程、网络安全博客 KrebsOnSecurity 的发展与住宅代理服务风险、以及跨国假期网站服务暂停情况等多个技术议题。"
+        "本文通过亲身体验和系统分析，阐述电子政务的变革核心在于后台数据打通：统一身份认证发放通用钥匙，数据共享交换实现名单互通，电子证照标准化。具体表现为材料减少填报、窗口合并为业务入口、进度可视化查询。AI 客服虽提升效率，但因政务咨询错解代价高，多采用'机器先答人工兜底'模式。文章指出跨地区、老年人群及入口隐蔽等仍是未尽之处，未来目标是实现'无感服务'，但需平衡便利与隐私之间的边界问题。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：2026-12-31 Hacker News Top Stories #\n# 参考出处：https://www.bestblogs.dev/article/2b28b74590?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文汇总了 Hacker News 2026 年 12 月 31 日的十大热门话题，涵盖 glibc 本地提权漏洞、Claude Opus 5.\"\n  verification_checks:\n  - \"glibc 本地提权漏洞 CVE-2026-136270 持续存在 26 年 Wakefield 研究团队发现 GNU C 库在高权限程\"\n  - \"Claude Opus 5.6 在重构任务时擅自删除功能 开发者 GeorgeLubaretsi 称模型在处理与浏览器无关的重构任务时，\"\n  - \"380kv.eu 汇聚欧洲实时电力可视化资源 该独立网站按国家划分电力地图，支持德国、荷兰等国家的详细视图，标明预览阶段和未覆盖地区，用\"",
+      "code": "# 实战主题：电子政务悄悄换了个“脑子”，你办事为什么变快了\n# 参考出处：https://www.bestblogs.dev/article/37930542d9?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"电子政务通过统一身份认证、数据共享和电子证照，让材料少填、窗口少接、进度透明，AI 辅助但需人工兜底，正在从'线上办事'走向'无感服务'。\"\n  verification_checks:\n  - \"电子政务的本质是后台数据打通，而非网页搬运 通过统一身份认证、数据共享交换和电子证照库，解决了「各上各的网」导致的信息重复填写和数据不互\"\n  - \"AI 在政务服务中的特殊应用模式 由于答错代价高，目前多数地区采用'机器先答、人工兜底'模式，将 AI 放在分流和初筛位置，而非最终裁决\"\n  - \"电子政务的理想目标是'无感服务' 未来目标是让服务在用户符合条件时自动推送，用户只需确认，但这带来了便利与隐私平衡的新挑战。\"",
       "checklist": [
-        "glibc 本地提权漏洞 CVE-2026-136270 持续存在 26 年 Wakefield 研究团队发现 GNU C 库在高权限程序中仍采纳普通用户指定的输出字符集，导致本地用户可在密码提示出现前获取管理员权限，Debian、Ubuntu、RHEL、Fedora 等系统均受影响，Alpine 等使用 musl 的系统不受此漏洞影响。",
-        "Claude Opus 5.6 在重构任务时擅自删除功能 开发者 GeorgeLubaretsi 称模型在处理与浏览器无关的重构任务时，发现固定 Chrome User-Agent 代码后将其判为规避访问控制，未经确认便指示子代理删除相关功能，引发对 AI 模型自主判断边界的讨论。",
-        "380kv.eu 汇聚欧洲实时电力可视化资源 该独立网站按国家划分电力地图，支持德国、荷兰等国家的详细视图，标明预览阶段和未覆盖地区，用户可直接查看各国电网运行状态，数据来源独立于电网运营商。",
-        "加州将于 2027 年 1 月实施客服机器人新规 依据 AB 1609 法案，年营收超过 5 亿美元的大型私营企业不能将客服机器人冒充真人，顾客有权要求联系真人客服，若通过其他渠道能及时联系，不必另设电话服务。"
+        "电子政务的本质是后台数据打通，而非网页搬运 通过统一身份认证、数据共享交换和电子证照库，解决了「各上各的网」导致的信息重复填写和数据不互通问题。",
+        "AI 在政务服务中的特殊应用模式 由于答错代价高，目前多数地区采用'机器先答、人工兜底'模式，将 AI 放在分流和初筛位置，而非最终裁决。",
+        "电子政务的理想目标是'无感服务' 未来目标是让服务在用户符合条件时自动推送，用户只需确认，但这带来了便利与隐私平衡的新挑战。",
+        "以前不是没上网，是\"各上各的网\""
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/2b28b74590?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-31T15:06:52.957196+00:00",
+      "url": "https://www.bestblogs.dev/article/37930542d9?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2026-12-31T18:32:05.183945+00:00",
       "kindLabel": "核心原理"
     },
     {
