@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-31T18:32:00.997560+00:00",
-  "totalCount": 23,
+  "generatedAt": "2027-01-01T03:30:10.230161+00:00",
+  "totalCount": 22,
   "kindCounts": {
     "pitfall": 3,
     "template": 4,
-    "principle": 9,
+    "principle": 8,
     "recipe": 7
   },
   "items": [
@@ -55,25 +55,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "gn-eng-7f1c786056",
+      "id": "eng-f2ff4730a0",
       "kind": "principle",
-      "stack": "Agent 评估 / 路由与质量解耦",
-      "title": "Research Agent Skills：250 项学术研究代理技能汇集",
-      "verdict": "汇集 250 个面向学术研究的 Agent 技能，支持引用核查、文献综述等，能显著降低 AI 写作中的虚假参考文献问题。",
+      "stack": "Python / 工程实战",
+      "title": "让 AI 自行验证并完善测试以防漏洞",
+      "verdict": "Addy Osmani 表示在 agent 修复 bug 后应检视测试盲区并将经验转化为新测试机制，强调让 agent 自行验证其成果的重要性。",
       "whyItMatters": [
-        "本推文介绍 Research Agent Skills，收集了 250 个面向学术研究的 Agent 技能，覆盖引用核查、文献综述、基金申请、伦理材料、实验设计、统计复算和顶刊排版等。核查引用时可通过脚本直连 Crossref、DataCite、OpenAlex 和 arXiv 逐条比对，测试中 11 条正确通过，4 条篡改、4 条编造和 2 条撤稿均被揪出。相比仅依赖大模型记忆，靠脚本查询 DOI 更可靠，23 项科研评测中带技能赢了 21 项，均分从 4.3 提升到 7.4。涵盖生物信息、化学、临床医学、物理、社科、机器学习和数学等 21 个方向，适配 Nature、Science、Cell、IEEE、ACM、NeurIPS 和 ICML 等期刊格式。遵循开放的 Agent Skills 规范，支持 Claude Code、Codex、Cursor、Antigravity 和 Gemini CLI 等工具一键安装。",
-        "从引用核查、文献综述到基金申请、伦理材料、实验设计、统计复算等，涵盖科研全链路需求。"
+        "推文阐述 Addy Osmani 经验：agent 修复 bug 后需检视测试盲区，将洞察转化为新测试机制，强调让 agent 自行验证成果以提升可靠性。"
       ],
-      "codeTitle": "Agent Skill 路由召回率与执行质量双指标评估器",
-      "codeLang": "python",
-      "code": "def eval_agent_skills(cases: list[dict]) -> dict:\n    # 将「是否选对 Skill（Routing）」与「选对后输出是否达标（Execution）」拆开统计，精准定位短板\n    route_hits = [c for c in cases if c[\"predicted_skill\"] == c[\"expected_skill\"]]\n    exec_hits  = [c for c in route_hits if c[\"output_passed\"]]\n    return {\n        \"routing_recall\": round(len(route_hits) / max(1, len(cases)), 3),\n        \"conditional_exec_pass\": round(len(exec_hits) / max(1, len(route_hits)), 3),\n        \"end_to_end_pass\": round(len(exec_hits) / max(1, len(cases)), 3),\n    }",
+      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
+      "codeLang": "yaml",
+      "code": "# 实战主题：让 AI 自行验证并完善测试以防漏洞\n# 参考出处：https://www.bestblogs.dev/status/2138817728479998261?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Addy Osmani 表示在 agent 修复 bug 后应检视测试盲区并将经验转化为新测试机制，强调让 agent 自行验证其成果的重要性。\"\n  verification_checks:\n  - \"让 agent 自行验证并完善测试机制 在 agent 修复 bug 后，应询问为何测试未发现，并将经验转化为属性测试或显式验证步骤，使\"\n  - \"构建持续的自验循环 通过在验证环节加入自检步骤，使每次验证机制迭代，为未来 agent 防止类似 bug 提供保障，形成循环提升。\"\n  - \"强化人机协同的审查 在 agent 自验的同时，仍需人工审查验证层，防止过度依赖自动化，确保人机协同的可靠性。\"",
       "checklist": [
-        "先在独立分支或小流量实验环境验证基准指标变化，再全量合入主干",
-        "监控改动前后的 P95 延迟、错误率与单次请求 Token / 内存消耗"
+        "让 agent 自行验证并完善测试机制 在 agent 修复 bug 后，应询问为何测试未发现，并将经验转化为属性测试或显式验证步骤，使 agent 能自行检查成果并持续完善测试。",
+        "构建持续的自验循环 通过在验证环节加入自检步骤，使每次验证机制迭代，为未来 agent 防止类似 bug 提供保障，形成循环提升。",
+        "强化人机协同的审查 在 agent 自验的同时，仍需人工审查验证层，防止过度依赖自动化，确保人机协同的可靠性。",
+        "最重要的就是学会让 agent 自己去 verify 自己的成果。"
       ],
-      "source": "GitHubDaily · 实战提炼",
-      "url": "https://www.bestblogs.dev/status/2138213529291468971",
-      "updatedAt": "2026-12-31T15:05:29.326520+00:00",
+      "source": "一线工程架构实录",
+      "url": "https://www.bestblogs.dev/status/2138817728479998261?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2027-01-01T03:30:11.959699+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -142,7 +143,7 @@
       ],
       "source": "一线工程架构实录",
       "url": "https://www.bestblogs.dev/status/2138640244299718944?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-31T18:32:05.180900+00:00",
+      "updatedAt": "2027-01-01T03:30:11.960612+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -211,7 +212,7 @@
       ],
       "source": "一线工程架构实录",
       "url": "https://www.bestblogs.dev/article/ae91bbc68a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-31T18:32:05.181693+00:00",
+      "updatedAt": "2027-01-01T03:30:11.961276+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -280,7 +281,7 @@
       ],
       "source": "一线工程架构实录",
       "url": "https://www.bestblogs.dev/article/e60c8262ee?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-31T18:32:05.182418+00:00",
+      "updatedAt": "2027-01-01T03:30:11.961934+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -326,7 +327,7 @@
       ],
       "source": "一线工程架构实录",
       "url": "https://www.bestblogs.dev/status/2138625400339116194?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-31T18:32:05.183259+00:00",
+      "updatedAt": "2027-01-01T03:30:11.962696+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -350,29 +351,6 @@
       "source": "Cormack et al. RRF Paper & Pocket Memory 检索实践",
       "url": "https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf",
       "updatedAt": "2026-12-03T04:20:00Z",
-      "kindLabel": "核心原理"
-    },
-    {
-      "id": "eng-703ad4de7a",
-      "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "电子政务悄悄换了个“脑子”，你办事为什么变快了",
-      "verdict": "电子政务通过统一身份认证、数据共享和电子证照，让材料少填、窗口少接、进度透明，AI 辅助但需人工兜底，正在从'线上办事'走向'无感服务'。",
-      "whyItMatters": [
-        "本文通过亲身体验和系统分析，阐述电子政务的变革核心在于后台数据打通：统一身份认证发放通用钥匙，数据共享交换实现名单互通，电子证照标准化。具体表现为材料减少填报、窗口合并为业务入口、进度可视化查询。AI 客服虽提升效率，但因政务咨询错解代价高，多采用'机器先答人工兜底'模式。文章指出跨地区、老年人群及入口隐蔽等仍是未尽之处，未来目标是实现'无感服务'，但需平衡便利与隐私之间的边界问题。"
-      ],
-      "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
-      "codeLang": "yaml",
-      "code": "# 实战主题：电子政务悄悄换了个“脑子”，你办事为什么变快了\n# 参考出处：https://www.bestblogs.dev/article/37930542d9?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"电子政务通过统一身份认证、数据共享和电子证照，让材料少填、窗口少接、进度透明，AI 辅助但需人工兜底，正在从'线上办事'走向'无感服务'。\"\n  verification_checks:\n  - \"电子政务的本质是后台数据打通，而非网页搬运 通过统一身份认证、数据共享交换和电子证照库，解决了「各上各的网」导致的信息重复填写和数据不互\"\n  - \"AI 在政务服务中的特殊应用模式 由于答错代价高，目前多数地区采用'机器先答、人工兜底'模式，将 AI 放在分流和初筛位置，而非最终裁决\"\n  - \"电子政务的理想目标是'无感服务' 未来目标是让服务在用户符合条件时自动推送，用户只需确认，但这带来了便利与隐私平衡的新挑战。\"",
-      "checklist": [
-        "电子政务的本质是后台数据打通，而非网页搬运 通过统一身份认证、数据共享交换和电子证照库，解决了「各上各的网」导致的信息重复填写和数据不互通问题。",
-        "AI 在政务服务中的特殊应用模式 由于答错代价高，目前多数地区采用'机器先答、人工兜底'模式，将 AI 放在分流和初筛位置，而非最终裁决。",
-        "电子政务的理想目标是'无感服务' 未来目标是让服务在用户符合条件时自动推送，用户只需确认，但这带来了便利与隐私平衡的新挑战。",
-        "以前不是没上网，是\"各上各的网\""
-      ],
-      "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/37930542d9?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2026-12-31T18:32:05.183945+00:00",
       "kindLabel": "核心原理"
     },
     {
