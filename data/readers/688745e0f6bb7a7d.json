@@ -1,0 +1,22 @@
+{
+  "title": "微软只开源权重，Tiiny 连训练流水线也公开了：4B 编程 Agent 再现突破",
+  "source": "AI 前线 / InfoQ 中文",
+  "publishedAt": "2026-12-31T00:00:00Z",
+  "url": "https://www.infoq.cn/article/LWhIeowfm2E22L6jO2wg",
+  "paragraphs": [
+    "OpenFrogNano-4B：基于 Loop RL 构建的小型编程 Agent，性能超越 Qwen3.5-4 基础模型。",
+    "OpenFrogNano-4B 是基于 Qwen3.5-4 构建的 40 亿参数开源编程 Agent，通过 Loop RL 显著提升 SWE-bench 系列基准表现，avg@3 达 61.33%（SWE-bench Verified）和 51.61%（SWE-bench Pro V2）。",
+    "完整开源训练检查点、794 个合成任务数据集及 RL 工具链（OpenFrogNano-RL/TaskPilot/Hermes），采用 Apache-2.0 许可；在同等规模下复现并扩展 FrogNano-4B，但提供可复现性与可扩展性保障；Loop RL 在小型编程 Agent 中验证了显著增益。",
+    "OpenFrogNano-4B 是一款基于 Qwen3.5-4 构建的开源编程 Agent，拥有 40 亿参数。它复现并扩展了 Microsoft 的 FrogNano-4B 研究成果，并公开了完整的训练流程、合成任务数据集和评估工具。",
+    "Tiiny 近期发布的这款模型 展示了小型 AI 模型如何通过强化学习（Loop RL）提升编程 Agent 的能力。Tiiny 表示，在 SWE-bench Verified 基准测试中，基础模型 Qwen3.5-4 的成绩为 40.73%，而 OpenFrogNano-4B 的 avg@3 成绩达到 61.33%。此外，该模型在 SWE-bench Pro V2 上也取得了 51.61% 的 avg@3 成绩。",
+    "这一表现与 Microsoft 的 FrogNano-4B 不相上下。不过，Microsoft 发布 FrogNano-4B 时只提供了模型权重，因此很难对该模型进行复现和扩展。相比之下，Tiiny 选择将训练过程中的各个阶段检查点、用于 Loop RL 的 794 个任务数据集，以及相关代码库（ OpenFrogNano-RL 、 TaskPilot 和 Hermes ）全部以 Apache-2.0 许可证开源。",
+    "我们并没有将合成数据视为训练过程中的固定输入，而是将任务生成、在线难度校准和强化学习优化结合起来，在多个连续轮次中不断迭代。核心思路是，让不断演进的策略同时承担两个角色：既作为强化学习的学习者，也作为实时信号，用于生成和筛选下一轮训练任务。",
+    "OpenFrogNano-4B 在 YouTube 的 Bench Tested AI 频道接受了评测 ，最终获得 25 分中的 23 分，超过了 Microsoft 的 Phi-4 Mini，后者得分为 19 分。这段视频使用的是社区贡献者 bartowski 提供的 Q4_K_M GGUF 版本 ，运行环境是一台仅使用 CPU、配备 16 GB 内存的云虚拟机。Bartowski 还提供了其他几种量化版本，包括 bf16、Q8_0 和 Q6_K。视频中一个值得注意的结论是，应将 enable_thinking 设置为 false ，关闭思考模式。",
+    "完整的 OpenFrogNano-4B 技术栈由三个部分组成： TaskPilot ，用于生成和校准仓库级任务；经过改造的 MOLT-RL 框架 OpenFrogNano-RL ，用于执行异步强化学习训练；以及一个改编自 Hermes Agent 的执行运行时，用于在容器中运行多轮任务。",
+    "使用 4B 模型执行编程任务面临着一些特殊挑战，这也引发了 Reddit 上 r/LocalLLaMA 社区开发者关于选择合适 Agent Harness 的讨论。",
+    "用户 Comfortable_Club4358 推荐使用 Pi 这类精简型 Harness ，认为对于上下文窗口较小的小模型而言，减少初始提示词的开销尤其有益。",
+    "用户 Lonely_Drewbear 则提出了不同看法 。他认为，Pi“只是一个有待定制的粗略基础”，并建议改用 Mistral Vibe 这一精简型 CLI Agent。他认为，Mistral Vibe“在上下文占用方面更加轻量，也更适合小模型”，同时还内置了对 MCP、Skills 等功能的支持。",
+    "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/"
+  ],
+  "isExcerpt": true
+}

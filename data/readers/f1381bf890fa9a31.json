@@ -1,0 +1,13 @@
+{
+  "title": "What about Bob? The coding agent with governance baked in",
+  "source": "Stack Overflow Blog",
+  "publishedAt": "2026-12-29T05:40:00Z",
+  "url": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/",
+  "paragraphs": [
+    "Ryan chats with Neel Sundaresan, GM of AI and Automation at IBM, about building enterprise-ready coding agents like Bob 2.0 with security and governance baked in from day one.",
+    "Ryan chats with Neel Sundaresan, GM of AI and Automation at IBM, about building enterprise-ready coding agents like Bob 2.0 with security and governance baked in from day one, why modernizing legacy languages like COBOL and Java requires more than just vibe coding, and how training junior engineers to be \"AI-first\" makes them far more capable than traditional role tiers suggest.",
+    "Recorded at the IBM TechXchange conference in Atlanta, this episode explores <!--[-->IBM's Bob<!--]--> , an enterprise coding agent designed to handle everything from vulnerability detection to legacy system modernization.",
+    "Get The Stack Overflow Podcast at your favorite listening service."
+  ],
+  "isExcerpt": true
+}

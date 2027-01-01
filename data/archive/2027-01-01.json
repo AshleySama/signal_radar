@@ -1,0 +1,182 @@
+{
+  "updatedAt": "2027-01-01T05:10:10.921244Z",
+  "items": [
+    {
+      "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+      "summary": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520306.html",
+      "publishedAt": "2026-12-31T13:21:39Z",
+      "score": 25.21,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/bb3eeee798486785.json"
+    },
+    {
+      "title": "微软只开源权重，Tiiny 连训练流水线也公开了：4B 编程 Agent 再现突破",
+      "summary": "OpenFrogNano-4B：基于 Loop RL 构建的小型编程 Agent，性能超越 Qwen3.5-4 基础模型。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/LWhIeowfm2E22L6jO2wg",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "score": 24.54,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/688745e0f6bb7a7d.json"
+    },
+    {
+      "title": "Storybook 11 正式发布：新增智能体能力、CSF 4 Factory API 与无界面 CLI",
+      "summary": "Chromatic 发布 Storybook 11，定位为人类与 AI 编码智能体共用的 UI 工作台，把 AI 智能体作为一等用户。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/Sa38hhtJwuwAYudziL4m",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "score": 24.54,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/abed5a1e51595d4b.json"
+    },
+    {
+      "title": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
+      "summary": "可观测性供应商 Honeycomb 发布了一篇关于将其大部分查询计算从 AWS Lambda 函数迁移至 AWS Lambda 托管实例的案例报告，后者在客户选择的 EC2 资源上运行 Lambda 执行环境。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/kEKqctkW7Yy80g924VkL",
+      "publishedAt": "2027-01-01T00:00:00Z",
+      "score": 23.74,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/1ccd555c39e793a3.json"
+    },
+    {
+      "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+      "summary": "亚马逊云科技发布了针对 Strands Evals 的治理框架优化功能，可以在约束条件下自动调整智能体治理框架的设置和提示，最大化目标指标。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d",
+      "publishedAt": "2027-01-01T00:00:00Z",
+      "score": 23.74,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/48eadc9a4c33f035.json"
+    },
+    {
+      "title": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
+      "summary": "Coding Agent 开始把具身智能的难题当编程题来解了。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "score": 22.54,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/afd87d4ef0966e7e.json"
+    },
+    {
+      "title": "Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
+      "summary": "Anthropic 似乎真的要靠 AI“左脚踩右脚”上天了。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/As2MqS1E8OxtXh1clRr4",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "score": 22.54,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/decb409c3c3bee14.json"
+    },
+    {
+      "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
+      "summary": "翻遍七年的 Bug 修复记录，AI 还是没学会举一反三。",
+      "source": "AI 前线 / InfoQ 中文",
+      "url": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "score": 22.54,
+      "language": "zh",
+      "track": "developer",
+      "readerFile": "./data/readers/c9026fcdd9ee9471.json"
+    },
+    {
+      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+      "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520099.html",
+      "publishedAt": "2026-12-30T15:52:09Z",
+      "score": 22.13,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/a07c4fc7e4c1ab8f.json"
+    },
+    {
+      "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+      "summary": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520085.html",
+      "publishedAt": "2026-12-30T14:06:28Z",
+      "score": 22.05,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/6b86a4fc0885f377.json"
+    },
+    {
+      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+      "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520088.html",
+      "publishedAt": "2026-12-30T14:13:28Z",
+      "score": 22.05,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/1ff5b1215e45438d.json"
+    },
+    {
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "summary": "模型能力用于新的行业作业任务",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520408.html",
+      "publishedAt": "2026-12-31T16:16:03Z",
+      "score": 21.35,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/15f44b535164ba28.json"
+    },
+    {
+      "title": "清华三兄弟：Skydive还需要更本质的创新",
+      "summary": "时空稀疏视觉大模型XeeAGI，面世了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520348.html",
+      "publishedAt": "2026-12-31T15:40:32Z",
+      "score": 21.33,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/3e28c6cd6669f2ae.json"
+    },
+    {
+      "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+      "summary": "连10后都进命题组了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520322.html",
+      "publishedAt": "2026-12-31T14:30:02Z",
+      "score": 21.27,
+      "language": "zh",
+      "track": "regular",
+      "readerFile": "./data/readers/e661d1ff372b29dc.json"
+    },
+    {
+      "title": "Building shared coding guidelines for AI (and people too)",
+      "summary": "Coding guidelines and standards for agents need to be a little different—more explicit, demonstrative of patterns, and obvious.",
+      "source": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/",
+      "publishedAt": "2026-12-30T15:00:00Z",
+      "score": 18.09,
+      "language": "en",
+      "track": "developer",
+      "readerFile": "./data/readers/1e1650e29ea5f558.json"
+    },
+    {
+      "title": "What about Bob? The coding agent with governance baked in",
+      "summary": "Ryan chats with Neel Sundaresan, GM of AI and Automation at IBM, about building enterprise-ready coding agents like Bob 2.0 with security and governance baked in from day one.",
+      "source": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/",
+      "publishedAt": "2026-12-29T05:40:00Z",
+      "score": 16.42,
+      "language": "en",
+      "track": "developer",
+      "readerFile": "./data/readers/f1381bf890fa9a31.json"
+    }
+  ],
+  "background": "./assets/backgrounds/scientific-archive.png"
+}

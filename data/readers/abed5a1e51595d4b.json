@@ -1,0 +1,24 @@
+{
+  "title": "Storybook 11 正式发布：新增智能体能力、CSF 4 Factory API 与无界面 CLI",
+  "source": "AI 前线 / InfoQ 中文",
+  "publishedAt": "2026-12-31T00:00:00Z",
+  "url": "https://www.infoq.cn/article/Sa38hhtJwuwAYudziL4m",
+  "paragraphs": [
+    "Chromatic 发布 Storybook 11，定位为人类与 AI 编码智能体共用的 UI 工作台，把 AI 智能体作为一等用户。",
+    "Storybook 11 将 AI 编码智能体列为一等公民用户，提供四大官方工作流技能、无界面 CLI 及 CSF 4 工厂 API，全面支持多框架的智能体就绪文档生成。",
+    "支持智能体免服务端调用多数技能；UI 评审需运行中开发服务器（智能体可自启）；测试与无障碍检查依赖 Vitest/Vite 及专用插件。",
+    "开源 UI 组件工作台 Storybook 的维护方 Chromatic 发布 Storybook 11 ，定位为“人类与智能体共享的 UI 工作台”，并将项目重心转向把 AI 编码智能体作为工具的一等公民用户。",
+    "Storybook 11 为编码智能体提供了四个官方工作流技能（ component-docs 、 write-stories 、 test-stories 、 ui-review ）、一个通过 storybook tools 命令调用的新的无界面 CLI、通过稳定的 CSF 4 工厂 API 实现的类型的组件用例，以及覆盖 React、Vue、Angular、Web Components 和 Svelte 的“智能体就绪”文档生成能力。官方插件面向 Claude Code 和 Codex，这些技能也可以通过 skills.sh 安装。",
+    "开发者无需提前启动 Storybook 即可使用这些技能，官方称这适合多个智能体并行工作的 git-worktree 并行工作流。不过某些操作仍需要服务器； UI 评审 需要一个正在运行的 Storybook 开发服务器，智能体可以自行启动。组件测试需要 Vitest 插件和 Vite，无障碍检查则需要无障碍插件。",
+    "Storybook 10 中引入的 MCP 服务器仍然受支持，但 发布公告 建议在大多数本地场景下使用技能。公告中引用的一项厂商基准测试显示：在一个带有设计系统的应用中，使用 Opus 5 执行 650 次任务，当智能体使用这些技能后，任务完成速度最多提升 41%，token 消耗最多减少 31%，代码最多精简 16%，而在复用现有组件时的错误数量大约减少了一半。需要说明的是，这些是团队自己的基准测试结果，不一定适用于其他项目。",
+    "AI Daily News 的一篇分析文章提到：“更好的上下文并不能神奇地生成正确的 UI，需求本身可能就存在歧义。”",
+    "在 AlternativeTo 上，一位名为 Paul 的用户指出，这次发布的“核心押注很明确：这个广受欢迎的开源 UI 组件现在是同时为人类开发者和 AI 代码智能体而设计。”",
+    "CSF 4 从预览版转为稳定版，用工厂 API 替代了 CSF 3 的类型断言，插件可以通过它扩展带类型校验的参数，例如无障碍规则。",
+    "React 的文档生成从 react-docgen 切换到 react-component-meta ，Vue 改用 vue-component-meta ，Angular 则新增 @storybook/angular-vite 包，由 Analog.js 维护者与 Angular 核心团队共同开发。Svelte 凭借对 Svelte 5 和 SvelteKit 3 的支持晋升为核心框架，Astro 则通过社区项目 Storybook Astro 获得支持。",
+    "使用 Storybook 10 的项目可以通过 npx storybook@latest upgrade 进行升级，该命令会执行自动迁移并标记需要手动修改的部分，随后运行 npx storybook automigrate csf-factories 以增量方式采用新 API。 官方迁移指南 指出， @storybook/test-runner 与 Storybook 11 不兼容，项目必须迁移到 @storybook/addon-vitest ，可参考 专门迁移指南 。",
+    "遗留的 argTypeTargetsV7 和 disallowImplicitActionsInRenderV8 标志已从主配置中移除， pkgpulse 的迁移文章 指出部分插件参数有所变动，例如 parameters.componentSubtitle 改为 parameters.docs.subtitle 。",
+    "Storybook 是由 Chromatic 及社区共同维护的开源 UI 组件工作台，帮助开发者在 React、Vue、Angular、Svelte 和 Web Components 等框架中独立地构建、文档化和测试组件，并拥有面向无障碍、视觉测试等任务的插件与集成生态。",
+    "查看英文原文： https://www.infoq.com/news/2026/12/storybook-11-agent-skills/"
+  ],
+  "isExcerpt": true
+}
