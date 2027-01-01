@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:40:37.109932+00:00",
+  "generatedAt": "2027-01-01T15:38:44.157380+00:00",
   "totalCount": 22,
   "kindCounts": {
     "pitfall": 3,
@@ -55,26 +55,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-f2ff4730a0",
+      "id": "eng-e05ed3af17",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "让 AI 自行验证并完善测试以防漏洞",
-      "verdict": "Addy Osmani 表示在 agent 修复 bug 后应检视测试盲区并将经验转化为新测试机制，强调让 agent 自行验证其成果的重要性。",
+      "title": "TerpPilot：Windows 语音助手助理自动化任务",
+      "verdict": "TerpPilot 是开源语音助手，可在后台操作软件和网页执行任务，支持确认机制。",
       "whyItMatters": [
-        "推文阐述 Addy Osmani 经验：agent 修复 bug 后需检视测试盲区，将洞察转化为新测试机制，强调让 agent 自行验证成果以提升可靠性。"
+        "TerpPilot 是一款面向 Windows 的开源语音助手，用户通过语音指令可在后台静默操作已打开的软件和网页，帮助填单、画示意图或转交给其他 AI Agent。大多数情况下采用静默点击，仅在需要真鼠标的程序时临时借用后归还。声明「看我做一遍」可记忆重复流程。确认机制写在代码中，涉及发送、发布、付款、安装和删除等关键操作均需弹窗点同意才执行。测试中，Claude Sonnet 5.6 在 48 项任务中通过 47 项，本地 24GB 显卡模型通过 46 项。支持 Claude、ChatGPT 订阅或 Ollama 本地运行，日常短指令无需账号，并提供 Mac 和 Linux 预览版。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：让 AI 自行验证并完善测试以防漏洞\n# 参考出处：https://www.bestblogs.dev/status/2138817728479998261?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Addy Osmani 表示在 agent 修复 bug 后应检视测试盲区并将经验转化为新测试机制，强调让 agent 自行验证其成果的重要性。\"\n  verification_checks:\n  - \"让 agent 自行验证并完善测试机制 在 agent 修复 bug 后，应询问为何测试未发现，并将经验转化为属性测试或显式验证步骤，使\"\n  - \"构建持续的自验循环 通过在验证环节加入自检步骤，使每次验证机制迭代，为未来 agent 防止类似 bug 提供保障，形成循环提升。\"\n  - \"强化人机协同的审查 在 agent 自验的同时，仍需人工审查验证层，防止过度依赖自动化，确保人机协同的可靠性。\"",
+      "code": "# 实战主题：TerpPilot：Windows 语音助手助理自动化任务\n# 参考出处：https://www.bestblogs.dev/status/2138900553380016239?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"TerpPilot 是开源语音助手，可在后台操作软件和网页执行任务，支持确认机制。\"\n  verification_checks:\n  - \"后台静默操作与鼠标借用机制 大多数时候在后台静默点击，不抢鼠标；碰到只认真实鼠标的程序才临时借一下再还回来。说一句「看我做一遍」还能记住\"\n  - \"关键操作确认机制 涉及发送、发布、付款、安装和删除都会先亮条弹窗，点同意才执行，确保用户控制。\"\n  - \"多模型支持与跨平台 测试显示 Claude Sonnet 5.6 通过 47/48 项，本地 24GB 显卡模型通过 46/48 项；支\"",
       "checklist": [
-        "让 agent 自行验证并完善测试机制 在 agent 修复 bug 后，应询问为何测试未发现，并将经验转化为属性测试或显式验证步骤，使 agent 能自行检查成果并持续完善测试。",
-        "构建持续的自验循环 通过在验证环节加入自检步骤，使每次验证机制迭代，为未来 agent 防止类似 bug 提供保障，形成循环提升。",
-        "强化人机协同的审查 在 agent 自验的同时，仍需人工审查验证层，防止过度依赖自动化，确保人机协同的可靠性。",
-        "最重要的就是学会让 agent 自己去 verify 自己的成果。"
+        "后台静默操作与鼠标借用机制 大多数时候在后台静默点击，不抢鼠标；碰到只认真实鼠标的程序才临时借一下再还回来。说一句「看我做一遍」还能记住重复流程。",
+        "关键操作确认机制 涉及发送、发布、付款、安装和删除都会先亮条弹窗，点同意才执行，确保用户控制。",
+        "多模型支持与跨平台 测试显示 Claude Sonnet 5.6 通过 47/48 项，本地 24GB 显卡模型通过 46/48 项；支持 Claude、ChatGPT 订阅或 Ollama 本地运行，提供 Mac 和 Linux 预览版。",
+        "对着电脑干活时，想让 AI 帮忙填表、点按钮，又怕它抢走鼠标，更怕它自作主张把消息发出去了或者误删文件。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2138817728479998261?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2027-01-01T10:40:39.142495+00:00",
+      "url": "https://www.bestblogs.dev/status/2138900553380016239?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2027-01-01T15:38:45.941645+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -124,26 +124,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-a4d4939853",
+      "id": "eng-f2ff4730a0",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "TanStarter 12 月例行更新推送",
-      "verdict": "作者发布 TanStarter 12 月例行更新，包括升级 TanStack Start、Cloudflare CLI、完成 React Email 迁移及自动化测试全通过",
+      "title": "让 AI 自行验证并完善测试以防漏洞",
+      "verdict": "Addy Osmani 表示在 agent 修复 bug 后应检视测试盲区并将经验转化为新测试机制，强调让 agent 自行验证其成果的重要性。",
       "whyItMatters": [
-        "2027 年新年祝福后，TanStarter 12 月例行更新已推送，具体包括 TanStack Start 升级至 v1.170.3（Router v1.172.1 + Vite 8）、Cloudflare CLI 升级至 v1.4.0（Vite Plugin v2.2.3）、安全巡检告警从 100 降至 9（解决 91% 问题，无 Critical），完成 React Email v6 迁移并同步升级 Better Auth、Biome、Paraglide 等核心依赖，以及 1，154 条自动化测试全部通过（1，046 单元测 + 108 E2E）"
+        "推文阐述 Addy Osmani 经验：agent 修复 bug 后需检视测试盲区，将洞察转化为新测试机制，强调让 agent 自行验证成果以提升可靠性。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：TanStarter 12 月例行更新推送\n# 参考出处：https://www.bestblogs.dev/status/2138800755712864547?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者发布 TanStarter 12 月例行更新，包括升级 TanStack Start、Cloudflare CLI、完成 React Ema\"\n  verification_checks:\n  - \"升级 TanStack Start 至 v1.170.3（Router v1.172.1 + Vite 8） 提升前端路由性能与构建效率\"\n  - \"安全巡检告警从 100 → 9（0 个 Critical，解决 91%） 显著降低安全告警频率，提升项目整体安全性。\"\n  - \"自动化测试 1，154 条全部通过（1，046 单测 + 108 E2E） 确保代码质量与可维护性，增强开发者信心。\"",
+      "code": "# 实战主题：让 AI 自行验证并完善测试以防漏洞\n# 参考出处：https://www.bestblogs.dev/status/2138817728479998261?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Addy Osmani 表示在 agent 修复 bug 后应检视测试盲区并将经验转化为新测试机制，强调让 agent 自行验证其成果的重要性。\"\n  verification_checks:\n  - \"让 agent 自行验证并完善测试机制 在 agent 修复 bug 后，应询问为何测试未发现，并将经验转化为属性测试或显式验证步骤，使\"\n  - \"构建持续的自验循环 通过在验证环节加入自检步骤，使每次验证机制迭代，为未来 agent 防止类似 bug 提供保障，形成循环提升。\"\n  - \"强化人机协同的审查 在 agent 自验的同时，仍需人工审查验证层，防止过度依赖自动化，确保人机协同的可靠性。\"",
       "checklist": [
-        "升级 TanStack Start 至 v1.170.3（Router v1.172.1 + Vite 8） 提升前端路由性能与构建效率，使用最新 Vite 8 优化。",
-        "安全巡检告警从 100 → 9（0 个 Critical，解决 91%） 显著降低安全告警频率，提升项目整体安全性。",
-        "自动化测试 1，154 条全部通过（1，046 单测 + 108 E2E） 确保代码质量与可维护性，增强开发者信心。",
-        "安全巡检告警从 100 → 9（0 个 Critical，解决 91%）"
+        "让 agent 自行验证并完善测试机制 在 agent 修复 bug 后，应询问为何测试未发现，并将经验转化为属性测试或显式验证步骤，使 agent 能自行检查成果并持续完善测试。",
+        "构建持续的自验循环 通过在验证环节加入自检步骤，使每次验证机制迭代，为未来 agent 防止类似 bug 提供保障，形成循环提升。",
+        "强化人机协同的审查 在 agent 自验的同时，仍需人工审查验证层，防止过度依赖自动化，确保人机协同的可靠性。",
+        "最重要的就是学会让 agent 自己去 verify 自己的成果。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2138800755712864547?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2027-01-01T10:40:39.143916+00:00",
+      "url": "https://www.bestblogs.dev/status/2138817728479998261?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2027-01-01T15:38:45.942236+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -193,26 +193,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-ed4dc52ff3",
+      "id": "eng-a4d4939853",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "把大厨房拆成小档口：微服务架构到底在折腾什么",
-      "verdict": "微服务架构通过将单体系统拆分为独立服务，实现各服务独立扩展和部署，但也带来新的运维和一致性挑战。",
+      "title": "TanStarter 12 月例行更新推送",
+      "verdict": "作者发布 TanStarter 12 月例行更新，包括升级 TanStack Start、Cloudflare CLI、完成 React Email 迁移及自动化测试全通过",
       "whyItMatters": [
-        "文章以餐厅比喻说明单体应用的局限，阐述微服务架构的概念及其优势如独立部署、按需扩容和团队分工，同时指出拆分过细导致沟通成本增加、网络延迟及数据一致性难题，适合业务复杂、团队规模大且需频繁上线的场景，小团队或变化不快的系统单体仍可能更省心。"
+        "2027 年新年祝福后，TanStarter 12 月例行更新已推送，具体包括 TanStack Start 升级至 v1.170.3（Router v1.172.1 + Vite 8）、Cloudflare CLI 升级至 v1.4.0（Vite Plugin v2.2.3）、安全巡检告警从 100 降至 9（解决 91% 问题，无 Critical），完成 React Email v6 迁移并同步升级 Better Auth、Biome、Paraglide 等核心依赖，以及 1，154 条自动化测试全部通过（1，046 单元测 + 108 E2E）"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：把大厨房拆成小档口：微服务架构到底在折腾什么\n# 参考出处：https://www.bestblogs.dev/article/1531359413?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"微服务架构通过将单体系统拆分为独立服务，实现各服务独立扩展和部署，但也带来新的运维和一致性挑战。\"\n  verification_checks:\n  - \"单体应用将所有功能集中在一个程序中，导致任何环节出问题时整体停机，类似于一家餐厅所有工作在同一空间进行。 文章指出这种做法在业务增长时会\"\n  - \"微服务架构通过按业务边界将系统拆分为多个独立服务，如订单、库存、推荐、物流等，实现各服务独立扩容和部署。 这样可以在流量暴涨时单独扩展服\"\n  - \"拆分不是越细越好，过细的服务划分会导致沟通成本高、网络延迟增加以及数据一致性难题。 文章强调服务边界划得不清会产生频繁的协作，降低整体效\"",
+      "code": "# 实战主题：TanStarter 12 月例行更新推送\n# 参考出处：https://www.bestblogs.dev/status/2138800755712864547?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者发布 TanStarter 12 月例行更新，包括升级 TanStack Start、Cloudflare CLI、完成 React Ema\"\n  verification_checks:\n  - \"升级 TanStack Start 至 v1.170.3（Router v1.172.1 + Vite 8） 提升前端路由性能与构建效率\"\n  - \"安全巡检告警从 100 → 9（0 个 Critical，解决 91%） 显著降低安全告警频率，提升项目整体安全性。\"\n  - \"自动化测试 1，154 条全部通过（1，046 单测 + 108 E2E） 确保代码质量与可维护性，增强开发者信心。\"",
       "checklist": [
-        "单体应用将所有功能集中在一个程序中，导致任何环节出问题时整体停机，类似于一家餐厅所有工作在同一空间进行。 文章指出这种做法在业务增长时会牵一发而动全身，增加维护难度和停机风险。",
-        "微服务架构通过按业务边界将系统拆分为多个独立服务，如订单、库存、推荐、物流等，实现各服务独立扩容和部署。 这样可以在流量暴涨时单独扩展服务，或在修复小问题时不影响其他服务，提高灵活性和效率。",
-        "拆分不是越细越好，过细的服务划分会导致沟通成本高、网络延迟增加以及数据一致性难题。 文章强调服务边界划得不清会产生频繁的协作，降低整体效率，需在业务复杂度和团队规模之间权衡。",
-        "微服务架构更适合业务复杂、团队规模较大且需要频繁独立上线的场景，而小团队或变化不快的系统单体可能更省心。 文章指出工具成熟但仍需对业务边界进行深思，选择时应评估是否真的需要独立扩展和发布。"
+        "升级 TanStack Start 至 v1.170.3（Router v1.172.1 + Vite 8） 提升前端路由性能与构建效率，使用最新 Vite 8 优化。",
+        "安全巡检告警从 100 → 9（0 个 Critical，解决 91%） 显著降低安全告警频率，提升项目整体安全性。",
+        "自动化测试 1，154 条全部通过（1，046 单测 + 108 E2E） 确保代码质量与可维护性，增强开发者信心。",
+        "安全巡检告警从 100 → 9（0 个 Critical，解决 91%）"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/1531359413?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2027-01-01T10:40:39.145059+00:00",
+      "url": "https://www.bestblogs.dev/status/2138800755712864547?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2027-01-01T15:38:45.942985+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -262,26 +262,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-2dd964aacb",
+      "id": "eng-ed4dc52ff3",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "拆开一个 App：微服务架构到底在忙什么",
-      "verdict": "微服务架构通过将单体拆分为独立服务，提升弹性与团队独立性，但也引入跨服务通信、复杂度与运维挑战。",
+      "title": "把大厨房拆成小档口：微服务架构到底在折腾什么",
+      "verdict": "微服务架构通过将单体系统拆分为独立服务，实现各服务独立扩展和部署，但也带来新的运维和一致性挑战。",
       "whyItMatters": [
-        "文章系统阐述了单体架构与微服务架构的区别，指出微服务通过拆分业务功能为独立服务，实现弹性部署与团队独立开发，但也带来跨服务通信、复杂度和运维挑战。文中列举了常见误区，如过细切分导致性能与运维负担增加、网络开销抵消性能收益，并强调需根据业务规模与需求权衡选择架构方式。"
+        "文章以餐厅比喻说明单体应用的局限，阐述微服务架构的概念及其优势如独立部署、按需扩容和团队分工，同时指出拆分过细导致沟通成本增加、网络延迟及数据一致性难题，适合业务复杂、团队规模大且需频繁上线的场景，小团队或变化不快的系统单体仍可能更省心。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：拆开一个 App：微服务架构到底在忙什么\n# 参考出处：https://www.bestblogs.dev/article/d3f84edf19?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"微服务架构通过将单体拆分为独立服务，提升弹性与团队独立性，但也引入跨服务通信、复杂度与运维挑战。\"\n  verification_checks:\n  - \"微服务架构将单体拆分为独立服务，实现弹性与团队独立性 文章指出通过按业务切分为独立服务，每个服务拥有自己的代码、数据库和发布节奏，提升系\"\n  - \"微服务引入跨服务通信、复杂度与运维挑战 拆分后请求需在多个服务间传递，可能导致延迟、失败、重试和重复执行，运维需监控分散日志，引入链路追\"\n  - \"服务切分需合理粒度，过细会增加延迟与运维负担 文章提到切分过细会使请求串联多个服务，增加延迟和故障风险，运维工作量增大，需在门槛与细粒度\"",
+      "code": "# 实战主题：把大厨房拆成小档口：微服务架构到底在折腾什么\n# 参考出处：https://www.bestblogs.dev/article/1531359413?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"微服务架构通过将单体系统拆分为独立服务，实现各服务独立扩展和部署，但也带来新的运维和一致性挑战。\"\n  verification_checks:\n  - \"单体应用将所有功能集中在一个程序中，导致任何环节出问题时整体停机，类似于一家餐厅所有工作在同一空间进行。 文章指出这种做法在业务增长时会\"\n  - \"微服务架构通过按业务边界将系统拆分为多个独立服务，如订单、库存、推荐、物流等，实现各服务独立扩容和部署。 这样可以在流量暴涨时单独扩展服\"\n  - \"拆分不是越细越好，过细的服务划分会导致沟通成本高、网络延迟增加以及数据一致性难题。 文章强调服务边界划得不清会产生频繁的协作，降低整体效\"",
       "checklist": [
-        "微服务架构将单体拆分为独立服务，实现弹性与团队独立性 文章指出通过按业务切分为独立服务，每个服务拥有自己的代码、数据库和发布节奏，提升系统弹性并让小团队独立负责开发、部署与故障处理。",
-        "微服务引入跨服务通信、复杂度与运维挑战 拆分后请求需在多个服务间传递，可能导致延迟、失败、重试和重复执行，运维需监控分散日志，引入链路追踪和可观测性。",
-        "服务切分需合理粒度，过细会增加延迟与运维负担 文章提到切分过细会使请求串联多个服务，增加延迟和故障风险，运维工作量增大，需在门槛与细粒度之间取舍。",
-        "微服务并非总速度更快，网络开销可能抵消收益 虽然单个服务响应可能更快，但整体请求跨服务调用产生网络和调度开销，可能抵消性能提升，需权衡。"
+        "单体应用将所有功能集中在一个程序中，导致任何环节出问题时整体停机，类似于一家餐厅所有工作在同一空间进行。 文章指出这种做法在业务增长时会牵一发而动全身，增加维护难度和停机风险。",
+        "微服务架构通过按业务边界将系统拆分为多个独立服务，如订单、库存、推荐、物流等，实现各服务独立扩容和部署。 这样可以在流量暴涨时单独扩展服务，或在修复小问题时不影响其他服务，提高灵活性和效率。",
+        "拆分不是越细越好，过细的服务划分会导致沟通成本高、网络延迟增加以及数据一致性难题。 文章强调服务边界划得不清会产生频繁的协作，降低整体效率，需在业务复杂度和团队规模之间权衡。",
+        "微服务架构更适合业务复杂、团队规模较大且需要频繁独立上线的场景，而小团队或变化不快的系统单体可能更省心。 文章指出工具成熟但仍需对业务边界进行深思，选择时应评估是否真的需要独立扩展和发布。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/d3f84edf19?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2027-01-01T10:40:39.146138+00:00",
+      "url": "https://www.bestblogs.dev/article/1531359413?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2027-01-01T15:38:45.943577+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -308,26 +308,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-75dd8cfe8b",
+      "id": "eng-2dd964aacb",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "像素穿云 3D 着色器重构：从 2D 遮罩到真实深度体积云",
-      "verdict": "作者详解了 3 个像素游戏穿云常见坑的解决方案，提出基于 3D 体积云墙、深度 Z_hull 切分、Beer-Lambert 着色和 Bayer 过渡的完整着色器实现方案。",
+      "title": "拆开一个 App：微服务架构到底在忙什么",
+      "verdict": "微服务架构通过将单体拆分为独立服务，提升弹性与团队独立性，但也引入跨服务通信、复杂度与运维挑战。",
       "whyItMatters": [
-        "本推文作者分享了 2D 像素飞艇穿云效果的 3 个核心问题及解决方案：1) 避免 2D 遮罩擦乌云，改用沿船身 Z 深度计算 z_hull，将云体严格分为前后两段实现真实遮挡；2) 使用 Beer-Lambert 自阴影加底图实采色板构建逼真质感；3) 480×270 画布配 3 阶 Bayer 边缘过渡防糊与满屏噪点。推文同时提供 Claude Code/Codex 可复用的提示词，支持 5 层实时 3D 深度穿云着色器。"
+        "文章系统阐述了单体架构与微服务架构的区别，指出微服务通过拆分业务功能为独立服务，实现弹性部署与团队独立开发，但也带来跨服务通信、复杂度和运维挑战。文中列举了常见误区，如过细切分导致性能与运维负担增加、网络开销抵消性能收益，并强调需根据业务规模与需求权衡选择架构方式。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：像素穿云 3D 着色器重构：从 2D 遮罩到真实深度体积云\n# 参考出处：https://www.bestblogs.dev/status/2138640244299718944?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者详解了 3 个像素游戏穿云常见坑的解决方案，提出基于 3D 体积云墙、深度 Z_hull 切分、Beer-Lambert 着色和 Bayer\"\n  verification_checks:\n  - \"用 3D 体积云墙+Z 深度切分取代 2D 遮罩擦乌云 沿飞行器艇首到尾翼计算每个像素的 z_hull 深度，将云体光线步进严格分为 z\"\n  - \"Beer-Lambert 透射步进构建逼真云质感 结合体积云边缘侵蚀公式、5 步定向 Beer-Lambert 自阴影和银金散射，将暗部\"\n  - \"3 阶 Bayer 矩阵防糊与噪点 480×270 原生画布严格 4 倍最近邻放大，云团边缘按 0/0.34/0.72/1.0 三阶透明\"",
+      "code": "# 实战主题：拆开一个 App：微服务架构到底在忙什么\n# 参考出处：https://www.bestblogs.dev/article/d3f84edf19?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"微服务架构通过将单体拆分为独立服务，提升弹性与团队独立性，但也引入跨服务通信、复杂度与运维挑战。\"\n  verification_checks:\n  - \"微服务架构将单体拆分为独立服务，实现弹性与团队独立性 文章指出通过按业务切分为独立服务，每个服务拥有自己的代码、数据库和发布节奏，提升系\"\n  - \"微服务引入跨服务通信、复杂度与运维挑战 拆分后请求需在多个服务间传递，可能导致延迟、失败、重试和重复执行，运维需监控分散日志，引入链路追\"\n  - \"服务切分需合理粒度，过细会增加延迟与运维负担 文章提到切分过细会使请求串联多个服务，增加延迟和故障风险，运维工作量增大，需在门槛与细粒度\"",
       "checklist": [
-        "用 3D 体积云墙+Z 深度切分取代 2D 遮罩擦乌云 沿飞行器艇首到尾翼计算每个像素的 z_hull 深度，将云体光线步进严格分为 z z_hull 两段，实现艇首逐寸刺破云壁的真实穿出效果。",
-        "Beer-Lambert 透射步进构建逼真云质感 结合体积云边缘侵蚀公式、5 步定向 Beer-Lambert 自阴影和银金散射，将暗部、紫灰云砧和暖金云海分别锁死到底图实采的 7 级 RGB 色板，使前后云层与立体明暗融合。",
-        "3 阶 Bayer 矩阵防糊与噪点 480×270 原生画布严格 4 倍最近邻放大，云团边缘按 0/0.34/0.72/1.0 三阶透明度配合 4×4 Bayer 过渡，既保持像素颗粒感，又避免满屏 0/1 粗噪点。",
-        "别拿 2D 遮罩擦乌云图，直接按船身 Z 深度把 3D 云步进切成前后两段"
+        "微服务架构将单体拆分为独立服务，实现弹性与团队独立性 文章指出通过按业务切分为独立服务，每个服务拥有自己的代码、数据库和发布节奏，提升系统弹性并让小团队独立负责开发、部署与故障处理。",
+        "微服务引入跨服务通信、复杂度与运维挑战 拆分后请求需在多个服务间传递，可能导致延迟、失败、重试和重复执行，运维需监控分散日志，引入链路追踪和可观测性。",
+        "服务切分需合理粒度，过细会增加延迟与运维负担 文章提到切分过细会使请求串联多个服务，增加延迟和故障风险，运维工作量增大，需在门槛与细粒度之间取舍。",
+        "微服务并非总速度更快，网络开销可能抵消收益 虽然单个服务响应可能更快，但整体请求跨服务调用产生网络和调度开销，可能抵消性能提升，需权衡。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2138640244299718944?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2027-01-01T10:40:39.147430+00:00",
+      "url": "https://www.bestblogs.dev/article/d3f84edf19?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2027-01-01T15:38:45.944131+00:00",
       "kindLabel": "核心原理"
     },
     {
