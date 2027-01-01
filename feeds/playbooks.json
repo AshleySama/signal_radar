@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:30:10.230161+00:00",
+  "generatedAt": "2027-01-01T10:40:37.109932+00:00",
   "totalCount": 22,
   "kindCounts": {
     "pitfall": 3,
@@ -74,7 +74,7 @@
       ],
       "source": "一线工程架构实录",
       "url": "https://www.bestblogs.dev/status/2138817728479998261?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2027-01-01T03:30:11.959699+00:00",
+      "updatedAt": "2027-01-01T10:40:39.142495+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -124,26 +124,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-75dd8cfe8b",
+      "id": "eng-a4d4939853",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "像素穿云 3D 着色器重构：从 2D 遮罩到真实深度体积云",
-      "verdict": "作者详解了 3 个像素游戏穿云常见坑的解决方案，提出基于 3D 体积云墙、深度 Z_hull 切分、Beer-Lambert 着色和 Bayer 过渡的完整着色器实现方案。",
+      "title": "TanStarter 12 月例行更新推送",
+      "verdict": "作者发布 TanStarter 12 月例行更新，包括升级 TanStack Start、Cloudflare CLI、完成 React Email 迁移及自动化测试全通过",
       "whyItMatters": [
-        "本推文作者分享了 2D 像素飞艇穿云效果的 3 个核心问题及解决方案：1) 避免 2D 遮罩擦乌云，改用沿船身 Z 深度计算 z_hull，将云体严格分为前后两段实现真实遮挡；2) 使用 Beer-Lambert 自阴影加底图实采色板构建逼真质感；3) 480×270 画布配 3 阶 Bayer 边缘过渡防糊与满屏噪点。推文同时提供 Claude Code/Codex 可复用的提示词，支持 5 层实时 3D 深度穿云着色器。"
+        "2027 年新年祝福后，TanStarter 12 月例行更新已推送，具体包括 TanStack Start 升级至 v1.170.3（Router v1.172.1 + Vite 8）、Cloudflare CLI 升级至 v1.4.0（Vite Plugin v2.2.3）、安全巡检告警从 100 降至 9（解决 91% 问题，无 Critical），完成 React Email v6 迁移并同步升级 Better Auth、Biome、Paraglide 等核心依赖，以及 1，154 条自动化测试全部通过（1，046 单元测 + 108 E2E）"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：像素穿云 3D 着色器重构：从 2D 遮罩到真实深度体积云\n# 参考出处：https://www.bestblogs.dev/status/2138640244299718944?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者详解了 3 个像素游戏穿云常见坑的解决方案，提出基于 3D 体积云墙、深度 Z_hull 切分、Beer-Lambert 着色和 Bayer\"\n  verification_checks:\n  - \"用 3D 体积云墙+Z 深度切分取代 2D 遮罩擦乌云 沿飞行器艇首到尾翼计算每个像素的 z_hull 深度，将云体光线步进严格分为 z\"\n  - \"Beer-Lambert 透射步进构建逼真云质感 结合体积云边缘侵蚀公式、5 步定向 Beer-Lambert 自阴影和银金散射，将暗部\"\n  - \"3 阶 Bayer 矩阵防糊与噪点 480×270 原生画布严格 4 倍最近邻放大，云团边缘按 0/0.34/0.72/1.0 三阶透明\"",
+      "code": "# 实战主题：TanStarter 12 月例行更新推送\n# 参考出处：https://www.bestblogs.dev/status/2138800755712864547?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者发布 TanStarter 12 月例行更新，包括升级 TanStack Start、Cloudflare CLI、完成 React Ema\"\n  verification_checks:\n  - \"升级 TanStack Start 至 v1.170.3（Router v1.172.1 + Vite 8） 提升前端路由性能与构建效率\"\n  - \"安全巡检告警从 100 → 9（0 个 Critical，解决 91%） 显著降低安全告警频率，提升项目整体安全性。\"\n  - \"自动化测试 1，154 条全部通过（1，046 单测 + 108 E2E） 确保代码质量与可维护性，增强开发者信心。\"",
       "checklist": [
-        "用 3D 体积云墙+Z 深度切分取代 2D 遮罩擦乌云 沿飞行器艇首到尾翼计算每个像素的 z_hull 深度，将云体光线步进严格分为 z z_hull 两段，实现艇首逐寸刺破云壁的真实穿出效果。",
-        "Beer-Lambert 透射步进构建逼真云质感 结合体积云边缘侵蚀公式、5 步定向 Beer-Lambert 自阴影和银金散射，将暗部、紫灰云砧和暖金云海分别锁死到底图实采的 7 级 RGB 色板，使前后云层与立体明暗融合。",
-        "3 阶 Bayer 矩阵防糊与噪点 480×270 原生画布严格 4 倍最近邻放大，云团边缘按 0/0.34/0.72/1.0 三阶透明度配合 4×4 Bayer 过渡，既保持像素颗粒感，又避免满屏 0/1 粗噪点。",
-        "别拿 2D 遮罩擦乌云图，直接按船身 Z 深度把 3D 云步进切成前后两段"
+        "升级 TanStack Start 至 v1.170.3（Router v1.172.1 + Vite 8） 提升前端路由性能与构建效率，使用最新 Vite 8 优化。",
+        "安全巡检告警从 100 → 9（0 个 Critical，解决 91%） 显著降低安全告警频率，提升项目整体安全性。",
+        "自动化测试 1，154 条全部通过（1，046 单测 + 108 E2E） 确保代码质量与可维护性，增强开发者信心。",
+        "安全巡检告警从 100 → 9（0 个 Critical，解决 91%）"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2138640244299718944?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2027-01-01T03:30:11.960612+00:00",
+      "url": "https://www.bestblogs.dev/status/2138800755712864547?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2027-01-01T10:40:39.143916+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -193,26 +193,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-5355b9216f",
+      "id": "eng-ed4dc52ff3",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "持续交付落地实践：从构建流水线到发布节奏",
-      "verdict": "本文从构建流水线到发布节奏，系统阐述了持续交付的核心要义及落地实践，强调通过测试分层、灰度发布和协同机制实现代码随时处于可发布状态。",
+      "title": "把大厨房拆成小档口：微服务架构到底在折腾什么",
+      "verdict": "微服务架构通过将单体系统拆分为独立服务，实现各服务独立扩展和部署，但也带来新的运维和一致性挑战。",
       "whyItMatters": [
-        "文章阐明持续交付的核心在于让每一次代码变更经过可重复验证，使主干代码随时处于可发布状态，而非简单自动化部署。它指出流水线应像产品一样有明确维护者，具备构建环境统一、阶段划分清晰、失败快速反馈和制品复用的特征。通过并行任务、缓存依赖和按变更裁剪测试压缩反馈时间。文章强调测试分层决定能力上限，需建立单元、接口、端到端测试；发布环节要留出灰度空间，通过特性开关和快速回滚控制风险。最后指出协同机制和度量方式同样重要，需关注变更前置时间、部署频率、失败率和恢复时长等指标。"
+        "文章以餐厅比喻说明单体应用的局限，阐述微服务架构的概念及其优势如独立部署、按需扩容和团队分工，同时指出拆分过细导致沟通成本增加、网络延迟及数据一致性难题，适合业务复杂、团队规模大且需频繁上线的场景，小团队或变化不快的系统单体仍可能更省心。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：持续交付落地实践：从构建流水线到发布节奏\n# 参考出处：https://www.bestblogs.dev/article/ae91bbc68a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"本文从构建流水线到发布节奏，系统阐述了持续交付的核心要义及落地实践，强调通过测试分层、灰度发布和协同机制实现代码随时处于可发布状态。\"\n  verification_checks:\n  - \"持续交付强调的是让代码随时处于可发布状态，而非随时上线 文章区分了持续交付与持续部署的概念，指出前者要求每次变更具备发布条件，是否推送到\"\n  - \"流水线应像产品一样被建设与维护 健康的流水线需要构建环境统一、依赖版本锁定、阶段划分清晰、失败快速反馈、制品一次构建多处复用，同时关注执\"\n  - \"测试分层是持续交付能力的关键 文章指出需建立单元测试覆盖核心逻辑、接口测试验证服务契约、端到端测试保留关键业务链路，测试用例要随需求演进\"",
+      "code": "# 实战主题：把大厨房拆成小档口：微服务架构到底在折腾什么\n# 参考出处：https://www.bestblogs.dev/article/1531359413?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"微服务架构通过将单体系统拆分为独立服务，实现各服务独立扩展和部署，但也带来新的运维和一致性挑战。\"\n  verification_checks:\n  - \"单体应用将所有功能集中在一个程序中，导致任何环节出问题时整体停机，类似于一家餐厅所有工作在同一空间进行。 文章指出这种做法在业务增长时会\"\n  - \"微服务架构通过按业务边界将系统拆分为多个独立服务，如订单、库存、推荐、物流等，实现各服务独立扩容和部署。 这样可以在流量暴涨时单独扩展服\"\n  - \"拆分不是越细越好，过细的服务划分会导致沟通成本高、网络延迟增加以及数据一致性难题。 文章强调服务边界划得不清会产生频繁的协作，降低整体效\"",
       "checklist": [
-        "持续交付强调的是让代码随时处于可发布状态，而非随时上线 文章区分了持续交付与持续部署的概念，指出前者要求每次变更具备发布条件，是否推送到生产环境由业务节奏决定，后者则自动执行发布动作。",
-        "流水线应像产品一样被建设与维护 健康的流水线需要构建环境统一、依赖版本锁定、阶段划分清晰、失败快速反馈、制品一次构建多处复用，同时关注执行时长通过并行、缓存和裁剪测试来压缩。",
-        "测试分层是持续交付能力的关键 文章指出需建立单元测试覆盖核心逻辑、接口测试验证服务契约、端到端测试保留关键业务链路，测试用例要随需求演进，偶发失败及时修复或下线。",
-        "发布环节需要灰度空间来兑现小步变更 通过特性开关、按比例引流和快速回滚方式，团队可在真实流量中观察新版本表现，控制故障影响，同时将监控指标、告警规则和回滚预案纳入版本管理。"
+        "单体应用将所有功能集中在一个程序中，导致任何环节出问题时整体停机，类似于一家餐厅所有工作在同一空间进行。 文章指出这种做法在业务增长时会牵一发而动全身，增加维护难度和停机风险。",
+        "微服务架构通过按业务边界将系统拆分为多个独立服务，如订单、库存、推荐、物流等，实现各服务独立扩容和部署。 这样可以在流量暴涨时单独扩展服务，或在修复小问题时不影响其他服务，提高灵活性和效率。",
+        "拆分不是越细越好，过细的服务划分会导致沟通成本高、网络延迟增加以及数据一致性难题。 文章强调服务边界划得不清会产生频繁的协作，降低整体效率，需在业务复杂度和团队规模之间权衡。",
+        "微服务架构更适合业务复杂、团队规模较大且需要频繁独立上线的场景，而小团队或变化不快的系统单体可能更省心。 文章指出工具成熟但仍需对业务边界进行深思，选择时应评估是否真的需要独立扩展和发布。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/ae91bbc68a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2027-01-01T03:30:11.961276+00:00",
+      "url": "https://www.bestblogs.dev/article/1531359413?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2027-01-01T10:40:39.145059+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -262,26 +262,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-70bc7443a3",
+      "id": "eng-2dd964aacb",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "传感器网络迈向融合应用：企业部署的五个关键点",
-      "verdict": "文章阐述了企业在工业互联网背景下部署传感器网络的五个关键点：明确场景边界、匹配网络选型、同步数据治理与安全设计、规划运维生命周期，帮助实现从单一采集到协同数据基础设施的转型。",
+      "title": "拆开一个 App：微服务架构到底在忙什么",
+      "verdict": "微服务架构通过将单体拆分为独立服务，提升弹性与团队独立性，但也引入跨服务通信、复杂度与运维挑战。",
       "whyItMatters": [
-        "随着工业互联网、智慧园区和设施管理需求增加，传感器网络正从单一采集链路演变为连接现场设备、边缘节点与业务系统的数据基础设施。文章指出，企业需从“能采集”走向“能协同”，先明确场景边界区分实时与批量上报业务，再匹配网络选型（现场总线、低功耗无线、IP 协议），同步在部署阶段进行数据治理与安全设计，最后建立设备台账、状态监测和故障响应流程，确保传感器网络从一次性项目转为可持续的企业基础设施。"
+        "文章系统阐述了单体架构与微服务架构的区别，指出微服务通过拆分业务功能为独立服务，实现弹性部署与团队独立开发，但也带来跨服务通信、复杂度和运维挑战。文中列举了常见误区，如过细切分导致性能与运维负担增加、网络开销抵消性能收益，并强调需根据业务规模与需求权衡选择架构方式。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：传感器网络迈向融合应用：企业部署的五个关键点\n# 参考出处：https://www.bestblogs.dev/article/e60c8262ee?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章阐述了企业在工业互联网背景下部署传感器网络的五个关键点：明确场景边界、匹配网络选型、同步数据治理与安全设计、规划运维生命周期，帮助实现从单一\"\n  verification_checks:\n  - \"部署前先明确场景边界 传感器网络不是覆盖越广越好，企业应梳理监测对象、采集频率、时延要求和告警流程，区分必须实时与可批量上报的业务，有助\"\n  - \"网络选型要匹配业务节奏 现场总线适合确定性要求较高的设备连接，低功耗无线适合分散且上报频度不高的点位，IP 协议便于与上层平台集成，选型\"\n  - \"数据治理与安全同步设计 持续细粒度数据若缺乏治理易形成新数据孤岛，建议在部署阶段明确数据责任、保留周期和访问权限，对关键链路采取分段隔离\"",
+      "code": "# 实战主题：拆开一个 App：微服务架构到底在忙什么\n# 参考出处：https://www.bestblogs.dev/article/d3f84edf19?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"微服务架构通过将单体拆分为独立服务，提升弹性与团队独立性，但也引入跨服务通信、复杂度与运维挑战。\"\n  verification_checks:\n  - \"微服务架构将单体拆分为独立服务，实现弹性与团队独立性 文章指出通过按业务切分为独立服务，每个服务拥有自己的代码、数据库和发布节奏，提升系\"\n  - \"微服务引入跨服务通信、复杂度与运维挑战 拆分后请求需在多个服务间传递，可能导致延迟、失败、重试和重复执行，运维需监控分散日志，引入链路追\"\n  - \"服务切分需合理粒度，过细会增加延迟与运维负担 文章提到切分过细会使请求串联多个服务，增加延迟和故障风险，运维工作量增大，需在门槛与细粒度\"",
       "checklist": [
-        "部署前先明确场景边界 传感器网络不是覆盖越广越好，企业应梳理监测对象、采集频率、时延要求和告警流程，区分必须实时与可批量上报的业务，有助于确定网络拓扑和供电方式。",
-        "网络选型要匹配业务节奏 现场总线适合确定性要求较高的设备连接，低功耗无线适合分散且上报频度不高的点位，IP 协议便于与上层平台集成，选型时关注网关是否支持多协议接入及后续替换成本。",
-        "数据治理与安全同步设计 持续细粒度数据若缺乏治理易形成新数据孤岛，建议在部署阶段明确数据责任、保留周期和访问权限，对关键链路采取分段隔离、身份认证和固件更新机制。",
-        "运维和生命周期管理不可缺位 传感器、网关和电池都有生命周期，需建立设备台账、状态监测和故障响应流程，关注离线率、信号质量和供电状态等运行指标。"
+        "微服务架构将单体拆分为独立服务，实现弹性与团队独立性 文章指出通过按业务切分为独立服务，每个服务拥有自己的代码、数据库和发布节奏，提升系统弹性并让小团队独立负责开发、部署与故障处理。",
+        "微服务引入跨服务通信、复杂度与运维挑战 拆分后请求需在多个服务间传递，可能导致延迟、失败、重试和重复执行，运维需监控分散日志，引入链路追踪和可观测性。",
+        "服务切分需合理粒度，过细会增加延迟与运维负担 文章提到切分过细会使请求串联多个服务，增加延迟和故障风险，运维工作量增大，需在门槛与细粒度之间取舍。",
+        "微服务并非总速度更快，网络开销可能抵消收益 虽然单个服务响应可能更快，但整体请求跨服务调用产生网络和调度开销，可能抵消性能提升，需权衡。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/e60c8262ee?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2027-01-01T03:30:11.961934+00:00",
+      "url": "https://www.bestblogs.dev/article/d3f84edf19?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2027-01-01T10:40:39.146138+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -308,26 +308,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-97ed49c39d",
+      "id": "eng-75dd8cfe8b",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "AI Agent 测试验证指南：Lean+Fast+Robust 三维方法",
-      "verdict": "作者推荐并解读了关于 AI Agent 测试验证的文章，提出 Lean（精简测试）、Fast（提高速度）、Robust（跑真实流程）三个维度的验证方法。",
+      "stack": "Python / 工程实战",
+      "title": "像素穿云 3D 着色器重构：从 2D 遮罩到真实深度体积云",
+      "verdict": "作者详解了 3 个像素游戏穿云常见坑的解决方案，提出基于 3D 体积云墙、深度 Z_hull 切分、Beer-Lambert 着色和 Bayer 过渡的完整着色器实现方案。",
       "whyItMatters": [
-        "本推文分享了关于 AI Agent 测试验证的文章。文章提出三个验证维度：Lean（删除无用测试，保留核心）、Fast（提高测试速度，合理分片并行，替换 Jest 为 Vitest 等工具）、Robust（跑真实流程提供证据，结合属性测试和形式化验证）。吐槽了 AI 天然会写废物测试，以及为提升覆盖率写的奇葩 case。"
+        "本推文作者分享了 2D 像素飞艇穿云效果的 3 个核心问题及解决方案：1) 避免 2D 遮罩擦乌云，改用沿船身 Z 深度计算 z_hull，将云体严格分为前后两段实现真实遮挡；2) 使用 Beer-Lambert 自阴影加底图实采色板构建逼真质感；3) 480×270 画布配 3 阶 Bayer 边缘过渡防糊与满屏噪点。推文同时提供 Claude Code/Codex 可复用的提示词，支持 5 层实时 3D 深度穿云着色器。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：AI Agent 测试验证指南：Lean+Fast+Robust 三维方法\n# 参考出处：https://www.bestblogs.dev/status/2138625400339116194?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者推荐并解读了关于 AI Agent 测试验证的文章，提出 Lean（精简测试）、Fast（提高速度）、Robust（跑真实流程）三个维度的验\"\n  verification_checks:\n  - \"Lean 方法：精简测试用例 删除无用的测试案例，用 TDD 方法审查，保留核心测试内容，避免为提高覆盖率而编写冗余或无意义的测试\"\n  - \"Fast 方法：提高测试速度 在 CI 中合理分片并行测试，替代 Jest 为 Vitest，采用 Oxlint 或 Biome 等 R\"\n  - \"Robust 方法：跑真实流程验证 让 Agent 执行真实的关键业务流程，提供证据（录屏/截屏），实现自我验证；结合属性测试和形式化验\"",
+      "code": "# 实战主题：像素穿云 3D 着色器重构：从 2D 遮罩到真实深度体积云\n# 参考出处：https://www.bestblogs.dev/status/2138640244299718944?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者详解了 3 个像素游戏穿云常见坑的解决方案，提出基于 3D 体积云墙、深度 Z_hull 切分、Beer-Lambert 着色和 Bayer\"\n  verification_checks:\n  - \"用 3D 体积云墙+Z 深度切分取代 2D 遮罩擦乌云 沿飞行器艇首到尾翼计算每个像素的 z_hull 深度，将云体光线步进严格分为 z\"\n  - \"Beer-Lambert 透射步进构建逼真云质感 结合体积云边缘侵蚀公式、5 步定向 Beer-Lambert 自阴影和银金散射，将暗部\"\n  - \"3 阶 Bayer 矩阵防糊与噪点 480×270 原生画布严格 4 倍最近邻放大，云团边缘按 0/0.34/0.72/1.0 三阶透明\"",
       "checklist": [
-        "Lean 方法：精简测试用例 删除无用的测试案例，用 TDD 方法审查，保留核心测试内容，避免为提高覆盖率而编写冗余或无意义的测试",
-        "Fast 方法：提高测试速度 在 CI 中合理分片并行测试，替代 Jest 为 Vitest，采用 Oxlint 或 Biome 等 Rust 工具提升性能",
-        "Robust 方法：跑真实流程验证 让 Agent 执行真实的关键业务流程，提供证据（录屏/截屏），实现自我验证；结合属性测试和形式化验证方法",
-        "1 Lean 精简 AI 天生会写各种废物测试，还有为了测试覆盖率写出来各种奇葩 case，用 Matt Pocock 的 /tdd skill 做 reivew，把没用的测试都删除"
+        "用 3D 体积云墙+Z 深度切分取代 2D 遮罩擦乌云 沿飞行器艇首到尾翼计算每个像素的 z_hull 深度，将云体光线步进严格分为 z z_hull 两段，实现艇首逐寸刺破云壁的真实穿出效果。",
+        "Beer-Lambert 透射步进构建逼真云质感 结合体积云边缘侵蚀公式、5 步定向 Beer-Lambert 自阴影和银金散射，将暗部、紫灰云砧和暖金云海分别锁死到底图实采的 7 级 RGB 色板，使前后云层与立体明暗融合。",
+        "3 阶 Bayer 矩阵防糊与噪点 480×270 原生画布严格 4 倍最近邻放大，云团边缘按 0/0.34/0.72/1.0 三阶透明度配合 4×4 Bayer 过渡，既保持像素颗粒感，又避免满屏 0/1 粗噪点。",
+        "别拿 2D 遮罩擦乌云图，直接按船身 Z 深度把 3D 云步进切成前后两段"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2138625400339116194?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2027-01-01T03:30:11.962696+00:00",
+      "url": "https://www.bestblogs.dev/status/2138640244299718944?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2027-01-01T10:40:39.147430+00:00",
       "kindLabel": "核心原理"
     },
     {
