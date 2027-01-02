@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T03:04:35.274436+00:00",
+  "generatedAt": "2027-01-02T09:53:47.800212+00:00",
   "totalCount": 22,
   "kindCounts": {
     "pitfall": 3,
@@ -55,26 +55,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-68a79ce29b",
+      "id": "eng-45ad347324",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "开源地形生成器 Talus 4.1：2300 万参数扩散模型实现跨区块河道无缝",
-      "verdict": "作者介绍 Tersa Labs 开源的地形生成器 Talus 4.1，基于 2300 万参数轻量扩散模型，从源头规划整片 8321 平方公里的水系架构，再切分为 496 个游戏区块，保证跨区块水网严丝合缝。",
+      "title": "13 款开源工具全链路防滑步动作清理指南",
+      "verdict": "日本开发者公开了 13 款开源工具的 7 步防滑步管线，提供详尽的技术清单和 Claude Code 可直接使用的脚本指令，帮助独游规避版权风险。",
       "whyItMatters": [
-        "本推文详细介绍 Tersa Labs 开源的地形生成器 Talus 4.1，该工具基于 Apache-2.0 协议的 2300 万参数轻量扩散模型，专为解决开放世界地形拼接后河流断裂问题。它从源头上规划 8321 平方公里范围内的完整水系架构，再将其切分为 496 个 64×64 格林镇（64 米间距）的游戏区块，确保跨区块水道无缝衔接。推文提供了多个官方入口链接，包括海岸线生成网页、路线规划测试、GitHub 仓库以及模型权重与示例包。作者还基于实际开发经验，指出该方案适用于大世界宏观骨架和白盒验证，进入引擎后仍需后处理（如河床下切、植被 PCG、局部印章等）。最后附上可供 Claude Code/Codex 使用的实操指令，涵盖环境搭建、权重下载、地形生成及校验脚本编写。"
+        "本推文由日本开发者@patch2ptach 分享了一套完整的 3D 角色动作清理七步流水线，使用 13 款开源工具解决「看着挺像样，一进引擎满地溜冰、手穿行李箱、动作僵得像机器人」的痛点。推文不仅列出所有工具链接（包括 Kimodo、LLM2Vec、BVH Motion Retargeter、Momentum、gait-motion-lab、IPC Toolkit、FFmpeg、Ekza Studio、Handkit、SciPy、Trimesh、UniVRM、OpenCV），还特别指出不使用 GVHMR 的版权风险，提供了针对 Claude Code/Codex 的完整脚本指令。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：开源地形生成器 Talus 4.1：2300 万参数扩散模型实现跨区块河道无缝\n# 参考出处：https://www.bestblogs.dev/status/2139142127967756689?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者介绍 Tersa Labs 开源的地形生成器 Talus 4.1，基于 2300 万参数轻量扩散模型，从源头规划整片 8321 平方公里的水\"\n  verification_checks:\n  - \"从宏观水系规划起步，生成跨区块无缝的河道网络 该工具先计算整片 8321 平方公里范围内的完整水系架构，再切分为 496 个游戏区块，确\"\n  - \"提供完整的开源链路与实战指令 作者列出多个官方入口（网页生成、GitHub 仓库、权重下载等），并给出针对 Claude Code/Co\"\n  - \"后处理步骤是确保游戏可用性的关键 纯程序化生成的地形适合作为骨架和白盒验证，进入引擎后仍需额外处理河床深度、植被分布、城镇位置等局部细节\"",
+      "code": "# 实战主题：13 款开源工具全链路防滑步动作清理指南\n# 参考出处：https://www.bestblogs.dev/status/2139247821366894679?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"日本开发者公开了 13 款开源工具的 7 步防滑步管线，提供详尽的技术清单和 Claude Code 可直接使用的脚本指令，帮助独游规避版权风险\"\n  verification_checks:\n  - \"公开 13 款开源工具的 7 步动作清理管线 从候选生成、重定向防滑步、试片挑帧、调节错帧、抓道具防穿模到引擎导入与质检，全流程覆盖，解\"\n  - \"特别指出 GVHMR 的版权风险并提供替代方案 作者强调 GVHMR 因协议限制禁止商用娱乐动画，提前为开发者规避了侵权风险。\"\n  - \"提供完整的 Claude Code/Codex 脚本指令 附带可直接复制使用的脚本指令，实现自动化重定向、滑移检测、手臂错帧及 UniV\"",
       "checklist": [
-        "从宏观水系规划起步，生成跨区块无缝的河道网络 该工具先计算整片 8321 平方公里范围内的完整水系架构，再切分为 496 个游戏区块，确保拼接后河流不出现断裂，解决了传统拼图方法的痛点。",
-        "提供完整的开源链路与实战指令 作者列出多个官方入口（网页生成、GitHub 仓库、权重下载等），并给出针对 Claude Code/Codex 的具体 Python 操作指令，便于开发者快速落地使用。",
-        "后处理步骤是确保游戏可用性的关键 纯程序化生成的地形适合作为骨架和白盒验证，进入引擎后仍需额外处理河床深度、植被分布、城镇位置等局部细节，方可投入正式关卡制作。",
-        "别拿 2D 遮罩擦乌云图，直接按船身 Z 深度把 3D 云步进切成前后两段"
+        "公开 13 款开源工具的 7 步动作清理管线 从候选生成、重定向防滑步、试片挑帧、调节错帧、抓道具防穿模到引擎导入与质检，全流程覆盖，解决动作僵硬、脚底溜冰等问题。",
+        "特别指出 GVHMR 的版权风险并提供替代方案 作者强调 GVHMR 因协议限制禁止商用娱乐动画，提前为开发者规避了侵权风险。",
+        "提供完整的 Claude Code/Codex 脚本指令 附带可直接复制使用的脚本指令，实现自动化重定向、滑移检测、手臂错帧及 UniVRM 导出。",
+        "用 AI 做 3D 角色动作最崩溃的是啥？看着挺像样，一进引擎满地溜冰、手穿行李箱、动作僵得像机器人...日本开发者 @patch2ptach 直接把压箱底的 13 款开源工具 7 步防滑步管线全摊牌了 ☝️"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2139142127967756689?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2027-01-02T03:04:38.552494+00:00",
+      "url": "https://www.bestblogs.dev/status/2139247821366894679?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2027-01-02T09:53:48.489431+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -124,26 +124,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-d628384a40",
+      "id": "eng-6db25afee0",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "2D/2.5D 像素海冰破冰物理系统：从 Box2D 到 Claude Code 提示词",
-      "verdict": "作者系统总结 3 条海冰破冰实战经验，详解 Box2D 力学模型与实际渲染效果的匹配方法，并提供可直接使用的 Claude Code/Codex 提示词。",
+      "stack": "Python / 工程实战",
+      "title": "AI 虚拟演员驱动 3D 角色动作的完整流水线",
+      "verdict": "作者介绍了一种利用 AI 生成虚拟动作演员视频，再提取骨骼驱动游戏角色的 innovative 流水线，解决了 3D 角色动作「提线木偶」的痛点。",
       "whyItMatters": [
-        "本推文作者系统总结了 3 条海冰破冰的实战经验：1）真实海冰是先径向劈裂、再环向掰断，不要用 Voronoi 网格；2）想让 Box2D 跑出 2 万吨破冰船重量感，需要线性加二次方海水阻力、四点波浪采样、碰撞层切换等技术；3）画面与声效要保留离散感，避免平滑化处理。推文详细解释了父子级联径向裂纹树、WeldJoint 应力触发、船体碰撞层切换等关键实现细节，并附上了针对 Claude Code/Codex 的完整提示词，支持开发者快速集成物理系统。"
+        "本推文针对独游开发者在 3D 角色动作制作中的困难——「提线木偶」感、租动捕成本高，提出一种创新方法：先让 AI 生成虚拟动作演员的演示视频，再从视频中提取骨骼数据驱动游戏角色。作者通过分屏演示说明了这种方法带来的差异和效果，指出 AI 生成的 3D 骨骼常缺乏物理常识，而借助 AI 视频模型先演顺人体惯性，再进行姿态重定向，可显著减少机器人感。并附带可直接给 Claude Code/Codex 使用的处理脚本指令。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：2D/2.5D 像素海冰破冰物理系统：从 Box2D 到 Claude Code 提示词\n# 参考出处：https://www.bestblogs.dev/status/2139008962649272332?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者系统总结 3 条海冰破冰实战经验，详解 Box2D 力学模型与实际渲染效果的匹配方法，并提供可直接使用的 Claude Code/Codex\"\n  verification_checks:\n  - \"父子级联径向裂纹树替代 Voronoi 网格 采用航道内实际 Box2D 关节边开裂，外围使用锚定在角点的父子级联径向闪电裂纹树，避免 \"\n  - \"重量感物理模型与碰撞层切换 通过线性加二次方海水阻力、四点实时波浪采样、船体碰撞层切换等技术，实现真实的破冰船减速效果。\"\n  - \"离散感保留与声效匹配 采用 2px 横向像素碎浪、真实物理碰撞触发的水花粒子，以及低频占优的宽带脆裂音效，维持像素海冰的本质风格。\"",
+      "code": "# 实战主题：AI 虚拟演员驱动 3D 角色动作的完整流水线\n# 参考出处：https://www.bestblogs.dev/status/2139240276942331931?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者介绍了一种利用 AI 生成虚拟动作演员视频，再提取骨骼驱动游戏角色的 innovative 流水线，解决了 3D 角色动作「提线木偶」的痛点\"\n  verification_checks:\n  - \"利用 AI 生成虚拟演员视频，再从中提取骨骼驱动游戏角色 通过 AI 视频模型让「虚拟动作演员」先演一遍，获取人体惯性，再提取并重定向到\"\n  - \"该方法仍存在三大痊疤且需人工后处理 单目视频提取的骨骼常有脚底漂移、手腕乱抖、落地根骨漂移问题，需借助平滑滤波、脚部锁地等后处理手段。\"\n  - \"提供完整的 Claude Code/Codex 管线指令 附带可直接使用的脚本指令，从 MP4 视频提取 BVH 姿态，生成 Blend\"",
       "checklist": [
-        "父子级联径向裂纹树替代 Voronoi 网格 采用航道内实际 Box2D 关节边开裂，外围使用锚定在角点的父子级联径向闪电裂纹树，避免 Voronoi 的闭合网格和脱节问题。",
-        "重量感物理模型与碰撞层切换 通过线性加二次方海水阻力、四点实时波浪采样、船体碰撞层切换等技术，实现真实的破冰船减速效果。",
-        "离散感保留与声效匹配 采用 2px 横向像素碎浪、真实物理碰撞触发的水花粒子，以及低频占优的宽带脆裂音效，维持像素海冰的本质风格。",
-        "AI 提示词直接复现物理系统 提供完整的 Claude Code/Codex 提示词，支持开发者快速集成 6 步拆解的海冰破冰与波浪浮力模块。"
+        "利用 AI 生成虚拟演员视频，再从中提取骨骼驱动游戏角色 通过 AI 视频模型让「虚拟动作演员」先演一遍，获取人体惯性，再提取并重定向到目标角色骨骼，显著减少僵硬感。",
+        "该方法仍存在三大痊疤且需人工后处理 单目视频提取的骨骼常有脚底漂移、手腕乱抖、落地根骨漂移问题，需借助平滑滤波、脚部锁地等后处理手段。",
+        "提供完整的 Claude Code/Codex 管线指令 附带可直接使用的脚本指令，从 MP4 视频提取 BVH 姿态，生成 Blender 清理脚本，完成平滑滤波、锁脚、武器约束等步骤。",
+        "独游做 3D 角色动作最尴尬的是啥？自己 K 帧像提线木偶，租动捕棚钱包直接见底...日本作者 @IHayato 绕了个贼聪明的弯：先让 AI 生成一个「虚拟动作演员」在镜头前演一遍，再从视频里抠骨骼去驱动游戏角色"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2139008962649272332?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2027-01-02T03:04:38.553612+00:00",
+      "url": "https://www.bestblogs.dev/status/2139240276942331931?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2027-01-02T09:53:48.490014+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -193,26 +193,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-6ed6c0d500",
+      "id": "eng-e69422ec45",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "开源了一套按需裁剪的 Vue 3.5 企业后台和 7.4 KB 自托管埋点 SDK：AI 编排、二三维 GIS 和 rrweb 回放均可零残留开关 - V2EX",
-      "verdict": "作者开源了两套 Vue 3.5 企业后台 mugsun-pc 与 7.4KB 自托管埋点 SDK mugsun-track，支持按需裁剪模块、AI 编排、GIS 及 rrweb 回放，首屏体积可压至 260KB，监控 SDK 零 DOM 设计并提供离线退避与脱敏。",
+      "stack": "LLM / Agent 实战",
+      "title": "claymation：在线网页黏土动画工具，支持 Claude Code、Codex 直接调用",
+      "verdict": "作者推出 claymation，一个网页黏土动画小工具，输入照片即可生成 3D 黏土定格动画，支持 Claude Code、Codex 和 Cursor 作为 three.js 黏土技能包使用。",
       "whyItMatters": [
-        "本文介绍了作者为企业后台和前端可观测性开发的两套 MIT 开源项目：mugsun-pc 是基于 Vue 3.5、TypeScript、Vite 7 与 Element Plus 的 PC 管理后台，支持后端动态权限、AI 智能中心、二三维 GIS 工作台及埋点分析看板，模块化构建可关闭不使用的功能，首屏 gzip 体积控制在 260KB 以下；mugsun-track 是 7.4KB 零 DOM 的自托管埋点 SDK，支持 Vue 插件与指令、Web Vitals 统计、错误采集、IndexedDB 离线退避、rrweb 会话回放（仅 5.52KB）及默认脱敏处理。"
+        "claymation 是一个网页化的黏土动画工具，也是为 Claude Code、Codex 和 Cursor 提供的 three.js 黏土技能包。用户可在浏览器中涂鸦或上传手绘画作，系统通过本地代码识别轮廓和颜色（照片不传服务器），在约 100 张未见过的手绘中测试，约 80 张效果不错。生成的 3D 黏土模型带指纹质感，每秒渲染 12 帧，支持导出 MP4、GIF、4K 静帧或 Blender 模型。改颜色只需修改一行数字，无需重新生成。项目已登上 Hacker News 头条，拥有 51 位贡献者。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：开源了一套按需裁剪的 Vue 3.5 企业后台和 7.4 KB 自托管埋点 SDK：AI 编排、二三维 GIS 和 rrweb 回放均可零残留开关 - V2EX\n# 参考出处：https://www.bestblogs.dev/article/1218cd998c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者开源了两套 Vue 3.5 企业后台 mugsun-pc 与 7.4KB 自托管埋点 SDK mugsun-track，支持按需裁剪模块、A\"\n  verification_checks:\n  - \"mugsun-pc 提供模块化构建的企业后台，支持 AI 编排、GIS 及埋点分析等可插拔功能 通过构建期裁剪和运行期探测，用户可关闭不\"\n  - \"mugsun-track 实现 7.4KB 零 DOM 埋点 SDK，支持离线退避、脱敏及 rrweb 回放 零 DOM 设计降低体积，\"\n  - \"两套项目均为 MIT 协议开源，提供在线演示与完整文档 用户可免费获取源码、试用在线 demo（账号 demo，密码 MugsunDem\"",
+      "code": "# 实战主题：claymation：在线网页黏土动画工具，支持 Claude Code、Codex 直接调用\n# 参考出处：https://www.bestblogs.dev/status/2139210114687017204?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者推出 claymation，一个网页黏土动画小工具，输入照片即可生成 3D 黏土定格动画，支持 Claude Code、Codex 和 Cu\"\n  verification_checks:\n  - \"纯前端实现的黏土动画生成器 无需视频生成模型，直接通过几百行本地代码识别画作轮廓和颜色，照片不上传服务器，保护用户隐私。\"\n  - \"three.js 黏土技能包集成 AI 编码 Agent 为 Claude Code、Codex 和 Cursor 提供 API 接口，\"\n  - \"高效渲染与多格式导出 支持每秒 12 帧渲染，导出 MP4、GIF、4K 静帧或 Blender 模型，修改颜色只需改一行数字，无需重新\"",
       "checklist": [
-        "mugsun-pc 提供模块化构建的企业后台，支持 AI 编排、GIS 及埋点分析等可插拔功能 通过构建期裁剪和运行期探测，用户可关闭不使用的模块，有效控制首屏体积在 260KB gzip 以内，满足轻量需求。",
-        "mugsun-track 实现 7.4KB 零 DOM 埋点 SDK，支持离线退避、脱敏及 rrweb 回放 零 DOM 设计降低体积，结合 IndexedDB 离线缓存和 sendBeacon 防顶死，同时默认脱敏密码框等敏感字段，保障隐私。",
-        "两套项目均为 MIT 协议开源，提供在线演示与完整文档 用户可免费获取源码、试用在线 demo（账号 demo，密码 MugsunDemo2026!），并通过文档了解实现细节。",
-        "第一个是 PC 管理后台 mugsun-pc（Vue 3.5 + TypeScript + Vite 7 + Element Plus）："
+        "纯前端实现的黏土动画生成器 无需视频生成模型，直接通过几百行本地代码识别画作轮廓和颜色，照片不上传服务器，保护用户隐私。",
+        "three.js 黏土技能包集成 AI 编码 Agent 为 Claude Code、Codex 和 Cursor 提供 API 接口，一句话描述场景即可用代码生成带指纹质感的 3D 黏土模型。",
+        "高效渲染与多格式导出 支持每秒 12 帧渲染，导出 MP4、GIF、4K 静帧或 Blender 模型，修改颜色只需改一行数字，无需重新抽卡。",
+        "社区驱动的开源项目 项目已登上 Hacker News 头条，拥有 51 位贡献者，适合用于网页头图、小游戏或家庭娱乐。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/article/1218cd998c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2027-01-02T03:04:38.555129+00:00",
+      "url": "https://www.bestblogs.dev/status/2139210114687017204?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2027-01-02T09:53:48.490606+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -262,26 +262,26 @@
       "kindLabel": "实战配方"
     },
     {
-      "id": "eng-e05ed3af17",
+      "id": "eng-dce62c6e5f",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "TerpPilot：Windows 语音助手助理自动化任务",
-      "verdict": "TerpPilot 是开源语音助手，可在后台操作软件和网页执行任务，支持确认机制。",
+      "title": "AI 驱动角色绑定：用辅助骨优化肢体姿势表现",
+      "verdict": "作者通过 KASGAMESTUDIO 对比案例，指出角色绑定优化的核心不是增肌，而是添加辅助骨骼提升皮肤 deformation 效果，附 Blender 自动化脚本指令。",
       "whyItMatters": [
-        "TerpPilot 是一款面向 Windows 的开源语音助手，用户通过语音指令可在后台静默操作已打开的软件和网页，帮助填单、画示意图或转交给其他 AI Agent。大多数情况下采用静默点击，仅在需要真鼠标的程序时临时借用后归还。声明「看我做一遍」可记忆重复流程。确认机制写在代码中，涉及发送、发布、付款、安装和删除等关键操作均需弹窗点同意才执行。测试中，Claude Sonnet 5.6 在 48 项任务中通过 47 项，本地 24GB 显卡模型通过 46 项。支持 Claude、ChatGPT 订阅或 Ollama 本地运行，日常短指令无需账号，并提供 Mac 和 Linux 预览版。"
+        "本推文针对 3D 角色绑定中的常见问题，指出优化姿势的关键不在于增加肌肉解算，而是通过添加辅助骨骼（如扭转骨、支撑骨）来提升皮肤 deformation 效果。作者从前腕、手肘、肩膀、手指四个高频问题出发，提供了具体的骨骼结构方案，并给出 Blender Python 脚本实现自动化，同时针对移动端给出性能优化建议。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：TerpPilot：Windows 语音助手助理自动化任务\n# 参考出处：https://www.bestblogs.dev/status/2138900553380016239?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"TerpPilot 是开源语音助手，可在后台操作软件和网页执行任务，支持确认机制。\"\n  verification_checks:\n  - \"后台静默操作与鼠标借用机制 大多数时候在后台静默点击，不抢鼠标；碰到只认真实鼠标的程序才临时借一下再还回来。说一句「看我做一遍」还能记住\"\n  - \"关键操作确认机制 涉及发送、发布、付款、安装和删除都会先亮条弹窗，点同意才执行，确保用户控制。\"\n  - \"多模型支持与跨平台 测试显示 Claude Sonnet 5.6 通过 47/48 项，本地 24GB 显卡模型通过 46/48 项；支\"",
+      "code": "# 实战主题：AI 驱动角色绑定：用辅助骨优化肢体姿势表现\n# 参考出处：https://www.bestblogs.dev/status/2139179880650575926?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者通过 KASGAMESTUDIO 对比案例，指出角色绑定优化的核心不是增肌，而是添加辅助骨骼提升皮肤 deformation 效果，附 Bl\"\n  verification_checks:\n  - \"辅助骨骼是绑定优化的关键 通过添加扭转骨、支撑骨等辅助结构，提升角色姿势在极端动作下的皮肤表现效果。\"\n  - \"移动端需权重合并优化 针对移动平台资源限制，提供 LOD 级别下合并骨骼权重的优化方案，避免超过骨骼矩阵上限。\"\n  - \"KASGAMESTUDIO 这条上下同屏灰模对照太直观了（上边没辅助骨、下边有，主骨动作一模一样），直接拆透 4 个高频翻车点\"",
       "checklist": [
-        "后台静默操作与鼠标借用机制 大多数时候在后台静默点击，不抢鼠标；碰到只认真实鼠标的程序才临时借一下再还回来。说一句「看我做一遍」还能记住重复流程。",
-        "关键操作确认机制 涉及发送、发布、付款、安装和删除都会先亮条弹窗，点同意才执行，确保用户控制。",
-        "多模型支持与跨平台 测试显示 Claude Sonnet 5.6 通过 47/48 项，本地 24GB 显卡模型通过 46/48 项；支持 Claude、ChatGPT 订阅或 Ollama 本地运行，提供 Mac 和 Linux 预览版。",
-        "对着电脑干活时，想让 AI 帮忙填表、点按钮，又怕它抢走鼠标，更怕它自作主张把消息发出去了或者误删文件。"
+        "辅助骨骼是绑定优化的关键 通过添加扭转骨、支撑骨等辅助结构，提升角色姿势在极端动作下的皮肤表现效果。",
+        "移动端需权重合并优化 针对移动平台资源限制，提供 LOD 级别下合并骨骼权重的优化方案，避免超过骨骼矩阵上限。",
+        "KASGAMESTUDIO 这条上下同屏灰模对照太直观了（上边没辅助骨、下边有，主骨动作一模一样），直接拆透 4 个高频翻车点",
+        "我的实战方案很干脆：主角和第一人称手臂死保前腕扭转加肩膀辅助骨，性价比拉满；手指辅助骨只在近景特写 LOD0 留着，LOD1 导出前直接脚本把权重合并回主指骨"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2138900553380016239?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2027-01-02T03:04:38.556641+00:00",
+      "url": "https://www.bestblogs.dev/status/2139179880650575926?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2027-01-02T09:53:48.491021+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -308,26 +308,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-f2ff4730a0",
+      "id": "eng-27d84fc841",
       "kind": "principle",
-      "stack": "Python / 工程实战",
-      "title": "让 AI 自行验证并完善测试以防漏洞",
-      "verdict": "Addy Osmani 表示在 agent 修复 bug 后应检视测试盲区并将经验转化为新测试机制，强调让 agent 自行验证其成果的重要性。",
+      "stack": "LLM / Agent 实战",
+      "title": "AI 开源动作库+Claude 指令实现角色 3D 骨骼动画自动化",
+      "verdict": "独立开发者通过 Ajian Motion 6.5 开源项目与 AI 助手，实现 200 套 3D 人体动作的 MIT 协议免费获取及 BVH/JSON 自动生成，附实战 Claude Code 指令。",
       "whyItMatters": [
-        "推文阐述 Addy Osmani 经验：agent 修复 bug 后需检视测试盲区，将洞察转化为新测试机制，强调让 agent 自行验证成果以提升可靠性。"
+        "本推文介绍了 AI 驱动的角色动画自动化方案：Ajian Motion 6.5 项目开源提供 200 套 3D 人体动作数据（MIT 商用），内置 Codex Skill 支持自然语言生成 BVH/JSON 动画。演示了体表、肌肉、骨骼三层解析，展示了动作关键帧（如急停折返 108.9°膝关节）。作者指出当前方案距离光学动捕仍有微调余地，但可显著减少前 80%粗造型工作。提供 GitHub 仓库链接和 200 套动作 3D 预览，附通用 Claude Code/Codex 指令实现环境搭建、动作测试与 BVH 导出。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：让 AI 自行验证并完善测试以防漏洞\n# 参考出处：https://www.bestblogs.dev/status/2138817728479998261?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"Addy Osmani 表示在 agent 修复 bug 后应检视测试盲区并将经验转化为新测试机制，强调让 agent 自行验证其成果的重要性。\"\n  verification_checks:\n  - \"让 agent 自行验证并完善测试机制 在 agent 修复 bug 后，应询问为何测试未发现，并将经验转化为属性测试或显式验证步骤，使\"\n  - \"构建持续的自验循环 通过在验证环节加入自检步骤，使每次验证机制迭代，为未来 agent 防止类似 bug 提供保障，形成循环提升。\"\n  - \"强化人机协同的审查 在 agent 自验的同时，仍需人工审查验证层，防止过度依赖自动化，确保人机协同的可靠性。\"",
+      "code": "# 实战主题：AI 开源动作库+Claude 指令实现角色 3D 骨骼动画自动化\n# 参考出处：https://www.bestblogs.dev/status/2139157224635170912?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"独立开发者通过 Ajian Motion 6.5 开源项目与 AI 助手，实现 200 套 3D 人体动作的 MIT 协议免费获取及 BVH/J\"\n  verification_checks:\n  - \"Ajian Motion 6.5 提供 200 套 MIT 协议动作数据 开源项目免费获取 3D 人体动作素材，可直接用于商用开发，大幅\"\n  - \"Codex Skill 实现自然语言转动画素 通过 AI 助手内置的 Skill 模块，输入自然语言指令即可自动生成 BVH 格式的骨骼\"\n  - \"提供完整的 Claude Code 自动化指令 给出具体的 Python 脚本调用方式，用于仓库拉取、动作测试、批量生成及 BVH/JS\"",
       "checklist": [
-        "让 agent 自行验证并完善测试机制 在 agent 修复 bug 后，应询问为何测试未发现，并将经验转化为属性测试或显式验证步骤，使 agent 能自行检查成果并持续完善测试。",
-        "构建持续的自验循环 通过在验证环节加入自检步骤，使每次验证机制迭代，为未来 agent 防止类似 bug 提供保障，形成循环提升。",
-        "强化人机协同的审查 在 agent 自验的同时，仍需人工审查验证层，防止过度依赖自动化，确保人机协同的可靠性。",
-        "最重要的就是学会让 agent 自己去 verify 自己的成果。"
+        "Ajian Motion 6.5 提供 200 套 MIT 协议动作数据 开源项目免费获取 3D 人体动作素材，可直接用于商用开发，大幅降低独立开发者动作资源成本。",
+        "Codex Skill 实现自然语言转动画素 通过 AI 助手内置的 Skill 模块，输入自然语言指令即可自动生成 BVH 格式的骨骼动画，支持参数化控制。",
+        "提供完整的 Claude Code 自动化指令 给出具体的 Python 脚本调用方式，用于仓库拉取、动作测试、批量生成及 BVH/JSON 导出，支持参数化种子变换。",
+        "独游开发者买不起动作包、进不起动捕棚？一位用 AI 做游戏的学生直接把 Ajian Motion 6.5 开源了：200 套 3D 人体动作白送，还自带 Codex Skill，打几句人话直接出 BVH 和 JSON 动作"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2138817728479998261?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2027-01-02T03:04:38.557538+00:00",
+      "url": "https://www.bestblogs.dev/status/2139157224635170912?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2027-01-02T09:53:48.491625+00:00",
       "kindLabel": "核心原理"
     },
     {
