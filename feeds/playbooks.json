@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-02T09:53:47.800212+00:00",
-  "totalCount": 22,
+  "generatedAt": "2027-01-02T14:17:41.484784+00:00",
+  "totalCount": 18,
   "kindCounts": {
     "pitfall": 3,
     "template": 4,
     "principle": 8,
-    "recipe": 7
+    "recipe": 3
   },
   "items": [
     {
@@ -32,49 +32,26 @@
       "kindLabel": "工程规则模板"
     },
     {
-      "id": "til-190043f5ac",
-      "kind": "recipe",
-      "stack": "CLI / Shell 效率工具",
-      "title": "将 Parseable 与 Datasette 结合使用以进行 OpenTelemetry 跟踪",
-      "verdict": "Parseable 是一个全新的可观测性工具，与 OpenTelemetry 兼容，用于存储和查询可观测性数据。",
-      "whyItMatters": [
-        "Datasette 1.0a41 添加了对 OpenTelemetry 跟踪的支持，由 Alex Garcia 贡献。",
-        "以下是我如何将两者一起运行，为我提供数据集响应痕迹的整洁的本地可视化。"
-      ],
-      "codeTitle": "可直接复用的代码 / 命令片段（Using Parseable with Datasette for OpenTelemetry traces）",
-      "codeLang": "bash",
-      "code": "curl -fL https://github.com/parseablehq/parseable/releases/download/v3.2.4/Parseable_OSS_aarch64-apple-darwin -o parseable\nchmod +x parseable\n./parseable local-store",
-      "checklist": [
-        "运行前请核对本地工具链或运行时版本与代码片段中的参数一致",
-        "涉及文件读写或线上环境变更时，建议先在隔离测试目录验证输出",
-        "英文原帖标题：Using Parseable with Datasette for OpenTelemetry traces"
-      ],
-      "source": "Simon Willison TIL · 每日实战采集",
-      "url": "https://til.simonwillison.net/datasette/datasette-parseable-opentelemetry",
-      "updatedAt": "2026-10-06T19:07:31+00:00",
-      "kindLabel": "实战配方"
-    },
-    {
-      "id": "eng-45ad347324",
+      "id": "eng-9a807a653e",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "13 款开源工具全链路防滑步动作清理指南",
-      "verdict": "日本开发者公开了 13 款开源工具的 7 步防滑步管线，提供详尽的技术清单和 Claude Code 可直接使用的脚本指令，帮助独游规避版权风险。",
+      "title": "当应用学会分头行动：微服务到底在忙什么",
+      "verdict": "文章通过外卖场景的比喻，阐释了微服务的核心概念、价值与实践路径，指出其在提升系统弹性、团队协作和部署灵活性方面的作用。",
       "whyItMatters": [
-        "本推文由日本开发者@patch2ptach 分享了一套完整的 3D 角色动作清理七步流水线，使用 13 款开源工具解决「看着挺像样，一进引擎满地溜冰、手穿行李箱、动作僵得像机器人」的痛点。推文不仅列出所有工具链接（包括 Kimodo、LLM2Vec、BVH Motion Retargeter、Momentum、gait-motion-lab、IPC Toolkit、FFmpeg、Ekza Studio、Handkit、SciPy、Trimesh、UniVRM、OpenCV），还特别指出不使用 GVHMR 的版权风险，提供了针对 Claude Code/Codex 的完整脚本指令。"
+        "文章以外卖场景为引子，说明后端系统往往由多个独立服务协同工作，类似于将大商场拆分为多家小店。通过清晰的比喻，阐述了微服务的本质：将功能模块化为独立运行的小程序，每家店有自己的门、账本，能单独换招牌。文章详细阐述了微服务带来的三大核心好处：改动范围缩小、团队边界更清晰、伸缩更灵活。同时指出微服务也带来挑战：跨网络通信引入延迟、超时和故障，需配套熔断、日志追踪等机制。文章澄清了“服务越小越好”的误解，强调应以业务边界和团队能力为依据，提出在单体与微服务之间寻找中间态的实践路径。最后将微服务定位为一种组织协作方式，强调每个小块都需有人负责、能观测、能回滚，从而提升系统的可靠性和可维护性。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：13 款开源工具全链路防滑步动作清理指南\n# 参考出处：https://www.bestblogs.dev/status/2139247821366894679?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"日本开发者公开了 13 款开源工具的 7 步防滑步管线，提供详尽的技术清单和 Claude Code 可直接使用的脚本指令，帮助独游规避版权风险\"\n  verification_checks:\n  - \"公开 13 款开源工具的 7 步动作清理管线 从候选生成、重定向防滑步、试片挑帧、调节错帧、抓道具防穿模到引擎导入与质检，全流程覆盖，解\"\n  - \"特别指出 GVHMR 的版权风险并提供替代方案 作者强调 GVHMR 因协议限制禁止商用娱乐动画，提前为开发者规避了侵权风险。\"\n  - \"提供完整的 Claude Code/Codex 脚本指令 附带可直接复制使用的脚本指令，实现自动化重定向、滑移检测、手臂错帧及 UniV\"",
+      "code": "# 实战主题：当应用学会分头行动：微服务到底在忙什么\n# 参考出处：https://www.bestblogs.dev/article/bcc5555b25?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章通过外卖场景的比喻，阐释了微服务的核心概念、价值与实践路径，指出其在提升系统弹性、团队协作和部署灵活性方面的作用。\"\n  verification_checks:\n  - \"微服务通过将功能模块化为独立运行的小程序，实现改动范围缩小、团队边界清晰、伸缩更灵活 每个服务像小店，有自己的门、账本，能单独发布和扩容\"\n  - \"跨网络通信带来延迟、超时和故障，需配套熔断、日志追踪等机制 原本在程序内部的函数调用变为远程沟通，熔断起到保险丝作用，防止上游被下游问题\"\n  - \"微服务不是万能药，拆得过细会增加运维成本，需以业务边界和团队能力为依据 服务之间频繁通信会导致问题排查困难，应在单体与微服务之间找中间态\"",
       "checklist": [
-        "公开 13 款开源工具的 7 步动作清理管线 从候选生成、重定向防滑步、试片挑帧、调节错帧、抓道具防穿模到引擎导入与质检，全流程覆盖，解决动作僵硬、脚底溜冰等问题。",
-        "特别指出 GVHMR 的版权风险并提供替代方案 作者强调 GVHMR 因协议限制禁止商用娱乐动画，提前为开发者规避了侵权风险。",
-        "提供完整的 Claude Code/Codex 脚本指令 附带可直接复制使用的脚本指令，实现自动化重定向、滑移检测、手臂错帧及 UniVRM 导出。",
-        "用 AI 做 3D 角色动作最崩溃的是啥？看着挺像样，一进引擎满地溜冰、手穿行李箱、动作僵得像机器人...日本开发者 @patch2ptach 直接把压箱底的 13 款开源工具 7 步防滑步管线全摊牌了 ☝️"
+        "微服务通过将功能模块化为独立运行的小程序，实现改动范围缩小、团队边界清晰、伸缩更灵活 每个服务像小店，有自己的门、账本，能单独发布和扩容，避免整体停机，降低沟通成本。",
+        "跨网络通信带来延迟、超时和故障，需配套熔断、日志追踪等机制 原本在程序内部的函数调用变为远程沟通，熔断起到保险丝作用，防止上游被下游问题拖垮。",
+        "微服务不是万能药，拆得过细会增加运维成本，需以业务边界和团队能力为依据 服务之间频繁通信会导致问题排查困难，应在单体与微服务之间找中间态，先理清边界再逐步迁移。",
+        "微服务更像一种组织协作方式，强调每个小块都需有人负责、能观测、能回滚 服务越多，监控和响应能力成为关键，只有这样才能在夜间报警时保持系统稳定。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2139247821366894679?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2027-01-02T09:53:48.489431+00:00",
+      "url": "https://www.bestblogs.dev/article/bcc5555b25?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2027-01-02T14:17:43.162670+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -101,49 +78,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "til-ac9ed03f57",
-      "kind": "recipe",
-      "stack": "GitHub Actions / CI",
-      "title": "以缓存友好的方式在 GitHub Actions 中使用 uvx",
-      "verdict": "我经常发现自己想要使用 uvx 工具名称在 GitHub Actions 中运行一个快速的 Python 工具 - 但我不希望每次工作流程运行时都会向 PyPI 发出网络请求。我希望第一次获取该工具，然后从 GitHub Actions 缓存中重用该工具以进行后续运行。",
-      "whyItMatters": [
-        "过去，我曾尝试找到我喜欢的模式，但没有成功，特别是考虑到 GitHub Actions 中使用文件的哈希内容（通常是 pyproject.toml 或requirements.txt）作为缓存密钥的标准模式。",
-        "这通常是一个很好的模式，但对于简单的脚本，我不想为了让缓存正常工作而维护一个额外的文件。"
-      ],
-      "codeTitle": "可直接复用的代码 / 命令片段（Using uvx in GitHub Actions in a cache-friendly way）",
-      "codeLang": "yaml",
-      "code": "name: Run tools\n\non:\n  workflow_dispatch:\n\nenv:\n  # Bump this date to allow newer package releases and a fresh cache:\n  UV_EXCLUDE_NEWER: \"2026-07-12\"\n\njobs:\n  test:\n    runs-on: ubuntu-latest\n\n    steps:\n      - name: Install uv and restore cache\n        id: setup-uv\n        uses: astral-sh/setup-uv@11f9893b081a58869d3b5fccaea48c9e9e46f990 # v8.3.2\n        with:\n          enable-cache: true\n          cache-dependency-glob: \"\"\n          cache-suffix: \"tools-${{ env.UV_EXCLUDE_NEWER }}\"\n          prune-cache: false\n    \n      - name: Require cache-only uv on cache hits\n        if: steps.setup-uv.outputs.cache-hit == 'true'\n        run: echo \"UV_OFFLINE=1\" >> \"$GITHUB_ENV\"\n    \n      - name: Run sqlite-utils",
-      "checklist": [
-        "运行前请核对本地工具链或运行时版本与代码片段中的参数一致",
-        "涉及文件读写或线上环境变更时，建议先在隔离测试目录验证输出",
-        "英文原帖标题：Using uvx in GitHub Actions in a cache-friendly way"
-      ],
-      "source": "Simon Willison TIL · 每日实战采集",
-      "url": "https://til.simonwillison.net/github-actions/uvx-github-actions-cache",
-      "updatedAt": "2026-07-14T00:56:20+00:00",
-      "kindLabel": "实战配方"
-    },
-    {
-      "id": "eng-6db25afee0",
+      "id": "eng-711be65b9e",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "AI 虚拟演员驱动 3D 角色动作的完整流水线",
-      "verdict": "作者介绍了一种利用 AI 生成虚拟动作演员视频，再提取骨骼驱动游戏角色的 innovative 流水线，解决了 3D 角色动作「提线木偶」的痛点。",
+      "title": "客服机器人走向服务协同：企业落地需关注三件事",
+      "verdict": "文章阐述了客服机器人从单点问答向服务流程协作节点演进的路径，强调企业落地需提前厘清边界、建立治理机制，最终实现标准化咨询自动化，让人工坐席专注复杂问题处理。",
       "whyItMatters": [
-        "本推文针对独游开发者在 3D 角色动作制作中的困难——「提线木偶」感、租动捕成本高，提出一种创新方法：先让 AI 生成虚拟动作演员的演示视频，再从视频中提取骨骼数据驱动游戏角色。作者通过分屏演示说明了这种方法带来的差异和效果，指出 AI 生成的 3D 骨骼常缺乏物理常识，而借助 AI 视频模型先演顺人体惯性，再进行姿态重定向，可显著减少机器人感。并附带可直接给 Claude Code/Codex 使用的处理脚本指令。"
+        "文章从客服机器人价值从单轮应答转向流程协作切入，阐明其在官网咨询、售后入口和工单场景中的实际作用：先识别用户意图、引导补充信息，再根据规则转人工或生成工单。通过明确的边界配置，优先使用审核通过的产品资料和服务规范，对高风险意图（投诉、退款、合同）设置快速转接，仅收集完成服务所需信息并规定保存期限。文章强调上线后需持续复盘未识别问题和误答，定期更新知识库和调整表达，避免机器人自行发挥或答不上来才转的低效模式，最终实现标准化咨询自动化，让人工坐席专注复杂问题和情感沟通。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：AI 虚拟演员驱动 3D 角色动作的完整流水线\n# 参考出处：https://www.bestblogs.dev/status/2139240276942331931?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者介绍了一种利用 AI 生成虚拟动作演员视频，再提取骨骼驱动游戏角色的 innovative 流水线，解决了 3D 角色动作「提线木偶」的痛点\"\n  verification_checks:\n  - \"利用 AI 生成虚拟演员视频，再从中提取骨骼驱动游戏角色 通过 AI 视频模型让「虚拟动作演员」先演一遍，获取人体惯性，再提取并重定向到\"\n  - \"该方法仍存在三大痊疤且需人工后处理 单目视频提取的骨骼常有脚底漂移、手腕乱抖、落地根骨漂移问题，需借助平滑滤波、脚部锁地等后处理手段。\"\n  - \"提供完整的 Claude Code/Codex 管线指令 附带可直接使用的脚本指令，从 MP4 视频提取 BVH 姿态，生成 Blend\"",
+      "code": "# 实战主题：客服机器人走向服务协同：企业落地需关注三件事\n# 参考出处：https://www.bestblogs.dev/article/69df83d578?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"文章阐述了客服机器人从单点问答向服务流程协作节点演进的路径，强调企业落地需提前厘清边界、建立治理机制，最终实现标准化咨询自动化，让人工坐席专注复\"\n  verification_checks:\n  - \"客服机器人应嵌入明确的服务流程中，而非仅作为单点问答工具 通过识别用户意图、引导补充信息、根据规则转人工或生成工单，既减少重复询问，又让\"\n  - \"落地前需系统梳理问题清单和转人工规则，明确知识边界 哪些问题必须人工确认、哪些信息需要用户授权、哪些回答需引用统一口径，都应在配置阶段写\"\n  - \"持续治理与优化是机器人落地的关键 上线后需按周或按月抽样复盘未识别问题和误答，补充知识库高频问题、调整易歧表达；检查人工转接原因是否合理\"",
       "checklist": [
-        "利用 AI 生成虚拟演员视频，再从中提取骨骼驱动游戏角色 通过 AI 视频模型让「虚拟动作演员」先演一遍，获取人体惯性，再提取并重定向到目标角色骨骼，显著减少僵硬感。",
-        "该方法仍存在三大痊疤且需人工后处理 单目视频提取的骨骼常有脚底漂移、手腕乱抖、落地根骨漂移问题，需借助平滑滤波、脚部锁地等后处理手段。",
-        "提供完整的 Claude Code/Codex 管线指令 附带可直接使用的脚本指令，从 MP4 视频提取 BVH 姿态，生成 Blender 清理脚本，完成平滑滤波、锁脚、武器约束等步骤。",
-        "独游做 3D 角色动作最尴尬的是啥？自己 K 帧像提线木偶，租动捕棚钱包直接见底...日本作者 @IHayato 绕了个贼聪明的弯：先让 AI 生成一个「虚拟动作演员」在镜头前演一遍，再从视频里抠骨骼去驱动游戏角色"
+        "客服机器人应嵌入明确的服务流程中，而非仅作为单点问答工具 通过识别用户意图、引导补充信息、根据规则转人工或生成工单，既减少重复询问，又让人工坐席在接手时看到上下文，避免用户反复描述问题。",
+        "落地前需系统梳理问题清单和转人工规则，明确知识边界 哪些问题必须人工确认、哪些信息需要用户授权、哪些回答需引用统一口径，都应在配置阶段写清楚；知识库要指定维护人并建立定期更新机制，防止旧政策被引用。",
+        "持续治理与优化是机器人落地的关键 上线后需按周或按月抽样复盘未识别问题和误答，补充知识库高频问题、调整易歧表达；检查人工转接原因是否合理，避免“答不上来才转”或“该转不转”的低效模式。",
+        "客服机器人正在从\"自动回复工具\"变为服务流程中的协作节点。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2139240276942331931?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2027-01-02T09:53:48.490014+00:00",
+      "url": "https://www.bestblogs.dev/article/69df83d578?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2027-01-02T14:17:43.163145+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -170,49 +124,26 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "til-0210cf3fa8",
-      "kind": "recipe",
-      "stack": "Python / 工程实战",
-      "title": "至少一个 & 符号上的 Cloudflare CAPTCHA",
-      "verdict": "我在 simonwillison.net/search/ 上使用 Cloudflare 的验证码（他们称之为“托管挑战”）来防止爬虫跟踪我的分面搜索 UI 的每一个可能的组合。",
-      "whyItMatters": [
-        "这变得非常烦人，因为每次我搜索自己的网站时都必须等待挑战。",
-        "我并不特别关心常规 ?q=term 搜索。如果爬虫开始攻击以下所有组合，事情就会变得混乱："
-      ],
-      "codeTitle": "可直接复用的代码 / 命令片段（Cloudflare CAPTCHA on at least one ampersand）",
-      "codeLang": "python",
-      "code": "mkdir cloudflare-dev\ncd cloudflare-dev",
-      "checklist": [
-        "运行前请核对本地工具链或运行时版本与代码片段中的参数一致",
-        "涉及文件读写或线上环境变更时，建议先在隔离测试目录验证输出",
-        "英文原帖标题：Cloudflare CAPTCHA on at least one ampersand"
-      ],
-      "source": "Simon Willison TIL · 每日实战采集",
-      "url": "https://til.simonwillison.net/cloudflare/captcha-on-at-least-one-ampersand",
-      "updatedAt": "2026-06-16T00:21:36+00:00",
-      "kindLabel": "实战配方"
-    },
-    {
-      "id": "eng-e69422ec45",
+      "id": "eng-45ad347324",
       "kind": "principle",
-      "stack": "LLM / Agent 实战",
-      "title": "claymation：在线网页黏土动画工具，支持 Claude Code、Codex 直接调用",
-      "verdict": "作者推出 claymation，一个网页黏土动画小工具，输入照片即可生成 3D 黏土定格动画，支持 Claude Code、Codex 和 Cursor 作为 three.js 黏土技能包使用。",
+      "stack": "Python / 工程实战",
+      "title": "13 款开源工具全链路防滑步动作清理指南",
+      "verdict": "日本开发者公开了 13 款开源工具的 7 步防滑步管线，提供详尽的技术清单和 Claude Code 可直接使用的脚本指令，帮助独游规避版权风险。",
       "whyItMatters": [
-        "claymation 是一个网页化的黏土动画工具，也是为 Claude Code、Codex 和 Cursor 提供的 three.js 黏土技能包。用户可在浏览器中涂鸦或上传手绘画作，系统通过本地代码识别轮廓和颜色（照片不传服务器），在约 100 张未见过的手绘中测试，约 80 张效果不错。生成的 3D 黏土模型带指纹质感，每秒渲染 12 帧，支持导出 MP4、GIF、4K 静帧或 Blender 模型。改颜色只需修改一行数字，无需重新生成。项目已登上 Hacker News 头条，拥有 51 位贡献者。"
+        "本推文由日本开发者@patch2ptach 分享了一套完整的 3D 角色动作清理七步流水线，使用 13 款开源工具解决「看着挺像样，一进引擎满地溜冰、手穿行李箱、动作僵得像机器人」的痛点。推文不仅列出所有工具链接（包括 Kimodo、LLM2Vec、BVH Motion Retargeter、Momentum、gait-motion-lab、IPC Toolkit、FFmpeg、Ekza Studio、Handkit、SciPy、Trimesh、UniVRM、OpenCV），还特别指出不使用 GVHMR 的版权风险，提供了针对 Claude Code/Codex 的完整脚本指令。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：claymation：在线网页黏土动画工具，支持 Claude Code、Codex 直接调用\n# 参考出处：https://www.bestblogs.dev/status/2139210114687017204?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者推出 claymation，一个网页黏土动画小工具，输入照片即可生成 3D 黏土定格动画，支持 Claude Code、Codex 和 Cu\"\n  verification_checks:\n  - \"纯前端实现的黏土动画生成器 无需视频生成模型，直接通过几百行本地代码识别画作轮廓和颜色，照片不上传服务器，保护用户隐私。\"\n  - \"three.js 黏土技能包集成 AI 编码 Agent 为 Claude Code、Codex 和 Cursor 提供 API 接口，\"\n  - \"高效渲染与多格式导出 支持每秒 12 帧渲染，导出 MP4、GIF、4K 静帧或 Blender 模型，修改颜色只需改一行数字，无需重新\"",
+      "code": "# 实战主题：13 款开源工具全链路防滑步动作清理指南\n# 参考出处：https://www.bestblogs.dev/status/2139247821366894679?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"日本开发者公开了 13 款开源工具的 7 步防滑步管线，提供详尽的技术清单和 Claude Code 可直接使用的脚本指令，帮助独游规避版权风险\"\n  verification_checks:\n  - \"公开 13 款开源工具的 7 步动作清理管线 从候选生成、重定向防滑步、试片挑帧、调节错帧、抓道具防穿模到引擎导入与质检，全流程覆盖，解\"\n  - \"特别指出 GVHMR 的版权风险并提供替代方案 作者强调 GVHMR 因协议限制禁止商用娱乐动画，提前为开发者规避了侵权风险。\"\n  - \"提供完整的 Claude Code/Codex 脚本指令 附带可直接复制使用的脚本指令，实现自动化重定向、滑移检测、手臂错帧及 UniV\"",
       "checklist": [
-        "纯前端实现的黏土动画生成器 无需视频生成模型，直接通过几百行本地代码识别画作轮廓和颜色，照片不上传服务器，保护用户隐私。",
-        "three.js 黏土技能包集成 AI 编码 Agent 为 Claude Code、Codex 和 Cursor 提供 API 接口，一句话描述场景即可用代码生成带指纹质感的 3D 黏土模型。",
-        "高效渲染与多格式导出 支持每秒 12 帧渲染，导出 MP4、GIF、4K 静帧或 Blender 模型，修改颜色只需改一行数字，无需重新抽卡。",
-        "社区驱动的开源项目 项目已登上 Hacker News 头条，拥有 51 位贡献者，适合用于网页头图、小游戏或家庭娱乐。"
+        "公开 13 款开源工具的 7 步动作清理管线 从候选生成、重定向防滑步、试片挑帧、调节错帧、抓道具防穿模到引擎导入与质检，全流程覆盖，解决动作僵硬、脚底溜冰等问题。",
+        "特别指出 GVHMR 的版权风险并提供替代方案 作者强调 GVHMR 因协议限制禁止商用娱乐动画，提前为开发者规避了侵权风险。",
+        "提供完整的 Claude Code/Codex 脚本指令 附带可直接复制使用的脚本指令，实现自动化重定向、滑移检测、手臂错帧及 UniVRM 导出。",
+        "用 AI 做 3D 角色动作最崩溃的是啥？看着挺像样，一进引擎满地溜冰、手穿行李箱、动作僵得像机器人...日本开发者 @patch2ptach 直接把压箱底的 13 款开源工具 7 步防滑步管线全摊牌了 ☝️"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2139210114687017204?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2027-01-02T09:53:48.490606+00:00",
+      "url": "https://www.bestblogs.dev/status/2139247821366894679?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2027-01-02T14:17:43.163742+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -239,49 +170,26 @@
       "kindLabel": "核心原理"
     },
     {
-      "id": "til-a521d313d5",
-      "kind": "recipe",
-      "stack": "LLM / Agent 实战",
-      "title": "在 AgentsView 中为模型设置自定义价格",
-      "verdict": "我最近接触过 AgentsView，这是 Wes McKinney（之前因 Pandas 而出名）的 Python 工具包，用于分析来自您自己的计算机的编码智能体的转录本。",
-      "whyItMatters": [
-        "AgentsView 可以根据这些转录本跨多个不同的编码智能体（Claude Code、Codex、Pi 等）计算您的代币支出。",
-        "您可以通过 uvx 运行它，如下所示，以在终端中获取支出数字的 ASCII 表："
-      ],
-      "codeTitle": "可直接复用的代码 / 命令片段（Setting a custom price for a model in AgentsView）",
-      "codeLang": "python",
-      "code": "DATE        INPUT     OUTPUT   CACHE_CR  CACHE_RD    COST      MODELS\n----        -----     ------   --------  --------    ----      ------\n...\n2026-06-04  5248968   387578   149428    78087993    $77.72    gpt-5.5, claude-opus-4-8\n2026-06-05  963595    115773   0         8383360     $8.62     gpt-5.5, gpt-5.4-mini, deepseek/deepseek-v4-flash, meta-llama/llama-3.2-3b-instruct:free, nvidia/nemotron-nano-9b-v2:free\n2026-06-06  324888    36869    0         3231872     $4.35     gpt-5.5\n2026-06-07  669027    46379    0         7486464     $8.48     gpt-5.5\n2026-06-08  3346262   253637   0         49214208    $48.95    gpt-5.5\n2026-06-09  787043    427018   1098673   78305086    $97.79    claude-fable-5, gpt-5.5, claude-haiku-4-5-20251001\n----        -----     ------   --------  --------    ----      ------\nTOTAL       73610282  7260576  4399393   1717538611  $1472.87",
-      "checklist": [
-        "运行前请核对本地工具链或运行时版本与代码片段中的参数一致",
-        "涉及文件读写或线上环境变更时，建议先在隔离测试目录验证输出",
-        "英文原帖标题：Setting a custom price for a model in AgentsView"
-      ],
-      "source": "Simon Willison TIL · 每日实战采集",
-      "url": "https://til.simonwillison.net/llms/agentsview-custom-model-price",
-      "updatedAt": "2026-06-09T21:35:31+00:00",
-      "kindLabel": "实战配方"
-    },
-    {
-      "id": "eng-dce62c6e5f",
+      "id": "eng-6db25afee0",
       "kind": "principle",
       "stack": "Python / 工程实战",
-      "title": "AI 驱动角色绑定：用辅助骨优化肢体姿势表现",
-      "verdict": "作者通过 KASGAMESTUDIO 对比案例，指出角色绑定优化的核心不是增肌，而是添加辅助骨骼提升皮肤 deformation 效果，附 Blender 自动化脚本指令。",
+      "title": "AI 虚拟演员驱动 3D 角色动作的完整流水线",
+      "verdict": "作者介绍了一种利用 AI 生成虚拟动作演员视频，再提取骨骼驱动游戏角色的 innovative 流水线，解决了 3D 角色动作「提线木偶」的痛点。",
       "whyItMatters": [
-        "本推文针对 3D 角色绑定中的常见问题，指出优化姿势的关键不在于增加肌肉解算，而是通过添加辅助骨骼（如扭转骨、支撑骨）来提升皮肤 deformation 效果。作者从前腕、手肘、肩膀、手指四个高频问题出发，提供了具体的骨骼结构方案，并给出 Blender Python 脚本实现自动化，同时针对移动端给出性能优化建议。"
+        "本推文针对独游开发者在 3D 角色动作制作中的困难——「提线木偶」感、租动捕成本高，提出一种创新方法：先让 AI 生成虚拟动作演员的演示视频，再从视频中提取骨骼数据驱动游戏角色。作者通过分屏演示说明了这种方法带来的差异和效果，指出 AI 生成的 3D 骨骼常缺乏物理常识，而借助 AI 视频模型先演顺人体惯性，再进行姿态重定向，可显著减少机器人感。并附带可直接给 Claude Code/Codex 使用的处理脚本指令。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：AI 驱动角色绑定：用辅助骨优化肢体姿势表现\n# 参考出处：https://www.bestblogs.dev/status/2139179880650575926?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者通过 KASGAMESTUDIO 对比案例，指出角色绑定优化的核心不是增肌，而是添加辅助骨骼提升皮肤 deformation 效果，附 Bl\"\n  verification_checks:\n  - \"辅助骨骼是绑定优化的关键 通过添加扭转骨、支撑骨等辅助结构，提升角色姿势在极端动作下的皮肤表现效果。\"\n  - \"移动端需权重合并优化 针对移动平台资源限制，提供 LOD 级别下合并骨骼权重的优化方案，避免超过骨骼矩阵上限。\"\n  - \"KASGAMESTUDIO 这条上下同屏灰模对照太直观了（上边没辅助骨、下边有，主骨动作一模一样），直接拆透 4 个高频翻车点\"",
+      "code": "# 实战主题：AI 虚拟演员驱动 3D 角色动作的完整流水线\n# 参考出处：https://www.bestblogs.dev/status/2139240276942331931?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者介绍了一种利用 AI 生成虚拟动作演员视频，再提取骨骼驱动游戏角色的 innovative 流水线，解决了 3D 角色动作「提线木偶」的痛点\"\n  verification_checks:\n  - \"利用 AI 生成虚拟演员视频，再从中提取骨骼驱动游戏角色 通过 AI 视频模型让「虚拟动作演员」先演一遍，获取人体惯性，再提取并重定向到\"\n  - \"该方法仍存在三大痊疤且需人工后处理 单目视频提取的骨骼常有脚底漂移、手腕乱抖、落地根骨漂移问题，需借助平滑滤波、脚部锁地等后处理手段。\"\n  - \"提供完整的 Claude Code/Codex 管线指令 附带可直接使用的脚本指令，从 MP4 视频提取 BVH 姿态，生成 Blend\"",
       "checklist": [
-        "辅助骨骼是绑定优化的关键 通过添加扭转骨、支撑骨等辅助结构，提升角色姿势在极端动作下的皮肤表现效果。",
-        "移动端需权重合并优化 针对移动平台资源限制，提供 LOD 级别下合并骨骼权重的优化方案，避免超过骨骼矩阵上限。",
-        "KASGAMESTUDIO 这条上下同屏灰模对照太直观了（上边没辅助骨、下边有，主骨动作一模一样），直接拆透 4 个高频翻车点",
-        "我的实战方案很干脆：主角和第一人称手臂死保前腕扭转加肩膀辅助骨，性价比拉满；手指辅助骨只在近景特写 LOD0 留着，LOD1 导出前直接脚本把权重合并回主指骨"
+        "利用 AI 生成虚拟演员视频，再从中提取骨骼驱动游戏角色 通过 AI 视频模型让「虚拟动作演员」先演一遍，获取人体惯性，再提取并重定向到目标角色骨骼，显著减少僵硬感。",
+        "该方法仍存在三大痊疤且需人工后处理 单目视频提取的骨骼常有脚底漂移、手腕乱抖、落地根骨漂移问题，需借助平滑滤波、脚部锁地等后处理手段。",
+        "提供完整的 Claude Code/Codex 管线指令 附带可直接使用的脚本指令，从 MP4 视频提取 BVH 姿态，生成 Blender 清理脚本，完成平滑滤波、锁脚、武器约束等步骤。",
+        "独游做 3D 角色动作最尴尬的是啥？自己 K 帧像提线木偶，租动捕棚钱包直接见底...日本作者 @IHayato 绕了个贼聪明的弯：先让 AI 生成一个「虚拟动作演员」在镜头前演一遍，再从视频里抠骨骼去驱动游戏角色"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2139179880650575926?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2027-01-02T09:53:48.491021+00:00",
+      "url": "https://www.bestblogs.dev/status/2139240276942331931?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2027-01-02T14:17:43.164287+00:00",
       "kindLabel": "核心原理"
     },
     {
@@ -308,26 +216,26 @@
       "kindLabel": "避坑速查"
     },
     {
-      "id": "eng-27d84fc841",
+      "id": "eng-e69422ec45",
       "kind": "principle",
       "stack": "LLM / Agent 实战",
-      "title": "AI 开源动作库+Claude 指令实现角色 3D 骨骼动画自动化",
-      "verdict": "独立开发者通过 Ajian Motion 6.5 开源项目与 AI 助手，实现 200 套 3D 人体动作的 MIT 协议免费获取及 BVH/JSON 自动生成，附实战 Claude Code 指令。",
+      "title": "claymation：在线网页黏土动画工具，支持 Claude Code、Codex 直接调用",
+      "verdict": "作者推出 claymation，一个网页黏土动画小工具，输入照片即可生成 3D 黏土定格动画，支持 Claude Code、Codex 和 Cursor 作为 three.js 黏土技能包使用。",
       "whyItMatters": [
-        "本推文介绍了 AI 驱动的角色动画自动化方案：Ajian Motion 6.5 项目开源提供 200 套 3D 人体动作数据（MIT 商用），内置 Codex Skill 支持自然语言生成 BVH/JSON 动画。演示了体表、肌肉、骨骼三层解析，展示了动作关键帧（如急停折返 108.9°膝关节）。作者指出当前方案距离光学动捕仍有微调余地，但可显著减少前 80%粗造型工作。提供 GitHub 仓库链接和 200 套动作 3D 预览，附通用 Claude Code/Codex 指令实现环境搭建、动作测试与 BVH 导出。"
+        "claymation 是一个网页化的黏土动画工具，也是为 Claude Code、Codex 和 Cursor 提供的 three.js 黏土技能包。用户可在浏览器中涂鸦或上传手绘画作，系统通过本地代码识别轮廓和颜色（照片不传服务器），在约 100 张未见过的手绘中测试，约 80 张效果不错。生成的 3D 黏土模型带指纹质感，每秒渲染 12 帧，支持导出 MP4、GIF、4K 静帧或 Blender 模型。改颜色只需修改一行数字，无需重新生成。项目已登上 Hacker News 头条，拥有 51 位贡献者。"
       ],
       "codeTitle": "工程落地自检配置清单（可直接贴入 PR / Issue 验收模板）",
       "codeLang": "yaml",
-      "code": "# 实战主题：AI 开源动作库+Claude 指令实现角色 3D 骨骼动画自动化\n# 参考出处：https://www.bestblogs.dev/status/2139157224635170912?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"独立开发者通过 Ajian Motion 6.5 开源项目与 AI 助手，实现 200 套 3D 人体动作的 MIT 协议免费获取及 BVH/J\"\n  verification_checks:\n  - \"Ajian Motion 6.5 提供 200 套 MIT 协议动作数据 开源项目免费获取 3D 人体动作素材，可直接用于商用开发，大幅\"\n  - \"Codex Skill 实现自然语言转动画素 通过 AI 助手内置的 Skill 模块，输入自然语言指令即可自动生成 BVH 格式的骨骼\"\n  - \"提供完整的 Claude Code 自动化指令 给出具体的 Python 脚本调用方式，用于仓库拉取、动作测试、批量生成及 BVH/JS\"",
+      "code": "# 实战主题：claymation：在线网页黏土动画工具，支持 Claude Code、Codex 直接调用\n# 参考出处：https://www.bestblogs.dev/status/2139210114687017204?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item\nengineering_review_gate:\n  core_conclusion: \"作者推出 claymation，一个网页黏土动画小工具，输入照片即可生成 3D 黏土定格动画，支持 Claude Code、Codex 和 Cu\"\n  verification_checks:\n  - \"纯前端实现的黏土动画生成器 无需视频生成模型，直接通过几百行本地代码识别画作轮廓和颜色，照片不上传服务器，保护用户隐私。\"\n  - \"three.js 黏土技能包集成 AI 编码 Agent 为 Claude Code、Codex 和 Cursor 提供 API 接口，\"\n  - \"高效渲染与多格式导出 支持每秒 12 帧渲染，导出 MP4、GIF、4K 静帧或 Blender 模型，修改颜色只需改一行数字，无需重新\"",
       "checklist": [
-        "Ajian Motion 6.5 提供 200 套 MIT 协议动作数据 开源项目免费获取 3D 人体动作素材，可直接用于商用开发，大幅降低独立开发者动作资源成本。",
-        "Codex Skill 实现自然语言转动画素 通过 AI 助手内置的 Skill 模块，输入自然语言指令即可自动生成 BVH 格式的骨骼动画，支持参数化控制。",
-        "提供完整的 Claude Code 自动化指令 给出具体的 Python 脚本调用方式，用于仓库拉取、动作测试、批量生成及 BVH/JSON 导出，支持参数化种子变换。",
-        "独游开发者买不起动作包、进不起动捕棚？一位用 AI 做游戏的学生直接把 Ajian Motion 6.5 开源了：200 套 3D 人体动作白送，还自带 Codex Skill，打几句人话直接出 BVH 和 JSON 动作"
+        "纯前端实现的黏土动画生成器 无需视频生成模型，直接通过几百行本地代码识别画作轮廓和颜色，照片不上传服务器，保护用户隐私。",
+        "three.js 黏土技能包集成 AI 编码 Agent 为 Claude Code、Codex 和 Cursor 提供 API 接口，一句话描述场景即可用代码生成带指纹质感的 3D 黏土模型。",
+        "高效渲染与多格式导出 支持每秒 12 帧渲染，导出 MP4、GIF、4K 静帧或 Blender 模型，修改颜色只需改一行数字，无需重新抽卡。",
+        "社区驱动的开源项目 项目已登上 Hacker News 头条，拥有 51 位贡献者，适合用于网页头图、小游戏或家庭娱乐。"
       ],
       "source": "一线工程架构实录",
-      "url": "https://www.bestblogs.dev/status/2139157224635170912?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-      "updatedAt": "2027-01-02T09:53:48.491625+00:00",
+      "url": "https://www.bestblogs.dev/status/2139210114687017204?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+      "updatedAt": "2027-01-02T14:17:43.164877+00:00",
       "kindLabel": "核心原理"
     },
     {
